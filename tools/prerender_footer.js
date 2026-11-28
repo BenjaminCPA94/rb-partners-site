@@ -7,8 +7,8 @@ const pages = execSync("git ls-files -co --exclude-standard '*.html' | grep -v '
   for (const f of execSync("git ls-files -co --exclude-standard '*.html'").toString().trim().split('\n')) {
     if (/^tools\/|^(index|french-accountant-paris|logos|proposition-interactive)\.html$/.test(f)) continue;
     let s = fs.readFileSync(f, 'utf8'); const m = s.match(/<footer class="footer"[^>]*>[\s\S]*?<\/footer>/); if (!m) continue;
-    await p.goto('http://localhost:8195/' + f, { waitUntil: 'load' }); await p.waitForFunction(() => document.querySelector('.footer[data-footer="v5"]'), null, { timeout: 8000 }).catch(() => {});
-    let html = await p.evaluate(() => { const e = document.querySelector('.footer[data-footer="v5"]'); return e ? e.outerHTML : null; });
+    await p.goto('http://localhost:8195/' + f, { waitUntil: 'load' }); await p.waitForFunction(() => document.querySelector('.footer[data-footer="v6"]'), null, { timeout: 8000 }).catch(() => {});
+    let html = await p.evaluate(() => { const e = document.querySelector('.footer[data-footer="v6"]'); return e ? e.outerHTML : null; });
     if (!html) { console.log('PAS DE FOOTER v5', f); continue; }
     html = html.replace(/ data-rb-[\w-]+="[^"]*"/g, '').replace(/ style=""/g, '');
     s = s.replace(m[0], () => html);

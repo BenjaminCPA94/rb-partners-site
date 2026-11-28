@@ -34,7 +34,7 @@ SRC = {'fr': git_show('index.html'), 'en': git_show('french-accountant-paris.htm
 TXT = {
  'Aller au contenu': 'Skip to content', 'Accueil': 'Home',
  'Cabinet d’expertise comptable à Paris. Deux associés, un interlocuteur dédié, en français comme en anglais.': 'Accounting firm in Paris. Two partners, one dedicated contact, in French and in English.',
- 'Benjamin Haziza, expert-comptable inscrit au tableau de l’Ordre des experts-comptables.': 'Benjamin Haziza is a chartered accountant registered with the French Ordre des experts-comptables.',
+ 'Meyvin · Experts-comptables inscrits au tableau de l’Ordre des experts-comptables': 'Meyvin · Chartered accountants registered with the Ordre des experts-comptables', 'Associée · Expert-comptable': 'Partner · Chartered accountant', 'Associé · Expert-comptable': 'Partner · Chartered accountant',
  'Expertises': 'Expertise', 'Implantation en France': 'Setting up in France', 'Réserver un échange →': 'Book a call →', 'Pages utiles': 'Useful pages',
  'Expert-comptable Paris': 'Accountant in Paris', 'Expert-comptable PME': 'Accountant for SMEs', 'Expert-comptable start-up': 'Start-up accountant', 'Expert-comptable Pennylane': 'Pennylane accountant',
  'Expert-comptable en ligne': 'Online accountant', 'DAF externalisé': 'Outsourced CFO', 'Immatriculation TVA': 'VAT registration', 'Guide de l’implantation': 'Market-entry guide', 'Retour en haut ↑': 'Back to top ↑',

@@ -87,7 +87,7 @@ TX = {
   w_list=['Deux associés, un seul interlocuteur','Français et anglais','Outils connectés : Pennylane, Silae'],
   c_h3='Nous rencontrer', c_p='Un premier échange de 30 minutes, sans engagement, avec l’un des deux associés.',
   c_city='Paris, France', c_mail='E-mail', c_phone='Téléphone',
-  role_f='Associée', role_m='Associé', team_alt='Rachel Illouz et Benjamin Haziza, associés du cabinet Meyvin',
+  role_f='Associée · Expert-comptable', role_m='Associé · Expert-comptable', team_alt='Rachel Illouz et Benjamin Haziza, associés du cabinet Meyvin',
   hero_promise='Vous échangez <b>directement</b> avec l’associé qui suit votre dossier, en <b>français ou en anglais</b>.'),
  'en': dict(
   lang='en', og='en_GB',
@@ -129,7 +129,7 @@ TX = {
   w_list=['Two partners, one point of contact','French and English','Connected tools: Pennylane, Silae'],
   c_h3='Meet us', c_p='A first 30-minute conversation, free of obligation, with one of the two partners.',
   c_city='Paris, France', c_mail='Email', c_phone='Phone',
-  role_f='Partner', role_m='Partner', team_alt='Rachel Illouz and Benjamin Haziza, partners of Meyvin',
+  role_f='Partner · Chartered accountant', role_m='Partner · Chartered accountant', team_alt='Rachel Illouz and Benjamin Haziza, partners of Meyvin',
   hero_promise='You deal <b>directly</b> with the partner who follows your file, in <b>French or in English</b>.'),
 }
 TITLES = {'fr': ['Création de société', 'Comptabilité au fil de l’eau', 'Tableau de bord', 'Implantation en France'],
@@ -269,7 +269,7 @@ def build(lang, kind):
     if kind == 'partners':
         main_ld = {"@context": "https://schema.org", "@type": "AboutPage", "name": title, "description": desc, "url": url, "inLanguage": lang,
                    "about": {"@id": org},
-                   "mainEntity": [{"@type": "Person", "name": person(lang, k)['name'], "jobTitle": ('Associée' if k == 'rachel' and lang == 'fr' else 'Associé' if lang == 'fr' else 'Partner'),
+                   "mainEntity": [{"@type": "Person", "name": person(lang, k)['name'], "jobTitle": ('Associée, expert-comptable' if k == 'rachel' and lang == 'fr' else 'Associé, expert-comptable' if lang == 'fr' else 'Partner, chartered accountant'),
                                    "image": BASE + person(lang, k)['img'], "sameAs": [person(lang, k)['linkedin']], "worksFor": {"@id": org}} for k in ('rachel', 'benjamin')]}
     else:
         main_ld = {"@context": "https://schema.org", "@type": "WebPage", "name": title, "description": desc, "url": url, "inLanguage": lang, "about": {"@id": org}}
