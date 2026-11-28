@@ -58,7 +58,7 @@
     ensureMeta('property','og:site_name','Meyvin');
     ensureMeta('property','og:title',document.title);
     ensureMeta('property','og:description',description);
-    ensureMeta('name','twitter:card','summary');
+    ensureMeta('name','twitter:card','summary_large_image');
     ensureMeta('name','twitter:title',document.title);
     ensureMeta('name','twitter:description',description);
   }
