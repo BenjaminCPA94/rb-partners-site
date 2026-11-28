@@ -468,6 +468,6 @@ html .mission-page .mission-situations .eyebrow, html .mission-page .mission-lan
 .us-step p { margin: 0; color: var(--gray-600); }
 @media (max-width: 860px) { .us-steps { grid-template-columns: 1fr; } }
 
-.logo__m { display: inline-grid; place-items: center; width: 44px; height: 44px; margin-right: 14px; background: #c5dcff; flex: none; }
-.logo__m svg { width: 62%; height: auto; fill: #102b57; }
+.logo__m { display: inline-grid; place-items: center; width: 46px; height: 46px; margin-right: 14px; background: #c5dcff; flex: none; }
+.logo__m svg { width: 100%; height: auto; display: block; }
 .foot5__brand .logo { align-items: center; }

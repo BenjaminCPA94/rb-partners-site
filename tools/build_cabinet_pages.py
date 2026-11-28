@@ -236,7 +236,7 @@ def main_approach(lang, t):
     parts = [hero(t['a_eyebrow'], t['a_h1'], t['a_lead'], t['cta_btn'])]
     parts += [scene_section(lang, t, i, sc[i], st[i]) for i in range(4)]
     parts += [f'<section class="section section--cream"><div class="container"><div class="section__head"><p class="eyebrow">{t["s_eyebrow"]}</p><h2>{t["s_h2"]}</h2></div>{points(t["s_pts"])}</div></section>',
-              related(lang, t, t['rel_a'], t['rel_h2'], t['rel_lead']), cta(t)]
+              cta(t)]
     return '\n'.join(parts)
 
 # ---------- page assembly from an existing page used as the template ----------
