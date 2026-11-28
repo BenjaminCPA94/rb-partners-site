@@ -570,4 +570,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://benjamincpa94.github.io/rb-partners-site/accountant-fees-france.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://benjamincpa94.github.io/rb-partners-site/tarif-expert-comptable.html"/>
   </url>
+  <url>
+    <loc>https://benjamincpa94.github.io/rb-partners-site/pole-franco-americain.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://benjamincpa94.github.io/rb-partners-site/pole-franco-americain.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://benjamincpa94.github.io/rb-partners-site/us-france-desk.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://benjamincpa94.github.io/rb-partners-site/pole-franco-americain.html"/>
+  </url>
+  <url>
+    <loc>https://benjamincpa94.github.io/rb-partners-site/us-france-desk.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://benjamincpa94.github.io/rb-partners-site/pole-franco-americain.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://benjamincpa94.github.io/rb-partners-site/us-france-desk.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://benjamincpa94.github.io/rb-partners-site/pole-franco-americain.html"/>
+  </url>
 </urlset>

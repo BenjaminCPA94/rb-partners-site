@@ -454,3 +454,15 @@ html .mission-page .mission-situations .eyebrow, html .mission-page .mission-lan
 @media (max-width: 620px) { .foot5 { grid-template-columns: 1fr; gap: 34px; } .footer[data-footer="v5"], .foot[data-footer="v5"] { padding-top: 56px; } }
 
 .logo { gap: 0; }
+
+/* franco-american page */
+.us-lead { max-width: 70ch; margin: 0; font-size: 1.05rem; line-height: 1.75; color: var(--gray-700); }
+.us-list { list-style: none; margin: 18px 0 0; padding: 0; }
+.us-list li { padding: 12px 0; border-top: 1px solid var(--border); color: var(--gray-700); }
+.us-note { max-width: 70ch; margin: 28px 0 0; padding: 18px 0 0; border-top: 1px solid var(--border); color: var(--gray-600); }
+.us-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 40px; }
+.us-step { border-top: 1px solid var(--border); padding: 24px 0 8px; }
+.us-step span { display: block; margin-bottom: 12px; font-size: .75rem; letter-spacing: .15em; color: var(--accent); }
+.us-step h3 { margin: 0 0 10px; font-size: 1.25rem; font-weight: 500; letter-spacing: -.03em; color: var(--ink); }
+.us-step p { margin: 0; color: var(--gray-600); }
+@media (max-width: 860px) { .us-steps { grid-template-columns: 1fr; } }

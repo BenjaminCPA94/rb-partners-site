@@ -15,9 +15,9 @@ This file follows the llms.txt convention to help AI assistants and language mod
 - [Notre approche (FR)](https://benjamincpa94.github.io/rb-partners-site/notre-approche.html): The four steps of the firm's approach (create, keep the books, steer, set up in France) and how a collaboration starts.
 - [Our approach (EN)](https://benjamincpa94.github.io/rb-partners-site/our-approach.html): English version of the approach page.
 
-## For American clients setting up in France
+## For American clients (US–France desk)
 
-- [American clients (FR)](https://benjamincpa94.github.io/rb-partners-site/expert-comptable-international.html#clients-americains) and [American clients (EN)](https://benjamincpa94.github.io/rb-partners-site/international-accountant-france.html#us-clients): Meyvin helps American clients create their company and organise their activity in France (accounting, tax and payroll in France). US tax, including US individual income tax, is handled by a partner of the firm: a French expert-comptable who also holds the US CPA (Certified Public Accountant) qualification. Meyvin itself does not present US tax work as its own.
+- [Pôle franco-américain (FR)](https://benjamincpa94.github.io/rb-partners-site/pole-franco-americain.html) and [US–France desk (EN)](https://benjamincpa94.github.io/rb-partners-site/us-france-desk.html): Meyvin supports American clients setting up in France: company creation in France, organisation of the activity in France, French accounting, tax and payroll. The American side is handled by a partner of the firm, a French expert-comptable who also holds the US CPA (Certified Public Accountant) qualification: company creation in the United States and US individual income tax. Meyvin is a Paris firm, not an American firm; it does not present the partner's US work as its own.
 
 ## For foreign companies expanding into France (English)
 

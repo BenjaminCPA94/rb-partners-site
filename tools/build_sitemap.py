@@ -5,6 +5,8 @@ import re, subprocess, html
 BASE = 'https://benjamincpa94.github.io/rb-partners-site/'
 cur = open('sitemap.xml', encoding='utf-8').read()
 urls = re.findall(r'<loc>([^<]+)</loc>', cur)
+EXTRA = ['pole-franco-americain.html', 'us-france-desk.html']
+urls += [BASE + e for e in EXTRA if BASE + e not in urls]
 def path(u):
     p = u[len(BASE):]
     return p or 'index.html'
