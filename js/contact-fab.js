@@ -23,7 +23,7 @@
   const PHONE = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>';
 
   const css = `
-.mw-fab{position:fixed;left:18px;bottom:18px;z-index:9000;font-family:'Inter',-apple-system,'Segoe UI',sans-serif}
+.mw-fab{position:fixed;left:18px;bottom:18px;z-index:9000;font-family:'DM Sans',-apple-system,'Segoe UI',sans-serif}
 .mw-fab__btn{display:grid;place-items:center;width:56px;height:56px;border:0;border-radius:50%;background:#0f7a45;color:#fff;cursor:pointer;box-shadow:0 12px 28px rgba(8,20,38,.28),0 0 0 4px rgba(255,255,255,.9);transition:transform .35s cubic-bezier(.16,1,.3,1),box-shadow .3s ease}
 .mw-fab__btn:hover{transform:translateY(-3px) scale(1.05)}
 .mw-fab__btn:focus-visible{outline:3px solid #102b57;outline-offset:3px}
@@ -33,7 +33,7 @@
 .mw-fab.is-open .mw-fab__btn .mw-x{display:block}
 .mw-fab__panel{position:absolute;left:0;bottom:70px;width:min(368px,calc(100vw - 36px));padding:20px;border-radius:14px;background:#ffffff;border:1px solid rgba(16,43,87,.12);box-shadow:0 30px 60px rgba(8,20,38,.25);opacity:0;visibility:hidden;transform:translateY(12px) scale(.98);transform-origin:bottom left;transition:opacity .25s ease,transform .4s cubic-bezier(.16,1,.3,1),visibility .25s}
 .mw-fab.is-open .mw-fab__panel{opacity:1;visibility:visible;transform:none}
-.mw-fab__panel h2{margin:0 0 6px;font:700 1.25rem/1.2 'Playfair Display',Georgia,serif;color:#102b57}
+.mw-fab__panel h2{margin:0 0 6px;font:500 1.25rem/1.2 'DM Sans',-apple-system,sans-serif;letter-spacing:-.02em;color:#102b57}
 .mw-fab__panel p{margin:0 0 14px;font-size:.86rem;line-height:1.5;color:#535e70}
 .mw-p{display:grid;grid-template-columns:48px 1fr;gap:12px;align-items:center;padding:12px 0;border-top:1px solid rgba(16,43,87,.1)}
 .mw-p img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:50% 18%;box-shadow:0 0 0 2px #ffffff,0 0 0 3.5px #2856d8}

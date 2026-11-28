@@ -47,8 +47,8 @@ TXT = {
  'Parlons de votre projet': 'Let’s talk about your project',
  'Expertise comptable · Paris & international': 'French accounting · Paris & international',
  'L’esprit libre.': 'Free spirit.', 'Les comptes': 'Accounts', 'au carré.': 'squared away.',
- 'Entrepreneurs français, entreprises étrangères : développez votre activité en France, avec deux associés à vos côtés. Comptabilité, fiscalité et conseil, en français comme en anglais.':
-   'French entrepreneurs, foreign companies: grow your business in France with two partners at your side. Accounting, tax and advice, in French and in English.',
+ 'Entrepreneurs français, sociétés étrangères, clients américains : développez votre activité en France, avec deux associés à vos côtés. Comptabilité, fiscalité et conseil, en français comme en anglais.':
+   'French entrepreneurs, foreign companies, American clients: grow your business in France with two partners at your side. Accounting, tax and advice, in French and in English.',
  'Faisons connaissance': 'Let’s get acquainted', 'Un associé.': 'One partner.', 'Pas un numéro de dossier.': 'Not a file number.',
  'Ancrés à Paris. Ouverts sur le monde.': 'Rooted in Paris. Open to the world.',
  'Un lien direct avec les associés': 'A direct line to the partners', 'Un accompagnement FR / EN': 'French / English support',
@@ -130,7 +130,7 @@ def to_english(b):
 def page(lang, body):
     head, ld = head_of(SRC[lang])
     return (head + '<link rel="preload" href="assets/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>\n'
-            '<link rel="stylesheet" href="css/fonts.css">\n<style>\n' + css + '</style>\n' + ld + '</head>\n<body>\n' + body + '</body>\n</html>\n')
+            '<link rel="preload" href="assets/paris-hero-poster.jpg" as="image" fetchpriority="high">\n<link rel="stylesheet" href="css/fonts.css">\n<style>\n' + css + '</style>\n' + ld + '</head>\n<body>\n' + body + '</body>\n</html>\n')
 
 fr = page('fr', body_fr)
 en = page('en', to_english(body_fr))

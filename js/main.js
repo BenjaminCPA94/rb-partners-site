@@ -31,7 +31,13 @@
   // already the final layout (no jump when they arrive). A page that does not
   // link them gets them here, in the same cascade order.
   const SHEETS = ['site-upgrade', 'final-polish', 'final-polish-hotfix', 'mission-polish', 'seo-enhance', 'international-enhance', 'da-site'];
-  if (!document.querySelector('link[href$="css/da-site.css"]')) SHEETS.forEach((name) => addCss(`css/${name}.css`));
+  if (!document.querySelector('link[href*="css/site.css"], link[href$="css/da-site.css"]')) SHEETS.forEach((name) => addCss(`css/${name}.css`));
+  // the scripts below are chained one after the other; asking for them all now makes them download in parallel
+  ['site-upgrade', 'final-polish', 'final-polish-hotfix', 'seo-enhance', 'international-enhance', 'reveal-safety', 'da-layout', 'contact-fab'].forEach((name) => {
+    const l = document.createElement('link');
+    l.rel = 'preload'; l.as = 'script'; l.href = `${base}js/${name}.js`;
+    document.head.appendChild(l);
+  });
   addJs('js/contact-fab.js');
   if (document.querySelector('.article-body, .blog-card__category')) addJs('js/blog.js');
 
