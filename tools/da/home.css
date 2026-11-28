@@ -236,12 +236,16 @@ h2 span { color: #7a8599; display: block; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
 
-.logo__m { display: inline-grid; place-items: center; width: 46px; height: 46px; margin-right: 14px; background: #c5dcff; flex: none; }
-.logo__m svg { width: 100%; height: auto; display: block; }
-.foot5__brand .logo { align-items: center; }
 
 .person__bio { margin: 0 0 16px; font-size: .85rem; line-height: 1.6; color: var(--muted); }
 /* justified text on the home page */
 .sec__head > p, .cabinet__text > p, .acc__body p, .intl__cols p, .contact p, .person__bio { text-align: justify; hyphens: auto; -webkit-hyphens: auto; text-wrap: pretty; }
 
 .contact .contact__alt { margin-top: 30px; }
+
+/* logo: M tile + wordmark, vertically centred together */
+.logo { display: inline-flex; align-items: center; }
+.logo__m { display: inline-grid; place-items: center; width: 40px; height: 40px; margin-right: 12px; background: #c5dcff; flex: none; }
+.logo__m svg { width: 100%; height: auto; display: block; }
+.logo__w { display: inline-flex; align-items: flex-start; line-height: 1; position: relative; top: -.07em; }
+.foot5__brand .logo__m { width: 46px; height: 46px; margin-right: 14px; }

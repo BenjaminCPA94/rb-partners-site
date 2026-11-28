@@ -1,7 +1,7 @@
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="top" id="top">
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="Meyvin, accueil">meyvin<b></b></a>
+    <a class="logo" href="#top" aria-label="Meyvin, accueil"><span class="logo__m" aria-hidden="true"><svg viewBox="0 0 40 40" focusable="false"><path d="M10.5 29.6V10.2L20 22L29.5 10.2V29.6M20 22V29.6" fill="none" stroke="#202733" stroke-width="3.6" stroke-linejoin="miter"/></svg></span><span class="logo__w">meyvin<b></b></span></a>
     <nav id="nav" aria-label="Navigation principale">
       <div class="menu"><a href="index.html">Accueil</a></div>
       <div class="menu"><a href="les-associes.html">Le cabinet</a>
@@ -107,7 +107,7 @@
 
 <footer class="foot" data-footer="v6">
   <div class="wrap foot5">
-    <div class="foot5__brand"><a class="logo" href="#top" aria-label="Meyvin, haut de page"><span class="logo__m" aria-hidden="true"><svg viewBox="0 0 40 40" focusable="false"><path d="M10.5 29.6V10.2L20 22L29.5 10.2V29.6M20 22V29.6" fill="none" stroke="#202733" stroke-width="3.6" stroke-linejoin="miter"/></svg></span>meyvin<b></b></a>
+    <div class="foot5__brand"><a class="logo" href="#top" aria-label="Meyvin, haut de page"><span class="logo__m" aria-hidden="true"><svg viewBox="0 0 40 40" focusable="false"><path d="M10.5 29.6V10.2L20 22L29.5 10.2V29.6M20 22V29.6" fill="none" stroke="#202733" stroke-width="3.6" stroke-linejoin="miter"/></svg></span><span class="logo__w">meyvin<b></b></span></a>
       <p>Cabinet d’expertise comptable à Paris. Deux associés, un interlocuteur dédié, en français comme en anglais.</p>
       <div class="foot5__social"><a href="https://www.linkedin.com/in/rachel-illouz-42932b14a/" target="_blank" rel="noopener" aria-label="Rachel Illouz sur LinkedIn"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.84-2.05 3.78-2.05 4.04 0 4.78 2.66 4.78 6.12V21h-4v-4.7c0-1.12-.02-2.56-1.56-2.56-1.56 0-1.8 1.22-1.8 2.48V21h-4V9.75z"/></svg></a><a href="https://www.linkedin.com/in/benjamin-haziza-924981185/" target="_blank" rel="noopener" aria-label="Benjamin Haziza sur LinkedIn"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.84-2.05 3.78-2.05 4.04 0 4.78 2.66 4.78 6.12V21h-4v-4.7c0-1.12-.02-2.56-1.56-2.56-1.56 0-1.8 1.22-1.8 2.48V21h-4V9.75z"/></svg></a></div></div>
     <div class="foot5__contact"><strong>Contact</strong><a href="mailto:contact@meyvin.fr">contact@meyvin.fr</a><span class="foot5__line"><a href="tel:+33624126769">Rachel · 06 24 12 67 69</a><a class="foot5__wa" href="https://wa.me/33624126769" target="_blank" rel="noopener" aria-label="WhatsApp Rachel">WhatsApp</a></span><span class="foot5__line"><a href="tel:+33761534670">Benjamin · 07 61 53 46 70</a><a class="foot5__wa" href="https://wa.me/33761534670" target="_blank" rel="noopener" aria-label="WhatsApp Benjamin">WhatsApp</a></span><a class="foot5__btn" href="https://bookings.cloud.microsoft/book/MEYVIN1@meyvin-experts.com/?ismsaljsauthenabled" target="_blank" rel="noopener">Réserver un échange →</a></div>

@@ -29,8 +29,6 @@
 /* ---------- the two partners ---------- */
 .cab-duo { display: grid; grid-template-columns: repeat(2, 1fr); gap: 56px; }
 .cab-person { display: flex; flex-direction: column; gap: 6px; padding-top: 30px; border-top: 1px solid var(--border); scroll-margin-top: 110px; }
-.cab-person__ini { font-size: clamp(3.4rem, 6vw, 5rem); font-weight: 500; letter-spacing: -.07em; line-height: 1; }
-.cab-person__ini::after { content: "."; color: var(--accent); }
 .cab-person h2 { margin: 26px 0 0; font-size: clamp(1.5rem, 2.4vw, 2rem); font-weight: 500; letter-spacing: -.03em; }
 .cab-person__role { margin: 0 0 12px; color: var(--gray-500); font-size: .85rem; }
 .cab-person__focus { margin: 0 0 14px; padding: 14px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); font-size: .92rem; }
@@ -59,3 +57,13 @@
   .cab-welcome__grid, .cab-duo, .cab-match { grid-template-columns: 1fr; gap: 40px; }
   .cab-match { gap: 0; }
 }
+
+/* portrait slot: shows the initials until a photo is added (put an <img> inside .cab-person__ph) */
+.cab-person__ph { display: grid; place-items: center; aspect-ratio: 2.6 / 1; margin-bottom: 24px; background: #c5dcff; overflow: hidden; }
+.cab-person__ph span { font-size: clamp(3.4rem, 6vw, 5rem); font-weight: 500; letter-spacing: -.07em; line-height: 1; color: #102b57; }
+.cab-person__ph img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+.cab-facts { margin: 0 0 18px; padding: 0; }
+.cab-facts div { display: grid; grid-template-columns: 110px 1fr; gap: 16px; padding: 12px 0; border-top: 1px solid var(--border); font-size: .9rem; }
+.cab-facts div:last-child { border-bottom: 1px solid var(--border); }
+.cab-facts dt { color: var(--gray-500); }
+.cab-facts dd { margin: 0; color: var(--ink); }

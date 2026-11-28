@@ -87,7 +87,7 @@ TX = {
   w_list=['Deux associés, un seul interlocuteur','Français et anglais','Outils connectés : Pennylane, Silae'],
   c_h3='Nous rencontrer', c_p='Un premier échange de 30 minutes, sans engagement, avec l’un des deux associés.',
   c_city='Paris, France', c_mail='E-mail', c_phone='Téléphone',
-  role_f='Associée · Expert-comptable', role_m='Associé · Expert-comptable', team_alt='Rachel Illouz et Benjamin Haziza, associés du cabinet Meyvin',
+  role_f='Associée · Expert-comptable', role_m='Associé · Expert-comptable', f_title='Titre', f_title_v='Expert-comptable inscrit au tableau de l’Ordre', f_lang='Langues', f_lang_v='Français, anglais', team_alt='Rachel Illouz et Benjamin Haziza, associés du cabinet Meyvin',
   hero_promise='Vous échangez <b>directement</b> avec l’associé qui suit votre dossier, en <b>français ou en anglais</b>.'),
  'en': dict(
   lang='en', og='en_GB',
@@ -129,7 +129,7 @@ TX = {
   w_list=['Two partners, one point of contact','French and English','Connected tools: Pennylane, Silae'],
   c_h3='Meet us', c_p='A first 30-minute conversation, free of obligation, with one of the two partners.',
   c_city='Paris, France', c_mail='Email', c_phone='Phone',
-  role_f='Partner · Chartered accountant', role_m='Partner · Chartered accountant', team_alt='Rachel Illouz and Benjamin Haziza, partners of Meyvin',
+  role_f='Partner · Chartered accountant', role_m='Partner · Chartered accountant', f_title='Title', f_title_v='Chartered accountant registered with the Ordre des experts-comptables', f_lang='Languages', f_lang_v='French, English', team_alt='Rachel Illouz and Benjamin Haziza, partners of Meyvin',
   hero_promise='You deal <b>directly</b> with the partner who follows your file, in <b>French or in English</b>.'),
 }
 TITLES = {'fr': ['Création de société', 'Comptabilité au fil de l’eau', 'Tableau de bord', 'Implantation en France'],
@@ -154,11 +154,12 @@ def person_card(lang, key, t):
     tags = ''.join(f'<li>{x}</li>' for x in d['tags'])
     book = f'<a class="btn btn--primary btn--sm" href="{BOOK}" target="_blank" rel="noopener" data-booking="general">{t["book"]}</a>'
     return f'''<article class="cab-person" id="{key}">
-<span class="cab-person__ini" aria-hidden="true">{''.join(w[0] for w in d['name'].split())}</span>
+<div class="cab-person__ph" aria-hidden="true"><span>{''.join(w[0] for w in d['name'].split())}</span></div>
 <h2>{d['name']}</h2>
 <p class="cab-person__role">{role}</p>
 <p class="cab-person__focus">{d['focus']}</p>
 <p class="cab-person__bio">{d['bio']}</p>
+<dl class="cab-facts"><div><dt>{t['f_title']}</dt><dd>{t['f_title_v']}</dd></div><div><dt>{t['f_lang']}</dt><dd>{t['f_lang_v']}</dd></div></dl>
 <ul class="cab-tags">{tags}</ul>
 <div class="cab-actions">{book}<a class="cab-link" href="{d['tel']}">{t['call']} {first}</a><a class="cab-wa" href="{d['wa']}" target="_blank" rel="noopener" aria-label="WhatsApp {first}">{WA_SVG}{t['wa']}</a><a class="cab-link" href="{d['linkedin']}" target="_blank" rel="noopener">{t['linkedin']}</a></div>
 </article>'''

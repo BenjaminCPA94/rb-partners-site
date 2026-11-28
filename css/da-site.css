@@ -468,6 +468,36 @@ html .mission-page .mission-situations .eyebrow, html .mission-page .mission-lan
 .us-step p { margin: 0; color: var(--gray-600); }
 @media (max-width: 860px) { .us-steps { grid-template-columns: 1fr; } }
 
-.logo__m { display: inline-grid; place-items: center; width: 46px; height: 46px; margin-right: 14px; background: #c5dcff; flex: none; }
+
+/* logo: M tile + wordmark, vertically centred together */
+.logo { display: inline-flex; align-items: center; }
+.logo__m { display: inline-grid; place-items: center; width: 40px; height: 40px; margin-right: 12px; background: #c5dcff; flex: none; }
 .logo__m svg { width: 100%; height: auto; display: block; }
-.foot5__brand .logo { align-items: center; }
+.logo__w { display: inline-flex; align-items: flex-start; line-height: 1; position: relative; top: -.07em; }
+.foot5__brand .logo__m { width: 46px; height: 46px; margin-right: 14px; }
+
+/* franco-american page, second pass: network diagram, key services, reasons */
+.us-intro { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 56px; align-items: start; }
+.us-profiles { list-style: none; margin: 0; padding: 0; }
+.us-profiles li { padding: 15px 0 15px 26px; border-top: 1px solid var(--border); position: relative; color: var(--ink); }
+.us-profiles li:last-child { border-bottom: 1px solid var(--border); }
+.us-profiles li::before { content: ""; position: absolute; left: 0; top: 1.35em; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+.us-net { display: grid; grid-template-columns: minmax(0, 1fr) 150px minmax(0, 1fr); align-items: stretch; }
+.us-node { background: #fff; border: 1px solid var(--border); padding: 30px 30px 14px; }
+.us-node--us { background: #fff; border-color: var(--accent); }
+.us-node h3 { margin: 0 0 8px; font-size: 1.5rem; font-weight: 500; letter-spacing: -.03em; color: var(--ink); }
+.us-link { position: relative; display: grid; place-items: center; }
+.us-link::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--accent); }
+.us-link::after { content: ""; position: absolute; left: 50%; top: 50%; width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 50%; background: var(--accent); opacity: 0; }
+.us-link span { position: relative; z-index: 1; padding: 8px 14px; background: var(--wash); border: 1px solid var(--accent); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.us-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 40px; }
+.us-card { border-top: 1px solid var(--border); padding: 26px 0 10px; }
+.us-card__who { display: inline-block; margin-bottom: 14px; padding: 4px 10px; border: 1px solid var(--border); font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.us-card h3 { margin: 0 0 10px; font-size: 1.35rem; font-weight: 500; letter-spacing: -.03em; color: var(--ink); }
+.us-card p { margin: 0; color: var(--gray-600); }
+.us-whys { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 32px; }
+.us-why { border-top: 1px solid var(--border); padding: 24px 0 8px; }
+.us-why h3 { margin: 0 0 10px; font-size: 1.1rem; font-weight: 500; letter-spacing: -.02em; color: var(--ink); }
+.us-why p { margin: 0; font-size: .93rem; color: var(--gray-600); }
+@media (max-width: 960px) { .us-intro, .us-cards { grid-template-columns: 1fr; gap: 32px; } .us-whys { grid-template-columns: repeat(2, minmax(0, 1fr)); } .us-net { grid-template-columns: 1fr; } .us-link { height: 64px; } .us-link::before { left: 50%; right: auto; top: 0; bottom: 0; width: 1px; height: auto; } }
+@media (max-width: 560px) { .us-whys { grid-template-columns: 1fr; } }
