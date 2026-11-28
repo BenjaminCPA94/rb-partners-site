@@ -33,6 +33,12 @@ SRC = {'fr': git_show('index.html'), 'en': git_show('french-accountant-paris.htm
 # ---------- English ----------
 TXT = {
  'Aller au contenu': 'Skip to content', 'Accueil': 'Home',
+ 'Cabinet d’expertise comptable à Paris. Deux associés, un interlocuteur dédié, en français comme en anglais.': 'Accounting firm in Paris. Two partners, one dedicated contact, in French and in English.',
+ 'Benjamin Haziza, expert-comptable inscrit au tableau de l’Ordre des experts-comptables.': 'Benjamin Haziza is a chartered accountant registered with the French Ordre des experts-comptables.',
+ 'Expertises': 'Expertise', 'Implantation en France': 'Setting up in France', 'Réserver un échange →': 'Book a call →', 'Pages utiles': 'Useful pages',
+ 'Expert-comptable Paris': 'Accountant in Paris', 'Expert-comptable PME': 'Accountant for SMEs', 'Expert-comptable start-up': 'Start-up accountant', 'Expert-comptable Pennylane': 'Pennylane accountant',
+ 'Expert-comptable en ligne': 'Online accountant', 'DAF externalisé': 'Outsourced CFO', 'Immatriculation TVA': 'VAT registration', 'Retour en haut ↑': 'Back to top ↑',
+
  '01 / Le cabinet': '01 / The firm', '02 / Nos expertises': '02 / Our expertise',
  'Sociétés étrangères': 'Foreign companies', 'Clients américains': 'American clients',
  'Vous êtes américain et souhaitez vous implanter en France ? Nous vous accompagnons dans la création de votre société et son organisation en France. Votre fiscalité américaine est prise en charge par notre partenaire, expert-comptable français titulaire du diplôme américain de CPA.':
@@ -83,13 +89,14 @@ TXT = {
  'Indépendants d’esprit. Partenaires de votre avenir.': 'Independent in spirit. Partners in your future.', 'Tout en haut ↑': 'Back to top ↑',
  'Meyvin · Expertise comptable à Paris': 'Meyvin · French accounting in Paris', 'Mentions légales': 'Legal notice', 'Confidentialité': 'Privacy',
 }
-SAME = {'RI', 'BH', 'M', 'Meyvin', 'meyvin', 'Rachel Illouz', 'Benjamin Haziza', 'contact@meyvin.fr', '©', '2026', '↗', '/', '.', 'FR', 'EN', 'International ↗', '48°51′ N — 2°21′ E', '01', '02', '03', '04', '05', '06', '−', '+'}
+SAME = {'Contact', 'WhatsApp', 'Rachel · 06 24 12 67 69', 'Benjamin · 07 61 53 46 70', 'Paris, France', 'RI', 'BH', 'M', 'Meyvin', 'meyvin', 'Rachel Illouz', 'Benjamin Haziza', 'contact@meyvin.fr', '©', '2026', '↗', '/', '.', 'FR', 'EN', 'International ↗', '48°51′ N — 2°21′ E', '01', '02', '03', '04', '05', '06', '−', '+'}
 ATTR = {
  'Meyvin, accueil': 'Meyvin, home', 'Navigation principale': 'Main navigation', 'Ouvrir le menu': 'Open the menu', 'Pied de page': 'Footer',
  'Rachel Illouz sur LinkedIn': 'Rachel Illouz on LinkedIn', 'Benjamin Haziza sur LinkedIn': 'Benjamin Haziza on LinkedIn', 'Meyvin, haut de page': 'Meyvin, top of page',
  'Façade et balcons d’un immeuble haussmannien à Paris, en noir et blanc': 'Facade and balconies of a Haussmann-style building in Paris, in black and white',
 }
 HREF = [  # French page -> its English counterpart
+ ('expert-comptable-paris.html', 'chartered-accountant-paris.html'), ('expert-comptable-pme.html', 'accountant-for-smes-france.html'), ('expert-comptable-startup.html', 'startup-accountant-france.html'), ('expert-comptable-pennylane.html', 'pennylane-accountant-france.html'), ('daf-externalise.html', 'outsourced-cfo-france.html'), ('immatriculation-tva-france.html', 'vat-registration-france.html'), ('mentions-legales.html', 'mentions-legales.html'),
  ('expert-comptable-international.html#clients-americains', 'international-accountant-france.html#us-clients'),
  ('index.html', 'french-accountant-paris.html'), ('les-associes.html', 'the-partners.html'), ('notre-approche.html', 'our-approach.html'),
  ('expertises/comptabilite.html', 'expertises/accounting-compliance-france.html'), ('expertises/conseil-gestion.html', 'expertises/management-reporting-france.html'),
