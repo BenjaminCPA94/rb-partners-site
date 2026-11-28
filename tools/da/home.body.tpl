@@ -1,7 +1,7 @@
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="top" id="top">
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="Meyvin, accueil"><span class="logo__mark">M</span><span class="logo__text">Meyvin</span></a>
+    <a class="logo" href="#top" aria-label="Meyvin, accueil">meyvin<b></b></a>
     <nav id="nav" aria-label="Navigation principale">
       <div class="menu"><a href="index.html">Accueil</a></div>
       <div class="menu"><a href="les-associes.html">Le cabinet</a>
@@ -104,7 +104,7 @@
 
 <footer class="foot">
   <div class="wrap">
-    <div class="foot__top"><a class="logo" href="#top" aria-label="Meyvin, haut de page"><span class="logo__mark">M</span><span class="logo__text">Meyvin</span></a><p>Indépendants d’esprit. Partenaires de votre avenir.</p><a href="#top">Tout en haut ↑</a></div>
+    <div class="foot__top"><a class="logo" href="#top" aria-label="Meyvin, haut de page">meyvin<b></b></a><p>Indépendants d’esprit. Partenaires de votre avenir.</p><a href="#top">Tout en haut ↑</a></div>
     <div class="foot__bottom"><span>© <span id="year">2026</span> Meyvin · Expertise comptable à Paris</span><nav aria-label="Pied de page"><a href="les-associes.html">Les associés</a><a href="notre-approche.html">Notre approche</a><a href="mentions-legales.html">Mentions légales</a><a href="politique-confidentialite.html">Confidentialité</a></nav></div>
   </div>
 </footer>
