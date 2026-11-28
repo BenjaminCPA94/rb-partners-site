@@ -1,3 +1,30 @@
+# Meyvin — all crawlers are welcome, including search engines and AI assistants.
 User-agent: *
 Allow: /
+
+# AI search and assistant crawlers, named explicitly so that no default rule can block them
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+User-agent: Bingbot
+Allow: /
+
+# Machine-readable summaries for language models: /llms.txt and /llms-full.txt
 Sitemap: https://benjamincpa94.github.io/rb-partners-site/sitemap.xml
