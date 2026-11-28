@@ -9,7 +9,7 @@ Description: Cabinet d'expertise comptable à Paris pour indépendants, entrepri
 Expertise comptable · Paris & international
 
 ## L’esprit libre. Les comptes au carré.
-Entrepreneurs français, entreprises étrangères : développez votre activité en France, avec deux associés à vos côtés. Comptabilité, fiscalité et conseil, en français comme en anglais.
+Entrepreneurs français, sociétés étrangères, clients américains : développez votre activité en France, avec deux associés à vos côtés. Comptabilité, fiscalité et conseil, en français comme en anglais.
 Un associé. Pas un numéro de dossier.
 - 01 Un lien direct avec les associés
 - 02 Un accompagnement FR / EN
@@ -55,7 +55,7 @@ Description: French accounting firm supporting entrepreneurs, start-ups, SMEs an
 French accounting · Paris & international
 
 ## Free spirit. Accounts squared away.
-French entrepreneurs, foreign companies: grow your business in France with two partners at your side. Accounting, tax and advice, in French and in English.
+French entrepreneurs, foreign companies, American clients: grow your business in France with two partners at your side. Accounting, tax and advice, in French and in English.
 One partner. Not a file number.
 - 01 A direct line to the partners
 - 02 French / English support
@@ -676,6 +676,10 @@ Vérifiez-vous les conventions intragroupe entre la filiale française et la mai
 Oui. Nous vérifions que les flux entre la filiale et le groupe (refacturations de frais, management fees, prestations, prêts ou avances) sont couverts par des conventions intragroupe écrites et cohérentes avec la réalité. C’est un point clé pour limiter les risques fiscaux en France comme dans le pays de la maison mère, en lien avec vos conseils lorsque le sujet relève des prix de transfert.
 Pouvez-vous nous mettre en relation avec des partenaires locaux (banque, avocat, notaire) ?
 Oui. Nous travaillons avec un réseau de partenaires de confiance (banquiers, avocats fiscalistes, notaires) et pouvons vous orienter vers l'interlocuteur adapté à votre besoin, en coordonnant le sujet avec notre propre mission.
+Pouvez-vous accompagner un client américain qui s'implante en France ?
+Oui. Nous accompagnons la création de la société et son organisation en France : comptabilité, fiscalité et paie françaises. Les échanges se font en français ou en anglais.
+Qui s'occupe de ma fiscalité américaine ?
+Notre partenaire, un expert-comptable français titulaire du diplôme américain de CPA (Certified Public Accountant), prend en charge la fiscalité américaine, notamment l'impôt américain sur le revenu des personnes physiques. Meyvin s'occupe de la partie française.
 Votre projet en France
 
 ### Vous préparez une implantation ou souhaitez mieux structurer votre entité française ?
@@ -786,6 +790,10 @@ Can you manage both accounting and payroll in France?
 Yes, depending on the agreed scope. Coordinating the two helps avoid fragmented information flows between finance and payroll.
 Can you support a company before it has a full finance team in France?
 Yes. We can provide the French accounting and compliance backbone while your local organisation is still being built, then adapt the scope as internal resources grow.
+Can you support an American client setting up in France?
+Yes. We help create the company and organise it in France: French accounting, tax and payroll. Discussions can be held in French or in English.
+Who handles my US tax?
+Our partner, a French chartered accountant who also holds the US CPA (Certified Public Accountant) qualification, handles US tax, including US individual income tax. Meyvin takes care of the French side.
 Related expertise
 
 ### Useful pages for your French setup.
