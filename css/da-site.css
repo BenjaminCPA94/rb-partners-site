@@ -467,3 +467,7 @@ html .mission-page .mission-situations .eyebrow, html .mission-page .mission-lan
 .us-step h3 { margin: 0 0 10px; font-size: 1.25rem; font-weight: 500; letter-spacing: -.03em; color: var(--ink); }
 .us-step p { margin: 0; color: var(--gray-600); }
 @media (max-width: 860px) { .us-steps { grid-template-columns: 1fr; } }
+
+.logo__m { display: inline-grid; place-items: center; width: 44px; height: 44px; margin-right: 14px; background: #c5dcff; flex: none; }
+.logo__m svg { width: 62%; height: auto; fill: #102b57; }
+.foot5__brand .logo { align-items: center; }

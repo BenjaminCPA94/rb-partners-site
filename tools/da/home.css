@@ -235,3 +235,11 @@ h2 span { color: #7a8599; display: block; }
   .points li { padding: 18px 14px; font-size: .82rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+
+.logo__m { display: inline-grid; place-items: center; width: 44px; height: 44px; margin-right: 14px; background: #c5dcff; flex: none; }
+.logo__m svg { width: 62%; height: auto; fill: #102b57; }
+.foot5__brand .logo { align-items: center; }
+
+.person__bio { margin: 0 0 16px; font-size: .85rem; line-height: 1.6; color: var(--muted); }
+/* justified text on the home page */
+.sec__head > p, .cabinet__text > p, .acc__body p, .intl__cols p, .contact p, .person__bio { text-align: justify; hyphens: auto; -webkit-hyphens: auto; text-wrap: pretty; }

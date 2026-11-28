@@ -33,6 +33,9 @@ SRC = {'fr': git_show('index.html'), 'en': git_show('french-accountant-paris.htm
 # ---------- English ----------
 TXT = {
  'Aller au contenu': 'Skip to content', 'Accueil': 'Home',
+ 'Rachel a développé son expertise au sein de cabinets internationaux, où elle a accompagné des entreprises européennes, américaines et asiatiques dans leur implantation et leur développement en France.': 'Rachel built her expertise within international accounting firms, supporting European, US and Asian companies with their establishment and development in France.',
+ 'Benjamin a débuté sa carrière chez Ernst & Young (EY) en audit auprès de grands comptes, avant de s’orienter vers l’expertise comptable et l’accompagnement entrepreneurial.': 'Benjamin began his career at Ernst & Young (EY), auditing large corporate accounts, before moving into public accounting and entrepreneurial advisory.',
+
  'Cabinet d’expertise comptable à Paris. Deux associés, un interlocuteur dédié, en français comme en anglais.': 'Accounting firm in Paris. Two partners, one dedicated contact, in French and in English.',
  'Meyvin · Experts-comptables inscrits au tableau de l’Ordre des experts-comptables': 'Meyvin · Chartered accountants registered with the Ordre des experts-comptables', 'Associée · Expert-comptable': 'Partner · Chartered accountant', 'Associé · Expert-comptable': 'Partner · Chartered accountant',
  'Expertises': 'Expertise', 'Implantation en France': 'Setting up in France', 'Réserver un échange →': 'Book a call →', 'Pages utiles': 'Useful pages',

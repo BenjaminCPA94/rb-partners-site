@@ -10,7 +10,6 @@ Expertise comptable · Paris & international
 
 ## L’esprit libre. Les comptes au carré.
 Entrepreneurs français, sociétés étrangères, clients américains : développez votre activité en France, avec deux associés à vos côtés. Comptabilité, fiscalité et conseil, en français comme en anglais.
-Un associé. Pas un numéro de dossier.
 - 01 Un lien direct avec les associés
 - 02 Un accompagnement FR / EN
 - 03 Des outils vraiment connectés
@@ -19,6 +18,8 @@ Un associé. Pas un numéro de dossier.
 
 ### Derrière vos chiffres, des gens qui s’engagent.
 Rachel et Benjamin. Deux parcours complémentaires, une même conviction : la comptabilité est avant tout une relation de confiance.
+Rachel a développé son expertise au sein de cabinets internationaux, où elle a accompagné des entreprises européennes, américaines et asiatiques dans leur implantation et leur développement en France.
+Benjamin a débuté sa carrière chez Ernst & Young (EY) en audit auprès de grands comptes, avant de s’orienter vers l’expertise comptable et l’accompagnement entrepreneurial.
 02 / Nos expertises
 
 ### Sérieux sur les chiffres. Investis dans votre réussite.
@@ -56,7 +57,6 @@ French accounting · Paris & international
 
 ## Free spirit. Accounts squared away.
 French entrepreneurs, foreign companies, American clients: grow your business in France with two partners at your side. Accounting, tax and advice, in French and in English.
-One partner. Not a file number.
 - 01 A direct line to the partners
 - 02 French / English support
 - 03 Genuinely connected tools
@@ -65,6 +65,8 @@ One partner. Not a file number.
 
 ### Behind your numbers, people who stand by you.
 Rachel and Benjamin. Two complementary backgrounds, one conviction: accounting is first of all a relationship of trust.
+Rachel built her expertise within international accounting firms, supporting European, US and Asian companies with their establishment and development in France.
+Benjamin began his career at Ernst & Young (EY), auditing large corporate accounts, before moving into public accounting and entrepreneurial advisory.
 02 / Our expertise
 
 ### Serious about numbers. Invested in your success.
@@ -542,6 +544,7 @@ Qui nous accompagnons
 
 #### Vous vous implantez en France
 Nous accueillons les sociétés étrangères qui souhaitent s'implanter en France : création de la société ou de la filiale, comptabilité, fiscalité, paie et reporting, en français comme en anglais.
+Guide de l’implantation →
 
 #### Un focus sur les clients américains
 Vous êtes américain et vous souhaitez vous implanter en France ? Nous vous accompagnons dans la création de votre société et dans son organisation en France. Votre fiscalité américaine est prise en charge par notre partenaire.
@@ -698,6 +701,7 @@ Who we support
 
 #### You are setting up in France
 We welcome foreign companies that want to set up in France: creation of the company or subsidiary, accounting, tax, payroll and reporting, in French and in English.
+Market-entry guide →
 
 #### A focus on American clients
 Are you American and planning to set up in France? We help you create your company and organise it in France. Your US tax is handled by our partner.
