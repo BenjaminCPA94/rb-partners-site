@@ -21,7 +21,8 @@ css = open('tools/da/home.css', encoding='utf-8').read()
 body_fr = open('tools/da/home.body.tpl', encoding='utf-8').read()
 
 def head_of(src):
-    i = src.index('<script>/* Rideau')            # everything before the opening curtain: meta, SEO, language redirect
+    marks = [m for m in ('<script>/* Rideau', '<link rel="preload" href="assets/fonts/dm-sans-latin-wght-normal.woff2"') if m in src]
+    i = min(src.index(m) for m in marks)             # everything before the page's own fonts/styles: meta, SEO, language redirect
     head = src[:i]
     head = re.sub(r'<html lang="(\w+)"[^>]*>', r'<html lang="\1">', head, count=1)
     ld = ''.join(m.group(0) + '\n' for m in re.finditer(r'<script type="application/ld\+json" id="rb-schema-(?:main|entity)">.*?</script>', src, re.S))
@@ -31,7 +32,7 @@ SRC = {'fr': git_show('index.html'), 'en': git_show('french-accountant-paris.htm
 
 # ---------- English ----------
 TXT = {
- 'Aller au contenu': 'Skip to content',
+ 'Aller au contenu': 'Skip to content', 'Accueil': 'Home',
  'Le cabinet': 'The firm', 'Les associés': 'The partners', 'Notre approche': 'Our approach',
  'Nos expertises': 'Our expertise', 'Conformité & comptabilité': 'Compliance & accounting', 'Pilotage & reporting': 'Management & reporting',
  'Social & RH': 'Payroll & HR', 'Juridique & création': 'Legal & company formation', 'Conseil au dirigeant': 'Owner-manager advisory',
@@ -83,7 +84,7 @@ ATTR = {
  'Façade et balcons d’un immeuble haussmannien à Paris, en noir et blanc': 'Facade and balconies of a Haussmann-style building in Paris, in black and white',
 }
 HREF = [  # French page -> its English counterpart
- ('les-associes.html', 'the-partners.html'), ('notre-approche.html', 'our-approach.html'),
+ ('index.html', 'french-accountant-paris.html'), ('les-associes.html', 'the-partners.html'), ('notre-approche.html', 'our-approach.html'),
  ('expertises/comptabilite.html', 'expertises/accounting-compliance-france.html'), ('expertises/conseil-gestion.html', 'expertises/management-reporting-france.html'),
  ('expertises/social-paie.html', 'expertises/payroll-hr-france.html'), ('expertises/creation-juridique.html', 'expertises/company-formation-legal-france.html'),
  ('conseil-dirigeant.html', 'owner-manager-advisory-france.html'), ('facturation-electronique.html', 'e-invoicing-france.html'),
