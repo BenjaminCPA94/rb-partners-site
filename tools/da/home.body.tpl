@@ -45,10 +45,25 @@
     </div>
   </section>
 
+  <section class="sec cabinet" id="cabinet">
+    <div class="wrap cabinet__grid">
+      <div class="cabinet__text">
+        <p class="label">01 / Le cabinet</p>
+        <h2>Derrière vos chiffres,<br>des gens qui s’engagent.</h2>
+        <p>Rachel et Benjamin. Deux parcours complémentaires, une même conviction : la comptabilité est avant tout une relation de confiance.</p>
+        <a class="link" href="les-associes.html">Rencontrez vos associés <i>↗</i></a>
+      </div>
+      <div class="duo">
+        <div class="person"><span class="person__ini" aria-hidden="true">RI</span><a class="person__name" href="https://www.linkedin.com/in/rachel-illouz-42932b14a/" target="_blank" rel="noopener" aria-label="Rachel Illouz sur LinkedIn"><span>Rachel Illouz</span><i aria-hidden="true">↗</i></a><small>Associée</small><div class="person__focus">International &amp; implantation</div></div>
+        <div class="person"><span class="person__ini" aria-hidden="true">BH</span><a class="person__name" href="https://www.linkedin.com/in/benjamin-haziza-924981185/" target="_blank" rel="noopener" aria-label="Benjamin Haziza sur LinkedIn"><span>Benjamin Haziza</span><i aria-hidden="true">↗</i></a><small>Associé</small><div class="person__focus">Entrepreneurs &amp; croissance</div></div>
+      </div>
+    </div>
+  </section>
+
   <section class="sec" id="expertises">
     <div class="wrap">
       <div class="sec__head">
-        <div><p class="label">01 / Nos expertises</p><h2>Sérieux sur les chiffres.<span>Investis dans votre réussite.</span></h2></div>
+        <div><p class="label">02 / Nos expertises</p><h2>Sérieux sur les chiffres.<span>Investis dans votre réussite.</span></h2></div>
         <p>De la première idée aux prochaines étapes, les bonnes expertises, au bon moment.</p>
       </div>
       <div class="acc rv">
@@ -68,25 +83,13 @@
     </div>
   </section>
 
-  <section class="sec cabinet" id="cabinet">
-    <div class="wrap cabinet__grid">
-      <div class="cabinet__text">
-        <p class="label">02 / Le cabinet</p>
-        <h2>Derrière vos chiffres,<br>des gens qui s’engagent.</h2>
-        <p>Rachel et Benjamin. Deux parcours complémentaires, une même conviction : la comptabilité est avant tout une relation de confiance.</p>
-        <a class="link" href="les-associes.html">Rencontrez vos associés <i>↗</i></a>
-      </div>
-      <div class="duo">
-        <div class="person"><span class="person__ini" aria-hidden="true">RI</span><a class="person__name" href="https://www.linkedin.com/in/rachel-illouz-42932b14a/" target="_blank" rel="noopener" aria-label="Rachel Illouz sur LinkedIn"><span>Rachel Illouz</span><i aria-hidden="true">↗</i></a><small>Associée</small><div class="person__focus">International &amp; implantation</div></div>
-        <div class="person"><span class="person__ini" aria-hidden="true">BH</span><a class="person__name" href="https://www.linkedin.com/in/benjamin-haziza-924981185/" target="_blank" rel="noopener" aria-label="Benjamin Haziza sur LinkedIn"><span>Benjamin Haziza</span><i aria-hidden="true">↗</i></a><small>Associé</small><div class="person__focus">Entrepreneurs &amp; croissance</div></div>
-      </div>
-    </div>
-  </section>
-
   <section class="intl" id="international">
-    <div class="wrap intl__grid">
-      <div><p class="label">03 / Au-delà des frontières</p><h2>Votre ambition est globale.<span>Notre expertise, locale.</span></h2></div>
-      <div><p>Vous vous implantez en France ou pilotez une filiale française ? Nous faisons le lien entre vos ambitions et les exigences locales. In French. And in English.</p><a class="link" href="expert-comptable-international.html">Développer votre activité en France <i>↗</i></a></div>
+    <div class="wrap">
+      <div class="intl__head"><p class="label">03 / Au-delà des frontières</p><h2>Votre ambition est globale.<span>Notre expertise, locale.</span></h2></div>
+      <div class="intl__cols">
+        <div><small>Sociétés étrangères</small><p>Vous vous implantez en France ou pilotez une filiale française ? Nous faisons le lien entre vos ambitions et les exigences locales. In French. And in English.</p><a class="link" href="expert-comptable-international.html">Développer votre activité en France <i>↗</i></a></div>
+        <div><small>Clients américains</small><p>Vous êtes américain et souhaitez vous implanter en France ? Nous vous accompagnons dans la création de votre société et son organisation en France. Votre fiscalité américaine est prise en charge par notre partenaire, expert-comptable français titulaire du diplôme américain de CPA.</p><a class="link" href="expert-comptable-international.html#clients-americains">Découvrir l’accompagnement américain <i>↗</i></a></div>
+      </div>
     </div>
   </section>
 

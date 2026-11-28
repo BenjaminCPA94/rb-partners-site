@@ -33,6 +33,12 @@ SRC = {'fr': git_show('index.html'), 'en': git_show('french-accountant-paris.htm
 # ---------- English ----------
 TXT = {
  'Aller au contenu': 'Skip to content', 'Accueil': 'Home',
+ '01 / Le cabinet': '01 / The firm', '02 / Nos expertises': '02 / Our expertise',
+ 'Sociétés étrangères': 'Foreign companies', 'Clients américains': 'American clients',
+ 'Vous êtes américain et souhaitez vous implanter en France ? Nous vous accompagnons dans la création de votre société et son organisation en France. Votre fiscalité américaine est prise en charge par notre partenaire, expert-comptable français titulaire du diplôme américain de CPA.':
+   'Are you American and planning to set up in France? We help you create your company and organise it in France. Your US tax is handled by our partner, a French chartered accountant who also holds the US CPA qualification.',
+ 'Découvrir l’accompagnement américain': 'See how we support American clients',
+
  'Le cabinet': 'The firm', 'Les associés': 'The partners', 'Notre approche': 'Our approach',
  'Nos expertises': 'Our expertise', 'Conformité & comptabilité': 'Compliance & accounting', 'Pilotage & reporting': 'Management & reporting',
  'Social & RH': 'Payroll & HR', 'Juridique & création': 'Legal & company formation', 'Conseil au dirigeant': 'Owner-manager advisory',
@@ -84,6 +90,7 @@ ATTR = {
  'Façade et balcons d’un immeuble haussmannien à Paris, en noir et blanc': 'Facade and balconies of a Haussmann-style building in Paris, in black and white',
 }
 HREF = [  # French page -> its English counterpart
+ ('expert-comptable-international.html#clients-americains', 'international-accountant-france.html#us-clients'),
  ('index.html', 'french-accountant-paris.html'), ('les-associes.html', 'the-partners.html'), ('notre-approche.html', 'our-approach.html'),
  ('expertises/comptabilite.html', 'expertises/accounting-compliance-france.html'), ('expertises/conseil-gestion.html', 'expertises/management-reporting-france.html'),
  ('expertises/social-paie.html', 'expertises/payroll-hr-france.html'), ('expertises/creation-juridique.html', 'expertises/company-formation-legal-france.html'),

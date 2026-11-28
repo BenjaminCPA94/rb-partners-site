@@ -161,6 +161,10 @@ h2 span { color: #7a8599; display: block; }
 .intl__grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 80px; align-items: end; }
 .intl p { margin: 0 0 30px; max-width: 46ch; font-size: .95rem; color: rgba(255,255,255,.85); }
 .intl .link { color: #fff; }
+.intl__head { max-width: 760px; }
+.intl__cols { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; margin-top: 56px; padding-top: 40px; border-top: 1px solid rgba(255,255,255,.22); }
+.intl__cols small { display: block; margin-bottom: 14px; font-size: .72rem; font-weight: 500; letter-spacing: .15em; text-transform: uppercase; color: var(--accent-soft); }
+.intl__cols p { max-width: 52ch; }
 
 /* ---------- ressources ---------- */
 .res { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; }
@@ -205,7 +209,7 @@ h2 span { color: #7a8599; display: block; }
   .top.is-open .menu__drop { position: static; opacity: 1; visibility: visible; transform: none; box-shadow: none; border: 0; min-width: 0; padding: 0 0 6px 14px; }
   .top.is-open .menu__drop a { padding: 8px 0; }
   .top.is-open .lang { margin: 18px 0 0; }
-  .hero__grid, .cabinet__grid, .intl__grid, .contact__grid { grid-template-columns: 1fr; gap: 48px; }
+  .hero__grid, .cabinet__grid, .intl__grid, .intl__cols, .contact__grid { grid-template-columns: 1fr; gap: 48px; }
   .points { grid-template-columns: 1fr 1fr; }
   .points li:nth-child(3) { border-left: 0; padding-left: 0; }
   .points li:nth-child(n+3) { border-top: 1px solid var(--line); }
@@ -283,10 +287,25 @@ h2 span { color: #7a8599; display: block; }
     </div>
   </section>
 
+  <section class="sec cabinet" id="cabinet">
+    <div class="wrap cabinet__grid">
+      <div class="cabinet__text">
+        <p class="label">01 / The firm</p>
+        <h2>Behind your numbers,<br>people who stand by you.</h2>
+        <p>Rachel and Benjamin. Two complementary backgrounds, one conviction: accounting is first of all a relationship of trust.</p>
+        <a class="link" href="the-partners.html">Meet your partners <i>↗</i></a>
+      </div>
+      <div class="duo">
+        <div class="person"><span class="person__ini" aria-hidden="true">RI</span><a class="person__name" href="https://www.linkedin.com/in/rachel-illouz-42932b14a/" target="_blank" rel="noopener" aria-label="Rachel Illouz on LinkedIn"><span>Rachel Illouz</span><i aria-hidden="true">↗</i></a><small>Partner</small><div class="person__focus">International &amp; market entry</div></div>
+        <div class="person"><span class="person__ini" aria-hidden="true">BH</span><a class="person__name" href="https://www.linkedin.com/in/benjamin-haziza-924981185/" target="_blank" rel="noopener" aria-label="Benjamin Haziza on LinkedIn"><span>Benjamin Haziza</span><i aria-hidden="true">↗</i></a><small>Partner</small><div class="person__focus">Entrepreneurs &amp; growth</div></div>
+      </div>
+    </div>
+  </section>
+
   <section class="sec" id="expertises">
     <div class="wrap">
       <div class="sec__head">
-        <div><p class="label">01 / Our expertise</p><h2>Serious about numbers.<span>Invested in your success.</span></h2></div>
+        <div><p class="label">02 / Our expertise</p><h2>Serious about numbers.<span>Invested in your success.</span></h2></div>
         <p>From the first idea to the next steps, the right expertise at the right time.</p>
       </div>
       <div class="acc rv">
@@ -306,25 +325,13 @@ h2 span { color: #7a8599; display: block; }
     </div>
   </section>
 
-  <section class="sec cabinet" id="cabinet">
-    <div class="wrap cabinet__grid">
-      <div class="cabinet__text">
-        <p class="label">02 / The firm</p>
-        <h2>Behind your numbers,<br>people who stand by you.</h2>
-        <p>Rachel and Benjamin. Two complementary backgrounds, one conviction: accounting is first of all a relationship of trust.</p>
-        <a class="link" href="the-partners.html">Meet your partners <i>↗</i></a>
-      </div>
-      <div class="duo">
-        <div class="person"><span class="person__ini" aria-hidden="true">RI</span><a class="person__name" href="https://www.linkedin.com/in/rachel-illouz-42932b14a/" target="_blank" rel="noopener" aria-label="Rachel Illouz on LinkedIn"><span>Rachel Illouz</span><i aria-hidden="true">↗</i></a><small>Partner</small><div class="person__focus">International &amp; market entry</div></div>
-        <div class="person"><span class="person__ini" aria-hidden="true">BH</span><a class="person__name" href="https://www.linkedin.com/in/benjamin-haziza-924981185/" target="_blank" rel="noopener" aria-label="Benjamin Haziza on LinkedIn"><span>Benjamin Haziza</span><i aria-hidden="true">↗</i></a><small>Partner</small><div class="person__focus">Entrepreneurs &amp; growth</div></div>
-      </div>
-    </div>
-  </section>
-
   <section class="intl" id="international">
-    <div class="wrap intl__grid">
-      <div><p class="label">03 / Beyond borders</p><h2>Your ambition is global.<span>Our expertise, local.</span></h2></div>
-      <div><p>Are you setting up in France or running a French subsidiary? We link your ambitions with local requirements. In French. And in English.</p><a class="link" href="international-accountant-france.html">Grow your business in France <i>↗</i></a></div>
+    <div class="wrap">
+      <div class="intl__head"><p class="label">03 / Beyond borders</p><h2>Your ambition is global.<span>Our expertise, local.</span></h2></div>
+      <div class="intl__cols">
+        <div><small>Foreign companies</small><p>Are you setting up in France or running a French subsidiary? We link your ambitions with local requirements. In French. And in English.</p><a class="link" href="international-accountant-france.html">Grow your business in France <i>↗</i></a></div>
+        <div><small>American clients</small><p>Are you American and planning to set up in France? We help you create your company and organise it in France. Your US tax is handled by our partner, a French chartered accountant who also holds the US CPA qualification.</p><a class="link" href="international-accountant-france.html#us-clients">See how we support American clients <i>↗</i></a></div>
+      </div>
     </div>
   </section>
 
