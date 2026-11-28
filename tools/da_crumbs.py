@@ -33,7 +33,7 @@ for f in sorted(glob.glob('*.html') + glob.glob('expertises/*.html')):
     elif '/' in f or name in EXPERTISE_ROOT:
         parents.append(('Our expertise' if en else 'Nos expertises', home + '#expertises'))
     elif name in RESOURCE:
-        parents.append(('Resources' if en else 'Ressources', home + '#ressources'))
+        parents.append(('Resources' if en else 'Ressources', up + ('blog/index-en.html' if en else 'blog/index.html')))
     if not label: skipped += 1; continue
     items = [('Home' if en else 'Accueil', home)] + parents
     trail = ' <span aria-hidden="true">/</span> '.join(f'<a href="{h}">{t}</a>' for t, h in items)

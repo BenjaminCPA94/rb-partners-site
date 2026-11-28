@@ -1,7 +1,7 @@
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="top" id="top">
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="Meyvin, accueil">meyvin<b></b></a>
+    <a class="logo" href="#top" aria-label="Meyvin, accueil"><span class="logo__mark">M</span><span class="logo__text">Meyvin</span></a>
     <nav id="nav" aria-label="Navigation principale">
       <div class="menu"><a href="index.html">Accueil</a></div>
       <div class="menu"><a href="les-associes.html">Le cabinet</a>
@@ -10,7 +10,7 @@
         <div class="menu__drop"><a href="expertises/comptabilite.html">Conformité &amp; comptabilité</a><a href="expertises/conseil-gestion.html">Pilotage &amp; reporting</a><a href="expertises/social-paie.html">Social &amp; RH</a><a href="expertises/creation-juridique.html">Juridique &amp; création</a><a href="conseil-dirigeant.html">Conseil au dirigeant</a><a href="facturation-electronique.html">Facturation électronique</a></div></div>
       <div class="menu"><a href="expert-comptable-international.html">International ↗</a></div>
       <div class="menu"><a href="blog/index.html">Ressources</a>
-        <div class="menu__drop"><a href="blog/index.html">Blog</a><a href="simulateurs/index.html">Simulateurs</a><a href="tarif-expert-comptable.html">Tarifs d’un expert-comptable</a><a href="changer-expert-comptable.html">Changer d’expert-comptable</a><a href="expert-comptable-en-ligne.html">Expert-comptable en ligne</a></div></div>
+        <div class="menu__drop"><a href="blog/index.html">Blog</a><a href="expert-comptable-en-ligne.html">Expert-comptable en ligne</a></div></div>
       <span class="lang"><b>FR</b> / <a href="french-accountant-paris.html" hreflang="en" lang="en">EN</a></span>
     </nav>
     <a class="btn btn--navy" href="https://bookings.cloud.microsoft/book/MEYVIN1@meyvin-experts.com/?ismsaljsauthenabled" target="_blank" rel="noopener">Parlons de votre projet <i>↗</i></a>
@@ -19,7 +19,9 @@
 </header>
 
 <main id="contenu">
-  <section class="hero">
+  <section class="hero hero--video">
+    <video class="hero__video" id="hero-video" muted loop playsinline preload="none" poster="assets/paris-hero-poster.jpg" aria-hidden="true" tabindex="-1"></video>
+    <div class="hero__veil" aria-hidden="true"></div>
     <div class="wrap">
       <div class="hero__grid">
         <div>
@@ -29,13 +31,11 @@
           <a class="btn btn--soft" href="https://bookings.cloud.microsoft/book/MEYVIN1@meyvin-experts.com/?ismsaljsauthenabled" target="_blank" rel="noopener">Faisons connaissance <i>↗</i></a>
           <div class="hero__who"><span class="hero__avatars" aria-hidden="true"><span>RI</span><span>BH</span></span><p style="margin:0"><b style="font-weight:500">Un associé.</b> <span class="dim">Pas un numéro de dossier.</span></p></div>
         </div>
-        <figure class="hero__photo">
-          <img src="assets/paris-editorial.jpg" alt="Façade et balcons d’un immeuble haussmannien à Paris, en noir et blanc" width="1024" height="1024" fetchpriority="high">
-          <span class="hero__chip">Ancrés à Paris. Ouverts sur le monde.</span>
-          <span class="hero__coord">48°51′ N — 2°21′ E</span>
-          <span class="hero__mark" aria-hidden="true"><svg viewBox="0 0 40 40" focusable="false"><path d="M5 33V8h7l8 13 8-13h7v25h-7V20l-8 12-8-12v13z"/></svg></span>
-        </figure>
       </div>
+    </div>
+  </section>
+  <section class="pts">
+    <div class="wrap">
       <ul class="points">
         <li><small>01</small>Un lien direct avec les associés</li>
         <li><small>02</small>Un accompagnement FR / EN</li>
@@ -90,20 +90,6 @@
     </div>
   </section>
 
-  <section class="sec" id="ressources">
-    <div class="wrap">
-      <div class="sec__head">
-        <div><p class="label">04 / Pour y voir plus clair</p><h2>Les bonnes questions.<span>Sans le jargon.</span></h2></div>
-        <a class="link" href="blog/index.html">Toutes nos ressources <i>↗</i></a>
-      </div>
-      <div class="res rv">
-        <a href="tarif-expert-comptable.html"><small>Guide pratique / 01</small><h3>Combien coûte un expert-comptable ?</h3><span>Explorer <i>↗</i></span></a>
-        <a href="changer-expert-comptable.html"><small>Vie de l’entreprise / 02</small><h3>Changer de cabinet, sans repartir de zéro.</h3><span>Explorer <i>↗</i></span></a>
-        <a href="simulateurs/index.html"><small>Outils / 03</small><h3>Vos premiers calculs, en quelques clics.</h3><span>Explorer <i>↗</i></span></a>
-      </div>
-    </div>
-  </section>
-
   <section class="sec contact" id="contact">
     <div class="wrap contact__grid">
       <div><p class="eyebrow">La suite commence par un échange.</p><h2>Et si on parlait<br>de vous ?</h2></div>
@@ -118,7 +104,7 @@
 
 <footer class="foot">
   <div class="wrap">
-    <div class="foot__top"><a class="logo" href="#top" aria-label="Meyvin, haut de page">meyvin<b></b></a><p>Indépendants d’esprit. Partenaires de votre avenir.</p><a href="#top">Tout en haut ↑</a></div>
+    <div class="foot__top"><a class="logo" href="#top" aria-label="Meyvin, haut de page"><span class="logo__mark">M</span><span class="logo__text">Meyvin</span></a><p>Indépendants d’esprit. Partenaires de votre avenir.</p><a href="#top">Tout en haut ↑</a></div>
     <div class="foot__bottom"><span>© <span id="year">2026</span> Meyvin · Expertise comptable à Paris</span><nav aria-label="Pied de page"><a href="les-associes.html">Les associés</a><a href="notre-approche.html">Notre approche</a><a href="mentions-legales.html">Mentions légales</a><a href="politique-confidentialite.html">Confidentialité</a></nav></div>
   </div>
 </footer>
@@ -126,9 +112,16 @@
 <script>
 (() => {
   // Anchors of the previous homepage, still linked from other pages
-  const OLD = { 'v4-booking': 'contact', 'v2-founders': 'cabinet', equipe: 'cabinet', 'v4-why': 'expertises', expertises: 'expertises', accompagnement: 'expertises', international: 'international', 'v2-international': 'international', 'v2-faq': 'contact', associes: 'cabinet', missions: 'expertises', aud: 'expertises', intl: 'international', guides: 'ressources', faq: 'contact' };
+  const OLD = { 'v4-booking': 'contact', 'v2-founders': 'cabinet', equipe: 'cabinet', 'v4-why': 'expertises', expertises: 'expertises', accompagnement: 'expertises', international: 'international', 'v2-international': 'international', 'v2-faq': 'contact', associes: 'cabinet', missions: 'expertises', aud: 'expertises', intl: 'international', guides: 'expertises', faq: 'contact' };
   const remap = () => { const w = OLD[location.hash.slice(1)]; if (w) location.replace('#' + w); };
   remap(); addEventListener('hashchange', remap);
+  // hero video: only on wide screens, never with reduced motion or data saver
+  (() => {
+    const v = document.getElementById('hero-video');
+    if (!v || matchMedia('(prefers-reduced-motion: reduce)').matches || innerWidth < 700 || (navigator.connection && navigator.connection.saveData)) return;
+    v.innerHTML = '<source src="assets/paris-hero.webm" type="video/webm"><source src="assets/paris-hero.mp4" type="video/mp4">';
+    v.load(); const p = v.play(); if (p && p.catch) p.catch(() => {});
+  })();
   document.getElementById('year').textContent = new Date().getFullYear();
   // mobile menu
   const top = document.querySelector('.top'), burger = document.querySelector('.burger');

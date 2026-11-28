@@ -77,7 +77,7 @@ TXT = {
  'Indépendants d’esprit. Partenaires de votre avenir.': 'Independent in spirit. Partners in your future.', 'Tout en haut ↑': 'Back to top ↑',
  'Meyvin · Expertise comptable à Paris': 'Meyvin · French accounting in Paris', 'Mentions légales': 'Legal notice', 'Confidentialité': 'Privacy',
 }
-SAME = {'RI', 'BH', 'meyvin', 'Rachel Illouz', 'Benjamin Haziza', 'contact@meyvin.fr', '©', '2026', '↗', '/', '.', 'FR', 'EN', 'International ↗', '48°51′ N — 2°21′ E', '01', '02', '03', '04', '05', '06', '−', '+'}
+SAME = {'RI', 'BH', 'M', 'Meyvin', 'meyvin', 'Rachel Illouz', 'Benjamin Haziza', 'contact@meyvin.fr', '©', '2026', '↗', '/', '.', 'FR', 'EN', 'International ↗', '48°51′ N — 2°21′ E', '01', '02', '03', '04', '05', '06', '−', '+'}
 ATTR = {
  'Meyvin, accueil': 'Meyvin, home', 'Navigation principale': 'Main navigation', 'Ouvrir le menu': 'Open the menu', 'Pied de page': 'Footer',
  'Rachel Illouz sur LinkedIn': 'Rachel Illouz on LinkedIn', 'Benjamin Haziza sur LinkedIn': 'Benjamin Haziza on LinkedIn', 'Meyvin, haut de page': 'Meyvin, top of page',

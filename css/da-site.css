@@ -43,7 +43,7 @@
 /* ---------- base ---------- */
 html, body { background: #fff; }
 body { font-family: var(--font-body); font-size: 16px; line-height: 1.65; color: var(--ink); font-weight: 400; }
-h1, h2, h3, h4, .logo { font-family: var(--font-head); text-transform: none; font-style: normal; color: var(--ink); }
+h1, h2, h3, h4 { font-family: var(--font-head); text-transform: none; font-style: normal; color: var(--ink); }
 h1 { font-weight: 500; letter-spacing: -.055em; line-height: 1.04; }
 h2 { font-weight: 400; letter-spacing: -.045em; line-height: 1.1; }
 h3, h4 { font-weight: 500; letter-spacing: -.025em; line-height: 1.25; }
@@ -408,3 +408,10 @@ html .international-hero .seo-hero__inner { max-width: 1280px !important; margin
 html .eyebrow[data-n] { font-size: .75rem !important; letter-spacing: .15em !important; }
 html .mission-page .mission-lane-grid span { color: var(--accent) !important; background: transparent !important; border: 1px solid var(--border) !important; border-radius: 0 !important; }
 html .mission-page .mission-situations .eyebrow, html .mission-page .mission-lanes .eyebrow { color: var(--gray-600) !important; }
+
+/* logo: the circular "M" mark and serif name, as before the redesign */
+.logo { display: inline-flex; align-items: center; gap: 10px; font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: 1.35rem; letter-spacing: 0; line-height: 1; color: #0b1d3a; }
+.logo__mark { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; flex: none; border-radius: 50%; background: #0b1d3a; color: #c6a15b; font: 700 1.05rem/1 'Playfair Display', Georgia, serif; letter-spacing: 0; box-shadow: inset 0 0 0 2px rgba(198,161,91,.55); }
+.logo__text { white-space: nowrap; }
+.logo--footer { color: #fff; }
+.logo--footer .logo__mark, .logo__mark--footer { background: #c6a15b; color: #0b1d3a; box-shadow: none; }
