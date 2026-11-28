@@ -11,7 +11,7 @@
       <div class="menu"><a href="expert-comptable-international.html">International</a>
         <div class="menu__drop"><a href="expert-comptable-international.html">Sociétés étrangères en France</a><a href="pole-franco-americain.html">Pôle franco-américain</a></div></div>
       <div class="menu"><a href="blog/index.html">Ressources</a>
-        <div class="menu__drop"><a href="blog/index.html">Blog</a><a href="expert-comptable-en-ligne.html">Expert-comptable en ligne</a></div></div>
+        <div class="menu__drop"><a href="blog/index.html">Blog</a><a href="simulateurs/index.html">Simulateurs</a><a href="expert-comptable-en-ligne.html">Expert-comptable en ligne</a></div></div>
       <span class="lang"><b>FR</b> / <a href="french-accountant-paris.html" hreflang="en" lang="en">EN</a></span>
     </nav>
     <a class="btn btn--navy" href="https://bookings.cloud.microsoft/book/MEYVIN1@meyvin-experts.com/?ismsaljsauthenabled" target="_blank" rel="noopener">Parlons de votre projet <i>↗</i></a>
@@ -116,7 +116,7 @@
     <nav class="foot5__col" aria-label="Le cabinet"><strong>Le cabinet</strong><a href="les-associes.html">Les associés</a><a href="notre-approche.html">Notre approche</a></nav>
     <nav class="foot5__col" aria-label="Nos expertises"><strong>Nos expertises</strong><a href="expertises/comptabilite.html">Conformité &amp; comptabilité</a><a href="expertises/conseil-gestion.html">Pilotage &amp; reporting</a><a href="expertises/social-paie.html">Social &amp; RH</a><a href="expertises/creation-juridique.html">Juridique &amp; création</a><a href="conseil-dirigeant.html">Conseil au dirigeant</a><a href="facturation-electronique.html">Facturation électronique</a></nav>
     <nav class="foot5__col" aria-label="International"><strong>International</strong><a href="expert-comptable-international.html">Sociétés étrangères en France</a><a href="pole-franco-americain.html">Pôle franco-américain</a></nav>
-    <nav class="foot5__col" aria-label="Ressources"><strong>Ressources</strong><a href="blog/index.html">Blog</a><a href="expert-comptable-en-ligne.html">Expert-comptable en ligne</a></nav>
+    <nav class="foot5__col" aria-label="Ressources"><strong>Ressources</strong><a href="blog/index.html">Blog</a><a href="simulateurs/index.html">Simulateurs</a><a href="expert-comptable-en-ligne.html">Expert-comptable en ligne</a></nav>
   </div>
   <div class="wrap foot5__bottom"><span>© <span id="year">2026</span> Meyvin · Experts-comptables inscrits au tableau de l’Ordre des experts-comptables</span><span class="foot5__legal"><a href="mentions-legales.html">Mentions légales</a><a href="politique-confidentialite.html">Confidentialité</a></span></div>
 </footer>
