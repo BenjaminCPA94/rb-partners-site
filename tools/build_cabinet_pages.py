@@ -86,7 +86,7 @@ TX = {
        'Comptabilité, fiscalité, paie et conseil pour les indépendants, les PME et les sociétés étrangères qui s’implantent en France.'],
   w_list=['Deux associés, un seul interlocuteur','Français et anglais','Outils connectés : Pennylane, Silae'],
   c_h3='Nous rencontrer', c_p='Un premier échange de 30 minutes, sans engagement, avec l’un des deux associés.',
-  c_city='Paris · Joinville-le-Pont · Levallois-Perret', c_mail='E-mail', c_phone='Téléphone',
+  c_city='3 rue Jules Lefebvre, 75009 Paris', c_mail='E-mail', c_phone='Téléphone',
   role_f='Associée · Expert-comptable', photo_alt='Portrait de', role_m='Associé · Expert-comptable', f_title='Titre', f_title_v='Expert-comptable inscrit au tableau de l’Ordre', f_lang='Langues', f_lang_v='Français, anglais', team_alt='Rachel Illouz et Benjamin Haziza, associés du cabinet Meyvin',
   hero_promise='Vous échangez <b>directement</b> avec l’associé qui suit votre dossier, en <b>français ou en anglais</b>.'),
  'en': dict(
@@ -128,7 +128,7 @@ TX = {
        'Accounting, tax, payroll and advice for self-employed professionals, SMEs and foreign companies setting up in France.'],
   w_list=['Two partners, one point of contact','French and English','Connected tools: Pennylane, Silae'],
   c_h3='Meet us', c_p='A first 30-minute conversation, free of obligation, with one of the two partners.',
-  c_city='Paris · Joinville-le-Pont · Levallois-Perret', c_mail='Email', c_phone='Phone',
+  c_city='3 rue Jules Lefebvre, 75009 Paris', c_mail='Email', c_phone='Phone',
   role_f='Partner · Chartered accountant', photo_alt='Portrait of', role_m='Partner · Chartered accountant', f_title='Title', f_title_v='Chartered accountant registered with the Ordre des experts-comptables', f_lang='Languages', f_lang_v='French, English', team_alt='Rachel Illouz and Benjamin Haziza, partners of Meyvin',
   hero_promise='You deal <b>directly</b> with the partner who follows your file, in <b>French or in English</b>.'),
 }

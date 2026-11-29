@@ -18,8 +18,6 @@ Entrepreneurs français, sociétés étrangères, clients américains : dévelop
 
 ### Derrière vos chiffres, des gens qui s’engagent.
 Rachel et Benjamin. Deux parcours complémentaires, une même conviction : la comptabilité est avant tout une relation de confiance.
-Rachel a développé son expertise au sein de cabinets internationaux, où elle a accompagné des entreprises européennes, américaines et asiatiques dans leur implantation et leur développement en France.
-Benjamin a débuté sa carrière chez Ernst & Young (EY) en audit auprès de grands comptes, avant de s’orienter vers l’expertise comptable et l’accompagnement entrepreneurial.
 02 / Nos expertises
 
 ### Sérieux sur les chiffres. Investis dans votre réussite.
@@ -65,8 +63,6 @@ French entrepreneurs, foreign companies, American clients: grow your business in
 
 ### Behind your numbers, people who stand by you.
 Rachel and Benjamin. Two complementary backgrounds, one conviction: accounting is first of all a relationship of trust.
-Rachel built her expertise within international accounting firms, supporting European, US and Asian companies with their establishment and development in France.
-Benjamin began his career at Ernst & Young (EY), auditing large corporate accounts, before moving into public accounting and entrepreneurial advisory.
 02 / Our expertise
 
 ### Serious about numbers. Invested in your success.
@@ -123,6 +119,8 @@ Titre
 Expert-comptable inscrite au tableau de l’Ordre
 Langues
 Français, anglais
+Basée à
+Levallois-Perret
 - Sociétés étrangères
 - Filiales de groupes
 - Reporting FR / EN
@@ -132,6 +130,8 @@ Associé · Expert-comptable
 Start-up, entrepreneurs & indépendants
 Benjamin a débuté sa carrière chez Ernst & Young (EY) en audit auprès de grands comptes, avant de s'orienter vers l'expertise comptable et l'accompagnement entrepreneurial. Il accompagne aujourd'hui notamment des start-up et indépendants sur leurs enjeux comptables, fiscaux, financiers et de structuration.
 Expert-comptable inscrit au tableau de l’Ordre
+Basé à
+Joinville-le-Pont
 - Start-up
 - Indépendants
 - Structuration
@@ -188,6 +188,8 @@ Title
 Chartered accountant registered with the Ordre des experts-comptables
 Languages
 French, English
+Based in
+Levallois-Perret
 - Foreign companies
 - Group subsidiaries
 - Reporting FR / EN
@@ -195,6 +197,7 @@ French, English
 ### Benjamin Haziza
 Start-ups, entrepreneurs & independent professionals
 Benjamin began his career at Ernst & Young (EY), auditing large corporate accounts, before moving into public accounting and entrepreneurial advisory. He now supports start-ups and independent professionals with accounting, tax, finance and structuring matters.
+Joinville-le-Pont
 - Start-ups
 - Independent professionals
 - Structuring

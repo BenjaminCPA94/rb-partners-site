@@ -105,7 +105,7 @@ function renderGlobal(l,t){
     <div class="foot5__brand"><a class="logo logo--footer" href="${p}${H}" aria-label="Meyvin"><span class="logo__m" aria-hidden="true"><svg viewBox="0 0 40 40" focusable="false"><path d="M10.5 29.6V10.2L20 22L29.5 10.2V29.6M20 22V29.6" fill="none" stroke="#202733" stroke-width="3.6" stroke-linejoin="miter"/></svg></span><span class="logo__w">meyvin<b></b></span></a>
       <p>${L('Cabinet d’expertise comptable à Paris. Deux associés, un interlocuteur dédié, en français comme en anglais.','Accounting firm in Paris. Two partners, one dedicated contact, in French and in English.')}</p>
       <div class="foot5__social">${ln('https://www.linkedin.com/in/rachel-illouz-42932b14a/','Rachel Illouz, LinkedIn')}${ln('https://www.linkedin.com/in/benjamin-haziza-924981185/','Benjamin Haziza, LinkedIn')}</div></div>
-    <div class="foot5__contact"><strong>Contact</strong><a href="mailto:contact@meyvin.fr">contact@meyvin.fr</a>${ph('Rachel','33624126769')}${ph('Benjamin','33761534670')}<a class="foot5__btn" href="${anchor('v4-booking')}" data-booking="general">${L('Réserver un échange','Book a call')} →</a></div>
+    <div class="foot5__contact"><strong>Contact</strong><span class="foot5__addr">3 rue Jules Lefebvre<br>75009 Paris</span><a href="mailto:contact@meyvin.fr">contact@meyvin.fr</a>${ph('Rachel','33624126769')}${ph('Benjamin','33761534670')}<a class="foot5__btn" href="${anchor('v4-booking')}" data-booking="general">${L('Réserver un échange','Book a call')} →</a></div>
   </div>
   <div class="container foot5__cols">
     ${col(t.firm,[[l==='en'?'the-partners.html':'les-associes.html',t.firmPartners],[l==='en'?'our-approach.html':'notre-approche.html',t.firmApproach]])}
