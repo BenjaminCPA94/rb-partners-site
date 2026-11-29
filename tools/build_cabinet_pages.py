@@ -86,7 +86,7 @@ TX = {
        'Comptabilité, fiscalité, paie et conseil pour les indépendants, les PME et les sociétés étrangères qui s’implantent en France.'],
   w_list=['Deux associés, un seul interlocuteur','Français et anglais','Outils connectés : Pennylane, Silae'],
   c_h3='Nous rencontrer', c_p='Un premier échange de 30 minutes, sans engagement, avec l’un des deux associés.',
-  c_city='Paris, France', c_mail='E-mail', c_phone='Téléphone',
+  c_city='Paris · Joinville-le-Pont · Levallois-Perret', c_mail='E-mail', c_phone='Téléphone',
   role_f='Associée · Expert-comptable', photo_alt='Portrait de', role_m='Associé · Expert-comptable', f_title='Titre', f_title_v='Expert-comptable inscrit au tableau de l’Ordre', f_lang='Langues', f_lang_v='Français, anglais', team_alt='Rachel Illouz et Benjamin Haziza, associés du cabinet Meyvin',
   hero_promise='Vous échangez <b>directement</b> avec l’associé qui suit votre dossier, en <b>français ou en anglais</b>.'),
  'en': dict(
@@ -128,7 +128,7 @@ TX = {
        'Accounting, tax, payroll and advice for self-employed professionals, SMEs and foreign companies setting up in France.'],
   w_list=['Two partners, one point of contact','French and English','Connected tools: Pennylane, Silae'],
   c_h3='Meet us', c_p='A first 30-minute conversation, free of obligation, with one of the two partners.',
-  c_city='Paris, France', c_mail='Email', c_phone='Phone',
+  c_city='Paris · Joinville-le-Pont · Levallois-Perret', c_mail='Email', c_phone='Phone',
   role_f='Partner · Chartered accountant', photo_alt='Portrait of', role_m='Partner · Chartered accountant', f_title='Title', f_title_v='Chartered accountant registered with the Ordre des experts-comptables', f_lang='Languages', f_lang_v='French, English', team_alt='Rachel Illouz and Benjamin Haziza, partners of Meyvin',
   hero_promise='You deal <b>directly</b> with the partner who follows your file, in <b>French or in English</b>.'),
 }
@@ -152,6 +152,8 @@ def person_card(lang, key, t):
     first = d['name'].split()[0]
     role = t['role_f'] if key == 'rachel' and lang == 'fr' else t['role_m']
     tags = ''.join(f'<li>{x}</li>' for x in d['tags'])
+    loc = 'Levallois-Perret' if key == 'rachel' else 'Joinville-le-Pont'
+    loc_lab = ('Basée à' if key == 'rachel' else 'Basé à') if lang == 'fr' else 'Based in'
     book = f'<a class="btn btn--primary btn--sm" href="{BOOK}" target="_blank" rel="noopener" data-booking="general">{t["book"]}</a>'
     alt = ('Portrait de ' + d['name'] + (', associée' if key == 'rachel' else ', associé')) if lang == 'fr' else ('Portrait of ' + d['name'] + ', partner')
     ph = f'<div class="cab-person__ph"><img src="assets/team/{key}.jpg" srcset="assets/team/{key}-480.jpg 480w, assets/team/{key}.jpg 900w" sizes="(max-width:760px) 100vw, 260px" width="900" height="900" loading="lazy" decoding="async" alt="{alt}"></div>'
@@ -161,7 +163,7 @@ def person_card(lang, key, t):
 <p class="cab-person__role">{role}</p>
 <p class="cab-person__focus">{d['focus']}</p>
 <p class="cab-person__bio">{d['bio']}</p>
-<dl class="cab-facts"><div><dt>{t['f_title']}</dt><dd>{t['f_title_v']}</dd></div><div><dt>{t['f_lang']}</dt><dd>{t['f_lang_v']}</dd></div></dl>
+<dl class="cab-facts"><div><dt>{t['f_title']}</dt><dd>{t['f_title_v']}</dd></div><div><dt>{t['f_lang']}</dt><dd>{t['f_lang_v']}</dd></div><div><dt>{loc_lab}</dt><dd>{loc}</dd></div></dl>
 <ul class="cab-tags">{tags}</ul>
 <div class="cab-actions">{book}<a class="cab-link" href="{d['tel']}">{t['call']} {first}</a><a class="cab-wa" href="{d['wa']}" target="_blank" rel="noopener" aria-label="WhatsApp {first}">{WA_SVG}{t['wa']}</a><a class="cab-link" href="{d['linkedin']}" target="_blank" rel="noopener">{t['linkedin']}</a></div>
 </article>'''
