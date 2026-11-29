@@ -277,8 +277,12 @@ h2 span { color: #7a8599; display: block; }
 .logo__w { display: inline-flex; align-items: flex-start; line-height: 1; position: relative; top: -.07em; }
 .foot5__brand .logo__m { width: 46px; height: 46px; margin-right: 14px; }
 
-.person__photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; margin-top: 30px; background: #e9edf4; }
-.person__photo + .person__name { margin-top: 22px; }
+
+.cabinet__side { display: grid; gap: 28px; align-content: start; }
+.cabinet__photo { margin: 0; }
+.cabinet__photo img { display: block; width: 100%; height: auto; background: #e9edf4; }
+.cabinet__side .person { border-top: 0; }
+.cabinet__side .person__name { margin-top: 0; }
 </style>
 <script type="application/ld+json" id="rb-schema-main">
 {"@context":"https://schema.org","@graph":[{"@type":"AccountingService","name":"Meyvin","email":"contact@meyvin.fr","areaServed":{"@type":"Country","name":"France"},"availableLanguage":["fr","en"],"@id":"#accounting-service","description":"French accounting firm supporting entrepreneurs, start-ups, SMEs and foreign companies setting up and operating in France."},{"@type":"WebSite","@id":"#website","name":"Meyvin","inLanguage":["fr","en"]}]}
@@ -341,9 +345,12 @@ h2 span { color: #7a8599; display: block; }
         <p>Rachel and Benjamin. Two complementary backgrounds, one conviction: accounting is first of all a relationship of trust.</p>
         <a class="link" href="the-partners.html">Meet your partners <i>↗</i></a>
       </div>
+      <div class="cabinet__side">
+        <figure class="cabinet__photo"><img src="assets/team/associes.jpg" srcset="assets/team/associes-800.jpg 800w, assets/team/associes.jpg 1254w" sizes="(min-width: 900px) 540px, 100vw" alt="Rachel Illouz and Benjamin Haziza, partners of Meyvin" width="1254" height="1254" loading="lazy" decoding="async"></figure>
       <div class="duo">
-        <div class="person"><img class="person__photo" src="assets/team/rachel.jpg" alt="Portrait of Rachel Illouz" width="520" height="650" loading="lazy" decoding="async"><a class="person__name" href="https://www.linkedin.com/in/rachel-illouz-42932b14a/" target="_blank" rel="noopener" aria-label="Rachel Illouz on LinkedIn"><span>Rachel Illouz</span><i aria-hidden="true">↗</i></a><small>Partner · Chartered accountant</small><p class="person__bio">Rachel built her expertise within international accounting firms, supporting European, US and Asian companies with their establishment and development in France.</p><div class="person__focus">International &amp; market entry</div></div>
-        <div class="person"><img class="person__photo" src="assets/team/benjamin.jpg" alt="Portrait of Benjamin Haziza" width="520" height="650" loading="lazy" decoding="async"><a class="person__name" href="https://www.linkedin.com/in/benjamin-haziza-924981185/" target="_blank" rel="noopener" aria-label="Benjamin Haziza on LinkedIn"><span>Benjamin Haziza</span><i aria-hidden="true">↗</i></a><small>Partner · Chartered accountant</small><p class="person__bio">Benjamin began his career at Ernst &amp; Young (EY), auditing large corporate accounts, before moving into public accounting and entrepreneurial advisory.</p><div class="person__focus">Entrepreneurs &amp; growth</div></div>
+        <div class="person"><a class="person__name" href="https://www.linkedin.com/in/rachel-illouz-42932b14a/" target="_blank" rel="noopener" aria-label="Rachel Illouz on LinkedIn"><span>Rachel Illouz</span><i aria-hidden="true">↗</i></a><small>Partner · Chartered accountant</small><div class="person__focus">International &amp; market entry</div></div>
+        <div class="person"><a class="person__name" href="https://www.linkedin.com/in/benjamin-haziza-924981185/" target="_blank" rel="noopener" aria-label="Benjamin Haziza on LinkedIn"><span>Benjamin Haziza</span><i aria-hidden="true">↗</i></a><small>Partner · Chartered accountant</small><div class="person__focus">Entrepreneurs &amp; growth</div></div>
+      </div>
       </div>
     </div>
   </section>

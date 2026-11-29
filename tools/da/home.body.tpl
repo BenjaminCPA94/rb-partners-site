@@ -53,9 +53,12 @@
         <p>Rachel et Benjamin. Deux parcours complémentaires, une même conviction : la comptabilité est avant tout une relation de confiance.</p>
         <a class="link" href="les-associes.html">Rencontrez vos associés <i>↗</i></a>
       </div>
+      <div class="cabinet__side">
+        <figure class="cabinet__photo"><img src="assets/team/associes.jpg" srcset="assets/team/associes-800.jpg 800w, assets/team/associes.jpg 1254w" sizes="(min-width: 900px) 540px, 100vw" alt="Rachel Illouz et Benjamin Haziza, associés du cabinet Meyvin" width="1254" height="1254" loading="lazy" decoding="async"></figure>
       <div class="duo">
-        <div class="person"><img class="person__photo" src="assets/team/rachel.jpg" alt="Portrait de Rachel Illouz" width="520" height="650" loading="lazy" decoding="async"><a class="person__name" href="https://www.linkedin.com/in/rachel-illouz-42932b14a/" target="_blank" rel="noopener" aria-label="Rachel Illouz sur LinkedIn"><span>Rachel Illouz</span><i aria-hidden="true">↗</i></a><small>Associée · Expert-comptable</small><p class="person__bio">Rachel a développé son expertise au sein de cabinets internationaux, où elle a accompagné des entreprises européennes, américaines et asiatiques dans leur implantation et leur développement en France.</p><div class="person__focus">International &amp; implantation</div></div>
-        <div class="person"><img class="person__photo" src="assets/team/benjamin.jpg" alt="Portrait de Benjamin Haziza" width="520" height="650" loading="lazy" decoding="async"><a class="person__name" href="https://www.linkedin.com/in/benjamin-haziza-924981185/" target="_blank" rel="noopener" aria-label="Benjamin Haziza sur LinkedIn"><span>Benjamin Haziza</span><i aria-hidden="true">↗</i></a><small>Associé · Expert-comptable</small><p class="person__bio">Benjamin a débuté sa carrière chez Ernst &amp; Young (EY) en audit auprès de grands comptes, avant de s’orienter vers l’expertise comptable et l’accompagnement entrepreneurial.</p><div class="person__focus">Entrepreneurs &amp; croissance</div></div>
+        <div class="person"><a class="person__name" href="https://www.linkedin.com/in/rachel-illouz-42932b14a/" target="_blank" rel="noopener" aria-label="Rachel Illouz sur LinkedIn"><span>Rachel Illouz</span><i aria-hidden="true">↗</i></a><small>Associée · Expert-comptable</small><div class="person__focus">International &amp; implantation</div></div>
+        <div class="person"><a class="person__name" href="https://www.linkedin.com/in/benjamin-haziza-924981185/" target="_blank" rel="noopener" aria-label="Benjamin Haziza sur LinkedIn"><span>Benjamin Haziza</span><i aria-hidden="true">↗</i></a><small>Associé · Expert-comptable</small><div class="person__focus">Entrepreneurs &amp; croissance</div></div>
+      </div>
       </div>
     </div>
   </section>

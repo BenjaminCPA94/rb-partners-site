@@ -154,7 +154,6 @@ def person_card(lang, key, t):
     tags = ''.join(f'<li>{x}</li>' for x in d['tags'])
     book = f'<a class="btn btn--primary btn--sm" href="{BOOK}" target="_blank" rel="noopener" data-booking="general">{t["book"]}</a>'
     return f'''<article class="cab-person" id="{key}">
-<div class="cab-person__ph"><img src="assets/team/{first.lower()}.jpg" alt="{t['photo_alt']} {d['name']}" width="520" height="650" loading="lazy" decoding="async"></div>
 <h2>{d['name']}</h2>
 <p class="cab-person__role">{role}</p>
 <p class="cab-person__focus">{d['focus']}</p>

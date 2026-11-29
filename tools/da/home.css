@@ -250,5 +250,9 @@ h2 span { color: #7a8599; display: block; }
 .logo__w { display: inline-flex; align-items: flex-start; line-height: 1; position: relative; top: -.07em; }
 .foot5__brand .logo__m { width: 46px; height: 46px; margin-right: 14px; }
 
-.person__photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; margin-top: 30px; background: #e9edf4; }
-.person__photo + .person__name { margin-top: 22px; }
+
+.cabinet__side { display: grid; gap: 28px; align-content: start; }
+.cabinet__photo { margin: 0; }
+.cabinet__photo img { display: block; width: 100%; height: auto; background: #e9edf4; }
+.cabinet__side .person { border-top: 0; }
+.cabinet__side .person__name { margin-top: 0; }
