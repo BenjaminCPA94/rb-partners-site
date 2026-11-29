@@ -77,7 +77,7 @@ TXT = {
  'Rachel et Benjamin. Deux parcours complémentaires, une même conviction : la comptabilité est avant tout une relation de confiance.':
    'Rachel and Benjamin. Two complementary backgrounds, one conviction: accounting is first of all a relationship of trust.',
  'Rencontrez vos associés': 'Meet your partners', 'Associée': 'Partner', 'Associé': 'Partner',
- 'International & implantation': 'International & market entry', 'Entrepreneurs & croissance': 'Entrepreneurs & growth',
+ 'Sociétés étrangères & clients américains': 'Foreign companies & American clients', 'Clients franco-français & entrepreneurs': 'French-market clients & entrepreneurs',
  '03 / Au-delà des frontières': '03 / Beyond borders', 'Votre ambition est globale.': 'Your ambition is global.', 'Notre expertise, locale.': 'Our expertise, local.',
  'Vous vous implantez en France ou pilotez une filiale française ? Nous faisons le lien entre vos ambitions et les exigences locales. In French. And in English.':
    'Are you setting up in France or running a French subsidiary? We link your ambitions with local requirements. In French. And in English.',

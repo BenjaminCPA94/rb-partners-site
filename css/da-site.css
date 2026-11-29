@@ -503,3 +503,6 @@ html .mission-page .mission-situations .eyebrow, html .mission-page .mission-lan
 @media (max-width: 560px) { .us-whys { grid-template-columns: 1fr; } }
 
 .foot5__addr { display: block; padding: 5px 0 9px; font-size: .95rem; line-height: 1.5; color: #fff; }
+
+/* justified body copy on inner pages (class added by js/da-layout.js) */
+html body main .is-justify.is-justify.is-justify.is-justify { text-align: justify !important; text-justify: inter-word; hyphens: auto !important; -webkit-hyphens: auto !important; text-wrap: pretty; }

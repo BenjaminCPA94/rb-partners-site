@@ -56,8 +56,8 @@
       <div class="cabinet__side">
         <figure class="cabinet__photo"><img src="assets/team/associes.jpg" srcset="assets/team/associes-800.jpg 800w, assets/team/associes.jpg 1254w" sizes="(min-width: 900px) 540px, 100vw" alt="Rachel Illouz et Benjamin Haziza, associés du cabinet Meyvin" width="1254" height="1254" loading="lazy" decoding="async"></figure>
       <div class="duo">
-        <div class="person"><a class="person__name" href="https://www.linkedin.com/in/rachel-illouz-42932b14a/" target="_blank" rel="noopener" aria-label="Rachel Illouz sur LinkedIn"><span>Rachel Illouz</span><i aria-hidden="true">↗</i></a><small>Associée · Expert-comptable</small><div class="person__focus">International &amp; implantation</div></div>
-        <div class="person"><a class="person__name" href="https://www.linkedin.com/in/benjamin-haziza-924981185/" target="_blank" rel="noopener" aria-label="Benjamin Haziza sur LinkedIn"><span>Benjamin Haziza</span><i aria-hidden="true">↗</i></a><small>Associé · Expert-comptable</small><div class="person__focus">Entrepreneurs &amp; croissance</div></div>
+        <div class="person"><a class="person__name" href="https://www.linkedin.com/in/rachel-illouz-42932b14a/" target="_blank" rel="noopener" aria-label="Rachel Illouz sur LinkedIn"><span>Rachel Illouz</span><i aria-hidden="true">↗</i></a><small>Associée · Expert-comptable</small><div class="person__focus">Sociétés étrangères &amp; clients américains</div></div>
+        <div class="person"><a class="person__name" href="https://www.linkedin.com/in/benjamin-haziza-924981185/" target="_blank" rel="noopener" aria-label="Benjamin Haziza sur LinkedIn"><span>Benjamin Haziza</span><i aria-hidden="true">↗</i></a><small>Associé · Expert-comptable</small><div class="person__focus">Clients franco-français &amp; entrepreneurs</div></div>
       </div>
       </div>
     </div>
