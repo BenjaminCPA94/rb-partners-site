@@ -94,6 +94,7 @@ TXT = {
 }
 SAME = {'International', 'Contact', 'WhatsApp', 'Rachel · 06 24 12 67 69', 'Benjamin · 07 61 53 46 70', 'Paris, France', 'RI', 'BH', 'M', 'Meyvin', 'meyvin', 'Rachel Illouz', 'Benjamin Haziza', 'contact@meyvin.fr', '©', '2026', '↗', '/', '.', 'FR', 'EN', 'International ↗', '48°51′ N — 2°21′ E', '01', '02', '03', '04', '05', '06', '−', '+'}
 ATTR = {
+ 'Portrait de Rachel Illouz': 'Portrait of Rachel Illouz', 'Portrait de Benjamin Haziza': 'Portrait of Benjamin Haziza',
  'Meyvin, accueil': 'Meyvin, home', 'Navigation principale': 'Main navigation', 'Ouvrir le menu': 'Open the menu', 'Pied de page': 'Footer',
  'Rachel Illouz sur LinkedIn': 'Rachel Illouz on LinkedIn', 'Benjamin Haziza sur LinkedIn': 'Benjamin Haziza on LinkedIn', 'Meyvin, haut de page': 'Meyvin, top of page',
  'Façade et balcons d’un immeuble haussmannien à Paris, en noir et blanc': 'Facade and balconies of a Haussmann-style building in Paris, in black and white',
