@@ -55,7 +55,7 @@ C = {
            ('expert-comptable-international.html', 'Implantation en France', 'Un point d’entrée local pour les groupes étrangers.')],
   cta_h2='Parlons de votre projet.', cta_p='Un premier échange de 30 minutes, sans engagement, directement avec l’associé qui vous accompagnera.',
   desc_old='Rachel Illouz (international, implantation en France) et Benjamin Haziza (start-up, entrepreneurs, indépendants) : les deux associés du cabinet Meyvin à Paris.',
-  desc_new='Benjamin Haziza (création d’entreprise, indépendants, start-up) et Rachel Illouz (sociétés étrangères, implantation en France) : les deux associés experts-comptables du cabinet Meyvin à Paris.'),
+  desc_new='Benjamin Haziza (création, indépendants, start-up) et Rachel Illouz (sociétés étrangères, implantation en France) : les deux associés de Meyvin.'),
 'en': dict(
   file='the-partners.html', home='french-accountant-paris.html', firm='the-partners.html', crumb_home='Home', crumb_firm='The firm', crumb_here='The partners',
   nav_label='Breadcrumb', eyebrow='The firm',
@@ -104,12 +104,12 @@ C = {
            ('international-accountant-france.html', 'Setting up in France', 'A local point of entry for foreign groups.')],
   cta_h2='Let’s talk about your project.', cta_p='A first 30-minute conversation, free of obligation, directly with the partner who will work with you.',
   desc_old='Rachel Illouz (international, France market entry) and Benjamin Haziza (start-ups, entrepreneurs, independents): the two partners of Meyvin in Paris.',
-  desc_new='Benjamin Haziza (business creation, independents, start-ups) and Rachel Illouz (foreign companies, France market entry): the two chartered-accountant partners of Meyvin in Paris.'),
+  desc_new='Benjamin Haziza (business creation, independents, start-ups) and Rachel Illouz (foreign companies, France market entry): Meyvin’s two partners.'),
 }
 
 def build(lang):
     c = C[lang]; s = open(c['file']).read()
-    m0, m1 = s.index('<main>'), s.index('</main>')
+    m0, m1 = s.index('<main'), s.index('</main>')
     old = s[m0:m1]
     svg = re.search(r'<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">.*?</svg>', old, re.S).group(0)
     photo = re.search(r'<section class="cab-photo">.*?</section>', old, re.S).group(0)
@@ -138,7 +138,7 @@ def build(lang):
     related = (f'<section class="rb-related"><div class="container"><div class="rb-related__head"><div><p class="eyebrow">{c["r_eyebrow"]}</p><h2>{c["r_h2"]}</h2></div><p>{c["r_p"]}</p></div><div class="rb-related__grid">'
                + ''.join(f'<a class="rb-related__card" href="{h}"><small>0{i+1}</small><h3>{t}</h3><p>{p}</p></a>' for i, (h, t, p) in enumerate(c['related'])) + '</div></div></section>')
     cta = f'<section class="expertise-cta"><div class="container"><h2>{c["cta_h2"]}</h2><p>{c["cta_p"]}</p>{book()}</div></section>'
-    main = '<main>\n' + '\n'.join([hero, photo, welcome, values, duo, related, cta]) + '\n'
+    main = '<main id="contenu">\n' + '\n'.join([hero, photo, welcome, values, duo, related, cta]) + '\n'
     s = s[:m0] + main + s[m1:]
     s = s.replace(c['desc_old'], c['desc_new'])
     open(c['file'], 'w').write(s)

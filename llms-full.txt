@@ -2,7 +2,7 @@
 
 > Plain-text version of the pages listed in llms.txt, for language models. Each section starts with the page URL. French pages are in French, English pages in English.
 
-## Expert-comptable Paris | Indépendants, start-up, international — Meyvin
+## Expert-comptable Paris, start-up & international — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/
 Description: Cabinet d'expertise comptable à Paris pour indépendants, entreprises, start-up et sociétés étrangères : comptabilité, fiscalité, paie et implantation en France.
 
@@ -94,7 +94,7 @@ Or write to contact@meyvin.fr . Rachel: 06 24 12 67 69 · Benjamin: 07 61 53 46 
 
 ## Les associés : Rachel Illouz et Benjamin Haziza — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/les-associes.html
-Description: Benjamin Haziza (création d’entreprise, indépendants, start-up) et Rachel Illouz (sociétés étrangères, implantation en France) : les deux associés experts-comptables du cabinet Meyvin à Paris.
+Description: Benjamin Haziza (création, indépendants, start-up) et Rachel Illouz (sociétés étrangères, implantation en France) : les deux associés de Meyvin.
 
 Le cabinet
 
@@ -176,7 +176,7 @@ Un premier échange de 30 minutes, sans engagement, directement avec l’associ�
 
 ## The partners: Rachel Illouz and Benjamin Haziza — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/the-partners.html
-Description: Benjamin Haziza (business creation, independents, start-ups) and Rachel Illouz (foreign companies, France market entry): the two chartered-accountant partners of Meyvin in Paris.
+Description: Benjamin Haziza (business creation, independents, start-ups) and Rachel Illouz (foreign companies, France market entry): Meyvin’s two partners.
 
 The firm
 
@@ -1199,7 +1199,7 @@ Nous faisons le lien entre French GAAP, obligations locales, comptes intragroupe
 Engagement
 
 ### Une question ne reste pas sans réponse.
-Nous nous engageons à apporter une première réponse à vos demandes sous 48 heures ouvrées. Lorsqu’un sujet nécessite une analyse complémentaire, nous vous indiquons sa prise en charge et les prochaines étapes.
+Nous nous engageons à apporter une première réponse à vos demandes sous 24 heures. Lorsqu’un sujet nécessite une analyse complémentaire, nous vous indiquons sa prise en charge et les prochaines étapes.
 FAQ
 
 ### Questions fréquentes
@@ -3318,7 +3318,7 @@ We connect French GAAP and local compliance with intercompany accounts, group cl
 Service commitment
 
 ### Your question does not disappear into a queue.
-We commit to providing an initial response to your requests within 48 business hours. When a matter requires further analysis, we confirm that it is being handled and explain the next steps.
+We commit to providing an initial response to your requests within 24 hours. When a matter requires further analysis, we confirm that it is being handled and explain the next steps.
 FAQ
 
 ### Frequently asked questions

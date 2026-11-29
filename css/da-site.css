@@ -507,3 +507,13 @@ html .mission-page .mission-situations .eyebrow, html .mission-page .mission-lan
 /* justified body copy on inner pages (class added by js/da-layout.js) */
 html body main .is-justify.is-justify.is-justify.is-justify { text-align: justify !important; text-justify: inter-word; hyphens: auto !important; -webkit-hyphens: auto !important; text-wrap: pretty; }
 html body main .is-justify.is-justify.is-justify.is-justify[class*="lead"] { hyphens: manual !important; -webkit-hyphens: manual !important; }
+
+/* accessibility: skip link, larger tap targets, minimum 12px text */
+.skip { position: fixed; left: 12px; top: -60px; z-index: 200; padding: 12px 18px; background: var(--navy-900, #102b57); color: #fff; font-weight: 600; transition: top .2s; }
+.skip:focus { top: 12px; }
+.nav-home { display: inline-flex; align-items: center; min-height: 44px; }
+.foot5__contact > a, .foot5__legal a { padding-block: 10px; }
+.foot5__legal a, .foot5__line > a:not(.foot5__wa) { display: inline-block; padding-block: 10px; }
+.foot5__line .foot5__wa { font-size: .75rem; padding: 6px 10px; }
+.da-rail__title { font-size: .75rem; }
+.da-crumb a, .expertise-cta a[href^="tel"], .da-cta__phone a { display: inline-block; padding-block: 10px; }

@@ -293,7 +293,7 @@ def build(lang, kind):
     anchor = '<link rel="stylesheet" href="css/da-site.css">'
     assert anchor in s; s = s.replace(anchor, anchor + '\n' + extra, 1)
     body = main_partners(lang, t) if kind == 'partners' else main_approach(lang, t)
-    sub(r'<main>.*?</main>', '<main>\n' + body + '\n</main>')
+    sub(r'<main[^>]*>.*?</main>', '<main id="contenu">\n' + body + '\n</main>')
     if kind == 'approach':
         a2 = '<script src="js/seo-page.js"></script>'
         assert a2 in s; s = s.replace(a2, a2 + '\n<script defer src="js/story-scene.js"></script>', 1)
