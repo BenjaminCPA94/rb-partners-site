@@ -69,3 +69,16 @@
 .cab-photo figure { margin: 0; }
 .cab-photo img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 0%; background: #e9edf4; }
 @media (max-width: 760px) { .cab-photo img { aspect-ratio: 4 / 5; object-position: 50% 0%; } }
+
+/* individual portraits on the partner cards */
+.cab-duo { grid-template-columns: 1fr; gap: 64px; }
+.cab-person { display: grid; grid-template-columns: 260px minmax(0, 1fr); column-gap: 48px; align-content: start; }
+.cab-person > * { grid-column: 2; min-width: 0; }
+.cab-person > .cab-person__ph { grid-column: 1; grid-row: 1 / span 12; align-self: start; margin-top: 4px; aspect-ratio: 4 / 5; overflow: hidden; background: #e9edf4; }
+.cab-person__ph img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; }
+.cab-person h2 { margin-top: 0; }
+@media (max-width: 760px) {
+  .cab-person { grid-template-columns: 1fr; }
+  .cab-person > * { grid-column: 1; }
+  .cab-person > .cab-person__ph { grid-row: auto; max-width: 320px; margin: 0 0 22px; }
+}
