@@ -99,7 +99,7 @@
 .cab-duo-section { padding-top: 0; }
 .cab-duo { gap: 0; }
 .cab-person { grid-template-columns: 300px minmax(0, 1fr); column-gap: 64px; padding: 64px 0; border-top: 1px solid var(--border); }
-.cab-person > .cab-person__ph { grid-column: 1; grid-row: 1; position: sticky; top: 110px; margin-top: 0; aspect-ratio: 4 / 5; }
+.cab-person > .cab-person__ph { grid-column: 1; grid-row: 1; position: static; margin-top: 0; aspect-ratio: 4 / 5; }
 .cab-person > .cab-person__body { grid-column: 2; grid-row: 1; display: flex; flex-direction: column; }
 .cab-person__role { margin: 0 0 14px; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-weight: 500; }
 .cab-person h2 { margin: 0 0 18px; font-size: clamp(2rem, 3.6vw, 3rem); letter-spacing: -.035em; line-height: 1.05; }

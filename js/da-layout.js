@@ -101,7 +101,7 @@
     if (/\/simulateurs\//.test(location.pathname)) return;
     const skip = 'header, footer, nav, form, .btn, .eyebrow, .cab-person__pole, .cab-person__role, .cab-scope, [class*="hero"], .da-assure, .cab-tags, .cab-facts, .cab-actions, .breadcrumb, .da-rail, button, summary, figcaption';
     main.querySelectorAll('p, li, dd').forEach((el) => {
-      if (el.closest(skip) || el.closest('.cab-person__promise') || el.classList.contains('cab-person__promise') || el.querySelector('p, li, ul, ol')) return;
+      if ((el.closest(skip) && !(el.matches('[class*="lead"]') && !el.closest('header, footer, nav, form, .btn, .da-assure'))) || el.closest('.cab-person__promise') || el.classList.contains('cab-person__promise') || el.querySelector('p, li, ul, ol')) return;
       const r = el.getBoundingClientRect();
       const cs = getComputedStyle(el);
       const lh = parseFloat(cs.lineHeight) || parseFloat(cs.fontSize) * 1.4;

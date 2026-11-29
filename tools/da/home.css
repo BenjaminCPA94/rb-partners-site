@@ -256,3 +256,5 @@ h2 span { color: #7a8599; display: block; }
 .cabinet__photo img { display: block; width: 100%; height: auto; background: #e9edf4; }
 .cabinet__side .person { border-top: 0; }
 .cabinet__side .person__name { margin-top: 0; }
+
+.hero__lead { text-align: justify; hyphens: manual; -webkit-hyphens: manual; text-wrap: pretty; }

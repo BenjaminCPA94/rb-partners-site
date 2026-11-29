@@ -28,7 +28,7 @@
         <div>
           <p class="eyebrow">Expertise comptable · Paris &amp; international</p>
           <h1>L’esprit libre.<br>Les comptes<br><u>au carré.</u></h1>
-          <p class="hero__lead">Entrepreneurs français, sociétés étrangères, clients américains : développez votre activité en France, avec deux associés à vos côtés. Comptabilité, fiscalité et conseil, en français comme en anglais.</p>
+          <p class="hero__lead">Entrepreneurs français, sociétés étrangères, clients américains&nbsp;: développez votre activité en France, avec deux associés à vos côtés. Comptabilité, fiscalité et conseil, en français comme en anglais.</p>
           <a class="btn btn--soft" href="https://bookings.cloud.microsoft/book/MEYVIN1@meyvin-experts.com/?ismsaljsauthenabled" target="_blank" rel="noopener">Faisons connaissance <i>↗</i></a>
         </div>
       </div>

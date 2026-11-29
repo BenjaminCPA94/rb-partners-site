@@ -506,3 +506,4 @@ html .mission-page .mission-situations .eyebrow, html .mission-page .mission-lan
 
 /* justified body copy on inner pages (class added by js/da-layout.js) */
 html body main .is-justify.is-justify.is-justify.is-justify { text-align: justify !important; text-justify: inter-word; hyphens: auto !important; -webkit-hyphens: auto !important; text-wrap: pretty; }
+html body main .is-justify.is-justify.is-justify.is-justify[class*="lead"] { hyphens: manual !important; -webkit-hyphens: manual !important; }

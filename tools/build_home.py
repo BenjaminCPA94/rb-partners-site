@@ -56,7 +56,7 @@ TXT = {
  'Parlons de votre projet': 'Let’s talk about your project',
  'Expertise comptable · Paris & international': 'French accounting · Paris & international',
  'L’esprit libre.': 'Free spirit.', 'Les comptes': 'Accounts', 'au carré.': 'squared away.',
- 'Entrepreneurs français, sociétés étrangères, clients américains : développez votre activité en France, avec deux associés à vos côtés. Comptabilité, fiscalité et conseil, en français comme en anglais.':
+ 'Entrepreneurs français, sociétés étrangères, clients américains&nbsp;: développez votre activité en France, avec deux associés à vos côtés. Comptabilité, fiscalité et conseil, en français comme en anglais.':
    'French entrepreneurs, foreign companies, American clients: grow your business in France with two partners at your side. Accounting, tax and advice, in French and in English.',
  'Faisons connaissance': 'Let’s get acquainted', 'Un associé.': 'One partner.', 'Pas un numéro de dossier.': 'Not a file number.',
  'Ancrés à Paris. Ouverts sur le monde.': 'Rooted in Paris. Open to the world.',
