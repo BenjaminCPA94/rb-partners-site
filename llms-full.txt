@@ -8,19 +8,19 @@ Description: Cabinet d'expertise comptable à Paris pour indépendants, entrepri
 
 Expertise comptable · Paris & international
 
-## L’esprit libre. Les comptes au carré.
+## Expertise comptable. Ambition internationale.
 Entrepreneurs français, sociétés étrangères, clients américains : développez votre activité en France, avec deux associés à vos côtés. Comptabilité, fiscalité et conseil, en français comme en anglais.
 - 01 Un lien direct avec les associés
 - 02 Un accompagnement FR / EN
-- 03 Des outils vraiment connectés
+- 03 Des outils connectés
 - 04 Une vision au-delà du bilan
 01 / Le cabinet
 
-### Derrière vos chiffres, des gens qui s’engagent.
+### Derrière vos chiffres, des professionnels engagés.
 Rachel et Benjamin. Deux parcours complémentaires, une même conviction : la comptabilité est avant tout une relation de confiance.
 02 / Nos expertises
 
-### Sérieux sur les chiffres. Investis dans votre réussite.
+### Rigueur sur les chiffres. Engagement pour votre réussite.
 De la première idée aux prochaines étapes, les bonnes expertises, au bon moment.
 01 Comptabilité & fiscalité
 Tenue comptable, comptes annuels, déclarations fiscales et TVA. Nous sécurisons vos obligations pour vous laisser entreprendre.
@@ -41,7 +41,7 @@ Vous vous implantez en France ou pilotez une filiale française ? Nous faisons l
 Particulier ou entrepreneur, vous avez des obligations des deux côtés de l’Atlantique ? Nous vous accompagnons à 360° : en France pour la société et son organisation, et avec notre partenaire, expert-comptable français titulaire du diplôme américain de CPA, pour l’impôt américain, la société américaine et l’ITIN.
 La suite commence par un échange.
 
-### Et si on parlait de vous ?
+### Parlons de votre projet.
 Un premier échange pour faire connaissance, comprendre vos enjeux et voir comment avancer ensemble.
 Ou écrivez à contact@meyvin.fr . Rachel : 06 24 12 67 69 · Benjamin : 07 61 53 46 70
 
@@ -53,19 +53,19 @@ Description: French accounting firm supporting entrepreneurs, start-ups, SMEs an
 
 French accounting · Paris & international
 
-## Free spirit. Accounts squared away.
+## Accounting expertise. International ambition.
 French entrepreneurs, foreign companies, American clients: grow your business in France with two partners at your side. Accounting, tax and advice, in French and in English.
 - 01 A direct line to the partners
 - 02 French / English support
-- 03 Genuinely connected tools
+- 03 Connected tools
 - 04 A view beyond the balance sheet
 01 / The firm
 
-### Behind your numbers, people who stand by you.
+### Behind your numbers, committed professionals.
 Rachel and Benjamin. Two complementary backgrounds, one conviction: accounting is first of all a relationship of trust.
 02 / Our expertise
 
-### Serious about numbers. Invested in your success.
+### Rigour with numbers. Committed to your success.
 From the first idea to the next steps, the right expertise at the right time.
 01 Accounting & tax
 Bookkeeping, annual accounts, tax returns and VAT. We secure your obligations so you can get on with your business.
@@ -86,7 +86,7 @@ Are you setting up in France or running a French subsidiary? We link your ambiti
 Individual or business owner, with obligations on both sides of the Atlantic? We support you end to end: in France for your company and its organisation, and with our partner, a French chartered accountant who also holds the US CPA qualification, for US tax, your US company and the ITIN.
 What comes next starts with a conversation.
 
-### How about we talk about you?
+### Let’s talk about your project.
 A first conversation to get to know each other, understand your needs and see how to move forward together.
 Or write to contact@meyvin.fr . Rachel: 06 24 12 67 69 · Benjamin: 07 61 53 46 70
 
@@ -336,7 +336,7 @@ Description: Expert-comptable pour start-up à Paris : comptabilité, cash, burn
 
 Expert-comptable start-up à Paris
 
-## Un cabinet qui parle croissance, cash et pilotage, pas seulement bilan.
+## Un cabinet orienté croissance, trésorerie et pilotage, au-delà du bilan.
 Meyvin accompagne les start-up et scale-up de la création aux phases de croissance, avec une comptabilité structurée, un reporting lisible et des outils adaptés à votre rythme.
 Start-up & scale-up
 
@@ -352,7 +352,7 @@ Des données financières compréhensibles pour les dirigeants, investisseurs et
 Une organisation digitale pour fluidifier la collecte, la facturation et le suivi comptable.
 Situations concrètes
 
-### Quand nos clients nous sollicitent.
+### Les moments où nos clients font appel à nous.
 
 #### Vous lancez votre activité
 Mettre en place la structure, les outils et les obligations comptables sans construire une organisation provisoire.
@@ -370,7 +370,7 @@ En phase de croissance, nous renforçons le suivi : trésorerie, marge, budget, 
 Nous pouvons également coordonner les sujets paie, fiscalité, juridique annuel et structuration afin que vous gardiez un interlocuteur central au fur et à mesure que l’entreprise se complexifie.
 Ce que vous obtenez
 
-### Des livrables concrets, pas une promesse vague.
+### Des livrables concrets, à chaque échéance.
 
 #### Cash visible
 Suivi de trésorerie, prévisionnel et indicateurs adaptés à votre rythme de décision.
@@ -425,7 +425,7 @@ Des tableaux de bord simples pour suivre chiffre d'affaires, marge, trésorerie 
 Comptabilité, fiscalité, social et juridique coordonnés au sein du même cabinet.
 Situations concrètes
 
-### Quand nos clients nous sollicitent.
+### Les moments où nos clients font appel à nous.
 
 #### Votre comptabilité est trop “annuelle”
 Mettre en place des situations et indicateurs pour décider avant la clôture.
@@ -443,7 +443,7 @@ Lorsque votre entreprise grandit, nous renforçons le pilotage : trésorerie, bu
 Nous pouvons également prendre en charge la paie, les obligations sociales et le juridique annuel pour éviter la multiplication des interlocuteurs et garder une vue d'ensemble cohérente.
 Ce que vous obtenez
 
-### Des livrables concrets, pas une promesse vague.
+### Des livrables concrets, à chaque échéance.
 
 #### Échéances sécurisées
 Un calendrier partagé des obligations et des travaux récurrents.
@@ -498,7 +498,7 @@ Collecte, outils connectés, reporting et échanges organisés pour gagner du te
 Un accompagnement en français et en anglais pour vos enjeux locaux et transfrontaliers.
 Situations concrètes
 
-### Quand nos clients nous sollicitent.
+### Les moments où nos clients font appel à nous.
 
 #### Vous changez de cabinet
 Reprendre le dossier sans perdre les échéances, l’historique ni les accès aux outils.
@@ -516,7 +516,7 @@ Selon vos besoins, nous complétons ce socle par la paie, le juridique annuel, l
 Notre organisation permet également d'accompagner les sociétés étrangères qui s'implantent en France ou les groupes français ayant des enjeux internationaux.
 Ce que vous obtenez
 
-### Des livrables concrets, pas une promesse vague.
+### Des livrables concrets, à chaque échéance.
 
 #### Calendrier clair
 Les échéances comptables, fiscales, sociales et juridiques sont identifiées et suivies.
@@ -977,7 +977,7 @@ Une information plus accessible pour suivre votre activité et votre trésorerie
 Moins de ressaisie, des flux mieux organisés et davantage de temps consacré à l'analyse.
 Situations concrètes
 
-### Quand nos clients nous sollicitent.
+### Les moments où nos clients font appel à nous.
 
 #### Vous voulez réduire la collecte manuelle
 Centraliser factures, banque, justificatifs et échanges dans un circuit plus simple.
@@ -995,7 +995,7 @@ Nous paramétrons ensuite les usages utiles au quotidien : collecte des pièces,
 Pennylane s'intègre dans une organisation plus large comprenant la comptabilité, le pilotage, la facturation électronique et, lorsque cela est pertinent, des automatisations complémentaires.
 Ce que vous obtenez
 
-### Des livrables concrets, pas une promesse vague.
+### Des livrables concrets, à chaque échéance.
 
 #### Paramétrage cohérent
 Comptes, banques, factures, accès et circuits de validation organisés autour de votre fonctionnement.
@@ -1050,7 +1050,7 @@ Impôt sur les sociétés, TVA, rémunération et organisation doivent être ant
 Banque, facturation, comptabilité et paie doivent être opérationnelles rapidement pour éviter les retards.
 Situations concrètes
 
-### Quand nos clients nous sollicitent.
+### Les moments où nos clients font appel à nous.
 
 #### Vous créez seul
 Choisir une structure cohérente avec votre activité, votre rémunération et vos perspectives.
@@ -1068,7 +1068,7 @@ Nous vous accompagnons ensuite sur les formalités de création et l'organisatio
 Pour les entrepreneurs étrangers, nous intégrons également les questions d'implantation, de coordination avec la maison mère et de fonctionnement en français ou en anglais.
 Ce que vous obtenez
 
-### Des livrables concrets, pas une promesse vague.
+### Des livrables concrets, à chaque échéance.
 
 #### Décisions cadrées
 Un échange structuré sur la forme juridique, la fiscalité et les besoins opérationnels.
@@ -1134,7 +1134,7 @@ Situations périodiques, reporting en anglais, retraitements aux normes du group
 Organisation des circuits de factures, Pennylane, collecte des pièces et validations dans le cadre de la réforme de la facturation électronique.
 Vos enjeux
 
-### Vous vous posez peut-être ces questions.
+### Les questions que vous vous posez.
 Nous partons de votre situation réelle avant de parler de technique.
 Est-ce que mes comptes sont suffisamment à jour pour que je puisse décider ?
 Qui suit mes échéances de TVA, d’IS et mes autres obligations fiscales ?
@@ -1189,7 +1189,7 @@ Nous réalisons les traitements comptables, rapprochements, contrôles et décla
 Nous préparons les comptes annuels ou situations intermédiaires, traitons les points de clôture et vous remettons les principaux livrables.
 France & international
 
-### Le même métier, deux contextes très différents.
+### Une même expertise, deux contextes distincts.
 
 #### Entreprise française
 Nous adaptons le rythme de production aux besoins du dirigeant : obligations françaises, suivi de trésorerie, situations intermédiaires et clôture annuelle.
@@ -1262,7 +1262,7 @@ Identification des flux entre sociétés liées, collecte des éléments utiles 
 Préparation des pièces, reconstitution des éléments demandés et accompagnement dans l'organisation des réponses relevant de notre mission.
 Vos enjeux
 
-### Vous vous posez peut-être ces questions.
+### Les questions que vous vous posez.
 Nous partons de vos opérations et de votre calendrier avant de parler de technique.
 Mes déclarations sont-elles alignées avec ma comptabilité et mes flux réels ?
 Qui suit les acomptes, soldes et autres échéances fiscales de l’année ?
@@ -1390,7 +1390,7 @@ Suivi du registre unique du personnel, des échéances sociales et des informati
 Paie française d’équipes locales, employeurs étrangers sans établissement en France selon leur situation, mobilité ou détachement, avec restitutions possibles en anglais.
 Vos enjeux
 
-### Vous vous posez peut-être ces questions.
+### Les questions que vous vous posez.
 Nous partons de votre situation réelle avant de parler de technique.
 Je recrute mon premier salarié : par quoi dois-je commencer ?
 Comment être sûr que la convention collective et les paramétrages de paie sont corrects ?
@@ -1445,7 +1445,7 @@ Vous transmettez les variables selon le circuit convenu ; nous préparons les bu
 Embauches, absences, changements contractuels et départs sont intégrés au calendrier et traités avec les pièces nécessaires.
 France & international
 
-### Le même métier, deux contextes très différents.
+### Une même expertise, deux contextes distincts.
 
 #### Employeur français
 Nous structurons la paie autour de votre convention collective, de vos variables et de vos process RH internes.
@@ -1521,7 +1521,7 @@ Transfert de siège, changement de dirigeant, augmentation de capital, cession d
 Coordination de la création d’une filiale, d’une succursale ou, selon le projet, d’un bureau de liaison, avec échanges et documents de travail possibles en anglais.
 Vos enjeux
 
-### Vous vous posez peut-être ces questions.
+### Les questions que vous vous posez.
 Nous partons de votre situation réelle avant de parler de technique.
 SAS, SARL, holding ou filiale : quelle structure correspond vraiment à mon projet ?
 Quelles formalités faut-il accomplir avant de pouvoir facturer et démarrer ?
@@ -1574,7 +1574,7 @@ Nous préparons les documents relevant de notre mission et coordonnons le dépô
 Après l’immatriculation, nous organisons le démarrage comptable et fiscal et les premières échéances de la nouvelle structure.
 France & international
 
-### Le même métier, deux contextes très différents.
+### Une même expertise, deux contextes distincts.
 
 #### Projet français
 Nous accompagnons le créateur, la PME ou le groupe français dans la création, la holding et les opérations juridiques courantes.
@@ -1653,7 +1653,7 @@ Lecture de la marge et des coûts par activité, offre ou client lorsque les don
 Formats demandés par la maison mère ou les investisseurs, calendrier groupe et commentaires des écarts, en français ou en anglais.
 Vos enjeux
 
-### Vous vous posez peut-être ces questions.
+### Les questions que vous vous posez.
 Nous partons de votre situation réelle avant de parler de technique.
 Puis-je recruter maintenant sans mettre ma trésorerie sous tension ?
 Pourquoi ma marge baisse alors que mon chiffre d’affaires progresse ?
@@ -1708,7 +1708,7 @@ Les données sont actualisées selon le rythme convenu et rapprochées du budget
 Nous analysons avec vous les principaux écarts, leurs causes et les actions ou scénarios à examiner.
 France & international
 
-### Le même métier, deux contextes très différents.
+### Une même expertise, deux contextes distincts.
 
 #### PME française
 Nous construisons un rythme de pilotage autour du cash, de la rentabilité, des recrutements et des décisions d’investissement.
@@ -1787,7 +1787,7 @@ Mise en place du processus de paie français et organisation des informations n�
 Restitutions en français ou en anglais, calendrier de clôture, flux intragroupe et coordination avec la direction financière ou les conseils du siège.
 Vos enjeux
 
-### Vous vous posez peut-être ces questions.
+### Les questions que vous vous posez.
 Nous partons de votre projet d’entrée en France et du fonctionnement de votre groupe.
 Filiale, succursale ou présence plus légère : quel schéma correspond à notre projet ?
 Quelles obligations devons-nous organiser dès les premières semaines en France ?
@@ -1915,7 +1915,7 @@ Organisation de la transmission des données concernant les opérations qui ne r
 Définition des rôles, circuit de validation, accompagnement des utilisateurs et contrôle des premiers cycles de facturation et de réception.
 Vos enjeux
 
-### Vous vous posez peut-être ces questions.
+### Les questions que vous vous posez.
 Nous partons de votre situation réelle avant de parler de technique.
 Quelle plateforme agréée choisir avec mon organisation actuelle ?
 Mes fichiers clients et fournisseurs contiennent-ils les données nécessaires ?
@@ -1970,7 +1970,7 @@ Nous mettons à jour les référentiels, les mentions nécessaires, les accès e
 Nous contrôlons les premières émissions, réceptions et transmissions de données afin d’identifier les ajustements nécessaires.
 France & international
 
-### Le même métier, deux contextes très différents.
+### Une même expertise, deux contextes distincts.
 
 #### Entreprise française
 Nous adaptons le dispositif à vos outils, à votre facturation, à vos équipes et à votre calendrier d’émission.
@@ -2411,7 +2411,7 @@ Description: Rémunération, dividendes, holding et trésorerie : Meyvin accompa
 
 Conseil au dirigeant
 
-## Mettre vos décisions de dirigeant en chiffres avant de choisir.
+## Chiffrer vos décisions de dirigeant avant de trancher.
 Rémunération, dividendes, holding, cession, transmission ou fiscalité personnelle : nous comparons les scénarios et leurs conséquences pour l’entreprise comme pour vous, puis coordonnons la mise en œuvre avec vos autres conseils.
 Un seul cabinet pour l’ensemble de vos sujets : comptabilité, fiscalité, social, juridique et conseil au dirigeant, coordonnés par les mêmes associés.
 Ce que nous faisons
@@ -2435,7 +2435,7 @@ Scénarios autour d’une cession ou d’une transmission, pouvant inclure appor
 Lecture coordonnée des sujets d’IR, d’IFI et des conséquences fiscales liées à la situation du dirigeant, y compris non-résident ou impatrié, avec les autres conseils lorsque nécessaire.
 Vos enjeux
 
-### Vous vous posez peut-être ces questions.
+### Les questions que vous vous posez.
 Nous partons de votre situation réelle avant de parler de technique.
 Salaire ou dividendes : quel arbitrage est cohérent avec ma situation ?
 Est-ce le bon moment pour créer une holding ?
@@ -2490,7 +2490,7 @@ Nous mettons plusieurs options côte à côte et chiffrons leurs principales con
 Lorsque la décision implique des actes ou expertises spécifiques, nous travaillons avec votre avocat, notaire ou conseiller patrimonial.
 France & international
 
-### Le même métier, deux contextes très différents.
+### Une même expertise, deux contextes distincts.
 
 #### Dirigeant en France
 Nous relions rémunération, dividendes, holding et projets personnels aux capacités réelles de l’entreprise.
@@ -2558,7 +2558,7 @@ Simple dashboards to track revenue, margins, cash and profitability.
 Accounting, tax, payroll and legal work coordinated within the same firm.
 Typical situations
 
-### When clients usually call us.
+### When clients typically turn to us.
 
 #### Your accounting is too annual
 Introduce interim accounts and indicators so decisions can be made before year-end.
@@ -2576,7 +2576,7 @@ As the company grows, we add stronger management support around cash, budgets, m
 We can also handle payroll, HR administration and annual legal compliance so you avoid fragmented advisers and keep a coherent overall view.
 What you receive
 
-### Concrete outputs, not a vague accounting promise.
+### Concrete deliverables, on every deadline.
 
 #### Secured deadlines
 A shared calendar of recurring obligations and work.
@@ -2643,7 +2643,7 @@ Financial information that founders, investors and partners can actually use.
 A digital setup that streamlines document collection, invoicing and accounting.
 Typical situations
 
-### When clients usually call us.
+### When clients typically turn to us.
 
 #### Launching the business
 Set up the structure, tools and compliance without building a temporary finance process.
@@ -2661,7 +2661,7 @@ As you grow, we strengthen cash tracking, margins, budgets, reporting and the fi
 We can also coordinate payroll, tax, annual legal work and group structuring so you retain one central point of contact as the business becomes more complex.
 What you receive
 
-### Concrete outputs, not a vague accounting promise.
+### Concrete deliverables, on every deadline.
 Cash monitoring, forecasting and indicators aligned with management needs.
 Financial information founders, investors, banks and partners can use.
 
@@ -2725,7 +2725,7 @@ Connected tools, organised document flows and reporting that save time.
 Support in French and English for local and cross-border matters.
 Typical situations
 
-### When clients usually call us.
+### When clients typically turn to us.
 
 #### Changing accounting firm
 Take over the file without losing deadlines, history or access to key tools.
@@ -2743,7 +2743,7 @@ Depending on your needs, we add payroll, annual legal work, dashboards, cash mon
 We also support foreign companies establishing operations in France and French groups with international issues.
 What you receive
 
-### Concrete outputs, not a vague accounting promise.
+### Concrete deliverables, on every deadline.
 
 #### Clear calendar
 Accounting, tax, payroll and recurring legal deadlines are identified and monitored.
@@ -2811,7 +2811,7 @@ More accessible information to follow activity and cash position throughout the 
 Less manual entry, better workflows and more time spent on analysis.
 Typical situations
 
-### When clients usually call us.
+### When clients typically turn to us.
 
 #### You want less manual document chasing
 Centralise invoices, banking, supporting documents and exchanges in a simpler workflow.
@@ -2829,7 +2829,7 @@ We then configure the everyday uses that matter: document collection, bank feeds
 Pennylane fits into a broader finance setup including accounting, management reporting, e-invoicing and, where useful, additional automation.
 What you receive
 
-### Concrete outputs, not a vague accounting promise.
+### Concrete deliverables, on every deadline.
 
 #### Coherent setup
 Accounts, banks, invoices, access rights and approval workflows aligned with your organisation.
@@ -2905,7 +2905,7 @@ Scenarios around a sale or transfer, potentially including contribution-sale str
 Coordinated review of French personal tax and wealth-tax matters, including non-resident or inbound situations, with other advisers where needed.
 Your challenges
 
-### You may be asking these questions.
+### Questions we are often asked.
 We start from your actual situation before talking about technical solutions.
 Salary or dividends, which mix makes sense in my situation?
 Is this the right time to create a holding company?
@@ -2960,7 +2960,7 @@ We place several options side by side and quantify their main consequences for b
 Where the decision requires specific legal acts or specialist advice, we work with your lawyer, notary or wealth adviser.
 France & international
 
-### The same expertise, two very different contexts.
+### One expertise, two distinct contexts.
 
 #### France-based owner-manager
 We connect compensation, dividends, holding structures and personal projects with the real capacity of the business.
@@ -3028,7 +3028,7 @@ Corporate tax, VAT, founder compensation and organisation should be considered b
 Banking, invoicing, accounting and payroll need to become operational quickly to avoid delays.
 Typical situations
 
-### When clients usually call us.
+### When clients typically turn to us.
 
 #### You are founding alone
 Choose a structure that fits the activity, compensation and future plans.
@@ -3046,7 +3046,7 @@ We then support incorporation and launch organisation: tax registrations, accoun
 For foreign founders, we also integrate market-entry questions, coordination with the parent company and bilingual French-English communication.
 What you receive
 
-### Concrete outputs, not a vague accounting promise.
+### Concrete deliverables, on every deadline.
 
 #### Structured decisions
 A clear discussion around legal form, tax and operating requirements.
@@ -3122,7 +3122,7 @@ Organisation of data transmission for transactions outside e-invoicing, together
 Definition of roles, approval workflow, user support and review of the first invoice issuance and receipt cycles.
 Your challenges
 
-### You may be asking these questions.
+### Questions we are often asked.
 We start from your actual situation before talking about technical solutions.
 Which accredited platform fits our current setup?
 Do our customer and supplier records contain the required data?
@@ -3177,7 +3177,7 @@ We update master data, required invoice information, access rights and processin
 We check the first issuance, receipt and data-transmission cycles to identify necessary adjustments.
 France & international
 
-### The same expertise, two very different contexts.
+### One expertise, two distinct contexts.
 
 #### French business
 We adapt the setup to your tools, invoicing process, teams and issuance timetable.
@@ -3253,7 +3253,7 @@ Periodic reporting, English-language reporting, group-GAAP adjustments, consolid
 Invoice workflows, Pennylane, document collection and approval processes organised around the ongoing French e-invoicing reform.
 Your challenges
 
-### You may be asking these questions.
+### Questions we are often asked.
 We start from your actual situation before talking about technical solutions.
 Are our accounts up to date enough to support decisions?
 Who is monitoring VAT, corporate tax and recurring French filing deadlines?
@@ -3308,7 +3308,7 @@ We complete accounting processing, reconciliations, reviews and French tax filin
 We prepare annual accounts or interim statements, address closing items and deliver the agreed accounting and reporting outputs.
 France & international
 
-### The same expertise, two very different contexts.
+### One expertise, two distinct contexts.
 
 #### French business
 We adapt the production rhythm to management needs: French compliance, cash visibility, interim accounts and annual closing.
@@ -3384,7 +3384,7 @@ Margin and cost analysis by activity, offer or customer where the available data
 Formats required by the parent company or investors, group calendar and variance comments, in French or English.
 Your challenges
 
-### You may be asking these questions.
+### Questions we are often asked.
 We start from your actual situation before talking about technical solutions.
 Can we hire now without putting cash under pressure?
 Why is margin falling while revenue is growing?
@@ -3439,7 +3439,7 @@ Data is updated at the agreed rhythm and compared with budget, forecast or the p
 We analyse the main variances, their drivers and the actions or scenarios to consider.
 France & international
 
-### The same expertise, two very different contexts.
+### One expertise, two distinct contexts.
 
 #### French SME
 We build a management rhythm around cash, profitability, hiring and investment decisions.
@@ -3518,7 +3518,7 @@ Registered-office transfers, director changes, capital increases, share transfer
 Coordination of a French subsidiary, branch or, depending on the project, representative office, with working documents and communication available in English.
 Your challenges
 
-### You may be asking these questions.
+### Questions we are often asked.
 We start from your actual situation before talking about technical solutions.
 SAS, SARL, holding company or subsidiary, which structure actually fits the project?
 Which formalities must be completed before we can invoice and operate?
@@ -3571,7 +3571,7 @@ We prepare documents within our scope and coordinate filing through the French o
 After registration, we organise the accounting and tax start-up and the first recurring deadlines.
 France & international
 
-### The same expertise, two very different contexts.
+### One expertise, two distinct contexts.
 
 #### French project
 We support founders, SMEs and French groups with incorporation, holdings and recurring corporate changes.
@@ -3647,7 +3647,7 @@ Identification of related-party flows, collection of supporting information and 
 Organisation of supporting documents, reconstruction of requested information and assistance with responses within our engagement scope.
 Your challenges
 
-### You may be asking these questions.
+### Questions we are often asked.
 We start with your transactions and calendar before talking about technical rules.
 Are our filings aligned with our accounting and actual transactions?
 Who is monitoring instalments, balances and recurring French tax deadlines?
@@ -3762,7 +3762,7 @@ Employee register follow-up, social deadlines and information required for recur
 French payroll for local teams, foreign employers without a French establishment where applicable, mobility or secondment, with reporting available in English.
 Your challenges
 
-### You may be asking these questions.
+### Questions we are often asked.
 We start from your actual situation before talking about technical solutions.
 We are hiring our first employee in France, where do we start?
 How do we make sure the collective bargaining agreement and payroll setup are correct?
@@ -3817,7 +3817,7 @@ You send variables through the agreed workflow; we prepare payslips, checks and 
 Hiring, absences, contractual changes and departures are integrated into the calendar with the required documents.
 France & international
 
-### The same expertise, two very different contexts.
+### One expertise, two distinct contexts.
 
 #### French employer
 We structure payroll around your collective agreement, variables and internal HR processes.
@@ -4498,7 +4498,7 @@ Suivi de trésorerie, prévisionnels et scénarios pour anticiper les besoins de
 Organisation comptable et financière, choix des outils et préparation des opérations de levée, cession ou croissance externe.
 Situations concrètes
 
-### Quand nos clients nous sollicitent
+### Les moments où nos clients font appel à nous
 
 #### Vous grandissez vite
 La comptabilité suit, mais le pilotage financier ne suit plus : vous avez besoin d'une vision plus fine sans recruter immédiatement un DAF.
@@ -4516,7 +4516,7 @@ Nous construisons avec vous les prévisionnels et budgets, et nous les actualiso
 Pour les opérations structurantes — levée de fonds, cession, croissance externe, ouverture à l'international — nous préparons les éléments financiers attendus par les investisseurs, banques ou acquéreurs, en coordination avec vos autres conseils.
 Ce que vous obtenez
 
-### Des livrables concrets, pas une promesse vague
+### Des livrables concrets, à chaque échéance
 
 #### Visibilité financière
 Des chiffres fiables, disponibles au bon rythme, pour décider sans attendre le bilan annuel.
@@ -4583,7 +4583,7 @@ Cash monitoring, budgets and scenarios to anticipate funding needs and upcoming 
 Accounting and financial organisation, tool selection and preparation for fundraising, disposals or external growth.
 Typical situations
 
-### When clients usually call us
+### When clients typically turn to us
 
 #### You are scaling fast
 Bookkeeping keeps up, but financial steering does not: you need sharper visibility without hiring a full-time CFO yet.
@@ -4601,7 +4601,7 @@ We build forecasts and budgets with you and keep them updated as the business ev
 For structuring events — fundraising, a sale, external growth, international expansion — we prepare the financial information expected by investors, banks or buyers, coordinated with your other advisers.
 What you receive
 
-### Concrete outputs, not a vague promise
+### Concrete deliverables, on every deadline
 
 #### Financial visibility
 Reliable numbers, available on the right cadence, so decisions do not wait for the annual accounts.
@@ -4669,7 +4669,7 @@ Constitution du dossier, démarches auprès du service des impôts des entrepris
 Déclarations de TVA périodiques et, lorsque la réglementation l'exige, désignation d'un représentant fiscal en France.
 Situations concrètes
 
-### Quand nos clients nous sollicitent
+### Les moments où nos clients font appel à nous
 
 #### Vous vendez à des clients français sans structure locale
 E-commerce, prestations de services ou ventes à distance peuvent déclencher une obligation de TVA française sans création de filiale.
@@ -4687,7 +4687,7 @@ Nous préparons et déposons le dossier d'immatriculation auprès de l'administr
 Nous assurons ensuite vos déclarations de TVA périodiques, assurons la coordination avec votre siège ou votre comptabilité étrangère, et pouvons intervenir comme représentant fiscal lorsque la réglementation l'exige.
 Ce que vous obtenez
 
-### Des livrables concrets, pas une promesse vague
+### Des livrables concrets, à chaque échéance
 
 #### Diagnostic clair
 Une réponse nette sur votre obligation de TVA française et le régime applicable à votre activité.
@@ -4754,7 +4754,7 @@ We prepare the file, deal with the French tax office for foreign businesses (SIE
 Ongoing periodic VAT returns and, where the rules require it, acting as your fiscal representative in France.
 Typical situations
 
-### When clients usually call us
+### When clients typically turn to us
 
 #### You sell to French customers with no local entity
 E-commerce, services or distance selling can trigger a French VAT obligation without setting up a French subsidiary.
@@ -4772,7 +4772,7 @@ We prepare and file the registration with the French tax authorities and obtain 
 We then handle your periodic VAT returns, coordinate with your headquarters or foreign accounting team, and can act as your fiscal representative in France where the rules require one.
 What you receive
 
-### Concrete outputs, not a vague promise
+### Concrete deliverables, on every deadline
 
 #### A clear diagnosis
 A definite answer on your French VAT obligation and the regime that applies to your activity.
@@ -5002,7 +5002,7 @@ Description: Expert-comptable en ligne avec deux associés joignables : comptabi
 
 Expert-comptable en ligne
 
-## Un expert-comptable en ligne, avec de vrais associés derrière l'écran.
+## Un cabinet d’expertise comptable en ligne, dirigé par ses associés.
 Meyvin travaille à distance avec des entreprises partout en France : pièces collectées en ligne, comptabilité tenue sur des outils connectés, rendez-vous en visio. Avec une différence : vous échangez directement avec l'un des deux associés du cabinet, Rachel Illouz ou Benjamin Haziza.
 En ligne, concrètement
 

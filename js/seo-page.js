@@ -179,7 +179,7 @@
 
     const situations=section(
       lang==='en'?'Typical situations':'Situations concrètes',
-      lang==='en'?'When clients usually call us.':'Quand nos clients nous sollicitent.',
+      lang==='en'?'When clients typically turn to us.':'Les moments où nos clients font appel à nous.',
       'seo-depth-grid',
       d.situations.map((x,i)=>`<article class="seo-depth-card"><span>0${i+1}</span><h3>${x[0]}</h3><p>${x[1]}</p></article>`).join(''),
       ''
@@ -188,7 +188,7 @@
 
     const deliverables=section(
       lang==='en'?'What you receive':'Ce que vous obtenez',
-      lang==='en'?'Concrete outputs, not a vague accounting promise.':'Des livrables concrets, pas une promesse vague.',
+      lang==='en'?'Concrete deliverables, on every deadline.':'Des livrables concrets, à chaque échéance.',
       'seo-output-grid',
       d.deliverables.map((x,i)=>`<article class="seo-output-card"><b>0${i+1}</b><div><h3>${x[0]}</h3><p>${x[1]}</p></div></article>`).join(''),
       'cream'

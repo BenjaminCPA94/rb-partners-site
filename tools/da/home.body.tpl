@@ -27,9 +27,9 @@
       <div class="hero__grid">
         <div>
           <p class="eyebrow">Expertise comptable · Paris &amp; international</p>
-          <h1>L’esprit libre.<br>Les comptes<br><u>au carré.</u></h1>
+          <h1>Expertise comptable.<br><u>Ambition internationale.</u></h1>
           <p class="hero__lead">Entrepreneurs français, sociétés étrangères, clients américains&nbsp;: développez votre activité en France, avec deux associés à vos côtés. Comptabilité, fiscalité et conseil, en français comme en anglais.</p>
-          <a class="btn btn--soft" href="https://bookings.cloud.microsoft/book/MEYVIN1@meyvin-experts.com/?ismsaljsauthenabled" target="_blank" rel="noopener">Faisons connaissance <i>↗</i></a>
+          <a class="btn btn--soft" href="https://bookings.cloud.microsoft/book/MEYVIN1@meyvin-experts.com/?ismsaljsauthenabled" target="_blank" rel="noopener">Prendre rendez-vous <i>↗</i></a>
         </div>
       </div>
     </div>
@@ -39,7 +39,7 @@
       <ul class="points">
         <li><small>01</small>Un lien direct avec les associés</li>
         <li><small>02</small>Un accompagnement FR / EN</li>
-        <li><small>03</small>Des outils vraiment connectés</li>
+        <li><small>03</small>Des outils connectés</li>
         <li><small>04</small>Une vision au-delà du bilan</li>
       </ul>
     </div>
@@ -49,7 +49,7 @@
     <div class="wrap cabinet__grid">
       <div class="cabinet__text">
         <p class="label">01 / Le cabinet</p>
-        <h2>Derrière vos chiffres,<br>des gens qui s’engagent.</h2>
+        <h2>Derrière vos chiffres,<br>des professionnels engagés.</h2>
         <p>Rachel et Benjamin. Deux parcours complémentaires, une même conviction : la comptabilité est avant tout une relation de confiance.</p>
         <a class="link" href="les-associes.html">Rencontrez vos associés <i>↗</i></a>
       </div>
@@ -66,7 +66,7 @@
   <section class="sec" id="expertises">
     <div class="wrap">
       <div class="sec__head">
-        <div><p class="label">02 / Nos expertises</p><h2>Sérieux sur les chiffres.<span>Investis dans votre réussite.</span></h2></div>
+        <div><p class="label">02 / Nos expertises</p><h2>Rigueur sur les chiffres.<span>Engagement pour votre réussite.</span></h2></div>
         <p>De la première idée aux prochaines étapes, les bonnes expertises, au bon moment.</p>
       </div>
       <div class="acc rv">
@@ -98,7 +98,7 @@
 
   <section class="sec contact" id="contact">
     <div class="wrap contact__grid">
-      <div><p class="eyebrow">La suite commence par un échange.</p><h2>Et si on parlait<br>de vous ?</h2></div>
+      <div><p class="eyebrow">La suite commence par un échange.</p><h2>Parlons de votre projet.</h2></div>
       <div>
         <p>Un premier échange pour faire connaissance, comprendre vos enjeux et voir comment avancer ensemble.</p>
         <a class="btn btn--navy" href="https://bookings.cloud.microsoft/book/MEYVIN1@meyvin-experts.com/?ismsaljsauthenabled" target="_blank" rel="noopener">Réserver un premier échange <i>↗</i></a>
