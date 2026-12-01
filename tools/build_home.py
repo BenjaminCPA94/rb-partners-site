@@ -44,9 +44,9 @@ TXT = {
 
  '01 / Le cabinet': '01 / The firm', '02 / Nos expertises': '02 / Our expertise',
  'Sociétés étrangères': 'Foreign companies', 'Clients américains': 'American clients',
- 'Vous êtes américain et souhaitez vous implanter en France ? Nous vous accompagnons dans la création de votre société et son organisation en France. Votre fiscalité américaine est prise en charge par notre partenaire, expert-comptable français titulaire du diplôme américain de CPA.':
-   'Are you American and planning to set up in France? We help you create your company and organise it in France. Your US tax is handled by our partner, a French chartered accountant who also holds the US CPA qualification.',
- 'Découvrir le pôle franco-américain': 'Discover the US–France desk', 'Sociétés étrangères en France': 'Foreign companies in France', 'Pôle franco-américain': 'US–France desk',
+ 'Particulier ou entrepreneur, vous avez des obligations des deux côtés de l’Atlantique ? Nous vous accompagnons à 360° : en France pour la société et son organisation, et avec notre partenaire, expert-comptable français titulaire du diplôme américain de CPA, pour l’impôt américain, la société américaine et l’ITIN.':
+   'Individual or business owner, with obligations on both sides of the Atlantic? We support you end to end: in France for your company and its organisation, and with our partner, a French chartered accountant who also holds the US CPA qualification, for US tax, your US company and the ITIN.',
+ 'Découvrir le pôle franco-américain': 'Discover the US–France desk', 'Sociétés étrangères en France': 'Foreign companies in France', 'Pôle franco-américain': 'US–France desk', 'ITIN américain': 'US ITIN',
 
  'Le cabinet': 'The firm', 'Les associés': 'The partners', 'Notre approche': 'Our approach',
  'Nos expertises': 'Our expertise', 'Conformité & comptabilité': 'Compliance & accounting', 'Pilotage & reporting': 'Management & reporting',
@@ -101,7 +101,7 @@ ATTR = {
  'Façade et balcons d’un immeuble haussmannien à Paris, en noir et blanc': 'Facade and balconies of a Haussmann-style building in Paris, in black and white',
 }
 HREF = [  # French page -> its English counterpart
- ('pole-franco-americain.html', 'us-france-desk.html'),
+ ('pole-franco-americain.html', 'us-france-desk.html'), ('itin-numero-fiscal-americain.html', 'itin-us-taxpayer-number.html'),
  ('expert-comptable-paris.html', 'chartered-accountant-paris.html'), ('expert-comptable-pme.html', 'accountant-for-smes-france.html'), ('expert-comptable-startup.html', 'startup-accountant-france.html'), ('expert-comptable-pennylane.html', 'pennylane-accountant-france.html'), ('daf-externalise.html', 'outsourced-cfo-france.html'), ('immatriculation-tva-france.html', 'vat-registration-france.html'), ('expertises/implantation-france.html', 'french-accountant-france.html'), ('mentions-legales.html', 'mentions-legales.html'),
  ('expert-comptable-international.html#clients-americains', 'international-accountant-france.html#us-clients'),
  ('index.html', 'french-accountant-paris.html'), ('les-associes.html', 'the-partners.html'), ('notre-approche.html', 'our-approach.html'),

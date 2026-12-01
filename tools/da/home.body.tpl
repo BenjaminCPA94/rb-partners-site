@@ -9,7 +9,7 @@
       <div class="menu"><a href="#expertises">Nos expertises</a>
         <div class="menu__drop"><a href="expertises/comptabilite.html">Conformité &amp; comptabilité</a><a href="expertises/conseil-gestion.html">Pilotage &amp; reporting</a><a href="expertises/social-paie.html">Social &amp; RH</a><a href="expertises/creation-juridique.html">Juridique &amp; création</a><a href="conseil-dirigeant.html">Conseil au dirigeant</a><a href="facturation-electronique.html">Facturation électronique</a></div></div>
       <div class="menu"><a href="expert-comptable-international.html">International</a>
-        <div class="menu__drop"><a href="expert-comptable-international.html">Sociétés étrangères en France</a><a href="pole-franco-americain.html">Pôle franco-américain</a></div></div>
+        <div class="menu__drop"><a href="expert-comptable-international.html">Sociétés étrangères en France</a><a href="pole-franco-americain.html">Pôle franco-américain</a><a href="itin-numero-fiscal-americain.html">ITIN américain</a></div></div>
       <div class="menu"><a href="blog/index.html">Ressources</a>
         <div class="menu__drop"><a href="blog/index.html">Blog</a><a href="simulateurs/index.html">Simulateurs</a></div></div>
       <span class="lang"><b>FR</b> / <a href="french-accountant-paris.html" hreflang="en" lang="en">EN</a></span>
@@ -91,7 +91,7 @@
       <div class="intl__head"><p class="label">03 / Au-delà des frontières</p><h2>Votre ambition est globale.<span>Notre expertise, locale.</span></h2></div>
       <div class="intl__cols">
         <div><small>Sociétés étrangères</small><p>Vous vous implantez en France ou pilotez une filiale française ? Nous faisons le lien entre vos ambitions et les exigences locales. In French. And in English.</p><a class="link" href="expert-comptable-international.html">Développer votre activité en France <i>↗</i></a></div>
-        <div><small>Clients américains</small><p>Vous êtes américain et souhaitez vous implanter en France ? Nous vous accompagnons dans la création de votre société et son organisation en France. Votre fiscalité américaine est prise en charge par notre partenaire, expert-comptable français titulaire du diplôme américain de CPA.</p><a class="link" href="pole-franco-americain.html">Découvrir le pôle franco-américain <i>↗</i></a></div>
+        <div><small>Clients américains</small><p>Particulier ou entrepreneur, vous avez des obligations des deux côtés de l’Atlantique ? Nous vous accompagnons à 360° : en France pour la société et son organisation, et avec notre partenaire, expert-comptable français titulaire du diplôme américain de CPA, pour l’impôt américain, la société américaine et l’ITIN.</p><a class="link" href="pole-franco-americain.html">Découvrir le pôle franco-américain <i>↗</i></a></div>
       </div>
     </div>
   </section>
@@ -118,7 +118,7 @@
   <div class="wrap foot5__cols">
     <nav class="foot5__col" aria-label="Le cabinet"><strong>Le cabinet</strong><a href="les-associes.html">Les associés</a><a href="notre-approche.html">Notre approche</a></nav>
     <nav class="foot5__col" aria-label="Nos expertises"><strong>Nos expertises</strong><a href="expertises/comptabilite.html">Conformité &amp; comptabilité</a><a href="expertises/conseil-gestion.html">Pilotage &amp; reporting</a><a href="expertises/social-paie.html">Social &amp; RH</a><a href="expertises/creation-juridique.html">Juridique &amp; création</a><a href="conseil-dirigeant.html">Conseil au dirigeant</a><a href="facturation-electronique.html">Facturation électronique</a></nav>
-    <nav class="foot5__col" aria-label="International"><strong>International</strong><a href="expert-comptable-international.html">Sociétés étrangères en France</a><a href="pole-franco-americain.html">Pôle franco-américain</a></nav>
+    <nav class="foot5__col" aria-label="International"><strong>International</strong><a href="expert-comptable-international.html">Sociétés étrangères en France</a><a href="pole-franco-americain.html">Pôle franco-américain</a><a href="itin-numero-fiscal-americain.html">ITIN américain</a></nav>
     <nav class="foot5__col" aria-label="Ressources"><strong>Ressources</strong><a href="blog/index.html">Blog</a><a href="simulateurs/index.html">Simulateurs</a></nav>
   </div>
   <div class="wrap foot5__bottom"><span>© <span id="year">2026</span> Meyvin · Experts-comptables inscrits au tableau de l’Ordre des experts-comptables</span><span class="foot5__legal"><a href="mentions-legales.html">Mentions légales</a><a href="politique-confidentialite.html">Confidentialité</a></span></div>

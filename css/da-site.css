@@ -517,3 +517,9 @@ html body main .is-justify.is-justify.is-justify.is-justify[class*="lead"] { hyp
 .foot5__line .foot5__wa { font-size: .75rem; padding: 6px 10px; }
 .da-rail__title { font-size: .75rem; }
 .da-crumb a, .expertise-cta a[href^="tel"], .da-cta__phone a { display: inline-block; padding-block: 10px; }
+
+/* US pages: four-card grid, card link, intro with several paragraphs */
+.us-cards--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 56px; }
+.us-card__more { white-space: nowrap; border-bottom: 1px solid var(--accent); color: var(--accent); font-weight: 500; }
+.us-intro__text { display: grid; gap: 16px; }
+@media (max-width: 960px) { .us-cards--4 { grid-template-columns: 1fr; } }

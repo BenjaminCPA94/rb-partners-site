@@ -1,84 +1,186 @@
 #!/usr/bin/env python3
-"""Builds the two US-focused pages (French: pole-franco-americain.html, English: us-france-desk.html).
+"""Builds the US-focused pages:
+  - pole-franco-americain.html / us-france-desk.html          (US–France desk, 360° support)
+  - itin-numero-fiscal-americain.html / itin-us-taxpayer-number.html   (ITIN)
 Shell (header, footer, entity JSON-LD) is taken from an existing page of the same language; the content is below.
-Run from the repository root, then: python3 tools/da_crumbs.py (not needed: breadcrumb is written here),
-node tools/prerender_footer.js (header + footer snapshot), python3 tools/build_sitemap.py, tools/build_llms_full.py."""
+Run from the repository root, then: node tools/prerender_footer.js (header + footer snapshot, needs a local server),
+python3 tools/build_assets.py, python3 tools/build_sitemap.py, python3 tools/build_llms_full.py."""
 import re, json, html
 BASE = 'https://benjamincpa94.github.io/rb-partners-site/'
 BOOK = 'https://bookings.cloud.microsoft/book/MEYVIN1@meyvin-experts.com/?ismsaljsauthenabled'
+
 PAGES = {
- 'fr': dict(file='pole-franco-americain.html', other='us-france-desk.html', shell='expert-comptable-pme.html', lang='fr', locale='fr_FR',
-  title='Pôle franco-américain : clients américains en France — Meyvin',
-  desc="Clients américains en France : création de société et implantation avec Meyvin, fiscalité américaine (IRPP) et société américaine avec notre partenaire CPA.",
+ # ------------------------------------------------------------------ US–France desk (FR)
+ 'pole_fr': dict(file='pole-franco-americain.html', other='us-france-desk.html', shell='expert-comptable-pme.html', lang='fr', locale='fr_FR',
+  title='Pôle franco-américain : France et États-Unis à 360° — Meyvin',
+  desc="Accompagnement franco-américain à 360° : IRPP américain, société aux États-Unis, ITIN avec notre partenaire CPA, et société en France avec Meyvin.",
   home='index.html', intl='expert-comptable-international.html', crumb=('Accueil', 'International', 'Pôle franco-américain'),
   eyebrow='Pôle franco-américain',
-  h1="Franco-américain : une équipe en France, un partenaire pour les États-Unis.",
-  lead="Vous avez un projet ou des obligations des deux côtés de l'Atlantique ? Meyvin vous accompagne en France, avec l'appui d'un partenaire, expert-comptable français titulaire du diplôme américain de CPA, pour la partie américaine.",
+  h1="Un accompagnement franco-américain à 360°.",
+  lead="Particulier ou dirigeant, vos obligations et vos projets s’étendent des deux côtés de l’Atlantique. Meyvin vous accompagne en France ; notre partenaire, expert-comptable français titulaire du diplôme américain de CPA, intervient pour les États-Unis. Une seule équipe, un cadre clair.",
   cta='Parler à un associé', mail='Écrire à Meyvin',
-  s1=('À qui nous nous adressons', "Clients américains : s'implanter en France, sans perdre le fil des États-Unis.",
-      "S'implanter en France, c'est entrer dans un cadre juridique, fiscal et social différent de celui des États-Unis. Nous accueillons les clients américains qui souhaitent créer une société, s'implanter ou s'organiser en France, en français comme en anglais. Pour la partie américaine, nous travaillons avec un partenaire : un expert-comptable français, titulaire du diplôme américain de CPA (Certified Public Accountant).",
-      ["Entrepreneurs américains qui créent une société en France", "Sociétés américaines qui s'implantent en France", "Clients ayant des obligations fiscales aux États-Unis"]),
-  s2=('Notre réseau', "Un réseau franco-américain : un cabinet à Paris, un partenaire aux États-Unis.",
-      [('Meyvin · Paris', 'La partie française', ["Création de la société en France", "Implantation et organisation de l'activité en France", "Comptabilité, fiscalité française et paie", "Reporting en français et en anglais"]),
-       ('Notre partenaire · États-Unis', 'La partie américaine', ["Création de société aux États-Unis", "Impôt américain sur le revenu des personnes physiques (IRPP américain)"])],
-      "Notre partenaire est un expert-comptable français titulaire du diplôme américain de CPA. Les deux volets sont coordonnés entre nous : c'est un travail d'équipe.", "Coordination"),
-  s3=('Nos accompagnements', "Nos services clés pour les clients américains.",
-      [("Création de société", "En France, Meyvin crée la société et organise son fonctionnement. Aux États-Unis, la création de société est prise en charge par notre partenaire.", "Meyvin · notre partenaire"),
-       ("Vie de la société en France", "Comptabilité, fiscalité française, paie et reporting en français et en anglais : Meyvin suit votre société au quotidien.", "Meyvin"),
-       ("Fiscalité américaine des particuliers", "L'impôt américain sur le revenu des personnes physiques (IRPP américain) est pris en charge par notre partenaire.", "Notre partenaire")]),
-  s5=('Pourquoi nous', "Pourquoi faire appel à Meyvin et à son réseau.",
-      [("Deux associés experts-comptables", "Rachel Illouz et Benjamin Haziza sont experts-comptables inscrits au tableau de l'Ordre."), ("Un partenaire qualifié des deux côtés", "Notre partenaire est expert-comptable français et titulaire du diplôme américain de CPA."), ("Français et anglais", "Les échanges se font en français ou en anglais."), ("Un travail d'équipe", "Les deux volets sont coordonnés entre nous : chacun son périmètre.")]),
-  s6=('Notre façon de travailler', "Un premier échange, puis un cadre clair.",
-      [('01', "Un premier échange", "Un échange avec un associé pour comprendre votre situation, des deux côtés de l'Atlantique. Sans engagement."),
-       ('02', "Une proposition écrite", "Vous recevez une proposition qui décrit les travaux, leur fréquence et les honoraires correspondants."),
-       ('03', "Chacun son périmètre", "Meyvin pour la France, notre partenaire pour les États-Unis, avec une coordination d'ensemble.")]),
-  s4=('Questions fréquentes', "Franco-américain : vos questions.",
-      [("Pouvez-vous accompagner un client américain qui s'implante en France ?", "Oui. Nous accompagnons la création de la société et son organisation en France : comptabilité, fiscalité et paie françaises. Les échanges se font en français ou en anglais."),
-       ("Qui s'occupe de ma fiscalité américaine ?", "Notre partenaire, un expert-comptable français titulaire du diplôme américain de CPA (Certified Public Accountant), prend en charge la fiscalité américaine, notamment l'impôt américain sur le revenu des personnes physiques. Meyvin s'occupe de la partie française."),
-       ("Qui crée ma société : en France, aux États-Unis ?", "En France, Meyvin crée la société et organise son fonctionnement. Aux États-Unis, la création de société est prise en charge par notre partenaire."),
-       ("Meyvin est-il un cabinet américain ?", "Non. Meyvin est un cabinet d'expertise comptable à Paris. La partie américaine est assurée par notre partenaire, expert-comptable français titulaire du diplôme américain de CPA."),
-       ("Quelle structure choisir pour s'implanter en France ?", "Cela dépend de votre projet : une filiale est une société française distincte, une succursale n'est pas une personne morale distincte, et un bureau de liaison reste limité à des activités préparatoires. Nous vous aidons à cadrer le bon choix avec vos conseils juridiques."),
-       ("Peut-on échanger en anglais ?", "Oui. Les échanges se font en français ou en anglais.")]),
-  ctaH="Parlons de votre projet franco-américain.", ctaP="Un premier échange pour comprendre votre situation, des deux côtés de l'Atlantique.", svc="Accompagnement franco-américain : création de société, implantation en France et fiscalité américaine",
- ),
- 'en': dict(file='us-france-desk.html', other='pole-franco-americain.html', shell='accountant-for-smes-france.html', lang='en', locale='en_US',
-  title='US–France Desk: American Clients in France — Meyvin',
-  desc="American clients in France: company creation and set-up with Meyvin; US tax and US company creation with our partner, a French CPA.",
+  svc="Accompagnement franco-américain : fiscalité américaine, société aux États-Unis, ITIN et implantation en France",
+  blocks=[
+   ('intro', 'À qui nous nous adressons', "Une équipe unique pour vos deux pays.",
+     ["Impôt personnel, création de société, comptabilité, déclarations annuelles : nous coordonnons la France et les États-Unis pour que vous n’ayez pas à jongler entre des conseils qui ne se parlent pas.",
+      "Meyvin est un cabinet d’expertise comptable à Paris. La partie américaine est assurée par notre partenaire, expert-comptable français titulaire du diplôme américain de CPA."],
+     ["Particuliers soumis à l’impôt américain", "Entrepreneurs qui créent une société aux États-Unis", "Entrepreneurs et sociétés américaines qui s’implantent en France"]),
+   ('net', 'Notre réseau', "Un réseau franco-américain : un cabinet à Paris, un partenaire aux États-Unis.",
+     [('Meyvin · Paris', 'La partie française', ["Création de société en France", "Implantation et organisation de l’activité", "Comptabilité, fiscalité française et paie", "Reporting en français et en anglais"]),
+      ('Notre partenaire · États-Unis', 'La partie américaine', ["Particuliers : impôt américain sur le revenu (IRPP américain, formulaire 1040)", "ITIN : numéro d’identification fiscale américain", "Création de société aux États-Unis", "Comptabilité et déclarations fiscales de la société (1120, 1120-S, 1065, 5472…)"])],
+     "Les deux volets sont coordonnés entre nous : c’est un travail d’équipe, du premier échange aux déclarations annuelles.", "Coordination"),
+   ('cards', 'Nos accompagnements', "Particuliers, sociétés américaines, société en France : tout est couvert.",
+     [("Fiscalité américaine des particuliers", "Déclaration d’impôt sur le revenu aux États-Unis (IRPP américain, formulaire 1040, ou 1040-NR pour les non-résidents) et obligations déclaratives associées.", "Notre partenaire", None, None),
+      ("Société américaine : de la création à la comptabilité", "Choix de la structure, création de la société, tenue de la comptabilité et dépôt des déclarations fédérales et d’État (1120, 1120-S, 1065, 5472… selon la structure).", "Notre partenaire", None, None),
+      ("ITIN : numéro d’identification fiscale américain", "Pour les personnes qui doivent déclarer aux États-Unis sans pouvoir obtenir de numéro de Sécurité sociale : analyse du besoin, dossier, dépôt et suivi.", "Meyvin · notre partenaire", 'itin-numero-fiscal-americain.html', "Tout savoir sur l’ITIN"),
+      ("Société en France : création et vie courante", "Création de la société, organisation de l’activité, puis comptabilité, fiscalité française, paie et reporting en français et en anglais.", "Meyvin", None, None)]),
+   ('whys', 'Pourquoi nous', "Pourquoi faire appel à Meyvin et à son réseau.",
+     [("Deux associés experts-comptables", "Rachel Illouz et Benjamin Haziza sont experts-comptables inscrits au tableau de l’Ordre."),
+      ("Un partenaire qualifié des deux côtés", "Notre partenaire est expert-comptable français et titulaire du diplôme américain de CPA."),
+      ("Français et anglais", "Les échanges se font en français ou en anglais."),
+      ("Un travail d’équipe", "Particulier, société américaine, société française : les trois volets sont coordonnés entre nous.")]),
+   ('steps', 'Notre façon de travailler', "Un premier échange, puis un cadre clair.",
+     [('01', "Un premier échange", "Un échange avec un associé pour comprendre votre situation, des deux côtés de l’Atlantique. Sans engagement."),
+      ('02', "Une proposition écrite", "Vous recevez une proposition qui décrit les travaux, leur fréquence et les honoraires correspondants."),
+      ('03', "Chacun son périmètre", "Meyvin pour la France, notre partenaire pour les États-Unis, avec une coordination d’ensemble.")]),
+   ('faq', 'Questions fréquentes', "Franco-américain : vos questions."),
+  ],
+  faq=[("Pouvez-vous m’accompagner à la fois en France et aux États-Unis ?", "Oui. Meyvin intervient pour la France ; notre partenaire, expert-comptable français titulaire du diplôme américain de CPA (Certified Public Accountant), intervient pour les États-Unis. Les deux volets sont coordonnés entre nous."),
+       ("Qui s’occupe de mon impôt américain (IRPP américain) ?", "Notre partenaire prend en charge la déclaration d’impôt sur le revenu des personnes physiques aux États-Unis (formulaire 1040, ou 1040-NR pour les non-résidents) et les obligations déclaratives associées."),
+       ("Pouvez-vous créer ma société aux États-Unis, puis la suivre ?", "Oui, avec notre partenaire : choix de la structure, création, tenue de la comptabilité, puis dépôt des déclarations fiscales annuelles fédérales et d’État (formulaires 1120, 1120-S, 1065, 5472… selon la structure)."),
+       ("Qu’est-ce que l’ITIN et en ai-je besoin ?", "L’ITIN est un numéro d’identification fiscale américain à neuf chiffres, délivré par l’IRS aux personnes qui doivent en avoir un pour leurs obligations fiscales fédérales mais ne peuvent pas obtenir de numéro de Sécurité sociale. Nous vous aidons à vérifier si vous en avez besoin : voir notre page dédiée à l’ITIN."),
+       ("Pouvez-vous accompagner un client américain qui s’implante en France ?", "Oui. Nous accompagnons la création de la société et son organisation en France : comptabilité, fiscalité et paie françaises. Les échanges se font en français ou en anglais."),
+       ("Quelle structure choisir pour s’implanter en France ?", "Cela dépend de votre projet : une filiale est une société française distincte, une succursale n’est pas une personne morale distincte, et un bureau de liaison reste limité à des activités préparatoires. Nous vous aidons à cadrer le bon choix avec vos conseils juridiques."),
+       ("Meyvin est-il un cabinet américain ?", "Non. Meyvin est un cabinet d’expertise comptable à Paris. La partie américaine est assurée par notre partenaire, expert-comptable français titulaire du diplôme américain de CPA."),
+       ("Peut-on échanger en anglais ?", "Oui. Les échanges se font en français ou en anglais.")],
+  ctaH="Parlons de votre projet franco-américain.", ctaP="Un premier échange pour comprendre votre situation, des deux côtés de l’Atlantique."),
+
+ # ------------------------------------------------------------------ US–France desk (EN)
+ 'pole_en': dict(file='us-france-desk.html', other='pole-franco-americain.html', shell='accountant-for-smes-france.html', lang='en', locale='en_US',
+  title='US–France Desk: End-to-End Support in France and the US — Meyvin',
+  desc="End-to-end US–France support: US individual tax, US company set-up and compliance, ITIN with our CPA partner, and your French company with Meyvin.",
   home='french-accountant-paris.html', intl='international-accountant-france.html', crumb=('Home', 'International', 'US–France desk'),
   eyebrow='US–France desk',
-  h1="US–France: a team in France, a partner for the United States.",
-  lead="Do you have a project or obligations on both sides of the Atlantic? Meyvin supports you in France, with the help of a partner, a French chartered accountant who holds the US CPA qualification, for the American side.",
+  h1="End-to-end US–France support.",
+  lead="Whether you are an individual or a business owner, your obligations and projects span both sides of the Atlantic. Meyvin supports you in France; our partner, a French chartered accountant who also holds the US CPA qualification, covers the United States. One team, one clear framework.",
   cta='Talk to a partner', mail='Write to Meyvin',
-  s1=('Who we work with', "American clients: setting up in France, without losing sight of the United States.",
-      "Setting up in France means entering a legal, tax and social framework that differs from the one in the United States. We welcome American clients who want to create a company, set up or get organised in France, in French or in English. For the American side we work with a partner: a French chartered accountant who holds the US CPA (Certified Public Accountant) qualification.",
-      ["American entrepreneurs creating a company in France", "American companies setting up in France", "Clients with tax obligations in the United States"]),
-  s2=('Our network', "A US–France network: a firm in Paris, a partner in the United States.",
-      [('Meyvin · Paris', 'The French side', ["Company creation in France", "Setting up and organising your activity in France", "French accounting, tax and payroll", "Reporting in French and in English"]),
-       ('Our partner · United States', 'The American side', ["Company creation in the United States", "US individual income tax"])],
-      "Our partner is a French chartered accountant who holds the US CPA qualification. The two sides are coordinated between us: it is a team effort.", "Coordination"),
-  s3=('How we help', "Our key services for American clients.",
-      [("Company creation", "In France, Meyvin creates the company and organises how it runs. In the United States, company creation is handled by our partner.", "Meyvin · our partner"),
-       ("Running the company in France", "French accounting, tax, payroll and reporting in French and in English: Meyvin follows your company day to day.", "Meyvin"),
-       ("US tax for individuals", "US individual income tax is handled by our partner.", "Our partner")]),
-  s5=('Why us', "Why work with Meyvin and its network.",
-      [("Two partners who are chartered accountants", "Rachel Illouz and Benjamin Haziza are chartered accountants registered with the Ordre des experts-comptables."), ("A partner qualified on both sides", "Our partner is a French chartered accountant who also holds the US CPA qualification."), ("French and English", "Discussions can be held in French or in English."), ("A team effort", "The two sides are coordinated between us: each with their own scope.")]),
-  s6=('How we work', "A first conversation, then a clear framework.",
-      [('01', "A first conversation", "A conversation with a partner to understand your situation on both sides of the Atlantic. No commitment."),
-       ('02', "A written proposal", "You receive a proposal describing the work, its frequency and the corresponding fees."),
-       ('03', "Each with their own scope", "Meyvin for France, our partner for the United States, with overall coordination.")]),
-  s4=('Frequently asked questions', "US–France: your questions.",
-      [("Can you support an American client setting up in France?", "Yes. We help create the company and organise it in France: French accounting, tax and payroll. Discussions can be held in French or in English."),
-       ("Who handles my US tax?", "Our partner, a French chartered accountant who also holds the US CPA (Certified Public Accountant) qualification, handles US tax, including US individual income tax. Meyvin takes care of the French side."),
-       ("Who creates my company: in France, in the United States?", "In France, Meyvin creates the company and organises how it runs. In the United States, company creation is handled by our partner."),
-       ("Is Meyvin an American firm?", "No. Meyvin is an accounting firm in Paris. The American side is handled by our partner, a French chartered accountant who holds the US CPA qualification."),
+  svc="US–France support: US tax, US company set-up, ITIN and setting up in France",
+  blocks=[
+   ('intro', 'Who we work with', "One team for both countries.",
+     ["Personal tax, company creation, bookkeeping, annual filings: we coordinate France and the United States so that you do not have to juggle advisers who never talk to each other.",
+      "Meyvin is an accounting firm in Paris. The American side is handled by our partner, a French chartered accountant who also holds the US CPA qualification."],
+     ["Individuals subject to US tax", "Entrepreneurs creating a company in the United States", "American entrepreneurs and companies setting up in France"]),
+   ('net', 'Our network', "A US–France network: a firm in Paris, a partner in the United States.",
+     [('Meyvin · Paris', 'The French side', ["Company creation in France", "Setting up and organising your activity", "French accounting, tax and payroll", "Reporting in French and in English"]),
+      ('Our partner · United States', 'The American side', ["Individuals: US individual income tax (Form 1040)", "ITIN: US taxpayer identification number", "Company creation in the United States", "Company accounting and tax returns (1120, 1120-S, 1065, 5472…)"])],
+     "The two sides are coordinated between us: it is a team effort, from the first conversation to the annual filings.", "Coordination"),
+   ('cards', 'How we help', "Individuals, US companies, French company: everything covered.",
+     [("US tax for individuals", "US individual income tax return (Form 1040, or 1040-NR for non-residents) and related reporting obligations.", "Our partner", None, None),
+      ("US company: from creation to compliance", "Choice of structure, company creation, bookkeeping and filing of the annual federal and state returns (1120, 1120-S, 1065, 5472… depending on the structure).", "Our partner", None, None),
+      ("ITIN: US taxpayer identification number", "For people who must file in the United States but cannot obtain a Social Security number: needs assessment, application file, filing and follow-up.", "Meyvin · our partner", 'itin-us-taxpayer-number.html', "Everything about the ITIN"),
+      ("French company: creation and day-to-day", "Company creation, organisation of the activity, then French accounting, tax, payroll and reporting in French and in English.", "Meyvin", None, None)]),
+   ('whys', 'Why us', "Why work with Meyvin and its network.",
+     [("Two partners who are chartered accountants", "Rachel Illouz and Benjamin Haziza are chartered accountants registered with the Ordre des experts-comptables."),
+      ("A partner qualified on both sides", "Our partner is a French chartered accountant who also holds the US CPA qualification."),
+      ("French and English", "Discussions can be held in French or in English."),
+      ("A team effort", "Individual, US company, French company: the three strands are coordinated between us.")]),
+   ('steps', 'How we work', "A first conversation, then a clear framework.",
+     [('01', "A first conversation", "A conversation with a partner to understand your situation on both sides of the Atlantic. No commitment."),
+      ('02', "A written proposal", "You receive a proposal describing the work, its frequency and the corresponding fees."),
+      ('03', "Each with their own scope", "Meyvin for France, our partner for the United States, with overall coordination.")]),
+   ('faq', 'Frequently asked questions', "US–France: your questions."),
+  ],
+  faq=[("Can you support me in France and in the United States?", "Yes. Meyvin covers France; our partner, a French chartered accountant who also holds the US CPA (Certified Public Accountant) qualification, covers the United States. The two sides are coordinated between us."),
+       ("Who handles my US individual income tax?", "Our partner handles the US individual income tax return (Form 1040, or 1040-NR for non-residents) and the related reporting obligations."),
+       ("Can you create my company in the United States and then look after it?", "Yes, with our partner: choice of structure, creation, bookkeeping, then the annual federal and state tax returns (Forms 1120, 1120-S, 1065, 5472… depending on the structure)."),
+       ("What is an ITIN and do I need one?", "An ITIN is a nine-digit US taxpayer identification number issued by the IRS to people who need one for their federal tax obligations but cannot obtain a Social Security number. We help you check whether you need one: see our dedicated ITIN page."),
+       ("Can you support an American client setting up in France?", "Yes. We help create the company and organise it in France: French accounting, tax and payroll. Discussions can be held in French or in English."),
        ("Which structure should we choose to set up in France?", "It depends on your project: a subsidiary is a separate French company, a branch is not a separate legal entity, and a liaison office remains limited to preparatory activities. We help you frame the right choice with your legal advisers."),
-       ("Can we talk in English?", "Yes. Discussions can be held in French or in English.")]),
-  ctaH="Let's talk about your US–France project.", ctaP="A first conversation to understand your situation on both sides of the Atlantic.", svc="US–France support: company creation, setting up in France and US tax",
- ),
+       ("Is Meyvin an American firm?", "No. Meyvin is an accounting firm in Paris. The American side is handled by our partner, a French chartered accountant who holds the US CPA qualification."),
+       ("Can we talk in English?", "Yes. Discussions can be held in French or in English.")],
+  ctaH="Let’s talk about your US–France project.", ctaP="A first conversation to understand your situation on both sides of the Atlantic."),
+
+ # ------------------------------------------------------------------ ITIN (FR)
+ 'itin_fr': dict(file='itin-numero-fiscal-americain.html', other='itin-us-taxpayer-number.html', shell='expert-comptable-pme.html', lang='fr', locale='fr_FR',
+  title='ITIN : numéro d’identification fiscale américain — Meyvin',
+  desc="ITIN : à quoi sert ce numéro fiscal américain, qui doit le demander et comment l’obtenir (formulaire W-7). Accompagnement avec Meyvin et notre partenaire CPA.",
+  home='index.html', intl='expert-comptable-international.html', crumb=('Accueil', 'International', 'ITIN américain'),
+  eyebrow='International · ITIN',
+  h1="ITIN : votre numéro d’identification fiscale américain.",
+  lead="L’ITIN (Individual Taxpayer Identification Number) permet aux personnes qui ne peuvent pas obtenir de numéro de Sécurité sociale américain de remplir leurs obligations fiscales aux États-Unis. Nous vous accompagnons de la demande à la déclaration, avec notre partenaire CPA.",
+  cta='Parler à un associé', mail='Écrire à Meyvin',
+  svc="Accompagnement pour l’obtention de l’ITIN (numéro d’identification fiscale américain)",
+  blocks=[
+   ('intro', 'Comprendre l’ITIN', "Qu’est-ce que l’ITIN ?",
+     ["L’ITIN est un numéro à neuf chiffres, délivré par l’administration fiscale américaine (IRS), aux personnes qui doivent disposer d’un numéro d’identification fiscale américain sans pouvoir obtenir de numéro de Sécurité sociale (SSN).",
+      "Il sert uniquement aux obligations fiscales fédérales. Il ne donne ni autorisation de travailler aux États-Unis, ni statut d’immigration."],
+     ["Une personne non résidente ou résidente étrangère qui doit déposer une déclaration fédérale américaine", "Le conjoint ou une personne à charge d’un contribuable, lorsqu’il doit figurer sur une déclaration", "Un propriétaire étranger de biens ou de revenus aux États-Unis, selon sa situation"]),
+   ('steps', 'Les étapes', "Comment obtient-on un ITIN ?",
+     [('01', "Analyse de votre situation", "Nous vérifions que vous avez réellement besoin d’un ITIN et pour quelle déclaration."),
+      ('02', "Constitution du dossier", "Formulaire W-7 et justificatifs d’identité et de statut étranger, dont le passeport."),
+      ('03', "Dépôt auprès de l’IRS", "Le dossier est en général déposé avec la déclaration fédérale concernée, directement ou par l’intermédiaire d’un agent d’acceptation agréé, selon les cas.")]),
+   ('cards', 'Notre accompagnement', "De la demande à la déclaration.",
+     [("Évaluer le besoin", "Nous déterminons avec vous si un ITIN est nécessaire et pour quelle déclaration.", "Meyvin · notre partenaire", None, None),
+      ("Préparer et suivre la demande", "Constitution du dossier, vérification des pièces et suivi jusqu’à l’attribution du numéro.", "Notre partenaire", None, None),
+      ("Déclarer aux États-Unis", "Une fois l’ITIN obtenu, déclaration d’impôt sur le revenu américain et obligations associées avec notre partenaire.", "Notre partenaire", 'pole-franco-americain.html', "Voir le pôle franco-américain")]),
+   ('whys', 'Bon à savoir', "Ce qu’il faut garder en tête.",
+     [("Un numéro fiscal, pas un statut", "L’ITIN ne remplace pas un numéro de Sécurité sociale et n’ouvre aucun droit de séjour ou de travail."),
+      ("Un numéro qui peut expirer", "Un ITIN peut expirer, notamment s’il n’a pas été utilisé sur une déclaration fédérale pendant trois années consécutives."),
+      ("Des justificatifs précis", "Le dossier doit comporter les pièces exigées par l’IRS : mieux vaut les vérifier avant l’envoi."),
+      ("Une démarche coordonnée avec la France", "Votre situation fiscale française et américaine est examinée ensemble.")]),
+   ('faq', 'Questions fréquentes', "ITIN : vos questions."),
+  ],
+  faq=[("Qu’est-ce qu’un ITIN ?", "L’ITIN (Individual Taxpayer Identification Number) est un numéro d’identification fiscale américain à neuf chiffres, délivré par l’IRS aux personnes qui doivent en avoir un pour leurs obligations fiscales fédérales mais ne peuvent pas obtenir de numéro de Sécurité sociale."),
+       ("L’ITIN est-il équivalent au numéro de Sécurité sociale ?", "Non. L’ITIN sert uniquement aux obligations fiscales fédérales. Il ne donne pas l’autorisation de travailler aux États-Unis et ne confère aucun statut d’immigration."),
+       ("Qui doit demander un ITIN ?", "Les personnes qui doivent déposer une déclaration fédérale américaine ou figurer sur une déclaration, sans pouvoir obtenir de numéro de Sécurité sociale : par exemple certains non-résidents ou résidents étrangers, conjoints et personnes à charge. Chaque situation est à analyser."),
+       ("Comment demander un ITIN ?", "La demande se fait au moyen du formulaire W-7, accompagné des justificatifs d’identité et de statut étranger et, en général, de la déclaration fédérale pour laquelle le numéro est nécessaire. Le dossier peut être déposé directement auprès de l’IRS ou par l’intermédiaire d’un agent d’acceptation agréé, selon les cas."),
+       ("Un ITIN expire-t-il ?", "Il peut expirer, notamment s’il n’a pas été utilisé sur une déclaration fédérale pendant trois années consécutives. Nous vous aidons à anticiper son renouvellement."),
+       ("Pouvez-vous m’accompagner si je vis en France ?", "Oui. Nous échangeons en français ou en anglais et coordonnons la démarche avec notre partenaire, expert-comptable français titulaire du diplôme américain de CPA.")],
+  ctaH="Parlons de votre ITIN.", ctaP="Un premier échange pour vérifier si vous avez besoin d’un ITIN et préparer la démarche."),
+
+ # ------------------------------------------------------------------ ITIN (EN)
+ 'itin_en': dict(file='itin-us-taxpayer-number.html', other='itin-numero-fiscal-americain.html', shell='accountant-for-smes-france.html', lang='en', locale='en_US',
+  title='ITIN: Your US Individual Taxpayer Identification Number — Meyvin',
+  desc="ITIN explained: what the US taxpayer number is for, who must apply and how to obtain it (Form W-7). Support from Meyvin and our CPA partner.",
+  home='french-accountant-paris.html', intl='international-accountant-france.html', crumb=('Home', 'International', 'US ITIN'),
+  eyebrow='International · ITIN',
+  h1="ITIN: your US individual taxpayer identification number.",
+  lead="The ITIN (Individual Taxpayer Identification Number) lets people who cannot obtain a US Social Security number meet their tax obligations in the United States. We support you from the application to the tax return, with our CPA partner.",
+  cta='Talk to a partner', mail='Write to Meyvin',
+  svc="Support to obtain an ITIN (US individual taxpayer identification number)",
+  blocks=[
+   ('intro', 'Understanding the ITIN', "What is an ITIN?",
+     ["An ITIN is a nine-digit number issued by the US tax authority (the IRS) to people who must have a US taxpayer identification number but cannot obtain a Social Security number (SSN).",
+      "It is used only for federal tax purposes. It does not authorise you to work in the United States and does not grant any immigration status."],
+     ["A non-resident or resident alien who must file a US federal tax return", "The spouse or dependant of a taxpayer, when they must appear on a return", "A foreign owner of US property or US income, depending on the situation"]),
+   ('steps', 'The steps', "How do you obtain an ITIN?",
+     [('01', "Assessing your situation", "We check that you really need an ITIN and for which tax return."),
+      ('02', "Building the file", "Form W-7 and documents proving your identity and foreign status, including your passport."),
+      ('03', "Filing with the IRS", "The file is generally filed together with the relevant federal return, directly or through a certifying acceptance agent, depending on the case.")]),
+   ('cards', 'How we help', "From the application to the tax return.",
+     [("Assessing the need", "We determine with you whether an ITIN is needed and for which return.", "Meyvin · our partner", None, None),
+      ("Preparing and following the application", "Building the file, checking the documents and following up until the number is issued.", "Our partner", None, None),
+      ("Filing in the United States", "Once the ITIN is obtained, US income tax return and related obligations with our partner.", "Our partner", 'us-france-desk.html', "See the US–France desk")]),
+   ('whys', 'Good to know', "What to keep in mind.",
+     [("A tax number, not a status", "The ITIN does not replace a Social Security number and grants no right of residence or work."),
+      ("A number that can expire", "An ITIN can expire, notably if it has not been used on a federal tax return for three consecutive years."),
+      ("Precise supporting documents", "The file must include the documents required by the IRS: it is best to check them before sending."),
+      ("A process coordinated with France", "Your French and American tax situations are reviewed together.")]),
+   ('faq', 'Frequently asked questions', "ITIN: your questions."),
+  ],
+  faq=[("What is an ITIN?", "The ITIN (Individual Taxpayer Identification Number) is a nine-digit US taxpayer identification number issued by the IRS to people who need one for their federal tax obligations but cannot obtain a Social Security number."),
+       ("Is an ITIN the same as a Social Security number?", "No. The ITIN is used only for federal tax purposes. It does not authorise you to work in the United States and does not grant any immigration status."),
+       ("Who must apply for an ITIN?", "People who must file a US federal tax return or appear on one, without being able to obtain a Social Security number: for example certain non-residents or resident aliens, spouses and dependants. Each situation needs to be assessed."),
+       ("How do you apply for an ITIN?", "The application is made with Form W-7, together with documents proving identity and foreign status and, generally, the federal tax return for which the number is needed. The file can be submitted directly to the IRS or through a certifying acceptance agent, depending on the case."),
+       ("Does an ITIN expire?", "It can expire, notably if it has not been used on a federal tax return for three consecutive years. We help you anticipate its renewal."),
+       ("Can you help me if I live in France?", "Yes. We communicate in French or in English and coordinate the process with our partner, a French chartered accountant who also holds the US CPA qualification.")],
+  ctaH="Let’s talk about your ITIN.", ctaP="A first conversation to check whether you need an ITIN and to prepare the process."),
 }
+
 def esc(t): return html.escape(t, quote=False)
-def build(k):
-    c = PAGES[k]; o = PAGES['en' if k == 'fr' else 'fr']
+
+def build(key):
+    c = PAGES[key]; k = c['lang']
     shell = open(c['shell'], encoding='utf-8').read()
     ent = re.search(r'<script type="application/ld\+json" id="rb-schema-entity">.*?</script>', shell, re.S).group(0)
     b = shell[shell.index('<body'):]
@@ -88,17 +190,19 @@ def build(k):
         header = re.sub(r'<input type="checkbox" id="lang-switch"[^>]*>', '<input type="checkbox" aria-label="Switch to English" onchange="window.location.href=&quot;%s&quot;">' % c['other'], header)
     else:
         header = re.sub(r'onchange="window\.location\.href=&quot;[^&]*&quot;"', 'onchange="window.location.href=&quot;%s&quot;"' % c['other'], header)
-    url = BASE + c['file']; ourl = BASE + c['other']
-    faq = [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in c['s4'][2]]
+    url = BASE + c['file']
+    faq_items = c['faq']
+    faq = [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq_items]
     svc = {"@context": "https://schema.org", "@type": "Service", "name": c['svc'], "url": url, "inLanguage": c['lang'],
            "provider": {"@type": "AccountingService", "name": "Meyvin", "url": BASE}, "areaServed": [{"@type": "Country", "name": "France"}, {"@type": "Country", "name": "United States"}],
-           "audience": {"@type": "Audience", "audienceType": "American clients"}, "description": c['desc']}
+           "audience": {"@type": "Audience", "audienceType": "American clients and individuals subject to US tax"}, "description": c['desc']}
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": c['crumb'][0], "item": BASE + c['home']}, {"@type": "ListItem", "position": 2, "name": c['crumb'][1], "item": BASE + c['intl']},
         {"@type": "ListItem", "position": 3, "name": c['crumb'][2], "item": url}]}
-    alt = f'''<link rel="alternate" hreflang="fr" href="{BASE + (c['file'] if k == 'fr' else c['other'])}">
-<link rel="alternate" hreflang="en" href="{BASE + (c['file'] if k == 'en' else c['other'])}">
-<link rel="alternate" hreflang="x-default" href="{BASE + PAGES['fr']['file']}">'''
+    fr_file = c['file'] if k == 'fr' else c['other']; en_file = c['file'] if k == 'en' else c['other']
+    alt = f'''<link rel="alternate" hreflang="fr" href="{BASE + fr_file}">
+<link rel="alternate" hreflang="en" href="{BASE + en_file}">
+<link rel="alternate" hreflang="x-default" href="{BASE + fr_file}">'''
     alttxt = 'Meyvin — expertise comptable, Paris & international' if k == 'fr' else 'Meyvin — French accounting firm, Paris & international'
     head = f'''<!DOCTYPE html>
 <html lang="{c['lang']}">
@@ -131,27 +235,49 @@ def build(k):
 <script type="application/ld+json" id="rb-schema-breadcrumb">{json.dumps(crumbs, ensure_ascii=False, separators=(',', ':'))}</script>
 </head>
 '''
-    e1, h1s, p1, profiles = c['s1']; e2, h2s, cols, note, conn = c['s2']; e3, h3s, cards = c['s3']; e5, h5s, whys = c['s5']; e6, h6s, steps = c['s6']; e4, h4s, qa = c['s4']
     crumb = f'<nav class="breadcrumb da-crumb" aria-label="{"Fil d’Ariane" if k == "fr" else "Breadcrumb"}"><a href="{c["home"]}">{c["crumb"][0]}</a> <span aria-hidden="true">/</span> <a href="{c["intl"]}">{c["crumb"][1]}</a> <span aria-hidden="true">/</span> <span aria-current="page">{c["crumb"][2]}</span></nav>'
-    prof_html = ''.join(f'<li>{esc(x)}</li>' for x in profiles)
-    node = lambda t, h, items, cls: f'<article class="us-node {cls}"><span class="intl-publics__tag">{esc(t)}</span><h3>{esc(h)}</h3><ul class="us-list">{"".join(f"<li>{esc(x)}</li>" for x in items)}</ul></article>'
-    net_html = node(*cols[0], 'us-node--fr') + f'<div class="us-link" aria-hidden="true"><span>{esc(conn)}</span></div>' + node(*cols[1], 'us-node--us')
-    cards_html = ''.join(f'<article class="us-card"><span class="us-card__who">{esc(w)}</span><h3>{esc(t)}</h3><p>{esc(p)}</p></article>' for t, p, w in cards)
-    why_html = ''.join(f'<article class="us-why"><h3>{esc(t)}</h3><p>{esc(p)}</p></article>' for t, p in whys)
-    steps_html = ''.join(f'<article class="us-step"><span>{n}</span><h3>{esc(t)}</h3><p>{esc(p)}</p></article>' for n, t, p in steps)
-    faq_html = ''.join(f'<details class="faq-item"><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in qa)
-    main = f'''<main id="contenu">
-<section class="seo-hero"><div class="container seo-hero__inner">{crumb}<p class="eyebrow">{esc(c['eyebrow'])}</p><h1>{esc(c['h1'])}</h1><p class="seo-hero__lead">{esc(c['lead'])}</p><div class="seo-hero__actions"><a class="btn btn--primary" href="{BOOK}" target="_blank" rel="noopener" data-booking="general">{esc(c['cta'])}</a></div></div></section>
-<section class="section"><div class="container"><div class="section__head"><p class="eyebrow">{esc(e1)}</p><h2>{esc(h1s)}</h2></div><div class="us-intro"><p class="us-lead">{esc(p1)}</p><ul class="us-profiles">{prof_html}</ul></div></div></section>
-<section class="section section--cream us-network"><div class="container"><div class="section__head"><p class="eyebrow">{esc(e2)}</p><h2>{esc(h2s)}</h2></div><div class="us-net">{net_html}</div><p class="us-note">{esc(note)}</p></div></section>
-<section class="section"><div class="container"><div class="section__head"><p class="eyebrow">{esc(e3)}</p><h2>{esc(h3s)}</h2></div><div class="us-cards">{cards_html}</div></div></section>
-<section class="section section--cream"><div class="container"><div class="section__head"><p class="eyebrow">{esc(e5)}</p><h2>{esc(h5s)}</h2></div><div class="us-whys">{why_html}</div></div></section>
-<section class="section"><div class="container"><div class="section__head"><p class="eyebrow">{esc(e6)}</p><h2>{esc(h6s)}</h2></div><div class="us-steps">{steps_html}</div></div></section>
-<section class="section section--cream intl-faq"><div class="container faq-wrap"><div class="section__head"><p class="eyebrow">{esc(e4)}</p><h2>{esc(h4s)}</h2></div><div class="faq-list">{faq_html}</div></div></section>
-<section class="expertise-cta"><div class="container"><h2>{esc(c['ctaH'])}</h2><p>{esc(c['ctaP'])}</p><a href="{BOOK}" target="_blank" rel="noopener" class="btn btn--primary" data-booking="general">{esc(c['cta'])}</a><a href="mailto:contact@meyvin.fr" class="btn btn--ghost">{esc(c['mail'])}</a></div></section>
-</main>
-'''
-    page = head + '<body>\n' + header + '\n' + main + footer + '\n<script src="js/main.js"></script>\n</body>\n</html>\n'
+    sections = []
+    counter = [0]
+    def wrap(inner, cls=''):
+        cream = counter[0] % 2 == 1; counter[0] += 1
+        return f'<section class="section{" section--cream" if cream else ""}{cls}"><div class="container">{inner}</div></section>'
+    head_of = lambda e, h: f'<div class="section__head"><p class="eyebrow">{esc(e)}</p><h2>{esc(h)}</h2></div>'
+    for blk in c['blocks']:
+        t = blk[0]
+        if t == 'intro':
+            _, e, h, paras, profiles = blk
+            ps = ''.join(f'<p class="us-lead">{esc(p)}</p>' for p in paras)
+            prof = ''.join(f'<li>{esc(x)}</li>' for x in profiles)
+            sections.append(wrap(head_of(e, h) + f'<div class="us-intro"><div class="us-intro__text">{ps}</div><ul class="us-profiles">{prof}</ul></div>'))
+        elif t == 'net':
+            _, e, h, cols, note, conn = blk
+            node = lambda tag, hh, items, cls: f'<article class="us-node {cls}"><span class="intl-publics__tag">{esc(tag)}</span><h3>{esc(hh)}</h3><ul class="us-list">{"".join(f"<li>{esc(x)}</li>" for x in items)}</ul></article>'
+            net = node(*cols[0], 'us-node--fr') + f'<div class="us-link" aria-hidden="true"><span>{esc(conn)}</span></div>' + node(*cols[1], 'us-node--us')
+            sections.append(wrap(head_of(e, h) + f'<div class="us-net">{net}</div><p class="us-note">{esc(note)}</p>', ' us-network'))
+        elif t == 'cards':
+            _, e, h, cards = blk
+            def card(ti, p, who, href, lt):
+                link = f' <a class="us-card__more" href="{href}">{esc(lt)} →</a>' if href else ''
+                return f'<article class="us-card"><span class="us-card__who">{esc(who)}</span><h3>{esc(ti)}</h3><p>{esc(p)}{link}</p></article>'
+            cls = ' us-cards--4' if len(cards) == 4 else ''
+            sections.append(wrap(head_of(e, h) + f'<div class="us-cards{cls}">{"".join(card(*x) for x in cards)}</div>'))
+        elif t == 'whys':
+            _, e, h, whys = blk
+            sections.append(wrap(head_of(e, h) + '<div class="us-whys">' + ''.join(f'<article class="us-why"><h3>{esc(a)}</h3><p>{esc(b2)}</p></article>' for a, b2 in whys) + '</div>'))
+        elif t == 'steps':
+            _, e, h, steps = blk
+            sections.append(wrap(head_of(e, h) + '<div class="us-steps">' + ''.join(f'<article class="us-step"><span>{nn}</span><h3>{esc(a)}</h3><p>{esc(b2)}</p></article>' for nn, a, b2 in steps) + '</div>'))
+        elif t == 'faq':
+            _, e, h = blk
+            fh = ''.join(f'<details class="faq-item"><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in faq_items)
+            sections.append(wrap(f'<div class="faq-wrap"><div class="section__head"><p class="eyebrow">{esc(e)}</p><h2>{esc(h)}</h2></div><div class="faq-list">{fh}</div></div>', ' intl-faq'))
+    body = '\n'.join(sections)
+    hero = f'<section class="seo-hero"><div class="container seo-hero__inner">{crumb}<p class="eyebrow">{esc(c["eyebrow"])}</p><h1>{esc(c["h1"])}</h1><p class="seo-hero__lead">{esc(c["lead"])}</p><div class="seo-hero__actions"><a class="btn btn--primary" href="{BOOK}" target="_blank" rel="noopener" data-booking="general">{esc(c["cta"])}</a></div></div></section>'
+    cta = f'<section class="expertise-cta"><div class="container"><h2>{esc(c["ctaH"])}</h2><p>{esc(c["ctaP"])}</p><a href="{BOOK}" target="_blank" rel="noopener" class="btn btn--primary" data-booking="general">{esc(c["cta"])}</a><a href="mailto:contact@meyvin.fr" class="btn btn--ghost">{esc(c["mail"])}</a></div></section>'
+    main = f'<main id="contenu">\n{hero}\n{body}\n{cta}\n</main>\n'
+    skip = '<a class="skip" href="#contenu">' + ('Skip to content' if k == 'en' else 'Aller au contenu') + '</a>'
+    page = head + '<body>' + skip + '\n' + header + '\n' + main + footer + '\n<script src="js/main.js"></script>\n</body>\n</html>\n'
     open(c['file'], 'w', encoding='utf-8').write(page)
     print('written', c['file'], len(page))
-for k in PAGES: build(k)
+
+for key in PAGES: build(key)
