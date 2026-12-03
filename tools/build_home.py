@@ -103,7 +103,7 @@ ATTR = {
  'Façade et balcons d’un immeuble haussmannien à Paris, en noir et blanc': 'Facade and balconies of a Haussmann-style building in Paris, in black and white',
 }
 HREF = [  # French page -> its English counterpart
- ('pole-franco-americain.html', 'us-france-desk.html'), ('itin-numero-fiscal-americain.html', 'itin-us-taxpayer-number.html'),
+ ('pole-franco-americain.html', 'us-france-desk.html'), ('itin-numero-fiscal-americain.html', 'itin-us-taxpayer-number.html'), ('rendez-vous.html', 'book-a-meeting.html'),
  ('expert-comptable-paris.html', 'chartered-accountant-paris.html'), ('expert-comptable-pme.html', 'accountant-for-smes-france.html'), ('expert-comptable-startup.html', 'startup-accountant-france.html'), ('expert-comptable-pennylane.html', 'pennylane-accountant-france.html'), ('daf-externalise.html', 'outsourced-cfo-france.html'), ('immatriculation-tva-france.html', 'vat-registration-france.html'), ('expertises/implantation-france.html', 'french-accountant-france.html'), ('mentions-legales.html', 'mentions-legales.html'),
  ('expert-comptable-international.html#clients-americains', 'international-accountant-france.html#us-clients'),
  ('index.html', 'french-accountant-paris.html'), ('les-associes.html', 'the-partners.html'), ('notre-approche.html', 'our-approach.html'),
