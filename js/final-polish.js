@@ -109,8 +109,10 @@
   // keeps showing the preview calendar below. A Cal.com link is displayed
   // inside the modal (calendar + time slots); a Microsoft Bookings link
   // cannot be framed (CSP frame-ancestors) and opens in a new tab instead.
-  // One shared Microsoft Bookings page "MEYVIN" (logo, navy theme, qualification
-  // questions) for both partners: the client picks the partner on that page.
+  // Booking pages: one per partner. While both point to the shared Microsoft Bookings page "MEYVIN", every
+  // booking button goes straight to it. Put each partner's personal "Bookings with me" link below (rachel / benjamin):
+  // the site then asks the client which partner they want, and the appointment lands in that partner's own calendar
+  // (rachel.illouz@meyvin-experts.com / benjamin.haziza@meyvin-experts.com).
   const MEYVIN_BOOKING = 'https://bookings.cloud.microsoft/book/MEYVIN1@meyvin-experts.com/?ismsaljsauthenabled';
   const BOOKING_LINKS = { rachel: MEYVIN_BOOKING, benjamin: MEYVIN_BOOKING };
   const PARTNER_NAMES = { rachel: 'Rachel Illouz', benjamin: 'Benjamin Haziza' };
@@ -203,8 +205,8 @@
         <h2>${l === 'en' ? '30 minutes to discuss your project' : '30 minutes pour parler de votre projet'}</h2>
         <p class="rb-booking-side-note">${l === 'en' ? 'Choose the partner you would like to speak with. The real availability will be connected before launch.' : 'Choisissez l’associé avec qui vous souhaitez échanger. Les disponibilités réelles seront connectées avant la mise en ligne.'}</p>
         <div class="rb-booking-persons">
-          <button type="button" class="rb-booking-person" data-person="rachel"><img src="${rachelSrc}" alt="Rachel Illouz"><span><strong>Rachel Illouz</strong><span>${l === 'en' ? 'International & France market entry' : 'International & implantation en France'}</span></span></button>
-          <button type="button" class="rb-booking-person" data-person="benjamin"><img src="${benjaminSrc}" alt="Benjamin Haziza"><span><strong>Benjamin Haziza</strong><span>${l === 'en' ? 'Start-ups & entrepreneurs' : 'Start-up, entrepreneurs & indépendants'}</span></span></button>
+          <button type="button" class="rb-booking-person" data-person="rachel"><img src="${rachelSrc}" alt="Rachel Illouz"><span><strong>Rachel Illouz</strong><span>${l === 'en' ? 'Foreign companies & American clients' : 'Sociétés étrangères & clients américains'}</span></span></button>
+          <button type="button" class="rb-booking-person" data-person="benjamin"><img src="${benjaminSrc}" alt="Benjamin Haziza"><span><strong>Benjamin Haziza</strong><span>${l === 'en' ? 'French-market clients & entrepreneurs' : 'Clients franco-français & entrepreneurs'}</span></span></button>
         </div>
       </aside>
       <div class="rb-booking-main">
@@ -270,6 +272,15 @@
     document.querySelectorAll('[data-booking]').forEach(link => {
       if (link.dataset.rbBookingBound) return;
       link.dataset.rbBookingBound = '1';
+      // A button tied to one partner (data-booking="rachel" / "benjamin") goes straight to that partner's own booking page,
+      // so the appointment lands in that partner's calendar. Generic buttons open the "choose a partner" step.
+      const own = BOOKING_LINKS[link.dataset.booking];
+      if ((link.dataset.booking === 'rachel' || link.dataset.booking === 'benjamin') && own) {
+        link.setAttribute('href', own);
+        link.setAttribute('target', '_blank');
+        link.setAttribute('rel', 'noopener');
+        return;
+      }
       link.addEventListener('click', e => {
         e.preventDefault();
         const backdrop = ensureBookingModal();

@@ -114,7 +114,7 @@ def build(lang):
     svg = re.search(r'<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">.*?</svg>', old, re.S).group(0)
     photo = re.search(r'<section class="cab-photo">.*?</section>', old, re.S).group(0)
     aside = re.search(r'<aside class="cab-contact">.*?</aside>', old, re.S).group(0)
-    book = lambda cls='btn btn--primary': f'<a href="{BOOK}" target="_blank" rel="noopener" class="{cls}" data-booking="general">{c["book"]}</a>'
+    book = lambda cls='btn btn--primary', who='general': f'<a href="{BOOK}" target="_blank" rel="noopener" class="{cls}" data-booking="{who}">{c["book"]}</a>'
     hero = (f'<section class="cab-hero"><div class="container"><nav class="breadcrumb da-crumb" aria-label="{c["nav_label"]}"><a href="{c["home"]}">{c["crumb_home"]}</a> <span aria-hidden="true">/</span> '
             f'<a href="{c["firm"]}">{c["crumb_firm"]}</a> <span aria-hidden="true">/</span> <span aria-current="page">{c["crumb_here"]}</span></nav>'
             f'<p class="eyebrow">{c["eyebrow"]}</p><h1>{c["h1"]}</h1><p class="cab-hero__lead">{c["lead"]}</p>'
@@ -129,7 +129,7 @@ def build(lang):
                 f'<div class="cab-person__cols"><div><h3>{d["scope_h"]}</h3><ul class="cab-scope">' + ''.join(f'<li>{x}</li>' for x in d['scope']) + f'</ul></div>'
                 f'<div><h3>{d["for_h"]}</h3><ul class="cab-tags">' + ''.join(f'<li>{x}</li>' for x in d['tags']) + f'</ul>'
                 f'<dl class="cab-facts"><div><dt>{c["f_title"]}</dt><dd>{d["title"]}</dd></div><div><dt>{c["f_lang"]}</dt><dd>{d["langs"]}</dd></div></dl></div></div>\n'
-                f'<div class="cab-actions">{book("btn btn--primary btn--sm")}<a class="cab-link" href="tel:+{d["tel"]}">{d["call"]}</a>'
+                f'<div class="cab-actions">{book("btn btn--primary btn--sm", k)}<a class="cab-link" href="tel:+{d["tel"]}">{d["call"]}</a>'
                 f'<a class="cab-wa" href="https://wa.me/{d["tel"]}?text={d["wa"]}" target="_blank" rel="noopener" aria-label="WhatsApp {first}">{svg}WhatsApp</a>'
                 f'<a class="cab-link" href="{d["li"]}" target="_blank" rel="noopener">{c["linkedin"]}</a></div>\n</div>\n</article>')
     duo = f'<section class="section cab-duo-section"><div class="container"><div class="cab-duo">{card("rachel")}{card("benjamin")}</div></div></section>'
