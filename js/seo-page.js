@@ -33,7 +33,7 @@
       },
       startup: {
         situations:[
-          ['Vous lancez votre activité','Mettre en place la structure, les outils et les obligations comptables sans construire une organisation provisoire.'],
+          ['Vous lancez votre activité','Choisir la structure, installer les outils et les obligations comptables dès le départ, sur une base qui tiendra au fil du développement.'],
           ['Vous levez ou préparez une levée','Fiabiliser la trésorerie, les prévisions, les indicateurs et les données demandées par les investisseurs.'],
           ['Vous passez à l’échelle','Structurer la paie, le reporting, les clôtures et les responsabilités lorsque l’équipe et les flux augmentent.']
         ],
@@ -59,7 +59,7 @@
         deliverables:[
           ['Échéances sécurisées','Un calendrier partagé des obligations et des travaux récurrents.'],
           ['Pilotage régulier','Des situations et tableaux de bord construits autour des décisions du dirigeant.'],
-          ['Coordination simplifiée','Un cabinet capable de réunir plusieurs sujets plutôt que de les traiter en silos.'],
+          ['Coordination simplifiée','Un seul cabinet pour la comptabilité, la fiscalité, la paie et le juridique.'],
           ['Flux digitaux','Des outils adaptés pour la collecte, la facturation, la banque et le suivi des pièces.']
         ],
         faq:[
@@ -115,13 +115,13 @@
         faq:[['Can you take over during the year?','Yes. We organise the handover with the previous firm, collect the relevant data and secure upcoming deadlines.'],['Do you support companies outside Paris?','Yes. Our largely digital operating model allows us to work with companies throughout France.'],['Can you handle accounting, payroll and legal work?','Yes, depending on the agreed scope, especially where those topics need to be coordinated.'],['Can you work in English?','Yes. Communication and selected reporting can be organised in French or English.']]
       },
       startup: {
-        situations:[['Launching the business','Set up the structure, tools and compliance without building a temporary finance process.'],['Preparing a funding round','Strengthen cash forecasts, KPIs and financial data requested by investors.'],['Scaling the company','Structure payroll, reporting, closings and responsibilities as teams and volumes grow.']],
+        situations:[['Launching the business','Choose the structure and set up the tools and accounting obligations from the start, on a base that will hold as you grow.'],['Preparing a funding round','Strengthen cash forecasts, KPIs and financial data requested by investors.'],['Scaling the company','Structure payroll, reporting, closings and responsibilities as teams and volumes grow.']],
         deliverables:[['Cash visibility','Cash monitoring, forecasting and indicators aligned with management needs.'],['Clear reporting','Financial information founders, investors, banks and partners can use.'],['Clean accounting base','Structured accounting that avoids expensive clean-up as the company grows.'],['Scalable organisation','Tools and processes that can follow hiring, transaction volumes and growth operations.']],
         faq:[['When can you start supporting a startup?','From incorporation or when changing accounting firm. The scope can then evolve with the company.'],['Can you prepare financial information for fundraising?','Yes. We can help make accounting data, forecasts and financial data-room materials more reliable.'],['Do you work with Pennylane?','Yes. Pennylane can be integrated into the accounting workflow and approval process.'],['Can you monitor cash and runway?','Yes, where included in the agreed scope, with a level of detail adapted to management needs.']]
       },
       pme: {
         situations:[['Your accounting is too annual','Introduce interim accounts and indicators so decisions can be made before year-end.'],['Your organisation is becoming more complex','Coordinate accounting, tax, payroll, legal and management topics as the business grows.'],['You lack cash visibility','Structure cash, margin and key management monitoring.']],
-        deliverables:[['Secured deadlines','A shared calendar of recurring obligations and work.'],['Regular management information','Interim accounts and dashboards designed around management decisions.'],['Simpler coordination','One firm able to connect several related topics rather than treating them in silos.'],['Digital workflows','Tools suited to document collection, invoicing, banking and follow-up.']],
+        deliverables:[['Secured deadlines','A shared calendar of recurring obligations and work.'],['Regular management information','Interim accounts and dashboards designed around management decisions.'],['Simpler coordination','One firm for accounting, tax, payroll and legal work.'],['Digital workflows','Tools suited to document collection, invoicing, banking and follow-up.']],
         faq:[['Can you take over an established SME?','Yes. We can take over an existing file, map the deadlines and redesign workflows where needed.'],['Do you prepare interim accounts?','Yes, monthly, quarterly or on specific dates depending on the required level of management reporting.'],['Can payroll be handled alongside accounting?','Yes, where included in scope, so payroll and accounting data can be coordinated.'],['Can you support a group with several entities?','Yes. We can organise monitoring by entity and a consolidated management view depending on the structure.']]
       },
       pennylane: {
