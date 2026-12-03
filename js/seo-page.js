@@ -179,7 +179,7 @@
 
     const situations=section(
       lang==='en'?'Typical situations':'Situations concrètes',
-      lang==='en'?'When clients typically turn to us.':'Les moments où nos clients font appel à nous.',
+      lang==='en'?'When to call on us':'Dans quels cas faire appel à nous',
       'seo-depth-grid',
       d.situations.map((x,i)=>`<article class="seo-depth-card"><span>0${i+1}</span><h3>${x[0]}</h3><p>${x[1]}</p></article>`).join(''),
       ''
@@ -188,7 +188,7 @@
 
     const deliverables=section(
       lang==='en'?'What you receive':'Ce que vous obtenez',
-      lang==='en'?'Concrete deliverables, on every deadline.':'Des livrables concrets, à chaque échéance.',
+      lang==='en'?'Our deliverables':'Nos livrables',
       'seo-output-grid',
       d.deliverables.map((x,i)=>`<article class="seo-output-card"><b>0${i+1}</b><div><h3>${x[0]}</h3><p>${x[1]}</p></div></article>`).join(''),
       'cream'
@@ -197,7 +197,7 @@
 
     const faq=section(
       'FAQ',
-      lang==='en'?'Questions before choosing your accountant.':'Les questions avant de choisir votre expert-comptable.',
+      lang==='en'?'Questions before choosing your accountant.':'Bien choisir son expert-comptable',
       'faq-list seo-depth-faq',
       d.faq.map(x=>`<details class="faq-item"><summary>${x[0]}</summary><p>${x[1]}</p></details>`).join(''),
       ''

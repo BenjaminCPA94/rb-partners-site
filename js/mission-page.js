@@ -116,7 +116,7 @@
         <div class="rb-related__head">
           <div>
             <p class="eyebrow">${lang === 'en' ? 'Related expertise' : 'À découvrir aussi'}</p>
-            <h2>${lang === 'en' ? 'Continue with the topic that fits your situation.' : 'Poursuivez selon votre situation.'}</h2>
+            <h2>${lang === 'en' ? 'See also' : 'Voir aussi'}</h2>
           </div>
           <p>${lang === 'en' ? 'Useful entry points to understand how Meyvin can support your company in France.' : 'Des pages complémentaires pour comprendre rapidement l’accompagnement adapté à votre entreprise.'}</p>
         </div>
