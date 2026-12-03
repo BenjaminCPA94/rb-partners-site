@@ -43,9 +43,9 @@ TXT = {
  'Expert-comptable en ligne': 'Online accountant', 'DAF externalisé': 'Outsourced CFO', 'Immatriculation TVA': 'VAT registration', 'Guide de l’implantation': 'Market-entry guide', 'Retour en haut ↑': 'Back to top ↑',
 
  '01 / Le cabinet': '01 / The firm', '02 / Nos expertises': '02 / Our expertise',
- 'Sociétés étrangères': 'Foreign companies', 'Clients américains': 'American clients',
- 'Particulier ou entrepreneur, vous avez des obligations des deux côtés de l’Atlantique ? Nous vous accompagnons à 360° : en France pour la société et son organisation, et avec notre partenaire, expert-comptable français titulaire du diplôme américain de CPA, pour l’impôt américain, la société américaine et l’ITIN.':
-   'Individual or business owner, with obligations on both sides of the Atlantic? We support you end to end: in France for your company and its organisation, and with our partner, a French chartered accountant who also holds the US CPA qualification, for US tax, your US company and the ITIN.',
+ 'Sociétés étrangères': 'Foreign companies', 'Sociétés et particuliers américains': 'American companies and individuals',
+ 'Vous êtes une société ou un particulier américain, avec des obligations des deux côtés de l’Atlantique ? Nous vous accompagnons à 360° : en France pour la société et son organisation, et avec notre partenaire, expert-comptable français titulaire du diplôme américain de CPA, pour l’impôt américain, la société américaine et l’ITIN.':
+   'Are you an American company or individual, with obligations on both sides of the Atlantic? We support you end to end: in France for your company and its organisation, and with our partner, a French chartered accountant who also holds the US CPA qualification, for US tax, your US company and the ITIN.',
  'Découvrir le pôle franco-américain': 'Discover the US–France desk', 'Sociétés étrangères en France': 'Foreign companies in France', 'Pôle franco-américain': 'US–France desk', 'ITIN américain': 'US ITIN',
 
  'Le cabinet': 'The firm', 'Les associés': 'The partners', 'Notre approche': 'Our approach',
@@ -56,31 +56,37 @@ TXT = {
  'Parlons de votre projet': 'Let’s talk about your project',
  'Expertise comptable · Paris & international': 'French accounting · Paris & international',
  'Expertise comptable': 'Accounting expertise', 'France & international': 'France & international',
- 'Meyvin accompagne les entrepreneurs, les sociétés étrangères et les clients américains en comptabilité, fiscalité et conseil, en français comme en anglais. Deux associés experts-comptables, un interlocuteur dédié.':
-   'Meyvin supports entrepreneurs, foreign companies and American clients with accounting, tax and advisory services, in French and in English. Two partners who are chartered accountants, one dedicated contact.',
+ 'Meyvin accompagne les dirigeants et entrepreneurs en France, ainsi que les sociétés et particuliers étrangers qui s’y installent : comptabilité, fiscalité, paie et conseil, en français comme en anglais. Vous échangez directement avec l’un de nos deux associés experts-comptables.':
+   'Meyvin supports business owners and entrepreneurs in France, as well as foreign companies and individuals who settle there: accounting, tax, payroll and advisory, in French and in English. You deal directly with one of our two partners, who are chartered accountants.',
  'Prendre rendez-vous': 'Book an appointment', 'Un associé.': 'One partner.', 'Pas un numéro de dossier.': 'Not a file number.',
  'Ancrés à Paris. Ouverts sur le monde.': 'Rooted in Paris. Open to the world.',
  'Un lien direct avec les associés': 'A direct line to the partners', 'Un accompagnement FR / EN': 'French / English support',
  'Des outils connectés': 'Connected tools', 'Pilotage et conseil': 'Management and advisory',
  '01 / Nos expertises': '01 / Our expertise', 'Nos domaines d’expertise.': 'Our areas of expertise.',
- 'Comptabilité, fiscalité, social, juridique et conseil : un seul cabinet pour l’ensemble de vos obligations.': 'Accounting, tax, payroll, legal and advisory: one firm for all of your obligations.',
+ 'Tout ce qui fait la vie administrative et financière d’une entreprise, réuni dans un seul cabinet.':
+   'Everything that makes up the administrative and financial life of a business, in a single firm.',
  'Comptabilité & fiscalité': 'Accounting & tax', 'Comptabilité et fiscalité courantes': 'Day-to-day accounting and tax',
- 'Tenue comptable, comptes annuels, déclarations fiscales et TVA.':
-   'Bookkeeping, annual accounts, tax returns and VAT.',
+ 'Tenue de la comptabilité, déclarations de TVA, acomptes d’impôt sur les sociétés, comptes annuels et liasse fiscale.':
+   'Bookkeeping, VAT returns, corporate income tax instalments, annual accounts and tax return package.',
  'Découvrir': 'Discover',
- 'Trésorerie, tableaux de bord, prévisionnels, reporting et aide à la décision.': 'Cash, dashboards, forecasts, reporting and decision support.',
- 'Social & ressources humaines': 'Payroll & human resources', 'Paie, embauches et obligations sociales récurrentes.': 'Payroll, hiring and recurring social obligations.',
- 'Création de société, juridique annuel et structuration.': 'Company formation, annual legal work and structuring.',
- 'Rémunération, dividendes, holding et arbitrages du dirigeant.': 'Pay, dividends, holding companies and owner-manager decisions.',
- 'Préparation, organisation et accompagnement autour de la réforme française.': 'Preparation, organisation and support around the French reform.',
+ 'Suivi de trésorerie, tableaux de bord, budget et prévisionnel, commentés avec vous lors de rendez-vous réguliers.':
+   'Cash monitoring, dashboards, budget and forecast, reviewed with you in regular meetings.',
+ 'Social & ressources humaines': 'Payroll & human resources', 'Bulletins de paie, déclarations sociales, contrats de travail et formalités d’embauche.':
+   'Payslips, social security filings, employment contracts and hiring formalities.',
+ 'Choix de la forme juridique, création de la société, approbation annuelle des comptes et formalités courantes.':
+   'Choice of legal form, company creation, annual approval of the accounts and ongoing formalities.',
+ 'Rémunération du dirigeant, dividendes, holding : des décisions chiffrées avant d’être prises.':
+   'Owner-manager pay, dividends, holding company: decisions worked out in numbers before they are made.',
+ 'Choix de la plateforme, paramétrage et organisation de vos flux de facturation pour la réforme.':
+   'Choosing the platform, setting it up and organising your invoice flows for the reform.',
  '02 / Le cabinet': '02 / The firm', 'Un cabinet dirigé par deux associés experts-comptables.': 'A firm run by two partners who are chartered accountants.',
- 'Rachel Illouz et Benjamin Haziza sont experts-comptables inscrits à l’Ordre. Benjamin accompagne les entrepreneurs franco-français ; Rachel, les sociétés étrangères et les clients américains.':
-   'Rachel Illouz and Benjamin Haziza are chartered accountants registered with the Ordre. Benjamin supports French entrepreneurs; Rachel supports foreign companies and American clients.',
+ 'Rachel Illouz et Benjamin Haziza dirigent le cabinet. Experts-comptables inscrits à l’Ordre, ils suivent eux-mêmes vos dossiers : Benjamin auprès des dirigeants et entrepreneurs en France, Rachel auprès des sociétés étrangères et des sociétés ou particuliers américains qui s’installent en France.':
+   'Rachel Illouz and Benjamin Haziza run the firm. Chartered accountants registered with the Ordre, they follow your file themselves: Benjamin with business owners and entrepreneurs in France, Rachel with foreign companies and with American companies or individuals settling in France.',
  'Rencontrez vos associés': 'Meet your partners', 'Associée': 'Partner', 'Associé': 'Partner',
- 'Sociétés étrangères & clients américains': 'Foreign companies & American clients', 'Clients franco-français & entrepreneurs': 'French-market clients & entrepreneurs',
- '03 / Au-delà des frontières': '03 / Beyond borders', 'Sociétés étrangères et clients américains en France.': 'Foreign companies and American clients in France.',
- 'Vous implantez une société en France ou pilotez une filiale française ? Nous prenons en charge sa comptabilité, sa fiscalité et sa paie, et nous rendons compte à votre maison mère, en français et en anglais.':
-   'Are you setting up a company in France or running a French subsidiary? We handle its accounting, tax and payroll, and report to your head office, in French and in English.',
+ 'Sociétés étrangères & américaines': 'Foreign & American companies', 'Clients franco-français & entrepreneurs': 'French-market clients & entrepreneurs',
+ '03 / Au-delà des frontières': '03 / Beyond borders', 'Sociétés étrangères et américaines en France.': 'Foreign and American companies in France.',
+ 'Vous ouvrez une filiale, une succursale ou un bureau de liaison en France ? Nous vous guidons dans le choix de la structure, puis nous tenons sa comptabilité, sa fiscalité et sa paie. Vos comptes sont présentés à votre maison mère, en français et en anglais.':
+   'Are you opening a subsidiary, a branch or a liaison office in France? We guide you in choosing the structure, then keep its accounting, tax and payroll. Your accounts are presented to your head office, in French and in English.',
  'Développer votre activité en France': 'Grow your business in France',
  '04 / Pour y voir plus clair': '04 / For a clearer view', 'Les bonnes questions.': 'The right questions.', 'Sans le jargon.': 'Without the jargon.',
  'Toutes nos ressources': 'All our resources', 'Guide pratique / 01': 'Practical guide / 01', 'Combien coûte un expert-comptable ?': 'How much does an accountant cost?',

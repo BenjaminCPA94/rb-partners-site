@@ -17,12 +17,12 @@ PAGES = {
   home='index.html', intl='expert-comptable-international.html', crumb=('Accueil', 'International', 'Pôle franco-américain'),
   eyebrow='Pôle franco-américain',
   h1="Un accompagnement franco-américain à 360°.",
-  lead="Particulier ou dirigeant, vos obligations et vos projets s’étendent des deux côtés de l’Atlantique. Meyvin vous accompagne en France ; notre partenaire, expert-comptable français titulaire du diplôme américain de CPA, intervient pour les États-Unis.",
+  lead="Vous êtes une société ou un particulier américain installé en France, ou un entrepreneur qui a des obligations aux États-Unis ? Meyvin s’occupe de la France. Notre partenaire, expert-comptable français titulaire du diplôme américain de CPA, s’occupe des États-Unis. Nous coordonnons les deux, pour que vous n’ayez qu’une seule équipe à appeler.",
   cta='Parler à un associé', mail='Écrire à Meyvin',
   svc="Accompagnement franco-américain : fiscalité américaine, société aux États-Unis, ITIN et implantation en France",
   blocks=[
    ('intro', 'À qui nous nous adressons', "Qui accompagnons-nous ?",
-     ["Impôt personnel, création de société, comptabilité et déclarations annuelles : nous coordonnons la France et les États-Unis.",
+     ["Un particulier américain installé à Paris reste en général soumis à l’impôt américain : il déclare ses revenus des deux côtés. Un entrepreneur qui crée une société aux États-Unis tout en dirigeant une filiale française tient deux comptabilités, avec deux calendriers fiscaux. Nous coordonnons la France et les États-Unis pour que rien ne soit oublié ni déclaré deux fois.",
       "Meyvin est un cabinet d’expertise comptable à Paris. La partie américaine est assurée par notre partenaire, expert-comptable français titulaire du diplôme américain de CPA."],
      ["Particuliers soumis à l’impôt américain", "Entrepreneurs qui créent une société aux États-Unis", "Entrepreneurs et sociétés américaines qui s’implantent en France"]),
    ('net', 'Notre réseau', "Un cabinet à Paris, un partenaire aux États-Unis",
@@ -49,7 +49,7 @@ PAGES = {
        ("Qui s’occupe de mon impôt américain (IRPP américain) ?", "Notre partenaire prend en charge la déclaration d’impôt sur le revenu des personnes physiques aux États-Unis (formulaire 1040, ou 1040-NR pour les non-résidents) et les obligations déclaratives associées."),
        ("Pouvez-vous créer ma société aux États-Unis, puis la suivre ?", "Oui, avec notre partenaire : choix de la structure, création, tenue de la comptabilité, puis dépôt des déclarations fiscales annuelles fédérales et d’État (formulaires 1120, 1120-S, 1065, 5472… selon la structure)."),
        ("Qu’est-ce que l’ITIN et en ai-je besoin ?", "L’ITIN est un numéro d’identification fiscale américain à neuf chiffres, délivré par l’IRS aux personnes qui doivent en avoir un pour leurs obligations fiscales fédérales mais ne peuvent pas obtenir de numéro de Sécurité sociale. Nous vous aidons à vérifier si vous en avez besoin : voir notre page dédiée à l’ITIN."),
-       ("Pouvez-vous accompagner un client américain qui s’implante en France ?", "Oui. Nous accompagnons la création de la société et son organisation en France : comptabilité, fiscalité et paie françaises. Les échanges se font en français ou en anglais."),
+       ("Pouvez-vous accompagner une société ou un particulier américain qui s’implante en France ?", "Oui. Nous accompagnons la création de la société et son organisation en France : comptabilité, fiscalité et paie françaises. Les échanges se font en français ou en anglais."),
        ("Quelle structure choisir pour s’implanter en France ?", "Cela dépend de votre projet : une filiale est une société française distincte, une succursale n’est pas une personne morale distincte, et un bureau de liaison reste limité à des activités préparatoires. Nous vous aidons à cadrer le bon choix avec vos conseils juridiques."),
        ("Meyvin est-il un cabinet américain ?", "Non. Meyvin est un cabinet d’expertise comptable à Paris. La partie américaine est assurée par notre partenaire, expert-comptable français titulaire du diplôme américain de CPA."),
        ("Peut-on échanger en anglais ?", "Oui. Les échanges se font en français ou en anglais.")],
@@ -62,12 +62,12 @@ PAGES = {
   home='french-accountant-paris.html', intl='international-accountant-france.html', crumb=('Home', 'International', 'US–France desk'),
   eyebrow='US–France desk',
   h1="End-to-end US–France support.",
-  lead="Whether you are an individual or a business owner, your obligations and projects span both sides of the Atlantic. Meyvin supports you in France; our partner, a French chartered accountant who also holds the US CPA qualification, covers the United States.",
+  lead="Are you an American company or individual living in France, or an entrepreneur with obligations in the United States? Meyvin looks after France. Our partner, a French chartered accountant who also holds the US CPA qualification, looks after the United States. We coordinate the two, so that you only have one team to call.",
   cta='Talk to a partner', mail='Write to Meyvin',
   svc="US–France support: US tax, US company set-up, ITIN and setting up in France",
   blocks=[
    ('intro', 'Who we work with', "Who do we support?",
-     ["Personal tax, company creation, bookkeeping and annual filings: we coordinate France and the United States.",
+     ["An American individual living in Paris generally remains subject to US tax: income is reported on both sides. An entrepreneur who creates a US company while running a French subsidiary keeps two sets of books, with two tax calendars. We coordinate France and the United States so that nothing is missed or reported twice.",
       "Meyvin is an accounting firm in Paris. The American side is handled by our partner, a French chartered accountant who also holds the US CPA qualification."],
      ["Individuals subject to US tax", "Entrepreneurs creating a company in the United States", "American entrepreneurs and companies setting up in France"]),
    ('net', 'Our network', "A firm in Paris, a partner in the United States",
@@ -94,7 +94,7 @@ PAGES = {
        ("Who handles my US individual income tax?", "Our partner handles the US individual income tax return (Form 1040, or 1040-NR for non-residents) and the related reporting obligations."),
        ("Can you create my company in the United States and then look after it?", "Yes, with our partner: choice of structure, creation, bookkeeping, then the annual federal and state tax returns (Forms 1120, 1120-S, 1065, 5472… depending on the structure)."),
        ("What is an ITIN and do I need one?", "An ITIN is a nine-digit US taxpayer identification number issued by the IRS to people who need one for their federal tax obligations but cannot obtain a Social Security number. We help you check whether you need one: see our dedicated ITIN page."),
-       ("Can you support an American client setting up in France?", "Yes. We help create the company and organise it in France: French accounting, tax and payroll. Discussions can be held in French or in English."),
+       ("Can you support an American company or individual setting up in France?", "Yes. We help create the company and organise it in France: French accounting, tax and payroll. Discussions can be held in French or in English."),
        ("Which structure should we choose to set up in France?", "It depends on your project: a subsidiary is a separate French company, a branch is not a separate legal entity, and a liaison office remains limited to preparatory activities. We help you frame the right choice with your legal advisers."),
        ("Is Meyvin an American firm?", "No. Meyvin is an accounting firm in Paris. The American side is handled by our partner, a French chartered accountant who holds the US CPA qualification."),
        ("Can we talk in English?", "Yes. Discussions can be held in French or in English.")],
@@ -195,7 +195,7 @@ def build(key):
     faq = [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq_items]
     svc = {"@context": "https://schema.org", "@type": "Service", "name": c['svc'], "url": url, "inLanguage": c['lang'],
            "provider": {"@type": "AccountingService", "name": "Meyvin", "url": BASE}, "areaServed": [{"@type": "Country", "name": "France"}, {"@type": "Country", "name": "United States"}],
-           "audience": {"@type": "Audience", "audienceType": "American clients and individuals subject to US tax"}, "description": c['desc']}
+           "audience": {"@type": "Audience", "audienceType": "American companies and individuals subject to US tax"}, "description": c['desc']}
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": c['crumb'][0], "item": BASE + c['home']}, {"@type": "ListItem", "position": 2, "name": c['crumb'][1], "item": BASE + c['intl']},
         {"@type": "ListItem", "position": 3, "name": c['crumb'][2], "item": url}]}
