@@ -20,7 +20,9 @@ PAGES = {
           ('benjamin', 'Création d’entreprise'), ('benjamin', 'Indépendant ou profession libérale'), ('benjamin', 'Start-up'), ('benjamin', 'PME : comptabilité, fiscalité, paie'), ('benjamin', 'Autre question')],
   ui=dict(with_='Rendez-vous avec', facts=['30 minutes', 'En visio (Teams)', 'Confirmation par e-mail'], go='Voir les créneaux disponibles', note='La page de réservation s’ouvre dans un nouvel onglet. Une fois le créneau choisi, vous recevez une confirmation par e-mail.',
           noslot='Aucun créneau ne convient ?', see='Voir les disponibilités de', can_f='elle peut prendre ce premier échange.', can_m='il peut prendre ce premier échange.', or_='Ou contactez', direct='directement', call='téléphone', back='Changer de sujet', nojs='Accéder à la page de réservation'),
-  names=dict(rachel='Rachel Illouz', benjamin='Benjamin Haziza')),
+  names=dict(rachel='Rachel Illouz', benjamin='Benjamin Haziza'),
+  pole=dict(rachel='Pôle international · Implantation en France', benjamin='Pôle clients franco-français'),
+  role=dict(rachel='Associée · Expert-comptable', benjamin='Associé · Expert-comptable'), h2_eyebrow='Étape 1'),
  'en': dict(file='book-a-meeting.html', other='rendez-vous.html', shell='accountant-for-smes-france.html', lang='en', locale='en_US', home='french-accountant-paris.html',
   title='Book a meeting — Meyvin', desc='Book a free first 30-minute conversation with Rachel Illouz or Benjamin Haziza, the chartered-accountant partners of Meyvin.',
   crumb='Book a meeting', eyebrow='First conversation', h1='Book a meeting',
@@ -30,7 +32,9 @@ PAGES = {
           ('benjamin', 'Starting a company in France'), ('benjamin', 'Self-employed or liberal profession'), ('benjamin', 'Start-up'), ('benjamin', 'SME: accounting, tax, payroll'), ('rachel', 'Other question')],
   ui=dict(with_='Meeting with', facts=['30 minutes', 'By video call (Teams)', 'Confirmation by email'], go='See available times', note='The booking page opens in a new tab. Once you have chosen a time, you receive a confirmation by email.',
           noslot='No time that suits you?', see='See the availability of', can_f='she can take this first conversation.', can_m='he can take this first conversation.', or_='Or contact', direct='directly', call='call', back='Change topic', nojs='Open the booking page'),
-  names=dict(rachel='Rachel Illouz', benjamin='Benjamin Haziza')),
+  names=dict(rachel='Rachel Illouz', benjamin='Benjamin Haziza'),
+  pole=dict(rachel='International desk · Setting up in France', benjamin='French-market clients desk'),
+  role=dict(rachel='Partner · Chartered accountant', benjamin='Partner · Chartered accountant'), h2_eyebrow='Step 1'),
 }
 TEL = {'rachel': '33624126769', 'benjamin': '33761534670'}
 def esc(t): return html.escape(t, quote=False)
@@ -75,8 +79,14 @@ def build(k):
 '''
     crumb = f'<nav class="breadcrumb da-crumb" aria-label="{"Fil d’Ariane" if k == "fr" else "Breadcrumb"}"><a href="{c["home"]}">{"Accueil" if k == "fr" else "Home"}</a> <span aria-hidden="true">/</span> <span aria-current="page">{esc(c["crumb"])}</span></nav>'
     hero = f'<section class="seo-hero"><div class="container seo-hero__inner">{crumb}<p class="eyebrow">{esc(c["eyebrow"])}</p><h1>{esc(c["h1"])}</h1><p class="seo-hero__lead">{esc(c["lead"])}</p></div></section>'
-    topics = ''.join(f'<button type="button" class="rdv-topic" data-who="{w}">{esc(t)}</button>' for w, t in c['topics'])
-    body = (f'<section class="section"><div class="container"><div class="rdv" id="rdv"><div class="rdv-choose"><h2>{esc(c["h2"])}</h2><div class="rdv-topics">{topics}</div></div>'
+    def card(who):
+        tl = ''.join(f'<button type="button" class="rdv-topic" data-who="{w}">{esc(t)}</button>' for w, t in c['topics'] if w == who)
+        return (f'<article class="rdv-card"><div class="rdv-card__head"><img src="assets/team/{who}-480.jpg" width="480" height="480" alt="" loading="lazy" decoding="async">'
+                f'<div><p class="rdv-card__pole">{esc(c["pole"][who])}</p><h2>{esc(c["names"][who])}</h2><p class="rdv-card__role">{esc(c["role"][who])}</p></div></div>'
+                f'<div class="rdv-topics">{tl}</div></article>')
+    facts = ''.join(f'<li>{esc(x)}</li>' for x in c['ui']['facts'])
+    body = (f'<section class="section"><div class="container"><div class="rdv" id="rdv"><div class="rdv-choose"><div class="section__head"><p class="eyebrow">{esc(c["h2_eyebrow"])}</p><h2>{esc(c["h2"])}</h2></div>'
+            f'<div class="rdv-cards">{card("rachel")}{card("benjamin")}</div><ul class="rdv-facts">{facts}</ul></div>'
             f'<div class="rdv-panel" id="rdv-panel" hidden></div>'
             f'<noscript><p><a class="btn btn--primary" href="{SHARED}">{esc(ui["nojs"])}</a></p></noscript></div></div></section>')
     cfg = json.dumps({'links': LINKS, 'shared': SHARED, 'names': c['names'], 'tel': TEL, 'ui': ui, 'lang': k}, ensure_ascii=False)
@@ -91,11 +101,11 @@ def build(k):
   function show(who) {
     var other = who === 'rachel' ? 'benjamin' : 'rachel', url = who === 'rachel' ? rl : bl, tel = C.tel[who];
     var otherF = other === 'rachel' ? U.can_f : U.can_m;
-    panel.innerHTML = '<h2>' + U.with_ + ' ' + C.names[who] + '</h2><ul>' + U.facts.map(function (f) { return '<li>' + f + '</li>'; }).join('') + '</ul>' +
+    panel.innerHTML = '<div class="rdv-panel__ph"><img src="assets/team/' + who + '-480.jpg" width="480" height="480" alt="' + C.names[who] + '"></div><div class="rdv-panel__body"><h2>' + U.with_ + ' ' + C.names[who] + '</h2><ul>' + U.facts.map(function (f) { return '<li>' + f + '</li>'; }).join('') + '</ul>' +
       '<a class="btn btn--primary" href="' + url + '" target="_blank" rel="noopener">' + U.go + ' ↗</a><p class="rdv-note">' + U.note + '</p>' +
       '<p class="rdv-alt">' + U.noslot + ' <button type="button" data-who="' + other + '">' + U.see + ' ' + first(C.names[other]) + '</button> : ' + otherF + ' ' + U.or_ + ' ' + first(C.names[who]) + ' ' + U.direct + ' : ' +
       '<a href="tel:+' + tel + '">' + U.call + '</a> · <a href="https://wa.me/' + tel + '" target="_blank" rel="noopener">WhatsApp</a>.</p>' +
-      '<p><button type="button" class="rdv-back">' + U.back + '</button></p>';
+      '<p><button type="button" class="rdv-back">' + U.back + '</button></p></div>';
     panel.hidden = false; choose.hidden = true; panel.scrollIntoView({ block: 'nearest' });
   }
   document.addEventListener('click', function (e) {
