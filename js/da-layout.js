@@ -96,6 +96,50 @@
     return true;
   };
 
+  /* photos: a banner under the page header and image tiles in the "see also" block (royalty-free photos, see legal notice) */
+  const PHOTO = {
+    'comptabilite': 'tax', 'accounting-compliance-france': 'tax', 'tarif-expert-comptable': 'tax', 'accountant-fees-france': 'tax',
+    'itin-numero-fiscal-americain': 'tax', 'itin-us-taxpayer-number': 'tax',
+    'conseil-gestion': 'dashboard', 'management-reporting-france': 'dashboard',
+    'social-paie': 'meeting', 'payroll-hr-france': 'meeting',
+    'creation-juridique': 'signing', 'company-formation-legal-france': 'signing', 'creation-entreprise-france': 'signing', 'company-formation-france': 'signing',
+    'fiscalite': 'documents', 'french-tax-advisory': 'documents', 'immatriculation-tva-france': 'documents', 'vat-registration-france': 'documents',
+    'implantation-france': 'handshake', 'french-accountant-france': 'handshake', 'changer-expert-comptable': 'handshake', 'switch-accountant-france': 'handshake',
+    'expert-comptable-international': 'towers', 'international-accountant-france': 'towers',
+    'pole-franco-americain': 'eiffel', 'us-france-desk': 'eiffel',
+    'expert-comptable-pme': 'notebooks', 'accountant-for-smes-france': 'notebooks', 'notre-approche': 'notebooks', 'our-approach': 'notebooks',
+    'expert-comptable-startup': 'presenter', 'startup-accountant-france': 'presenter',
+    'expert-comptable-paris': 'team-cafe', 'chartered-accountant-paris': 'team-cafe',
+    'expert-comptable-pennylane': 'laptop', 'pennylane-accountant-france': 'laptop', 'facturation-electronique': 'laptop', 'e-invoicing-france': 'laptop',
+    'daf-externalise': 'suit', 'outsourced-cfo-france': 'suit', 'conseil-dirigeant': 'suit', 'owner-manager-advisory-france': 'suit',
+    'expert-comptable-en-ligne': 'bw-laptops', 'online-accountant-france': 'bw-laptops'
+  };
+  const photos = () => {
+    const nested = /\/(expertises|simulateurs|blog)\//.test(location.pathname);
+    const base = (nested ? '../' : '') + 'assets/photos/';
+    const key = (location.pathname.split('/').pop() || '').replace(/\.html$/, '');
+    const hero = [...main.children].find((e) => e.tagName === 'SECTION');
+    if (hero && PHOTO[key] && !main.querySelector('.page-photo')) {
+      const sec = document.createElement('section');
+      sec.className = 'page-photo';
+      sec.innerHTML = `<div class="container"><figure><img src="${base}${PHOTO[key]}-band.jpg" width="1600" height="560" alt="" decoding="async"></figure></div>`;
+      hero.insertAdjacentElement('afterend', sec);
+    }
+    main.querySelectorAll('.rb-related__card').forEach((card) => {
+      if (card.querySelector('.rb-related__ph')) return;
+      const target = (card.getAttribute('href') || '').split('#')[0].split('/').pop().replace(/\.html$/, '');
+      const img = PHOTO[target];
+      if (!img) return;
+      const ph = document.createElement('span');
+      ph.className = 'rb-related__ph';
+      ph.innerHTML = `<img src="${base}${img}-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async">`;
+      card.prepend(ph);
+      card.classList.add('has-photo');
+    });
+  };
+  const runPhotos = () => { photos(); setTimeout(photos, 1200); };
+  if (document.readyState === 'complete') setTimeout(runPhotos, 300); else window.addEventListener('load', () => setTimeout(runPhotos, 300));
+
   /* justified body copy on every inner page (long paragraphs and list items only; hero leads, labels, buttons and tools stay left-aligned) */
   const justify = () => {
     if (/\/simulateurs\//.test(location.pathname)) return;
