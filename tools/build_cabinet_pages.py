@@ -224,7 +224,7 @@ def main_partners(lang, t):
     checks = ''.join(f'<li>{x}</li>' for x in t['w_list'])
     welcome = f'''<section class="section cab-welcome"><div class="container cab-welcome__grid">
 <div class="cab-welcome__text"><h2>{t['w_h2']}</h2><p>{t['w_p'][0]}</p><p>{t['w_p'][1]}</p><ul class="cab-check">{checks}</ul></div>
-<aside class="cab-contact"><h3>{t['c_h3']}</h3><p>{t['c_p']}</p><p class="cab-contact__city">{t['c_city']}</p><ul class="cab-contact__list">{phones}<li><span>{t['c_mail']}</span> <a href="mailto:contact@meyvin.fr">contact@meyvin.fr</a></li></ul><a class="btn btn--primary" href="{BOOK}" target="_blank" rel="noopener" data-booking="general">{t['book']}</a></aside>
+<aside class="cab-contact"><h3>{t['c_h3']}</h3><p>{t['c_p']}</p><p class="cab-contact__city">{t['c_city']}</p><ul class="cab-contact__list">{phones}<li><span>{t['c_mail']}</span> <a href="mailto:contact@meyvin-experts.com">contact@meyvin-experts.com</a></li></ul><a class="btn btn--primary" href="{BOOK}" target="_blank" rel="noopener" data-booking="general">{t['book']}</a></aside>
 </div></section>'''
     return '\n'.join([
         f'<section class="cab-hero"><div class="container"><p class="eyebrow">{t["p_eyebrow"]}</p><h1>{t["p_h1"]}</h1><p class="cab-hero__lead">{t["hero_promise"]}</p><div class="cab-hero__actions"><a href="{BOOK}" target="_blank" rel="noopener" class="btn btn--primary" data-booking="general">{t["cta_btn"]}</a></div></div></section>',

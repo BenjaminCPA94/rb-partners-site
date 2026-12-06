@@ -367,7 +367,7 @@ def build(key):
             sections.append(wrap(f'<div class="faq-wrap"><div class="section__head"><p class="eyebrow">{esc(e)}</p><h2>{esc(h)}</h2></div><div class="faq-list">{fh}</div></div>', ' intl-faq'))
     body = '\n'.join(sections)
     hero = f'<section class="seo-hero"><div class="container seo-hero__inner">{crumb}<p class="eyebrow">{esc(c["eyebrow"])}</p><h1>{esc(c["h1"])}</h1><p class="seo-hero__lead">{esc(c["lead"])}</p><div class="seo-hero__actions"><a class="btn btn--primary" href="{c.get("cta_href", BOOK)}" data-booking="{"rachel" if c.get("cta_href") else "general"}">{esc(c["cta"])}</a></div></div></section>'
-    cta = f'<section class="expertise-cta"><div class="container"><h2>{esc(c["ctaH"])}</h2><p>{esc(c["ctaP"])}</p><a href="{BOOK}" target="_blank" rel="noopener" class="btn btn--primary" data-booking="general">{esc(c["cta"])}</a><a href="mailto:contact@meyvin.fr" class="btn btn--ghost">{esc(c["mail"])}</a></div></section>'
+    cta = f'<section class="expertise-cta"><div class="container"><h2>{esc(c["ctaH"])}</h2><p>{esc(c["ctaP"])}</p><a href="{BOOK}" target="_blank" rel="noopener" class="btn btn--primary" data-booking="general">{esc(c["cta"])}</a><a href="mailto:contact@meyvin-experts.com" class="btn btn--ghost">{esc(c["mail"])}</a></div></section>'
     main = f'<main id="contenu">\n{hero}\n{body}\n{cta}\n</main>\n'
     skip = '<a class="skip" href="#contenu">' + ('Skip to content' if k == 'en' else 'Aller au contenu') + '</a>'
     page = head + '<body>' + skip + '\n' + header + '\n' + main + footer + '\n<script src="js/main.js"></script>\n</body>\n</html>\n'

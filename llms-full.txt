@@ -6,9 +6,9 @@
 URL: https://benjamincpa94.github.io/rb-partners-site/
 Description: Cabinet d'expertise comptable à Paris pour indépendants, entreprises, start-up et sociétés étrangères : comptabilité, fiscalité, paie et implantation en France.
 
-Expertise comptable · Paris & international
+Cabinet d’expertise comptable · Paris
 
-## Expertise comptable France & international
+## Vos experts-comptables en France
 Meyvin accompagne les dirigeants et entrepreneurs en France, ainsi que les sociétés et particuliers étrangers qui s’y installent : comptabilité, fiscalité, paie et conseil, en français comme en anglais. Vous échangez directement avec l’un de nos deux associés experts-comptables.
 - 01 Un lien direct avec les associés
 - 02 Un accompagnement FR / EN
@@ -43,7 +43,7 @@ Vous souhaitez discuter d’un projet ?
 
 ### Parlons de votre projet.
 Un premier échange de 30 minutes, sans engagement, avec l’un des deux associés.
-Ou écrivez à contact@meyvin.fr . Rachel : 06 24 12 67 69 · Benjamin : 07 61 53 46 70
+Ou écrivez à contact@meyvin-experts.com . Rachel : 06 24 12 67 69 · Benjamin : 07 61 53 46 70
 
 ---
 
@@ -51,9 +51,9 @@ Ou écrivez à contact@meyvin.fr . Rachel : 06 24 12 67 69 · Benjamin : 07 61 5
 URL: https://benjamincpa94.github.io/rb-partners-site/french-accountant-paris.html
 Description: French accounting firm supporting entrepreneurs, start-ups, SMEs and foreign companies setting up and operating in France.
 
-French accounting · Paris & international
+Accounting firm · Paris
 
-## Accounting expertise France & international
+## Your chartered accountants in France
 Meyvin supports business owners and entrepreneurs in France, as well as foreign companies and individuals who settle there: accounting, tax, payroll and advisory, in French and in English. You deal directly with one of our two partners, who are chartered accountants.
 - 01 A direct line to the partners
 - 02 French / English support
@@ -88,7 +88,7 @@ Would you like to discuss a project?
 
 ### Let’s talk about your project.
 A first 30-minute conversation, free of obligation, with one of the two partners.
-Or write to contact@meyvin.fr . Rachel: 06 24 12 67 69 · Benjamin: 07 61 53 46 70
+Or write to contact@meyvin-experts.com . Rachel: 06 24 12 67 69 · Benjamin: 07 61 53 46 70
 
 ---
 
@@ -117,6 +117,10 @@ Associée · Expert-comptable
 Elle accompagne les sociétés et les particuliers étrangers qui s’installent en France.
 Rachel a exercé dans des cabinets internationaux, auprès de sociétés européennes, américaines et asiatiques qui s’implantaient en France. Elle connaît les questions d’une maison mère : quelle structure choisir, qui fait quoi sur place, comment rendre compte de la filiale au siège. Elle est votre interlocutrice pour la comptabilité, la fiscalité et la paie de votre entité française, en français comme en anglais.
 
+#### Parcours
+- Cabinets d’expertise comptable internationaux Accompagnement de sociétés européennes, américaines et asiatiques qui s’implantent et se développent en France.
+- Meyvin Associée, expert-comptable inscrite au tableau de l’Ordre.
+
 #### Elle vous accompagne sur
 - Votre implantation : filiale, succursale ou bureau de liaison
 - Comptabilité, fiscalité et TVA de votre entité française
@@ -134,12 +138,17 @@ Titre
 Expert-comptable inscrite au tableau de l’Ordre
 Langues
 Français, anglais
+Formation
+ENOES, l’école de l’expertise comptable et de l’audit
 Pôle clients franco-français
 
 ### Benjamin Haziza
 Associé · Expert-comptable
 Il accompagne les dirigeants et entrepreneurs en France, de la création de la société au suivi quotidien.
 Benjamin a débuté chez Ernst & Young, en audit auprès de grands comptes, avant de se tourner vers l’expertise comptable et l’accompagnement des entrepreneurs. Il suit aujourd’hui des créateurs d’entreprise, des indépendants, des professions libérales et des start-up, du choix de la structure jusqu’au pilotage au quotidien : comptabilité, fiscalité, paie et trésorerie.
+- Ernst & Young (EY) Audit de grands comptes.
+- Expertise comptable Accompagnement d’entrepreneurs, d’indépendants et de start-up.
+- Meyvin Associé, expert-comptable inscrit au tableau de l’Ordre.
 
 #### Il vous accompagne sur
 - La création de votre société : choix de la structure et formalités
@@ -197,6 +206,10 @@ Partner · Chartered accountant
 She supports foreign companies and individuals settling in France.
 Rachel worked in international firms, with European, American and Asian companies setting up in France. She knows the questions a parent company asks: which structure to choose, who does what on the ground, how to report the subsidiary back to head office. She is your contact for the accounting, tax and payroll of your French entity, in French and in English.
 
+#### Background
+- International accounting firms Support for European, American and Asian companies setting up and growing in France.
+- Meyvin Partner, chartered accountant registered with the Ordre des experts-comptables.
+
 #### She supports you with
 - Your set-up: subsidiary, branch or liaison office
 - Accounting, tax and VAT for your French entity
@@ -214,11 +227,15 @@ Title
 Chartered accountant registered with the Ordre des experts-comptables
 Languages
 French, English
+Education
+ENOES, the school of chartered accountancy and audit
 French-market clients desk
 
 ### Benjamin Haziza
 He supports business owners and entrepreneurs in France, from company creation to day-to-day follow-up.
 Benjamin began his career at Ernst & Young, in audit for large corporate clients, before moving into chartered accountancy and support for entrepreneurs. Today he follows founders, self-employed professionals, liberal professions and start-ups, from choosing the structure to day-to-day steering: accounting, tax, payroll and cash.
+- Ernst & Young (EY) Audit of large corporate clients.
+- Chartered accountancy Support for entrepreneurs, self-employed professionals and start-ups.
 
 #### He supports you with
 - Setting up your company: choice of structure and formalities

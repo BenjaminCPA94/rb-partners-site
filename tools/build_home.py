@@ -54,8 +54,8 @@ TXT = {
  'Facturation électronique': 'E-invoicing', 'Ressources': 'Resources', 'Blog': 'Blog', 'Simulateurs': 'Calculators',
  'Tarifs d’un expert-comptable': 'Accountant fees', 'Changer d’expert-comptable': 'Switching accountants', 'Expert-comptable en ligne': 'Online accountant',
  'Parlons de votre projet': 'Let’s talk about your project',
- 'Expertise comptable · Paris & international': 'French accounting · Paris & international',
- 'Vos experts-comptables': 'Your chartered accountants', 'en France et à&nbsp;l’international': 'in France and internationally',
+ 'Cabinet d’expertise comptable · Paris': 'Accounting firm · Paris',
+ 'Vos experts-comptables': 'Your chartered accountants', 'en France': 'in France',
  'Meyvin accompagne les dirigeants et entrepreneurs en France, ainsi que les sociétés et particuliers étrangers qui s’y installent : comptabilité, fiscalité, paie et conseil, en français comme en anglais. Vous échangez directement avec l’un de nos deux associés experts-comptables.':
    'Meyvin supports business owners and entrepreneurs in France, as well as foreign companies and individuals who settle there: accounting, tax, payroll and advisory, in French and in English. You deal directly with one of our two partners, who are chartered accountants.',
  'Prendre rendez-vous': 'Book an appointment', 'Un associé.': 'One partner.', 'Pas un numéro de dossier.': 'Not a file number.',
@@ -100,7 +100,7 @@ TXT = {
  'Indépendants d’esprit. Partenaires de votre avenir.': 'Independent in spirit. Partners in your future.', 'Tout en haut ↑': 'Back to top ↑',
  'Meyvin · Expertise comptable à Paris': 'Meyvin · French accounting in Paris', 'Mentions légales': 'Legal notice', 'Confidentialité': 'Privacy',
 }
-SAME = {'International', 'Contact', 'WhatsApp', 'Rachel · 06 24 12 67 69', 'Benjamin · 07 61 53 46 70', 'Paris, France', 'RI', 'BH', 'M', 'Meyvin', 'meyvin', 'Rachel Illouz', 'Benjamin Haziza', 'contact@meyvin.fr', '©', '2026', '↗', '/', '.', 'FR', 'EN', 'International ↗', '48°51′ N — 2°21′ E', '01', '02', '03', '04', '05', '06', '−', '+'}
+SAME = {'International', 'Contact', 'WhatsApp', 'Rachel · 06 24 12 67 69', 'Benjamin · 07 61 53 46 70', 'Paris, France', 'RI', 'BH', 'M', 'Meyvin', 'meyvin', 'Rachel Illouz', 'Benjamin Haziza', 'contact@meyvin-experts.com', '©', '2026', '↗', '/', '.', 'FR', 'EN', 'International ↗', '48°51′ N — 2°21′ E', '01', '02', '03', '04', '05', '06', '−', '+'}
 ATTR = {
  'Rachel Illouz et Benjamin Haziza, associés du cabinet Meyvin': 'Rachel Illouz and Benjamin Haziza, partners of Meyvin',
  'Portrait de Rachel Illouz': 'Portrait of Rachel Illouz', 'Portrait de Benjamin Haziza': 'Portrait of Benjamin Haziza',

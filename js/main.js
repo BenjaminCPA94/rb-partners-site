@@ -183,7 +183,7 @@ document.addEventListener('rb:content-upgraded', () => {
 
 // Contact form — submits the lead by email via FormSubmit (formsubmit.co), a
 // zero-backend relay: the first real submission triggers a one-time
-// confirmation link sent to contact@meyvin.fr that must be clicked to
+// confirmation link sent to contact@meyvin-experts.com that must be clicked to
 // activate delivery. Falls back to a pre-filled mailto: draft if the
 // request fails (offline, relay down, confirmation not yet done), so a
 // lead is never silently lost.
@@ -206,12 +206,12 @@ if (form) {
         ? `Name: ${data.get('name')}\nEmail: ${data.get('email')}\nCompany: ${company}\n\nMessage:\n${data.get('message')}`
         : `Nom : ${data.get('name')}\nEmail : ${data.get('email')}\nSociété : ${company}\n\nMessage :\n${data.get('message')}`;
       status.textContent = window.rbI18n ? window.rbI18n.get('form.fallback') : (lang === 'en' ? 'Your email app will open with your request pre-filled.' : 'Votre messagerie va s’ouvrir avec votre demande préremplie.');
-      window.location.href = `mailto:contact@meyvin.fr?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = `mailto:contact@meyvin-experts.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     };
 
     if (submitBtn) submitBtn.disabled = true;
     try {
-      const res = await fetch('https://formsubmit.co/ajax/contact@meyvin.fr', {
+      const res = await fetch('https://formsubmit.co/ajax/contact@meyvin-experts.com', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({

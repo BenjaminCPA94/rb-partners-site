@@ -30,6 +30,7 @@ C = {
       scope_h='Elle vous accompagne sur',
       scope=['Votre implantation : filiale, succursale ou bureau de liaison', 'Comptabilité, fiscalité et TVA de votre entité française', 'Paie et obligations sociales des équipes en France', 'Reporting vers le siège, en français et en anglais', 'Coordination avec vos équipes et conseils à l’étranger', 'Les sociétés et particuliers américains : implantation en France, avec le <a href="pole-franco-americain.html">pôle franco-américain</a>'],
       for_h='Pour vous si vous êtes', tags=['Société étrangère', 'Filiale d’un groupe', 'Bureau de liaison', 'Société ou particulier américain'],
+      path=[('Cabinets d’expertise comptable internationaux', 'Accompagnement de sociétés européennes, américaines et asiatiques qui s’implantent et se développent en France.'), ('Meyvin', 'Associée, expert-comptable inscrite au tableau de l’Ordre.')], edu='ENOES, l’école de l’expertise comptable et de l’audit',
       title='Expert-comptable inscrite au tableau de l’Ordre', langs='Français, anglais',
       call='Appeler Rachel', tel='33624126769', wa='Bonjour%20Rachel%2C%20je%20vous%20contacte%20depuis%20le%20site%20Meyvin.', li='https://www.linkedin.com/in/rachel-illouz-42932b14a/'),
     benjamin=dict(name='Benjamin Haziza', role='Associé · Expert-comptable', alt='Portrait de Benjamin Haziza, associé',
@@ -39,9 +40,10 @@ C = {
       scope_h='Il vous accompagne sur',
       scope=['La création de votre société : choix de la structure et formalités', 'Comptabilité, TVA et déclarations fiscales', 'Pilotage : tableaux de bord et suivi de trésorerie', 'Votre rémunération et celle de vos associés', 'La structuration financière de votre croissance', 'La paie et les obligations sociales, dès la première embauche'],
       for_h='Pour vous si vous êtes', tags=['Créateur d’entreprise', 'Indépendant', 'Profession libérale', 'Start-up'],
+      path=[('Ernst &amp; Young (EY)', 'Audit de grands comptes.'), ('Expertise comptable', 'Accompagnement d’entrepreneurs, d’indépendants et de start-up.'), ('Meyvin', 'Associé, expert-comptable inscrit au tableau de l’Ordre.')], edu='',
       title='Expert-comptable inscrit au tableau de l’Ordre', langs='Français, anglais',
       call='Appeler Benjamin', tel='33761534670', wa='Bonjour%20Benjamin%2C%20je%20vous%20contacte%20depuis%20le%20site%20Meyvin.', li='https://www.linkedin.com/in/benjamin-haziza-924981185/')),
-  f_title='Titre', f_lang='Langues', linkedin='LinkedIn ↗',
+  f_title='Titre', f_lang='Langues', f_edu='Formation', path_h='Parcours', linkedin='LinkedIn ↗',
   m_eyebrow='Qui contacter ?', m_h2='Selon votre situation, un associé vous accompagne.',
   match=[('Je crée mon entreprise', 'Votre interlocuteur : Benjamin Haziza', '#benjamin', 'Voir le profil'),
          ('Indépendant ou profession libérale', 'Votre interlocuteur : Benjamin Haziza', '#benjamin', 'Voir le profil'),
@@ -79,6 +81,7 @@ C = {
       scope_h='She supports you with',
       scope=['Your set-up: subsidiary, branch or liaison office', 'Accounting, tax and VAT for your French entity', 'Payroll and social obligations for your teams in France', 'Reporting to head office, in French and in English', 'Coordination with your teams and advisers abroad', 'American companies and individuals: setting up in France, with the <a href="us-france-desk.html">US–France desk</a>'],
       for_h='For you if you are', tags=['A foreign company', 'A group subsidiary', 'A liaison office', 'An American company or individual'],
+      path=[('International accounting firms', 'Support for European, American and Asian companies setting up and growing in France.'), ('Meyvin', 'Partner, chartered accountant registered with the Ordre des experts-comptables.')], edu='ENOES, the school of chartered accountancy and audit',
       title='Chartered accountant registered with the Ordre des experts-comptables', langs='French, English',
       call='Call Rachel', tel='33624126769', wa='Hello%20Rachel%2C%20I%20am%20contacting%20you%20from%20the%20Meyvin%20website.', li='https://www.linkedin.com/in/rachel-illouz-42932b14a/'),
     benjamin=dict(name='Benjamin Haziza', role='Partner · Chartered accountant', alt='Portrait of Benjamin Haziza, partner',
@@ -88,9 +91,10 @@ C = {
       scope_h='He supports you with',
       scope=['Setting up your company: choice of structure and formalities', 'Accounting, VAT and tax filings', 'Steering: dashboards and cash-flow monitoring', 'Your pay and that of your co-founders', 'Financial structuring of your growth', 'Payroll and social obligations, from your first hire'],
       for_h='For you if you are', tags=['A founder', 'Self-employed', 'A liberal profession', 'A start-up'],
+      path=[('Ernst &amp; Young (EY)', 'Audit of large corporate clients.'), ('Chartered accountancy', 'Support for entrepreneurs, self-employed professionals and start-ups.'), ('Meyvin', 'Partner, chartered accountant registered with the Ordre des experts-comptables.')], edu='',
       title='Chartered accountant registered with the Ordre des experts-comptables', langs='French, English',
       call='Call Benjamin', tel='33761534670', wa='Hello%20Benjamin%2C%20I%20am%20contacting%20you%20from%20the%20Meyvin%20website.', li='https://www.linkedin.com/in/benjamin-haziza-924981185/')),
-  f_title='Title', f_lang='Languages', linkedin='LinkedIn ↗',
+  f_title='Title', f_lang='Languages', f_edu='Education', path_h='Background', linkedin='LinkedIn ↗',
   m_eyebrow='Who to contact?', m_h2='Depending on your situation, a partner supports you.',
   match=[('I am starting my business', 'Your contact: Benjamin Haziza', '#benjamin', 'See profile'),
          ('Self-employed or liberal profession', 'Your contact: Benjamin Haziza', '#benjamin', 'See profile'),
@@ -126,10 +130,11 @@ def build(lang):
         return (f'<article class="cab-person" id="{k}">\n'
                 f'<div class="cab-person__ph"><img src="assets/team/{k}.jpg" srcset="assets/team/{k}-480.jpg 480w, assets/team/{k}.jpg 900w" sizes="(max-width:760px) 100vw, 300px" width="900" height="900" loading="lazy" decoding="async" alt="{d["alt"]}"></div>\n'
                 f'<div class="cab-person__body">\n<p class="cab-person__pole">{d["pole"]}</p>\n<h2>{d["name"]}</h2>\n<p class="cab-person__role">{d["role"]}</p>\n<p class="cab-person__promise">{d["promise"]}</p>\n<p class="cab-person__bio">{d["bio"]}</p>\n'
+                f'<div class="cab-person__path"><h3>{c["path_h"]}</h3><ol>' + ''.join(f'<li><b>{t}</b><span>{x}</span></li>' for t, x in d['path']) + '</ol></div>\n'
                 f'<div class="cab-person__cols"><div><h3>{d["scope_h"]}</h3><ul class="cab-scope">' + ''.join(f'<li>{x}</li>' for x in d['scope']) + f'</ul></div>'
                 f'<div><h3>{d["for_h"]}</h3><ul class="cab-tags">' + ''.join(f'<li>{x}</li>' for x in d['tags']) + f'</ul>'
-                f'<dl class="cab-facts"><div><dt>{c["f_title"]}</dt><dd>{d["title"]}</dd></div><div><dt>{c["f_lang"]}</dt><dd>{d["langs"]}</dd></div></dl></div></div>\n'
-                f'<div class="cab-actions">{book("btn btn--primary btn--sm", k)}<a class="cab-link" href="tel:+{d["tel"]}">{d["call"]}</a>'
+                f'<dl class="cab-facts"><div><dt>{c["f_title"]}</dt><dd>{d["title"]}</dd></div><div><dt>{c["f_lang"]}</dt><dd>{d["langs"]}</dd></div>' + (f'<div><dt>{c["f_edu"]}</dt><dd>{d["edu"]}</dd></div>' if d['edu'] else '') + f'</dl></div></div>\n'
+                f'<div class="cab-actions">{book("btn btn--primary btn--sm", k)}'
                 f'<a class="cab-wa" href="https://wa.me/{d["tel"]}?text={d["wa"]}" target="_blank" rel="noopener" aria-label="WhatsApp {first}">{svg}WhatsApp</a>'
                 f'<a class="cab-link" href="{d["li"]}" target="_blank" rel="noopener">{c["linkedin"]}</a></div>\n</div>\n</article>')
     duo = f'<section class="section cab-duo-section"><div class="container"><div class="cab-duo">{card("rachel")}{card("benjamin")}</div></div></section>'
