@@ -27,7 +27,7 @@
       <div class="hero__grid">
         <div>
           <p class="eyebrow">Expertise comptable · Paris &amp; international</p>
-          <h1>Expertise comptable<br><u>France &amp; international</u></h1>
+          <h1>Vos experts-comptables<br><u>en France et à&nbsp;l’international</u></h1>
           <p class="hero__lead">Meyvin accompagne les dirigeants et entrepreneurs en France, ainsi que les sociétés et particuliers étrangers qui s’y installent : comptabilité, fiscalité, paie et conseil, en français comme en anglais. Vous échangez directement avec l’un de nos deux associés experts-comptables.</p>
           <a class="btn btn--soft" href="rendez-vous.html" data-booking="general">Prendre rendez-vous <i>↗</i></a>
         </div>

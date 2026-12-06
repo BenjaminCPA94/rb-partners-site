@@ -55,7 +55,7 @@ TXT = {
  'Tarifs d’un expert-comptable': 'Accountant fees', 'Changer d’expert-comptable': 'Switching accountants', 'Expert-comptable en ligne': 'Online accountant',
  'Parlons de votre projet': 'Let’s talk about your project',
  'Expertise comptable · Paris & international': 'French accounting · Paris & international',
- 'Expertise comptable': 'Accounting expertise', 'France & international': 'France & international',
+ 'Vos experts-comptables': 'Your chartered accountants', 'en France et à&nbsp;l’international': 'in France and internationally',
  'Meyvin accompagne les dirigeants et entrepreneurs en France, ainsi que les sociétés et particuliers étrangers qui s’y installent : comptabilité, fiscalité, paie et conseil, en français comme en anglais. Vous échangez directement avec l’un de nos deux associés experts-comptables.':
    'Meyvin supports business owners and entrepreneurs in France, as well as foreign companies and individuals who settle there: accounting, tax, payroll and advisory, in French and in English. You deal directly with one of our two partners, who are chartered accountants.',
  'Prendre rendez-vous': 'Book an appointment', 'Un associé.': 'One partner.', 'Pas un numéro de dossier.': 'Not a file number.',

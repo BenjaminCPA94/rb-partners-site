@@ -575,3 +575,16 @@ html .cab-duo { gap: 0 !important; }
   html .section__head { margin-bottom: 24px !important; }
   html .cab-person { padding-top: 32px !important; padding-bottom: 32px !important; }
 }
+
+/* colour on inner pages: tinted banner, stronger alternate sections, accent rules (palette: navy #102b57, cobalt #2856d8, light blue #c5dcff) */
+html .seo-hero, html .mission-hero, html .expertise-banner, html .article-banner, html .page-hero, html .simulator-hero, html .cab-hero { position: relative; background: linear-gradient(115deg, #d7e5fd 0%, #e8f0fe 48%, #f6f9ff 100%) !important; border-bottom: 0 !important; }
+html .seo-hero::after, html .mission-hero::after, html .expertise-banner::after, html .article-banner::after, html .page-hero::after, html .simulator-hero::after, html .cab-hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: linear-gradient(90deg, var(--accent) 0%, #7aa2f0 45%, rgba(122, 162, 240, 0) 100%); }
+html .seo-hero h1, html .mission-hero h1, html .expertise-banner h1, html .article-banner h1, html .page-hero h1, html .simulator-hero h1, html .cab-hero h1 { color: var(--navy-900); }
+html .section--cream, html section.section--cream { background: #e9f0fc !important; }
+html .rb-related { background: #f1f6ff !important; }
+html .us-card, html .us-why, html .us-step, html .seo-point, html .rb-related__card, html .seo-depth-card { border-top: 2px solid var(--accent) !important; }
+html .da-assure { border-top-color: rgba(40, 86, 216, .28) !important; }
+html .section__head .eyebrow:not(.eyebrow--light), html .cab-hero .eyebrow, html .seo-hero .eyebrow { color: var(--accent); }
+html .cab-values { background: #e9f0fc; padding-top: 12px !important; padding-bottom: 44px !important; }
+html .cab-values ul { border-top-color: rgba(40, 86, 216, .3); }
+html .cab-welcome { padding-bottom: 40px !important; }
