@@ -551,3 +551,27 @@ html body main .is-justify.is-justify.is-justify.is-justify[class*="lead"] { hyp
 .rdv-back { margin-top: 22px; }
 @media (max-width: 900px) { .rdv-cards { grid-template-columns: 1fr; gap: 48px; } .rdv-panel { grid-template-columns: 1fr; gap: 28px; } .rdv-panel__ph { max-width: 280px; } }
 .rdv-panel[hidden], .rdv-choose[hidden] { display: none; }
+
+/* tighter vertical rhythm on every inner page */
+html main > section.section, html main section.section, html .section { padding-top: 52px !important; padding-bottom: 52px !important; }
+html .sc-section { padding-top: 52px !important; padding-bottom: 52px !important; }
+html .seo-hero, html .mission-hero, html .expertise-banner, html .article-banner, html .page-hero, html .simulator-hero { padding-top: 52px !important; padding-bottom: 36px !important; }
+html .cab-hero { padding-top: 52px !important; padding-bottom: 28px !important; }
+html .expertise-cta, html .mission-final, html .cta-final { padding-top: 60px !important; padding-bottom: 60px !important; }
+html .rb-related { padding-top: 44px !important; padding-bottom: 44px !important; }
+html .mission-scope, html .mission-client-questions, html .mission-promise, html .mission-deliverables, html .mission-process, html .mission-lanes, html .mission-situations, html .mission-engagement, html .mission-faq { padding-top: 52px !important; padding-bottom: 52px !important; }
+html .article-body { padding-top: 44px !important; padding-bottom: 64px !important; }
+html .simulator-body { padding-top: 44px !important; padding-bottom: 44px !important; }
+html .section__head { margin-bottom: 34px !important; }
+html .da-assure { margin-top: 28px !important; }
+html .cab-values { padding-bottom: 52px !important; }
+html .cab-person { padding-top: 44px !important; padding-bottom: 44px !important; }
+html .cab-duo { gap: 0 !important; }
+@media (max-width: 760px) {
+  html main > section.section, html main section.section, html .section, html .sc-section { padding-top: 34px !important; padding-bottom: 34px !important; }
+  html .seo-hero, html .mission-hero, html .expertise-banner, html .article-banner, html .page-hero, html .simulator-hero, html .cab-hero { padding-top: 34px !important; padding-bottom: 24px !important; }
+  html .expertise-cta, html .mission-final, html .cta-final { padding-top: 40px !important; padding-bottom: 40px !important; }
+  html .rb-related { padding-top: 32px !important; padding-bottom: 32px !important; }
+  html .section__head { margin-bottom: 24px !important; }
+  html .cab-person { padding-top: 32px !important; padding-bottom: 32px !important; }
+}
