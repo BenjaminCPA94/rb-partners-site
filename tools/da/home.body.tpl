@@ -45,6 +45,19 @@
     </div>
   </section>
 
+  <section class="sec profiles" id="profils">
+    <div class="wrap">
+      <div class="sec__head"><div><p class="label">Votre profil</p><h2>Quel est votre profil ?</h2></div><p>Choisissez la situation qui ressemble à la vôtre : vous arrivez directement sur la page qui vous concerne.</p></div>
+      <div class="pf rv">
+        <a class="pf__card" href="creation-entreprise-france.html"><span class="pf__ph"><img src="assets/photos/signing-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="pf__t">Créateur d’entreprise<i aria-hidden="true">↗</i></span></a>
+        <a class="pf__card" href="expert-comptable-pme.html"><span class="pf__ph"><img src="assets/photos/notebooks-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="pf__t">Dirigeant de PME<i aria-hidden="true">↗</i></span></a>
+        <a class="pf__card" href="expert-comptable-startup.html"><span class="pf__ph"><img src="assets/photos/presenter-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="pf__t">Start-up<i aria-hidden="true">↗</i></span></a>
+        <a class="pf__card" href="expert-comptable-international.html"><span class="pf__ph"><img src="assets/photos/towers-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="pf__t">Société étrangère<i aria-hidden="true">↗</i></span></a>
+        <a class="pf__card" href="pole-franco-americain.html"><span class="pf__ph"><img src="assets/photos/eiffel-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="pf__t">Société ou particulier américain<i aria-hidden="true">↗</i></span></a>
+      </div>
+    </div>
+  </section>
+
   <section class="sec cabinet" id="cabinet">
     <div class="wrap cabinet__grid">
       <div class="cabinet__text">
@@ -69,19 +82,13 @@
         <div><p class="label">02 / Nos expertises</p><h2>Nos domaines d’expertise.</h2></div>
         <p>Tout ce qui fait la vie administrative et financière d’une entreprise, réuni dans un seul cabinet.</p>
       </div>
-      <div class="acc rv">
-        <details><summary><small>01</small><h3>Comptabilité &amp; fiscalité</h3><i aria-hidden="true"></i></summary>
-          <div class="acc__body"><span>Comptabilité et fiscalité courantes</span><p>Tenue de la comptabilité, déclarations de TVA, acomptes d’impôt sur les sociétés, comptes annuels et liasse fiscale.</p><a class="link" href="expertises/comptabilite.html">Découvrir <i>↗</i></a></div></details>
-        <details><summary><small>02</small><h3>Pilotage &amp; reporting</h3><i aria-hidden="true"></i></summary>
-          <div class="acc__body"><p>Suivi de trésorerie, tableaux de bord, budget et prévisionnel, commentés avec vous lors de rendez-vous réguliers.</p><a class="link" href="expertises/conseil-gestion.html">Découvrir <i>↗</i></a></div></details>
-        <details><summary><small>03</small><h3>Social &amp; ressources humaines</h3><i aria-hidden="true"></i></summary>
-          <div class="acc__body"><p>Bulletins de paie, déclarations sociales, contrats de travail et formalités d’embauche.</p><a class="link" href="expertises/social-paie.html">Découvrir <i>↗</i></a></div></details>
-        <details><summary><small>04</small><h3>Juridique &amp; création</h3><i aria-hidden="true"></i></summary>
-          <div class="acc__body"><p>Choix de la forme juridique, création de la société, approbation annuelle des comptes et formalités courantes.</p><a class="link" href="expertises/creation-juridique.html">Découvrir <i>↗</i></a></div></details>
-        <details><summary><small>05</small><h3>Conseil au dirigeant</h3><i aria-hidden="true"></i></summary>
-          <div class="acc__body"><p>Rémunération du dirigeant, dividendes, holding : des décisions chiffrées avant d’être prises.</p><a class="link" href="conseil-dirigeant.html">Découvrir <i>↗</i></a></div></details>
-        <details><summary><small>06</small><h3>Facturation électronique</h3><i aria-hidden="true"></i></summary>
-          <div class="acc__body"><p>Choix de la plateforme, paramétrage et organisation de vos flux de facturation pour la réforme.</p><a class="link" href="facturation-electronique.html">Découvrir <i>↗</i></a></div></details>
+      <div class="tiles rv">
+        <a class="tile" href="expertises/comptabilite.html"><span class="tile__ph"><img src="assets/photos/tax-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><small>01</small><h3>Comptabilité &amp; fiscalité</h3><p>Tenue de la comptabilité, déclarations de TVA, acomptes d’impôt sur les sociétés, comptes annuels et liasse fiscale.</p><em>Découvrir <i>↗</i></em></span></a>
+        <a class="tile" href="expertises/conseil-gestion.html"><span class="tile__ph"><img src="assets/photos/dashboard-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><small>02</small><h3>Pilotage &amp; reporting</h3><p>Suivi de trésorerie, tableaux de bord, budget et prévisionnel, commentés avec vous lors de rendez-vous réguliers.</p><em>Découvrir <i>↗</i></em></span></a>
+        <a class="tile" href="expertises/social-paie.html"><span class="tile__ph"><img src="assets/photos/meeting-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><small>03</small><h3>Social &amp; ressources humaines</h3><p>Bulletins de paie, déclarations sociales, contrats de travail et formalités d’embauche.</p><em>Découvrir <i>↗</i></em></span></a>
+        <a class="tile" href="expertises/creation-juridique.html"><span class="tile__ph"><img src="assets/photos/signing-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><small>04</small><h3>Juridique &amp; création</h3><p>Choix de la forme juridique, création de la société, approbation annuelle des comptes et formalités courantes.</p><em>Découvrir <i>↗</i></em></span></a>
+        <a class="tile" href="conseil-dirigeant.html"><span class="tile__ph"><img src="assets/photos/suit-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><small>05</small><h3>Conseil au dirigeant</h3><p>Rémunération du dirigeant, dividendes, holding : des décisions chiffrées avant d’être prises.</p><em>Découvrir <i>↗</i></em></span></a>
+        <a class="tile" href="facturation-electronique.html"><span class="tile__ph"><img src="assets/photos/laptop-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><small>06</small><h3>Facturation électronique</h3><p>Choix de la plateforme, paramétrage et organisation de vos flux de facturation pour la réforme.</p><em>Découvrir <i>↗</i></em></span></a>
       </div>
     </div>
   </section>

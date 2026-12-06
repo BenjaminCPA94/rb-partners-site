@@ -21,16 +21,27 @@ PHOTO = {
  'daf-externalise': 'suit', 'outsourced-cfo-france': 'suit', 'conseil-dirigeant': 'suit', 'owner-manager-advisory-france': 'suit',
  'expert-comptable-en-ligne': 'bw-laptops', 'online-accountant-france': 'bw-laptops',
 }
+BLOG = {
+ 'prix-transfert-reporting': 'towers', 'transfer-pricing-france': 'towers',
+ 'cotisations-sociales-paie': 'meeting', 'payroll-social-contributions-watch': 'meeting',
+ 'creer-entreprise-france': 'signing', 'starting-a-company-in-france': 'signing',
+ 'loi-de-finances-entreprises': 'news', 'finance-law-changes-france': 'news',
+ 'implantation-structure-etrangere': 'handshake', 'setting-up-foreign-structure-france': 'handshake',
+ 'facturation-electronique': 'laptop', 'e-invoicing-reform-france': 'laptop',
+ 'index': 'news', 'index-en': 'news',
+}
 n = 0
 for f in subprocess.check_output(['git', 'ls-files', '*.html']).decode().split():
     key = os.path.basename(f)[:-5]
+    isblog = f.startswith('blog/')
+    PH = BLOG if isblog else PHOTO
     s = open(f, encoding='utf-8').read(); o = s
     pre = '../' if f.startswith(('expertises/', 'blog/', 'simulateurs/')) else ''
     base = pre + 'assets/photos/'
-    if key in PHOTO and 'class="page-photo"' not in s and '<main' in s:
+    if key in PH and 'class="page-photo"' not in s and '<main' in s:
         m = re.search(r'<main[^>]*>\s*(<section\b.*?</section>)', s, re.S)
         if m:
-            band = f'\n<section class="page-photo"><div class="container"><figure><img src="{base}{PHOTO[key]}-band.jpg" width="1400" height="490" alt="" decoding="async"></figure></div></section>'
+            band = f'\n<section class="page-photo"><div class="container"><figure><img src="{base}{PH[key]}-band.jpg" width="1400" height="490" alt="" decoding="async"></figure></div></section>'
             s = s[:m.end()] + band + s[m.end():]
     def tile(m):
         card = m.group(0)
@@ -41,6 +52,16 @@ for f in subprocess.check_output(['git', 'ls-files', '*.html']).decode().split()
         head_end = card.index('>') + 1
         card = card[:head_end - 1].replace('class="rb-related__card', 'class="rb-related__card has-photo', 1) + '>' + f'<span class="rb-related__ph"><img src="{base}{PHOTO[tgt]}-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span>' + card[head_end:]
         return card
+    if f in ('blog/index.html', 'blog/index-en.html'):
+        def bcard(m):
+            tag = m.group(0)
+            if 'has-photo' in tag: return tag
+            href = re.search(r'href="([^"]*)"', tag).group(1)
+            tgt = os.path.basename(href)[:-5]
+            if tgt not in BLOG: return tag
+            tag = tag.replace('blog-card', 'blog-card has-photo', 1)
+            return tag + f'<span class="blog-card__ph"><img src="{base}{BLOG[tgt]}-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span>'
+        s = re.sub(r'<a [^>]*class="card card--link blog-card[^>]*>', bcard, s)
     s = re.sub(r'<a class="rb-related__card[^>]*>.*?</a>', tile, s, flags=re.S)
     if s != o:
         open(f, 'w', encoding='utf-8').write(s); n += 1

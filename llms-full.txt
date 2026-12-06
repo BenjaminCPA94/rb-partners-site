@@ -14,6 +14,10 @@ Meyvin accompagne les dirigeants et entrepreneurs en France, ainsi que les soci�
 - 02 Un accompagnement FR / EN
 - 03 Des outils connectés
 - 04 Pilotage et conseil
+Votre profil
+
+### Quel est votre profil ?
+Choisissez la situation qui ressemble à la vôtre : vous arrivez directement sur la page qui vous concerne.
 01 / Le cabinet
 
 ### Un cabinet dirigé par deux associés experts-comptables.
@@ -22,17 +26,23 @@ Rachel Illouz et Benjamin Haziza dirigent le cabinet. Experts-comptables inscrit
 
 ### Nos domaines d’expertise.
 Tout ce qui fait la vie administrative et financière d’une entreprise, réuni dans un seul cabinet.
-01 Comptabilité & fiscalité
+
+#### Comptabilité & fiscalité
 Tenue de la comptabilité, déclarations de TVA, acomptes d’impôt sur les sociétés, comptes annuels et liasse fiscale.
-02 Pilotage & reporting
+
+#### Pilotage & reporting
 Suivi de trésorerie, tableaux de bord, budget et prévisionnel, commentés avec vous lors de rendez-vous réguliers.
-03 Social & ressources humaines
+
+#### Social & ressources humaines
 Bulletins de paie, déclarations sociales, contrats de travail et formalités d’embauche.
-04 Juridique & création
+
+#### Juridique & création
 Choix de la forme juridique, création de la société, approbation annuelle des comptes et formalités courantes.
-05 Conseil au dirigeant
+
+#### Conseil au dirigeant
 Rémunération du dirigeant, dividendes, holding : des décisions chiffrées avant d’être prises.
-06 Facturation électronique
+
+#### Facturation électronique
 Choix de la plateforme, paramétrage et organisation de vos flux de facturation pour la réforme.
 03 / Au-delà des frontières
 
@@ -59,6 +69,10 @@ Meyvin supports business owners and entrepreneurs in France, as well as foreign 
 - 02 French / English support
 - 03 Connected tools
 - 04 Management and advisory
+Your profile
+
+### Which profile fits you?
+Pick the situation that looks like yours: you land directly on the page that concerns you.
 01 / The firm
 
 ### A firm run by two partners who are chartered accountants.
@@ -67,17 +81,23 @@ Rachel Illouz and Benjamin Haziza run the firm. Chartered accountants registered
 
 ### Our areas of expertise.
 Everything that makes up the administrative and financial life of a business, in a single firm.
-01 Accounting & tax
+
+#### Accounting & tax
 Bookkeeping, VAT returns, corporate income tax instalments, annual accounts and tax return package.
-02 Management & reporting
+
+#### Management & reporting
 Cash monitoring, dashboards, budget and forecast, reviewed with you in regular meetings.
-03 Payroll & human resources
+
+#### Payroll & human resources
 Payslips, social security filings, employment contracts and hiring formalities.
-04 Legal & company formation
+
+#### Legal & company formation
 Choice of legal form, company creation, annual approval of the accounts and ongoing formalities.
-05 Owner-manager advisory
+
+#### Owner-manager advisory
 Owner-manager pay, dividends, holding company: decisions worked out in numbers before they are made.
-06 E-invoicing
+
+#### E-invoicing
 Choosing the platform, setting it up and organising your invoice flows for the reform.
 03 / Beyond borders
 

@@ -293,6 +293,33 @@ h2 span { color: #7a8599; display: block; }
 .foot5__legal a, .foot5__line > a:not(.foot5__wa) { display: inline-block; padding-block: 10px; }
 .foot5__line .foot5__wa { font-size: .75rem; padding: 6px 10px; }
 .contact__alt a { display: inline-block; padding-block: 8px; }
+
+/* photo tiles (expertises) and profile cards */
+.tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+.tile { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); overflow: hidden; transition: box-shadow .25s ease, transform .25s ease, border-color .25s ease; }
+.tile:hover { box-shadow: 0 18px 40px rgba(16, 43, 87, .12); transform: translateY(-4px); border-color: var(--accent-soft); }
+.tile__ph { display: block; overflow: hidden; aspect-ratio: 3 / 2; background: #e9edf4; }
+.tile__ph img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.tile:hover .tile__ph img { transform: scale(1.06); }
+.tile__body { display: flex; flex-direction: column; flex: 1; padding: 22px 24px 24px; }
+.tile__body small { font-size: .75rem; letter-spacing: .08em; color: var(--soft-ink); }
+.tile__body h3 { margin: 6px 0 10px; font-size: 1.35rem; letter-spacing: -.02em; }
+.tile__body p { margin: 0 0 18px; color: var(--muted); font-size: .92rem; line-height: 1.55; }
+.tile__body em { margin-top: auto; font-style: normal; font-weight: 500; font-size: .9rem; color: var(--accent); }
+.tile__body em i { font-style: normal; display: inline-block; transition: transform .2s ease; }
+.tile:hover .tile__body em i { transform: translate(3px, -3px); }
+.pf { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px; }
+.pf__card { position: relative; display: block; overflow: hidden; aspect-ratio: 4 / 5; background: #0b1a33; }
+.pf__ph, .pf__ph img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.pf__ph img { object-fit: cover; transition: transform .6s ease, opacity .3s ease; }
+.pf__card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11, 26, 51, 0) 38%, rgba(11, 26, 51, .86) 100%); }
+.pf__card:hover .pf__ph img { transform: scale(1.07); }
+.pf__t { position: absolute; z-index: 2; left: 18px; right: 18px; bottom: 18px; display: flex; justify-content: space-between; align-items: flex-end; gap: 10px; color: #fff; font-size: 1.12rem; letter-spacing: -.01em; line-height: 1.2; }
+.pf__t i { font-style: normal; flex: none; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: rgba(255, 255, 255, .18); transition: background .2s ease, transform .2s ease; }
+.pf__card:hover .pf__t i { background: var(--accent); transform: translate(2px, -2px); }
+@media (max-width: 1100px) { .pf { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 900px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .tiles { grid-template-columns: 1fr; gap: 20px; } .pf { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .pf__card { aspect-ratio: 1 / 1; } .pf__t { font-size: .98rem; left: 12px; right: 12px; bottom: 12px; } .pf__card:last-child { grid-column: 1 / -1; aspect-ratio: 16 / 9; } }
 </style>
 <script type="application/ld+json" id="rb-schema-main">
 {"@context":"https://schema.org","@graph":[{"@type":"AccountingService","address":{"@type":"PostalAddress","streetAddress":"3 rue Jules Lefebvre","postalCode":"75009","addressLocality":"Paris","addressCountry":"FR"},"name":"Meyvin","email":"contact@meyvin-experts.com","areaServed":{"@type":"Country","name":"France"},"availableLanguage":["fr","en"],"@id":"#accounting-service","description":"French accounting firm supporting entrepreneurs, start-ups, SMEs and foreign companies setting up and operating in France."},{"@type":"WebSite","@id":"#website","name":"Meyvin","inLanguage":["fr","en"]}]}
@@ -347,6 +374,19 @@ h2 span { color: #7a8599; display: block; }
     </div>
   </section>
 
+  <section class="sec profiles" id="profils">
+    <div class="wrap">
+      <div class="sec__head"><div><p class="label">Your profile</p><h2>Which profile fits you?</h2></div><p>Pick the situation that looks like yours: you land directly on the page that concerns you.</p></div>
+      <div class="pf rv">
+        <a class="pf__card" href="company-formation-france.html"><span class="pf__ph"><img src="assets/photos/signing-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="pf__t">Starting a business<i aria-hidden="true">↗</i></span></a>
+        <a class="pf__card" href="accountant-for-smes-france.html"><span class="pf__ph"><img src="assets/photos/notebooks-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="pf__t">SME owner<i aria-hidden="true">↗</i></span></a>
+        <a class="pf__card" href="startup-accountant-france.html"><span class="pf__ph"><img src="assets/photos/presenter-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="pf__t">Start-up<i aria-hidden="true">↗</i></span></a>
+        <a class="pf__card" href="international-accountant-france.html"><span class="pf__ph"><img src="assets/photos/towers-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="pf__t">Foreign company<i aria-hidden="true">↗</i></span></a>
+        <a class="pf__card" href="us-france-desk.html"><span class="pf__ph"><img src="assets/photos/eiffel-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="pf__t">American company or individual<i aria-hidden="true">↗</i></span></a>
+      </div>
+    </div>
+  </section>
+
   <section class="sec cabinet" id="cabinet">
     <div class="wrap cabinet__grid">
       <div class="cabinet__text">
@@ -371,19 +411,13 @@ h2 span { color: #7a8599; display: block; }
         <div><p class="label">02 / Our expertise</p><h2>Our areas of expertise.</h2></div>
         <p>Everything that makes up the administrative and financial life of a business, in a single firm.</p>
       </div>
-      <div class="acc rv">
-        <details><summary><small>01</small><h3>Accounting &amp; tax</h3><i aria-hidden="true"></i></summary>
-          <div class="acc__body"><span>Day-to-day accounting and tax</span><p>Bookkeeping, VAT returns, corporate income tax instalments, annual accounts and tax return package.</p><a class="link" href="expertises/accounting-compliance-france.html">Discover <i>↗</i></a></div></details>
-        <details><summary><small>02</small><h3>Management &amp; reporting</h3><i aria-hidden="true"></i></summary>
-          <div class="acc__body"><p>Cash monitoring, dashboards, budget and forecast, reviewed with you in regular meetings.</p><a class="link" href="expertises/management-reporting-france.html">Discover <i>↗</i></a></div></details>
-        <details><summary><small>03</small><h3>Payroll &amp; human resources</h3><i aria-hidden="true"></i></summary>
-          <div class="acc__body"><p>Payslips, social security filings, employment contracts and hiring formalities.</p><a class="link" href="expertises/payroll-hr-france.html">Discover <i>↗</i></a></div></details>
-        <details><summary><small>04</small><h3>Legal &amp; company formation</h3><i aria-hidden="true"></i></summary>
-          <div class="acc__body"><p>Choice of legal form, company creation, annual approval of the accounts and ongoing formalities.</p><a class="link" href="expertises/company-formation-legal-france.html">Discover <i>↗</i></a></div></details>
-        <details><summary><small>05</small><h3>Owner-manager advisory</h3><i aria-hidden="true"></i></summary>
-          <div class="acc__body"><p>Owner-manager pay, dividends, holding company: decisions worked out in numbers before they are made.</p><a class="link" href="owner-manager-advisory-france.html">Discover <i>↗</i></a></div></details>
-        <details><summary><small>06</small><h3>E-invoicing</h3><i aria-hidden="true"></i></summary>
-          <div class="acc__body"><p>Choosing the platform, setting it up and organising your invoice flows for the reform.</p><a class="link" href="e-invoicing-france.html">Discover <i>↗</i></a></div></details>
+      <div class="tiles rv">
+        <a class="tile" href="expertises/accounting-compliance-france.html"><span class="tile__ph"><img src="assets/photos/tax-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><small>01</small><h3>Accounting &amp; tax</h3><p>Bookkeeping, VAT returns, corporate income tax instalments, annual accounts and tax return package.</p><em>Discover <i>↗</i></em></span></a>
+        <a class="tile" href="expertises/management-reporting-france.html"><span class="tile__ph"><img src="assets/photos/dashboard-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><small>02</small><h3>Management &amp; reporting</h3><p>Cash monitoring, dashboards, budget and forecast, reviewed with you in regular meetings.</p><em>Discover <i>↗</i></em></span></a>
+        <a class="tile" href="expertises/payroll-hr-france.html"><span class="tile__ph"><img src="assets/photos/meeting-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><small>03</small><h3>Payroll &amp; human resources</h3><p>Payslips, social security filings, employment contracts and hiring formalities.</p><em>Discover <i>↗</i></em></span></a>
+        <a class="tile" href="expertises/company-formation-legal-france.html"><span class="tile__ph"><img src="assets/photos/signing-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><small>04</small><h3>Legal &amp; company formation</h3><p>Choice of legal form, company creation, annual approval of the accounts and ongoing formalities.</p><em>Discover <i>↗</i></em></span></a>
+        <a class="tile" href="owner-manager-advisory-france.html"><span class="tile__ph"><img src="assets/photos/suit-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><small>05</small><h3>Owner-manager advisory</h3><p>Owner-manager pay, dividends, holding company: decisions worked out in numbers before they are made.</p><em>Discover <i>↗</i></em></span></a>
+        <a class="tile" href="e-invoicing-france.html"><span class="tile__ph"><img src="assets/photos/laptop-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><small>06</small><h3>E-invoicing</h3><p>Choosing the platform, setting it up and organising your invoice flows for the reform.</p><em>Discover <i>↗</i></em></span></a>
       </div>
     </div>
   </section>

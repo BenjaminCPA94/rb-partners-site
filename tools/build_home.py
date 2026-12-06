@@ -68,7 +68,7 @@ TXT = {
  'Comptabilité & fiscalité': 'Accounting & tax', 'Comptabilité et fiscalité courantes': 'Day-to-day accounting and tax',
  'Tenue de la comptabilité, déclarations de TVA, acomptes d’impôt sur les sociétés, comptes annuels et liasse fiscale.':
    'Bookkeeping, VAT returns, corporate income tax instalments, annual accounts and tax return package.',
- 'Découvrir': 'Discover',
+ 'Découvrir': 'Discover', 'Votre profil': 'Your profile', 'Quel est votre profil ?': 'Which profile fits you?', 'Choisissez la situation qui ressemble à la vôtre : vous arrivez directement sur la page qui vous concerne.': 'Pick the situation that looks like yours: you land directly on the page that concerns you.', 'Créateur d’entreprise': 'Starting a business', 'Dirigeant de PME': 'SME owner', 'Start-up': 'Start-up', 'Société étrangère': 'Foreign company', 'Société ou particulier américain': 'American company or individual',
  'Suivi de trésorerie, tableaux de bord, budget et prévisionnel, commentés avec vous lors de rendez-vous réguliers.':
    'Cash monitoring, dashboards, budget and forecast, reviewed with you in regular meetings.',
  'Social & ressources humaines': 'Payroll & human resources', 'Bulletins de paie, déclarations sociales, contrats de travail et formalités d’embauche.':
@@ -109,7 +109,7 @@ ATTR = {
  'Façade et balcons d’un immeuble haussmannien à Paris, en noir et blanc': 'Facade and balconies of a Haussmann-style building in Paris, in black and white',
 }
 HREF = [  # French page -> its English counterpart
- ('pole-franco-americain.html', 'us-france-desk.html'), ('itin-numero-fiscal-americain.html', 'itin-us-taxpayer-number.html'), ('rendez-vous.html', 'book-a-meeting.html'),
+ ('pole-franco-americain.html', 'us-france-desk.html'), ('itin-numero-fiscal-americain.html', 'itin-us-taxpayer-number.html'), ('creation-entreprise-france.html', 'company-formation-france.html'), ('rendez-vous.html', 'book-a-meeting.html'),
  ('expert-comptable-paris.html', 'chartered-accountant-paris.html'), ('expert-comptable-pme.html', 'accountant-for-smes-france.html'), ('expert-comptable-startup.html', 'startup-accountant-france.html'), ('expert-comptable-pennylane.html', 'pennylane-accountant-france.html'), ('daf-externalise.html', 'outsourced-cfo-france.html'), ('immatriculation-tva-france.html', 'vat-registration-france.html'), ('expertises/implantation-france.html', 'french-accountant-france.html'), ('mentions-legales.html', 'mentions-legales.html'),
  ('expert-comptable-international.html#clients-americains', 'international-accountant-france.html#us-clients'),
  ('index.html', 'french-accountant-paris.html'), ('les-associes.html', 'the-partners.html'), ('notre-approche.html', 'our-approach.html'),
