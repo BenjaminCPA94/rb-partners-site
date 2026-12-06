@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Rewrites the <main> of les-associes.html / the-partners.html (copy + layout).
-Keeps the photo band and the 'Nous rencontrer' aside as they are in the page.
+Keeps the 'Nous rencontrer' aside as they are in the page.
 Run: python3 tools/build_associes_main.py  (then tools/build_assets.py is not needed: CSS is css/cabinet.css)."""
 import re
 
@@ -15,11 +15,11 @@ C = {
   book='Réserver un premier échange',
   assure=['Experts-comptables inscrits à l’Ordre', 'Français & anglais', 'Un interlocuteur dédié'],
   w_h2='Le cabinet',
-  w_p=['Meyvin est un cabinet d’expertise comptable fondé et dirigé par Rachel Illouz et Benjamin Haziza. Benjamin a débuté sa carrière chez Ernst &amp; Young, en audit ; Rachel a exercé dans des cabinets internationaux. Ils suivent eux-mêmes les dossiers de leurs clients.',
-       'Deux associés, deux pôles bien distincts : Benjamin est l’associé des clients franco-français (créateurs d’entreprise, indépendants, start-up) ; Rachel est l’associée de l’implantation en France (sociétés étrangères, sociétés et particuliers américains).',
+  w_p=['Meyvin est un cabinet d’expertise comptable fondé et dirigé par Rachel Illouz et Benjamin Haziza. Benjamin a débuté sa carrière chez Ernst &amp; Young, en audit ; Rachel a exercé dans des cabinets internationaux. Ils suivent eux-mêmes chaque dossier.',
+       'Deux associés, deux pôles bien distincts : Benjamin est l’associé des entrepreneurs et dirigeants en France (créateurs d’entreprise, indépendants, start-up) ; Rachel est l’associée de l’implantation en France (sociétés étrangères, sociétés et particuliers américains).',
        'Vous avez un interlocuteur identifié, qui connaît votre dossier et qui vous répond.'],
   values=[('Un interlocuteur direct', 'Vous parlez à l’associé qui suit votre dossier, sans chaîne d’intermédiaires.'),
-          ('Deux pôles complémentaires', 'Les clients franco-français d’un côté, l’implantation en France de l’autre.'),
+          ('Deux pôles complémentaires', 'Les entrepreneurs en France d’un côté, l’implantation en France de l’autre.'),
           ('Français &amp; anglais', 'Échanges et reporting en français ou en anglais, y compris avec votre siège à l’étranger.'),
           ('Des outils connectés', 'Pennylane et Silae : une comptabilité à jour tout au long de l’année.')],
   persons=dict(
@@ -34,7 +34,7 @@ C = {
       title='Expert-comptable inscrite au tableau de l’Ordre', langs='Français, anglais',
       call='Appeler Rachel', tel='33624126769', wa='Bonjour%20Rachel%2C%20je%20vous%20contacte%20depuis%20le%20site%20Meyvin.', li='https://www.linkedin.com/in/rachel-illouz-42932b14a/'),
     benjamin=dict(name='Benjamin Haziza', role='Associé · Expert-comptable', alt='Portrait de Benjamin Haziza, associé',
-      pole='Pôle clients franco-français',
+      pole='Pôle franco-français',
       promise='Il accompagne les dirigeants et entrepreneurs en France, de la création de la société au suivi quotidien.',
       bio='Benjamin a débuté chez Ernst &amp; Young, en audit auprès de grands comptes, avant de se tourner vers l’expertise comptable et l’accompagnement des entrepreneurs. Il suit aujourd’hui des créateurs d’entreprise, des indépendants, des professions libérales et des start-up, du choix de la structure jusqu’au pilotage au quotidien : comptabilité, fiscalité, paie et trésorerie.',
       scope_h='Il vous accompagne sur',
@@ -50,7 +50,7 @@ C = {
          ('Start-up en croissance', 'Votre interlocuteur : Benjamin Haziza', '#benjamin', 'Voir le profil'),
          ('Société étrangère qui s’implante en France', 'Votre interlocutrice : Rachel Illouz', '#rachel', 'Voir le profil'),
          ('Filiale française d’un groupe', 'Votre interlocutrice : Rachel Illouz', '#rachel', 'Voir le profil'),
-         ('Client américain en France', 'Rachel Illouz, avec le pôle franco-américain', 'pole-franco-americain.html', 'Voir le pôle')],
+         ('Société ou particulier américain en France', 'Rachel Illouz, avec le pôle franco-américain', 'pole-franco-americain.html', 'Voir le pôle')],
   r_eyebrow='Pour aller plus loin', r_h2='Voir aussi', r_p='Trois pages pour mieux connaître le cabinet.',
   related=[('notre-approche.html', 'Notre approche', 'Quatre étapes, un même cabinet : créer, tenir, piloter, s’implanter.'),
            ('index.html#missions', 'Nos missions', 'Six missions coordonnées par les mêmes associés.'),
@@ -66,11 +66,11 @@ C = {
   book='Book a first conversation',
   assure=['Chartered accountants registered with the Ordre', 'French & English', 'A dedicated contact'],
   w_h2='The firm',
-  w_p=['Meyvin is an accounting firm founded and run by Rachel Illouz and Benjamin Haziza. Benjamin began his career at Ernst &amp; Young, in audit; Rachel worked in international firms. They follow their clients’ files themselves.',
-       'Two partners, two clearly distinct areas: Benjamin is the partner for French-market clients (founders, self-employed professionals, start-ups); Rachel is the partner for setting up in France (foreign companies and American companies or individuals).',
+  w_p=['Meyvin is an accounting firm founded and run by Rachel Illouz and Benjamin Haziza. Benjamin began his career at Ernst &amp; Young, in audit; Rachel worked in international firms. They follow each file themselves.',
+       'Two partners, two clearly distinct areas: Benjamin is the partner for business owners in France (founders, self-employed professionals, start-ups); Rachel is the partner for setting up in France (foreign companies and American companies or individuals).',
        'You have an identified contact who knows your file and who answers.'],
   values=[('A direct contact', 'You speak to the partner who follows your file, with no chain of intermediaries.'),
-          ('Two complementary desks', 'French-market clients on one side, setting up in France on the other.'),
+          ('Two complementary desks', 'Business owners in France on one side, setting up in France on the other.'),
           ('French &amp; English', 'Conversations and reporting in French or in English, including with your head office abroad.'),
           ('Connected tools', 'Pennylane and Silae: accounting kept up to date throughout the year.')],
   persons=dict(
@@ -85,13 +85,13 @@ C = {
       title='Chartered accountant registered with the Ordre des experts-comptables', langs='French, English',
       call='Call Rachel', tel='33624126769', wa='Hello%20Rachel%2C%20I%20am%20contacting%20you%20from%20the%20Meyvin%20website.', li='https://www.linkedin.com/in/rachel-illouz-42932b14a/'),
     benjamin=dict(name='Benjamin Haziza', role='Partner · Chartered accountant', alt='Portrait of Benjamin Haziza, partner',
-      pole='French-market clients desk',
+      pole='French-market desk',
       promise='He supports business owners and entrepreneurs in France, from company creation to day-to-day follow-up.',
-      bio='Benjamin began his career at Ernst &amp; Young, in audit for large corporate clients, before moving into chartered accountancy and support for entrepreneurs. Today he follows founders, self-employed professionals, liberal professions and start-ups, from choosing the structure to day-to-day steering: accounting, tax, payroll and cash.',
+      bio='Benjamin began his career at Ernst &amp; Young, in audit of large corporations, before moving into chartered accountancy and support for entrepreneurs. Today he follows founders, self-employed professionals, liberal professions and start-ups, from choosing the structure to day-to-day steering: accounting, tax, payroll and cash.',
       scope_h='He supports you with',
       scope=['Setting up your company: choice of structure and formalities', 'Accounting, VAT and tax filings', 'Steering: dashboards and cash-flow monitoring', 'Your pay and that of your co-founders', 'Financial structuring of your growth', 'Payroll and social obligations, from your first hire'],
       for_h='For you if you are', tags=['A founder', 'Self-employed', 'A liberal profession', 'A start-up'],
-      path=[('Ernst &amp; Young (EY)', 'Audit of large corporate clients.'), ('Chartered accountancy', 'Support for entrepreneurs, self-employed professionals and start-ups.'), ('Meyvin', 'Partner, chartered accountant registered with the Ordre des experts-comptables.')], edu='',
+      path=[('Ernst &amp; Young (EY)', 'Audit of large corporations.'), ('Chartered accountancy', 'Support for entrepreneurs, self-employed professionals and start-ups.'), ('Meyvin', 'Partner, chartered accountant registered with the Ordre des experts-comptables.')], edu='',
       title='Chartered accountant registered with the Ordre des experts-comptables', langs='French, English',
       call='Call Benjamin', tel='33761534670', wa='Hello%20Benjamin%2C%20I%20am%20contacting%20you%20from%20the%20Meyvin%20website.', li='https://www.linkedin.com/in/benjamin-haziza-924981185/')),
   f_title='Title', f_lang='Languages', f_edu='Education', path_h='Background', linkedin='LinkedIn ↗',
@@ -101,7 +101,7 @@ C = {
          ('Growing start-up', 'Your contact: Benjamin Haziza', '#benjamin', 'See profile'),
          ('Foreign company setting up in France', 'Your contact: Rachel Illouz', '#rachel', 'See profile'),
          ('French subsidiary of a group', 'Your contact: Rachel Illouz', '#rachel', 'See profile'),
-         ('American client in France', 'Rachel Illouz, with the US–France desk', 'us-france-desk.html', 'See the desk')],
+         ('American company or individual in France', 'Rachel Illouz, with the US–France desk', 'us-france-desk.html', 'See the desk')],
   r_eyebrow='Going further', r_h2='See also', r_p='Three pages to get to know the firm.',
   related=[('our-approach.html', 'Our approach', 'Four steps, one firm: launch, run, steer, land in France.'),
            ('french-accountant-paris.html#missions', 'Our services', 'Six services coordinated by the same partners.'),
@@ -116,7 +116,6 @@ def build(lang):
     m0, m1 = s.index('<main'), s.index('</main>')
     old = s[m0:m1]
     svg = re.search(r'<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">.*?</svg>', old, re.S).group(0)
-    photo = re.search(r'<section class="cab-photo">.*?</section>', old, re.S).group(0)
     aside = re.search(r'<aside class="cab-contact">.*?</aside>', old, re.S).group(0)
     book = lambda cls='btn btn--primary', who='general': f'<a href="{BOOK}" target="_blank" rel="noopener" class="{cls}" data-booking="{who}">{c["book"]}</a>'
     hero = (f'<section class="cab-hero"><div class="container"><nav class="breadcrumb da-crumb" aria-label="{c["nav_label"]}"><a href="{c["home"]}">{c["crumb_home"]}</a> <span aria-hidden="true">/</span> '
@@ -143,7 +142,7 @@ def build(lang):
     related = (f'<section class="rb-related"><div class="container"><div class="rb-related__head"><div><p class="eyebrow">{c["r_eyebrow"]}</p><h2>{c["r_h2"]}</h2></div><p>{c["r_p"]}</p></div><div class="rb-related__grid">'
                + ''.join(f'<a class="rb-related__card" href="{h}"><small>0{i+1}</small><h3>{t}</h3><p>{p}</p></a>' for i, (h, t, p) in enumerate(c['related'])) + '</div></div></section>')
     cta = f'<section class="expertise-cta"><div class="container"><h2>{c["cta_h2"]}</h2><p>{c["cta_p"]}</p>{book()}</div></section>'
-    main = '<main id="contenu">\n' + '\n'.join([hero, photo, welcome, values, duo, related, cta]) + '\n'
+    main = '<main id="contenu">\n' + '\n'.join([hero, welcome, values, duo, related, cta]) + '\n'
     s = s[:m0] + main + s[m1:]
     s = s.replace(c['desc_old'], c['desc_new'])
     open(c['file'], 'w').write(s)

@@ -610,3 +610,7 @@ html .rb-related__card.has-photo .rb-related__ph img { margin: 0 !important; pad
 .blog-card.has-photo > .blog-card__meta, .blog-card.has-photo > h3, .blog-card.has-photo > p, .blog-card.has-photo > span:not(.blog-card__ph) { margin-left: 22px; margin-right: 22px; }
 .blog-card.has-photo > .blog-card__meta { margin-top: 20px; }
 .blog-card.has-photo > :last-child { margin-bottom: 22px; }
+
+/* mentions légales : liens lisibles */
+.legal-link { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.legal-link:hover { text-decoration-thickness: 2px; }

@@ -67,10 +67,10 @@
         <a class="link" href="les-associes.html">Rencontrez vos associés <i>↗</i></a>
       </div>
       <div class="cabinet__side">
-        <figure class="cabinet__photo"><img src="assets/team/associes.jpg" srcset="assets/team/associes-800.jpg 800w, assets/team/associes.jpg 1254w" sizes="(min-width: 900px) 540px, 100vw" alt="Rachel Illouz et Benjamin Haziza, associés du cabinet Meyvin" width="1254" height="1254" loading="lazy" decoding="async"></figure>
+        <figure class="cabinet__photo cabinet__photo--duo"><span><img src="assets/team/rachel.jpg" srcset="assets/team/rachel-480.jpg 480w, assets/team/rachel.jpg 900w" sizes="(min-width: 900px) 263px, 50vw" alt="Rachel Illouz, associée expert-comptable du cabinet Meyvin" width="900" height="900" loading="lazy" decoding="async"></span><span><img src="assets/team/benjamin.jpg" srcset="assets/team/benjamin-480.jpg 480w, assets/team/benjamin.jpg 900w" sizes="(min-width: 900px) 263px, 50vw" alt="Benjamin Haziza, associé expert-comptable du cabinet Meyvin" width="900" height="900" loading="lazy" decoding="async"></span></figure>
       <div class="duo">
         <div class="person"><a class="person__name" href="https://www.linkedin.com/in/rachel-illouz-42932b14a/" target="_blank" rel="noopener" aria-label="Rachel Illouz sur LinkedIn"><span>Rachel Illouz</span><i aria-hidden="true">↗</i></a><small>Associée · Expert-comptable</small><div class="person__focus">Sociétés étrangères &amp; américaines</div></div>
-        <div class="person"><a class="person__name" href="https://www.linkedin.com/in/benjamin-haziza-924981185/" target="_blank" rel="noopener" aria-label="Benjamin Haziza sur LinkedIn"><span>Benjamin Haziza</span><i aria-hidden="true">↗</i></a><small>Associé · Expert-comptable</small><div class="person__focus">Clients franco-français &amp; entrepreneurs</div></div>
+        <div class="person"><a class="person__name" href="https://www.linkedin.com/in/benjamin-haziza-924981185/" target="_blank" rel="noopener" aria-label="Benjamin Haziza sur LinkedIn"><span>Benjamin Haziza</span><i aria-hidden="true">↗</i></a><small>Associé · Expert-comptable</small><div class="person__focus">Dirigeants &amp; entrepreneurs en France</div></div>
       </div>
       </div>
     </div>
@@ -128,7 +128,7 @@
     <nav class="foot5__col" aria-label="International"><strong>International</strong><a href="expert-comptable-international.html">Sociétés étrangères en France</a><a href="pole-franco-americain.html">Pôle franco-américain</a><a href="itin-numero-fiscal-americain.html">ITIN américain</a></nav>
     <nav class="foot5__col" aria-label="Ressources"><strong>Ressources</strong><a href="blog/index.html">Blog</a><a href="simulateurs/index.html">Simulateurs</a></nav>
   </div>
-  <div class="wrap foot5__bottom"><span>© <span id="year">2026</span> Meyvin · Experts-comptables inscrits au tableau de l’Ordre des experts-comptables</span><span class="foot5__legal"><a href="mentions-legales.html">Mentions légales</a><a href="politique-confidentialite.html">Confidentialité</a></span></div>
+  <div class="wrap foot5__bottom"><span>© <span id="year">2026</span> Meyvin · Experts-comptables inscrits au tableau de l’<a href="https://www.experts-comptables.fr/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Ordre des experts-comptables</a></span><span class="foot5__legal"><a href="mentions-legales.html">Mentions légales</a><a href="politique-confidentialite.html">Confidentialité</a></span></div>
 </footer>
 
 <script>

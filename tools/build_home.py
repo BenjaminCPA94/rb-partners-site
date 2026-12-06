@@ -37,7 +37,7 @@ TXT = {
  'Benjamin a débuté sa carrière chez Ernst & Young (EY) en audit auprès de grands comptes, avant de s’orienter vers l’expertise comptable et l’accompagnement entrepreneurial.': 'Benjamin began his career at Ernst & Young (EY), auditing large corporate accounts, before moving into public accounting and entrepreneurial advisory.',
 
  'Cabinet d’expertise comptable à Paris. Deux associés, un interlocuteur dédié, en français comme en anglais.': 'Accounting firm in Paris. Two partners, one dedicated contact, in French and in English.',
- 'Meyvin · Experts-comptables inscrits au tableau de l’Ordre des experts-comptables': 'Meyvin · Chartered accountants registered with the Ordre des experts-comptables', 'Associée · Expert-comptable': 'Partner · Chartered accountant', 'Associé · Expert-comptable': 'Partner · Chartered accountant',
+ 'Meyvin · Experts-comptables inscrits au tableau de l’': 'Meyvin · Chartered accountants registered with the ', 'Associée · Expert-comptable': 'Partner · Chartered accountant', 'Associé · Expert-comptable': 'Partner · Chartered accountant',
  'Expertises': 'Expertise', 'Implantation en France': 'Setting up in France', 'Réserver un échange →': 'Book a call →', 'Pages utiles': 'Useful pages',
  'Expert-comptable Paris': 'Accountant in Paris', 'Expert-comptable PME': 'Accountant for SMEs', 'Expert-comptable start-up': 'Start-up accountant', 'Expert-comptable Pennylane': 'Pennylane accountant',
  'Expert-comptable en ligne': 'Online accountant', 'DAF externalisé': 'Outsourced CFO', 'Immatriculation TVA': 'VAT registration', 'Guide de l’implantation': 'Market-entry guide', 'Retour en haut ↑': 'Back to top ↑',
@@ -83,7 +83,7 @@ TXT = {
  'Rachel Illouz et Benjamin Haziza dirigent le cabinet. Experts-comptables inscrits à l’Ordre, ils suivent eux-mêmes vos dossiers : Benjamin auprès des dirigeants et entrepreneurs en France, Rachel auprès des sociétés étrangères et des sociétés ou particuliers américains qui s’installent en France.':
    'Rachel Illouz and Benjamin Haziza run the firm. Chartered accountants registered with the Ordre, they follow your file themselves: Benjamin with business owners and entrepreneurs in France, Rachel with foreign companies and with American companies or individuals settling in France.',
  'Rencontrez vos associés': 'Meet your partners', 'Associée': 'Partner', 'Associé': 'Partner',
- 'Sociétés étrangères & américaines': 'Foreign & American companies', 'Clients franco-français & entrepreneurs': 'French-market clients & entrepreneurs',
+ 'Sociétés étrangères & américaines': 'Foreign & American companies', 'Dirigeants & entrepreneurs en France': 'Business owners & entrepreneurs in France',
  '03 / Au-delà des frontières': '03 / Beyond borders', 'Sociétés étrangères et américaines en France.': 'Foreign and American companies in France.',
  'Vous ouvrez une filiale, une succursale ou un bureau de liaison en France ? Nous vous guidons dans le choix de la structure, puis nous tenons sa comptabilité, sa fiscalité et sa paie. Vos comptes sont présentés à votre maison mère, en français et en anglais.':
    'Are you opening a subsidiary, a branch or a liaison office in France? We guide you in choosing the structure, then keep its accounting, tax and payroll. Your accounts are presented to your head office, in French and in English.',
@@ -100,7 +100,7 @@ TXT = {
  'Indépendants d’esprit. Partenaires de votre avenir.': 'Independent in spirit. Partners in your future.', 'Tout en haut ↑': 'Back to top ↑',
  'Meyvin · Expertise comptable à Paris': 'Meyvin · French accounting in Paris', 'Mentions légales': 'Legal notice', 'Confidentialité': 'Privacy',
 }
-SAME = {'International', 'Contact', 'WhatsApp', 'Rachel · 06 24 12 67 69', 'Benjamin · 07 61 53 46 70', 'Paris, France', 'RI', 'BH', 'M', 'Meyvin', 'meyvin', 'Rachel Illouz', 'Benjamin Haziza', 'contact@meyvin-experts.com', '©', '2026', '↗', '/', '.', 'FR', 'EN', 'International ↗', '48°51′ N — 2°21′ E', '01', '02', '03', '04', '05', '06', '−', '+'}
+SAME = {'International', 'Ordre des experts-comptables', 'Contact', 'WhatsApp', 'Rachel · 06 24 12 67 69', 'Benjamin · 07 61 53 46 70', 'Paris, France', 'RI', 'BH', 'M', 'Meyvin', 'meyvin', 'Rachel Illouz', 'Benjamin Haziza', 'contact@meyvin-experts.com', '©', '2026', '↗', '/', '.', 'FR', 'EN', 'International ↗', '48°51′ N — 2°21′ E', '01', '02', '03', '04', '05', '06', '−', '+'}
 ATTR = {
  'Rachel Illouz et Benjamin Haziza, associés du cabinet Meyvin': 'Rachel Illouz and Benjamin Haziza, partners of Meyvin',
  'Portrait de Rachel Illouz': 'Portrait of Rachel Illouz', 'Portrait de Benjamin Haziza': 'Portrait of Benjamin Haziza',
