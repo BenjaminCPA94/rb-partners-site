@@ -576,31 +576,11 @@ html .cab-duo { gap: 0 !important; }
   html .cab-person { padding-top: 32px !important; padding-bottom: 32px !important; }
 }
 
-/* colour on inner pages: tinted banner, stronger alternate sections, accent rules (palette: navy #102b57, cobalt #2856d8, light blue #c5dcff) */
-html .seo-hero, html .mission-hero, html .expertise-banner, html .article-banner, html .page-hero, html .simulator-hero, html .cab-hero { position: relative; background: #fff !important; border-bottom: 1px solid var(--border) !important; }
-html .seo-hero::after, html .mission-hero::after, html .expertise-banner::after, html .article-banner::after, html .page-hero::after, html .simulator-hero::after, html .cab-hero::after { content: none; }
-html .seo-hero h1, html .mission-hero h1, html .expertise-banner h1, html .article-banner h1, html .page-hero h1, html .simulator-hero h1, html .cab-hero h1 { color: var(--navy-900); }
-html .section--cream, html section.section--cream { background: #e9f0fc !important; }
-html .rb-related { background: #f1f6ff !important; }
-html .us-card, html .us-why, html .us-step, html .seo-point, html .rb-related__card, html .seo-depth-card { border-top: 2px solid var(--accent) !important; }
-html .da-assure { border-top-color: rgba(40, 86, 216, .28) !important; }
-html .section__head .eyebrow:not(.eyebrow--light), html .cab-hero .eyebrow, html .seo-hero .eyebrow { color: var(--accent); }
-html .cab-values { background: #e9f0fc; padding-top: 12px !important; padding-bottom: 44px !important; }
-html .cab-values ul { border-top-color: rgba(40, 86, 216, .3); }
-html .cab-welcome { padding-bottom: 40px !important; }
-
-/* Les associés / The partners: colour and graphic */
-html .cab-photo { background: var(--navy-900); padding: 30px 0 !important; }
-html .cab-photo img { box-shadow: 0 0 0 1px rgba(255,255,255,.14); }
-html .cab-duo-section { background: #e9f0fc !important; padding-top: 44px !important; }
-html .cab-duo { gap: 28px !important; }
-html .cab-person { background: #fff; padding: 40px 44px !important; border-top: 3px solid var(--accent) !important; box-shadow: 0 18px 40px rgba(16, 43, 87, .08); }
-html .cab-person > .cab-person__ph { box-shadow: 14px 14px 0 var(--accent-soft); margin-bottom: 14px; }
+/* Les associés / The partners: career timeline (neutral colours) */
 .cab-person__path { margin: 0 0 30px; }
 .cab-person__path h3 { margin: 0 0 14px; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; color: var(--gray-500); font-weight: 500; }
-.cab-person__path ol { list-style: none; margin: 0; padding: 0 0 0 22px; border-left: 2px solid var(--accent-soft); display: grid; gap: 14px; }
+.cab-person__path ol { list-style: none; margin: 0; padding: 0 0 0 22px; border-left: 2px solid var(--border); display: grid; gap: 14px; }
 .cab-person__path li { position: relative; display: grid; gap: 2px; }
 .cab-person__path li::before { content: ""; position: absolute; left: -29px; top: .45em; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px #fff; }
-.cab-person__path b { font-weight: 500; color: var(--navy-900); }
+.cab-person__path b { font-weight: 500; color: var(--ink); }
 .cab-person__path span { color: var(--gray-600); font-size: .93rem; }
-@media (max-width: 760px) { html .cab-person { padding: 28px 22px !important; } html .cab-person > .cab-person__ph { box-shadow: 10px 10px 0 var(--accent-soft); } }
