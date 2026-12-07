@@ -21,6 +21,7 @@ PHOTO = {
  'daf-externalise': 'suit', 'outsourced-cfo-france': 'suit', 'conseil-dirigeant': 'suit', 'owner-manager-advisory-france': 'suit',
  'expert-comptable-en-ligne': 'bw-laptops', 'online-accountant-france': 'bw-laptops',
 }
+TILE_EXTRA = {'index': 'dashboard', 'french-accountant-paris': 'dashboard'}  # tiles only (no banner on the home pages)
 BLOG = {
  'prix-transfert-reporting': 'towers', 'transfer-pricing-france': 'towers',
  'cotisations-sociales-paie': 'meeting', 'payroll-social-contributions-watch': 'meeting',
@@ -48,9 +49,9 @@ for f in subprocess.check_output(['git', 'ls-files', '*.html']).decode().split()
         if 'rb-related__ph' in card: return card
         href = re.search(r'href="([^"]*)"', card).group(1)
         tgt = os.path.basename(href.split('#')[0])[:-5] if href.split('#')[0].endswith('.html') else ''
-        if tgt not in PHOTO: return card
+        if tgt not in PHOTO and tgt not in TILE_EXTRA: return card
         head_end = card.index('>') + 1
-        card = card[:head_end - 1].replace('class="rb-related__card', 'class="rb-related__card has-photo', 1) + '>' + f'<span class="rb-related__ph"><img src="{base}{PHOTO[tgt]}-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span>' + card[head_end:]
+        card = card[:head_end - 1].replace('class="rb-related__card', 'class="rb-related__card has-photo', 1) + '>' + f'<span class="rb-related__ph"><img src="{base}{PHOTO.get(tgt) or TILE_EXTRA[tgt]}-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span>' + card[head_end:]
         return card
     if f in ('blog/index.html', 'blog/index-en.html'):
         def bcard(m):

@@ -48,13 +48,13 @@
   <section class="sec profiles" id="profils">
     <div class="wrap">
       <div class="sec__head"><div><p class="label">Votre profil</p><h2>Quel est votre profil ?</h2></div><p>Choisissez la situation qui ressemble à la vôtre : vous arrivez directement sur la page qui vous concerne.</p></div>
-      <div class="pf rv">
-        <a class="pf__card" href="creation-entreprise-france.html"><span class="pf__ph"><img src="assets/photos/signing-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="pf__t">Créateur d’entreprise<i aria-hidden="true">↗</i></span></a>
-        <a class="pf__card" href="expert-comptable-pme.html"><span class="pf__ph"><img src="assets/photos/notebooks-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="pf__t">Dirigeant de PME<i aria-hidden="true">↗</i></span></a>
-        <a class="pf__card" href="expert-comptable-startup.html"><span class="pf__ph"><img src="assets/photos/presenter-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="pf__t">Start-up<i aria-hidden="true">↗</i></span></a>
-        <a class="pf__card" href="expert-comptable-international.html"><span class="pf__ph"><img src="assets/photos/towers-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="pf__t">Société étrangère<i aria-hidden="true">↗</i></span></a>
-        <a class="pf__card" href="pole-franco-americain.html"><span class="pf__ph"><img src="assets/photos/eiffel-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="pf__t">Société ou particulier américain<i aria-hidden="true">↗</i></span></a>
-      </div>
+      <ul class="prof rv">
+        <li><a href="creation-entreprise-france.html"><span class="prof__n">01</span><span class="prof__t">Créateur d’entreprise</span><span class="prof__d">Structure juridique, comptabilité et fiscalité dès le départ.</span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="expert-comptable-pme.html"><span class="prof__n">02</span><span class="prof__t">Dirigeant de PME</span><span class="prof__d">Comptabilité, fiscalité et pilotage de votre entreprise.</span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="expert-comptable-startup.html"><span class="prof__n">03</span><span class="prof__t">Start-up</span><span class="prof__d">Comptabilité, trésorerie et pilotage de la croissance.</span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="expert-comptable-international.html"><span class="prof__n">04</span><span class="prof__t">Société étrangère</span><span class="prof__d">Comptabilité, fiscalité et paie de votre entité en France.</span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="pole-franco-americain.html"><span class="prof__n">05</span><span class="prof__t">Société ou particulier américain</span><span class="prof__d">Impôt américain, société américaine, ITIN et France.</span><i aria-hidden="true">↗</i></a></li>
+      </ul>
     </div>
   </section>
 

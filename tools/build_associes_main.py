@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
-"""Rewrites the <main> of les-associes.html / the-partners.html (copy + layout).
-Keeps the 'Nous rencontrer' aside as they are in the page.
+"""Rewrites the <main> of les-associes.html / the-partners.html (copy + layout, v3: portraits hero, poles band, one profile section per partner, contact block).
 Run: python3 tools/build_associes_main.py  (then tools/build_assets.py is not needed: CSS is css/cabinet.css)."""
 import re
 
@@ -111,41 +110,71 @@ C = {
   desc_new='Benjamin Haziza (business creation, independents, start-ups) and Rachel Illouz (foreign companies, France market entry): Meyvin’s two partners.'),
 }
 
+
+SVG = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>'
+
+EXTRA = {
+'fr': dict(
+  poles_h2='Fondé et dirigé par ses deux associés.', see='Voir le profil ↗', values_h2='Notre façon de travailler',
+  meet_h2='Nous rencontrer', meet_p='Un premier échange de 30 minutes, sans engagement, avec l’un des deux associés.', city='3 rue Jules Lefebvre, 75009 Paris', mail='E-mail',
+  pers=dict(rachel=dict(pole_desc='Sociétés étrangères, sociétés et particuliers américains : l’implantation et le suivi en France.', tel_disp='06 24 12 67 69'),
+            benjamin=dict(pole_desc='Créateurs d’entreprise, indépendants, start-up : de la création de la société au suivi quotidien.', tel_disp='07 61 53 46 70'))),
+'en': dict(
+  poles_h2='Founded and run by its two partners.', see='See profile ↗', values_h2='How we work',
+  meet_h2='Meet us', meet_p='A first 30-minute conversation, free of obligation, with one of the two partners.', city='3 rue Jules Lefebvre, 75009 Paris', mail='Email',
+  pers=dict(rachel=dict(pole_desc='Foreign companies, American companies and individuals: setting up and running in France.', tel_disp='06 24 12 67 69'),
+            benjamin=dict(pole_desc='Founders, self-employed professionals, start-ups: from creating the company to day-to-day follow-up.', tel_disp='07 61 53 46 70'))),
+}
+for _l, _e in EXTRA.items():
+    _pers = _e.pop('pers')
+    C[_l].update(_e)
+    for _k, _v in _pers.items(): C[_l]['persons'][_k].update(_v)
+
+
+PROFILE_IMG_CLASS = ' class="as-profile__img"'
+
+
 def build(lang):
-    c = C[lang]; s = open(c['file']).read()
+    c = C[lang]; P = c['persons']
+    s = open(c['file'], encoding='utf-8').read()
     m0, m1 = s.index('<main'), s.index('</main>')
-    old = s[m0:m1]
-    svg = re.search(r'<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">.*?</svg>', old, re.S).group(0)
-    aside = re.search(r'<aside class="cab-contact">.*?</aside>', old, re.S).group(0)
     book = lambda cls='btn btn--primary', who='general': f'<a href="{BOOK}" target="_blank" rel="noopener" class="{cls}" data-booking="{who}">{c["book"]}</a>'
-    hero = (f'<section class="cab-hero"><div class="container"><nav class="breadcrumb da-crumb" aria-label="{c["nav_label"]}"><a href="{c["home"]}">{c["crumb_home"]}</a> <span aria-hidden="true">/</span> '
+    wa = lambda k, cls='cab-wa': f'<a class="{cls}" href="https://wa.me/{P[k]["tel"]}?text={P[k]["wa"]}" target="_blank" rel="noopener" aria-label="WhatsApp {P[k]["name"].split()[0]}">{SVG}WhatsApp</a>'
+    img = lambda k, sizes, cls='': f'<img{cls} src="assets/team/{k}.jpg" srcset="assets/team/{k}-480.jpg 480w, assets/team/{k}.jpg 900w" sizes="{sizes}" width="900" height="900" alt="{P[k]["alt"]}" decoding="async">'
+    face = lambda k, mod='': (f'<a class="as-face{mod}" href="#{k}">{img(k, "(max-width:900px) 45vw, 300px")}'
+                              f'<span class="as-face__cap"><b>{P[k]["name"]}</b><small>{P[k]["role"]}</small></span></a>')
+    h1 = c['h1'].replace('experts-comptables', '<span class="nb">experts-comptables</span>')
+    hero = (f'<section class="as-hero"><div class="container as-hero__grid"><div class="as-hero__text">'
+            f'<nav class="breadcrumb da-crumb" aria-label="{c["nav_label"]}"><a href="{c["home"]}">{c["crumb_home"]}</a> <span aria-hidden="true">/</span> '
             f'<a href="{c["firm"]}">{c["crumb_firm"]}</a> <span aria-hidden="true">/</span> <span aria-current="page">{c["crumb_here"]}</span></nav>'
-            f'<p class="eyebrow">{c["eyebrow"]}</p><h1>{c["h1"]}</h1><p class="cab-hero__lead">{c["lead"]}</p>'
-            f'<div class="cab-hero__actions">{book()}</div><ul class="da-assure">' + ''.join(f'<li>{x}</li>' for x in c['assure']) + '</ul></div></section>')
-    welcome = (f'<section class="section cab-welcome"><div class="container cab-welcome__grid">\n<div class="cab-welcome__text"><h2>{c["w_h2"]}</h2>' + ''.join(f'<p>{p}</p>' for p in c['w_p']) + f'</div>\n{aside}\n</div></section>')
-    values = ('<section class="cab-values"><div class="container"><ul>' + ''.join(f'<li><span>0{i+1}</span><h3>{h}</h3><p>{p}</p></li>' for i, (h, p) in enumerate(c['values'])) + '</ul></div></section>')
-    def card(k):
-        d = c['persons'][k]; first = d['name'].split()[0]
-        return (f'<article class="cab-person" id="{k}">\n'
-                f'<div class="cab-person__ph"><img src="assets/team/{k}.jpg" srcset="assets/team/{k}-480.jpg 480w, assets/team/{k}.jpg 900w" sizes="(max-width:760px) 100vw, 300px" width="900" height="900" loading="lazy" decoding="async" alt="{d["alt"]}"></div>\n'
-                f'<div class="cab-person__body">\n<p class="cab-person__pole">{d["pole"]}</p>\n<h2>{d["name"]}</h2>\n<p class="cab-person__role">{d["role"]}</p>\n<p class="cab-person__promise">{d["promise"]}</p>\n<p class="cab-person__bio">{d["bio"]}</p>\n'
-                f'<div class="cab-person__path"><h3>{c["path_h"]}</h3><ol>' + ''.join(f'<li><b>{t}</b><span>{x}</span></li>' for t, x in d['path']) + '</ol></div>\n'
-                f'<div class="cab-person__cols"><div><h3>{d["scope_h"]}</h3><ul class="cab-scope">' + ''.join(f'<li>{x}</li>' for x in d['scope']) + f'</ul></div>'
-                f'<div><h3>{d["for_h"]}</h3><ul class="cab-tags">' + ''.join(f'<li>{x}</li>' for x in d['tags']) + f'</ul>'
-                f'<dl class="cab-facts"><div><dt>{c["f_title"]}</dt><dd>{d["title"]}</dd></div><div><dt>{c["f_lang"]}</dt><dd>{d["langs"]}</dd></div>' + (f'<div><dt>{c["f_edu"]}</dt><dd>{d["edu"]}</dd></div>' if d['edu'] else '') + f'</dl></div></div>\n'
-                f'<div class="cab-actions">{book("btn btn--primary btn--sm", k)}'
-                f'<a class="cab-wa" href="https://wa.me/{d["tel"]}?text={d["wa"]}" target="_blank" rel="noopener" aria-label="WhatsApp {first}">{svg}WhatsApp</a>'
-                f'<a class="cab-link" href="{d["li"]}" target="_blank" rel="noopener">{c["linkedin"]}</a></div>\n</div>\n</article>')
-    duo = f'<section class="section cab-duo-section"><div class="container"><div class="cab-duo">{card("rachel")}{card("benjamin")}</div></div></section>'
-    match = (f'<section class="section section--cream"><div class="container"><div class="section__head"><p class="eyebrow">{c["m_eyebrow"]}</p><h2>{c["m_h2"]}</h2></div><ul class="cab-match">'
-             + ''.join(f'<li><b>{b}</b><span>{sp}</span><a href="{h}">{l}</a></li>' for b, sp, h, l in c['match']) + '</ul></div></section>')
+            f'<p class="eyebrow">{c["eyebrow"]}</p><h1>{h1}</h1><p class="as-hero__lead">{c["lead"]}</p>'
+            f'<div class="as-hero__actions">{book()}</div><ul class="da-assure">' + ''.join(f'<li>{x}</li>' for x in c['assure']) + '</ul></div>'
+            f'<div class="as-hero__faces">{face("rachel")}{face("benjamin", " as-face--low")}</div></div></section>')
+    pole = lambda k: (f'<a class="as-pole" href="#{k}"><small>{P[k]["pole"]}</small><b>{P[k]["name"]}</b><p>{P[k]["pole_desc"]}</p><span>{c["see"]}</span></a>')
+    poles = (f'<section class="as-poles"><div class="container as-poles__grid"><div class="as-poles__intro"><p class="eyebrow eyebrow--light">{c["w_h2"]}</p><h2>{c["poles_h2"]}</h2>'
+             f'<p>{c["w_p"][0]}</p><p>{c["w_p"][2]}</p></div><div class="as-poles__cards">{pole("rachel")}{pole("benjamin")}</div></div></section>')
+    def profile(k, mod=''):
+        d = P[k]
+        facts = [(c['f_title'], d['title']), (c['f_lang'], d['langs'])] + ([(c['f_edu'], d['edu'])] if d['edu'] else [])
+        return (f'<section class="as-profile{mod}" id="{k}"><div class="container as-profile__grid">'
+                f'<div class="as-profile__side">{img(k, "(max-width:900px) 80vw, 340px", PROFILE_IMG_CLASS)}<div class="as-profile__links">{book("btn btn--primary", k)}{wa(k)}<a class="as-link" href="{d["li"]}" target="_blank" rel="noopener">{c["linkedin"]}</a></div></div>'
+                f'<div class="as-profile__main"><p class="as-label">{d["pole"]}</p><h2>{d["name"]}</h2><p class="as-role">{d["role"]}</p><p class="as-promise">{d["promise"]}</p><p class="as-bio">{d["bio"]}</p>'
+                f'<dl class="as-facts">' + ''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a, b in facts) + '</dl>'
+                f'<div class="as-cols"><div><h3>{c["path_h"]}</h3><ol class="as-path">' + ''.join(f'<li><b>{t}</b><span>{x}</span></li>' for t, x in d['path']) + '</ol></div>'
+                f'<div><h3>{d["scope_h"]}</h3><ul class="as-scope">' + ''.join(f'<li>{x}</li>' for x in d['scope']) + '</ul></div></div>'
+                f'<p class="as-for"><span>{d["for_h"]}</span>' + ' · '.join(d['tags']) + '</p></div></div></section>')
+    values = (f'<section class="cab-values as-values"><div class="container"><h2>{c["values_h2"]}</h2><ul>' + ''.join(f'<li><span>0{i+1}</span><h3>{h}</h3><p>{p}</p></li>' for i, (h, p) in enumerate(c['values'])) + '</ul></div></section>')
+    mcard = lambda k: (f'<div class="as-meet__card"><img src="assets/team/{k}-480.jpg" width="480" height="480" alt="" loading="lazy" decoding="async"><div><b>{P[k]["name"]}</b>'
+                       f'<div class="as-meet__row"><a href="tel:+{P[k]["tel"]}">{P[k]["tel_disp"]}</a>{wa(k)}</div></div></div>')
+    meet = (f'<section class="as-meet"><div class="container as-meet__grid"><div class="as-meet__text"><h2>{c["meet_h2"]}</h2><p>{c["meet_p"]}</p><p class="as-meet__city">{c["city"]}</p>{book()}'
+            f'<p class="as-meet__mail">{c["mail"]} <a href="mailto:contact@meyvin-experts.com">contact@meyvin-experts.com</a></p></div><div class="as-meet__cards">{mcard("rachel")}{mcard("benjamin")}</div></div></section>')
     related = (f'<section class="rb-related"><div class="container"><div class="rb-related__head"><div><p class="eyebrow">{c["r_eyebrow"]}</p><h2>{c["r_h2"]}</h2></div><p>{c["r_p"]}</p></div><div class="rb-related__grid">'
                + ''.join(f'<a class="rb-related__card" href="{h}"><small>0{i+1}</small><h3>{t}</h3><p>{p}</p></a>' for i, (h, t, p) in enumerate(c['related'])) + '</div></div></section>')
     cta = f'<section class="expertise-cta"><div class="container"><h2>{c["cta_h2"]}</h2><p>{c["cta_p"]}</p>{book()}</div></section>'
-    main = '<main id="contenu">\n' + '\n'.join([hero, welcome, values, duo, related, cta]) + '\n'
+    main = '<main id="contenu">\n' + '\n'.join([hero, poles, profile('rachel'), profile('benjamin', ' as-profile--alt as-profile--flip'), values, meet, related, cta]) + '\n'
     s = s[:m0] + main + s[m1:]
     s = s.replace(c['desc_old'], c['desc_new'])
-    open(c['file'], 'w').write(s)
+    open(c['file'], 'w', encoding='utf-8').write(s)
 
 for l in C: build(l)
 print('ok')

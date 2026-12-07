@@ -18,6 +18,11 @@ Votre profil
 
 ### Quel est votre profil ?
 Choisissez la situation qui ressemble à la vôtre : vous arrivez directement sur la page qui vous concerne.
+- 01 Créateur d’entreprise Structure juridique, comptabilité et fiscalité dès le départ. ↗
+- 02 Dirigeant de PME Comptabilité, fiscalité et pilotage de votre entreprise. ↗
+- 03 Start-up Comptabilité, trésorerie et pilotage de la croissance. ↗
+- 04 Société étrangère Comptabilité, fiscalité et paie de votre entité en France. ↗
+- 05 Société ou particulier américain Impôt américain, société américaine, ITIN et France. ↗
 01 / Le cabinet
 
 ### Un cabinet dirigé par deux associés experts-comptables.
@@ -73,6 +78,11 @@ Your profile
 
 ### Which profile fits you?
 Pick the situation that looks like yours: you land directly on the page that concerns you.
+- 01 Starting a business Legal structure, accounting and tax from day one. ↗
+- 02 SME owner Accounting, tax and management reporting for your business. ↗
+- 03 Start-up Accounting, cash and growth management. ↗
+- 04 Foreign company Accounting, tax and payroll for your French entity. ↗
+- 05 American company or individual US tax, US company, ITIN and France. ↗
 01 / The firm
 
 ### A firm run by two partners who are chartered accountants.
@@ -118,24 +128,29 @@ Description: Benjamin Haziza (création, indépendants, start-up) et Rachel Illo
 
 Le cabinet
 
-## Rachel Illouz et Benjamin Haziza, associés experts-comptables.
+## Rachel Illouz et Benjamin Haziza, associés experts-comptables .
 Deux pôles : Benjamin accompagne les entrepreneurs franco-français ; Rachel accompagne l’implantation en France des sociétés étrangères et des sociétés ou particuliers américains. Vous échangez directement avec l’associé qui suit votre dossier, en français ou en anglais .
 - Experts-comptables inscrits à l’Ordre
 - Français & anglais
 - Un interlocuteur dédié
+
+### Fondé et dirigé par ses deux associés.
 Meyvin est un cabinet d’expertise comptable fondé et dirigé par Rachel Illouz et Benjamin Haziza. Benjamin a débuté sa carrière chez Ernst & Young, en audit ; Rachel a exercé dans des cabinets internationaux. Ils suivent eux-mêmes chaque dossier.
-Deux associés, deux pôles bien distincts : Benjamin est l’associé des entrepreneurs et dirigeants en France (créateurs d’entreprise, indépendants, start-up) ; Rachel est l’associée de l’implantation en France (sociétés étrangères, sociétés et particuliers américains).
 Vous avez un interlocuteur identifié, qui connaît votre dossier et qui vous répond.
-- 01 Un interlocuteur direct Vous parlez à l’associé qui suit votre dossier, sans chaîne d’intermédiaires.
-- 02 Deux pôles complémentaires Les entrepreneurs en France d’un côté, l’implantation en France de l’autre.
-- 03 Français & anglais Échanges et reporting en français ou en anglais, y compris avec votre siège à l’étranger.
-- 04 Des outils connectés Pennylane et Silae : une comptabilité à jour tout au long de l’année.
+Sociétés étrangères, sociétés et particuliers américains : l’implantation et le suivi en France.
+Créateurs d’entreprise, indépendants, start-up : de la création de la société au suivi quotidien.
 Pôle international · Implantation en France
 
 ### Rachel Illouz
 Associée · Expert-comptable
 Elle accompagne les sociétés et les particuliers étrangers qui s’installent en France.
 Rachel a exercé dans des cabinets internationaux, auprès de sociétés européennes, américaines et asiatiques qui s’implantaient en France. Elle connaît les questions d’une maison mère : quelle structure choisir, qui fait quoi sur place, comment rendre compte de la filiale au siège. Elle est votre interlocutrice pour la comptabilité, la fiscalité et la paie de votre entité française, en français comme en anglais.
+Titre
+Expert-comptable inscrite au tableau de l’Ordre
+Langues
+Français, anglais
+Formation
+ENOES, l’école de l’expertise comptable et de l’audit
 
 #### Parcours
 - Cabinets d’expertise comptable internationaux Accompagnement de sociétés européennes, américaines et asiatiques qui s’implantent et se développent en France.
@@ -148,24 +163,14 @@ Rachel a exercé dans des cabinets internationaux, auprès de sociétés europé
 - Reporting vers le siège, en français et en anglais
 - Coordination avec vos équipes et conseils à l’étranger
 - Les sociétés et particuliers américains : implantation en France, avec le pôle franco-américain
-
-#### Pour vous si vous êtes
-- Société étrangère
-- Filiale d’un groupe
-- Bureau de liaison
-- Société ou particulier américain
-Titre
-Expert-comptable inscrite au tableau de l’Ordre
-Langues
-Français, anglais
-Formation
-ENOES, l’école de l’expertise comptable et de l’audit
+Pour vous si vous êtes Société étrangère · Filiale d’un groupe · Bureau de liaison · Société ou particulier américain
 Pôle franco-français
 
 ### Benjamin Haziza
 Associé · Expert-comptable
 Il accompagne les dirigeants et entrepreneurs en France, de la création de la société au suivi quotidien.
 Benjamin a débuté chez Ernst & Young, en audit auprès de grands comptes, avant de se tourner vers l’expertise comptable et l’accompagnement des entrepreneurs. Il suit aujourd’hui des créateurs d’entreprise, des indépendants, des professions libérales et des start-up, du choix de la structure jusqu’au pilotage au quotidien : comptabilité, fiscalité, paie et trésorerie.
+Expert-comptable inscrit au tableau de l’Ordre
 - Ernst & Young (EY) Audit de grands comptes.
 - Expertise comptable Accompagnement d’entrepreneurs, d’indépendants et de start-up.
 - Meyvin Associé, expert-comptable inscrit au tableau de l’Ordre.
@@ -177,11 +182,18 @@ Benjamin a débuté chez Ernst & Young, en audit auprès de grands comptes, avan
 - Votre rémunération et celle de vos associés
 - La structuration financière de votre croissance
 - La paie et les obligations sociales, dès la première embauche
-- Créateur d’entreprise
-- Indépendant
-- Profession libérale
-- Start-up
-Expert-comptable inscrit au tableau de l’Ordre
+Pour vous si vous êtes Créateur d’entreprise · Indépendant · Profession libérale · Start-up
+
+### Notre façon de travailler
+- 01 Un interlocuteur direct Vous parlez à l’associé qui suit votre dossier, sans chaîne d’intermédiaires.
+- 02 Deux pôles complémentaires Les entrepreneurs en France d’un côté, l’implantation en France de l’autre.
+- 03 Français & anglais Échanges et reporting en français ou en anglais, y compris avec votre siège à l’étranger.
+- 04 Des outils connectés Pennylane et Silae : une comptabilité à jour tout au long de l’année.
+
+### Nous rencontrer
+Un premier échange de 30 minutes, sans engagement, avec l’un des deux associés.
+3 rue Jules Lefebvre, 75009 Paris
+E-mail contact@meyvin-experts.com
 Pour aller plus loin
 
 ### Voir aussi
@@ -212,19 +224,24 @@ Two desks: Benjamin supports French entrepreneurs; Rachel supports foreign compa
 - Chartered accountants registered with the Ordre
 - French & English
 - A dedicated contact
+
+### Founded and run by its two partners.
 Meyvin is an accounting firm founded and run by Rachel Illouz and Benjamin Haziza. Benjamin began his career at Ernst & Young, in audit; Rachel worked in international firms. They follow each file themselves.
-Two partners, two clearly distinct areas: Benjamin is the partner for business owners in France (founders, self-employed professionals, start-ups); Rachel is the partner for setting up in France (foreign companies and American companies or individuals).
 You have an identified contact who knows your file and who answers.
-- 01 A direct contact You speak to the partner who follows your file, with no chain of intermediaries.
-- 02 Two complementary desks Business owners in France on one side, setting up in France on the other.
-- 03 French & English Conversations and reporting in French or in English, including with your head office abroad.
-- 04 Connected tools Pennylane and Silae: accounting kept up to date throughout the year.
+Foreign companies, American companies and individuals: setting up and running in France.
+Founders, self-employed professionals, start-ups: from creating the company to day-to-day follow-up.
 International desk · Setting up in France
 
 ### Rachel Illouz
 Partner · Chartered accountant
 She supports foreign companies and individuals settling in France.
 Rachel worked in international firms, with European, American and Asian companies setting up in France. She knows the questions a parent company asks: which structure to choose, who does what on the ground, how to report the subsidiary back to head office. She is your contact for the accounting, tax and payroll of your French entity, in French and in English.
+Title
+Chartered accountant registered with the Ordre des experts-comptables
+Languages
+French, English
+Education
+ENOES, the school of chartered accountancy and audit
 
 #### Background
 - International accounting firms Support for European, American and Asian companies setting up and growing in France.
@@ -237,18 +254,7 @@ Rachel worked in international firms, with European, American and Asian companie
 - Reporting to head office, in French and in English
 - Coordination with your teams and advisers abroad
 - American companies and individuals: setting up in France, with the US–France desk
-
-#### For you if you are
-- A foreign company
-- A group subsidiary
-- A liaison office
-- An American company or individual
-Title
-Chartered accountant registered with the Ordre des experts-comptables
-Languages
-French, English
-Education
-ENOES, the school of chartered accountancy and audit
+For you if you are A foreign company · A group subsidiary · A liaison office · An American company or individual
 French-market desk
 
 ### Benjamin Haziza
@@ -264,10 +270,18 @@ Benjamin began his career at Ernst & Young, in audit of large corporations, befo
 - Your pay and that of your co-founders
 - Financial structuring of your growth
 - Payroll and social obligations, from your first hire
-- A founder
-- Self-employed
-- A liberal profession
-- A start-up
+For you if you are A founder · Self-employed · A liberal profession · A start-up
+
+### How we work
+- 01 A direct contact You speak to the partner who follows your file, with no chain of intermediaries.
+- 02 Two complementary desks Business owners in France on one side, setting up in France on the other.
+- 03 French & English Conversations and reporting in French or in English, including with your head office abroad.
+- 04 Connected tools Pennylane and Silae: accounting kept up to date throughout the year.
+
+### Meet us
+A first 30-minute conversation, free of obligation, with one of the two partners.
+3 rue Jules Lefebvre, 75009 Paris
+Email contact@meyvin-experts.com
 Going further
 
 ### See also
