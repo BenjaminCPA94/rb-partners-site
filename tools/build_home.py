@@ -87,7 +87,7 @@ TXT = {
  '03 / Au-delà des frontières': '03 / Beyond borders', 'Sociétés étrangères et américaines en France.': 'Foreign and American companies in France.',
  'Vous ouvrez une filiale, une succursale ou un bureau de liaison en France ? Nous vous guidons dans le choix de la structure, puis nous tenons sa comptabilité, sa fiscalité et sa paie. Vos comptes sont présentés à votre maison mère, en français et en anglais.':
    'Are you opening a subsidiary, a branch or a liaison office in France? We guide you in choosing the structure, then keep its accounting, tax and payroll. Your accounts are presented to your head office, in French and in English.',
- 'Développer votre activité en France': 'Grow your business in France', 'Filiale': 'Subsidiary', 'Succursale': 'Branch', 'Bureau de liaison': 'Liaison office', 'Comptabilité': 'Accounting', 'Fiscalité': 'Tax', 'Paie': 'Payroll', 'Impôt américain': 'US tax', 'Société américaine': 'US company', 'ITIN': 'ITIN', 'France & États-Unis': 'France & United States',
+ 'Développer votre activité en France': 'Grow your business in France',
  '04 / Pour y voir plus clair': '04 / For a clearer view', 'Les bonnes questions.': 'The right questions.', 'Sans le jargon.': 'Without the jargon.',
  'Toutes nos ressources': 'All our resources', 'Guide pratique / 01': 'Practical guide / 01', 'Combien coûte un expert-comptable ?': 'How much does an accountant cost?',
  'Vie de l’entreprise / 02': 'Company life / 02', 'Changer de cabinet, sans repartir de zéro.': 'Switching firms, without starting over.',
