@@ -173,6 +173,13 @@ h2 span { color: #7a8599; display: block; }
 .intl__cols { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; margin-top: 40px; padding-top: 32px; border-top: 1px solid rgba(255,255,255,.22); }
 .intl__cols small { display: block; margin-bottom: 14px; font-size: .75rem; font-weight: 500; letter-spacing: .15em; text-transform: uppercase; color: var(--accent-soft); }
 .intl__cols p { max-width: 52ch; }
+.intl__card { display: flex; flex-direction: column; align-items: flex-start; }
+.intl__ph { display: block; width: 100%; aspect-ratio: 16 / 9; margin-bottom: 26px; overflow: hidden; background: #0b1a33; }
+.intl__ph img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.intl__card:hover .intl__ph img { transform: scale(1.04); }
+.intl__card .link { margin-top: auto; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; padding: 0; list-style: none; }
+.chips li { padding: 6px 12px; border: 1px solid rgba(255, 255, 255, .28); font-size: .75rem; letter-spacing: .04em; color: rgba(255, 255, 255, .9); }
 
 /* ---------- ressources ---------- */
 .res { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; }
@@ -429,8 +436,8 @@ h2 span { color: #7a8599; display: block; }
     <div class="wrap">
       <div class="intl__head"><p class="label">03 / Beyond borders</p><h2>Foreign and American companies in France.</h2></div>
       <div class="intl__cols">
-        <div><small>Foreign companies</small><p>Are you opening a subsidiary, a branch or a liaison office in France? We guide you in choosing the structure, then keep its accounting, tax and payroll. Your accounts are presented to your head office, in French and in English.</p><a class="link" href="international-accountant-france.html">Grow your business in France <i>↗</i></a></div>
-        <div><small>American companies and individuals</small><p>Are you an American company or individual, with obligations on both sides of the Atlantic? We support you end to end: in France for your company and its organisation, and with our partner, a French chartered accountant who also holds the US CPA qualification, for US tax, your US company and the ITIN.</p><a class="link" href="us-france-desk.html">Discover the US–France desk <i>↗</i></a></div>
+        <div class="intl__card"><a class="intl__ph" href="international-accountant-france.html" tabindex="-1" aria-hidden="true"><img src="assets/photos/intl-paris.jpg" width="960" height="540" alt="" loading="lazy" decoding="async"></a><small>Foreign companies</small><p>Are you opening a subsidiary, a branch or a liaison office in France? We guide you in choosing the structure, then keep its accounting, tax and payroll. Your accounts are presented to your head office, in French and in English.</p><ul class="chips"><li>Subsidiary</li><li>Branch</li><li>Liaison office</li><li>Accounting</li><li>Tax</li><li>Payroll</li></ul><a class="link" href="international-accountant-france.html">Grow your business in France <i>↗</i></a></div>
+        <div class="intl__card"><a class="intl__ph" href="us-france-desk.html" tabindex="-1" aria-hidden="true"><img src="assets/photos/intl-newyork.jpg" width="960" height="540" alt="" loading="lazy" decoding="async"></a><small>American companies and individuals</small><p>Are you an American company or individual, with obligations on both sides of the Atlantic? We support you end to end: in France for your company and its organisation, and with our partner, a French chartered accountant who also holds the US CPA qualification, for US tax, your US company and the ITIN.</p><ul class="chips"><li>US tax</li><li>US company</li><li>ITIN</li><li>France &amp; United States</li></ul><a class="link" href="us-france-desk.html">Discover the US–France desk <i>↗</i></a></div>
       </div>
     </div>
   </section>

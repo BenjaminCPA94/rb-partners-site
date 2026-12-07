@@ -173,6 +173,13 @@ h2 span { color: #7a8599; display: block; }
 .intl__cols { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; margin-top: 40px; padding-top: 32px; border-top: 1px solid rgba(255,255,255,.22); }
 .intl__cols small { display: block; margin-bottom: 14px; font-size: .75rem; font-weight: 500; letter-spacing: .15em; text-transform: uppercase; color: var(--accent-soft); }
 .intl__cols p { max-width: 52ch; }
+.intl__card { display: flex; flex-direction: column; align-items: flex-start; }
+.intl__ph { display: block; width: 100%; aspect-ratio: 16 / 9; margin-bottom: 26px; overflow: hidden; background: #0b1a33; }
+.intl__ph img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.intl__card:hover .intl__ph img { transform: scale(1.04); }
+.intl__card .link { margin-top: auto; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; padding: 0; list-style: none; }
+.chips li { padding: 6px 12px; border: 1px solid rgba(255, 255, 255, .28); font-size: .75rem; letter-spacing: .04em; color: rgba(255, 255, 255, .9); }
 
 /* ---------- ressources ---------- */
 .res { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; }
@@ -429,8 +436,8 @@ h2 span { color: #7a8599; display: block; }
     <div class="wrap">
       <div class="intl__head"><p class="label">03 / Au-delà des frontières</p><h2>Sociétés étrangères et américaines en France.</h2></div>
       <div class="intl__cols">
-        <div><small>Sociétés étrangères</small><p>Vous ouvrez une filiale, une succursale ou un bureau de liaison en France ? Nous vous guidons dans le choix de la structure, puis nous tenons sa comptabilité, sa fiscalité et sa paie. Vos comptes sont présentés à votre maison mère, en français et en anglais.</p><a class="link" href="expert-comptable-international.html">Développer votre activité en France <i>↗</i></a></div>
-        <div><small>Sociétés et particuliers américains</small><p>Vous êtes une société ou un particulier américain, avec des obligations des deux côtés de l’Atlantique ? Nous vous accompagnons à 360° : en France pour la société et son organisation, et avec notre partenaire, expert-comptable français titulaire du diplôme américain de CPA, pour l’impôt américain, la société américaine et l’ITIN.</p><a class="link" href="pole-franco-americain.html">Découvrir le pôle franco-américain <i>↗</i></a></div>
+        <div class="intl__card"><a class="intl__ph" href="expert-comptable-international.html" tabindex="-1" aria-hidden="true"><img src="assets/photos/intl-paris.jpg" width="960" height="540" alt="" loading="lazy" decoding="async"></a><small>Sociétés étrangères</small><p>Vous ouvrez une filiale, une succursale ou un bureau de liaison en France ? Nous vous guidons dans le choix de la structure, puis nous tenons sa comptabilité, sa fiscalité et sa paie. Vos comptes sont présentés à votre maison mère, en français et en anglais.</p><ul class="chips"><li>Filiale</li><li>Succursale</li><li>Bureau de liaison</li><li>Comptabilité</li><li>Fiscalité</li><li>Paie</li></ul><a class="link" href="expert-comptable-international.html">Développer votre activité en France <i>↗</i></a></div>
+        <div class="intl__card"><a class="intl__ph" href="pole-franco-americain.html" tabindex="-1" aria-hidden="true"><img src="assets/photos/intl-newyork.jpg" width="960" height="540" alt="" loading="lazy" decoding="async"></a><small>Sociétés et particuliers américains</small><p>Vous êtes une société ou un particulier américain, avec des obligations des deux côtés de l’Atlantique ? Nous vous accompagnons à 360° : en France pour la société et son organisation, et avec notre partenaire, expert-comptable français titulaire du diplôme américain de CPA, pour l’impôt américain, la société américaine et l’ITIN.</p><ul class="chips"><li>Impôt américain</li><li>Société américaine</li><li>ITIN</li><li>France &amp; États-Unis</li></ul><a class="link" href="pole-franco-americain.html">Découvrir le pôle franco-américain <i>↗</i></a></div>
       </div>
     </div>
   </section>
