@@ -27,7 +27,7 @@
       <div class="hero__grid">
         <div>
           <p class="eyebrow">Cabinet d’expertise comptable · Paris</p>
-          <h1>Vos experts-comptables<br><u>en France</u></h1>
+          <h1>Experts-comptables en France,<br><u>que vous soyez d’ici ou d’ailleurs</u></h1>
           <p class="hero__lead">Meyvin accompagne les dirigeants et entrepreneurs en France, ainsi que les sociétés et particuliers étrangers qui s’y installent : comptabilité, fiscalité, paie et conseil, en français comme en anglais. Vous échangez directement avec l’un de nos deux associés experts-comptables.</p>
           <a class="btn btn--soft" href="rendez-vous.html" data-booking="general">Prendre rendez-vous <i>↗</i></a>
         </div>

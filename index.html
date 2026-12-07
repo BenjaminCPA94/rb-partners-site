@@ -114,6 +114,8 @@ h2 span { color: #7a8599; display: block; }
 .hero__grid { display: grid; grid-template-columns: minmax(0, 980px); gap: 72px; align-items: center; }
 .hero h1 { font-size: clamp(2.6rem, 5.2vw, 4.6rem); }
 .hero h1 { margin: 34px 0 30px; }
+.hero h1 { text-wrap: balance; }
+@media (max-width: 480px) { .hero h1 { font-size: 2.15rem; } .hero h1 u { -webkit-box-decoration-break: clone; box-decoration-break: clone; } }
 .hero h1 u { text-decoration: none; background: linear-gradient(var(--accent), var(--accent)) left bottom / 100% 3px no-repeat; padding-bottom: .08em; }
 .hero__lead { max-width: 46ch; margin: 0 0 36px; font-size: 1.05rem; line-height: 1.7; color: var(--muted); }
 .hero__who { display: flex; align-items: center; gap: 14px; margin-top: 44px; font-size: .9rem; }
@@ -365,7 +367,7 @@ h2 span { color: #7a8599; display: block; }
       <div class="hero__grid">
         <div>
           <p class="eyebrow">Cabinet d’expertise comptable · Paris</p>
-          <h1>Vos experts-comptables<br><u>en France</u></h1>
+          <h1>Experts-comptables en France,<br><u>que vous soyez d’ici ou d’ailleurs</u></h1>
           <p class="hero__lead">Meyvin accompagne les dirigeants et entrepreneurs en France, ainsi que les sociétés et particuliers étrangers qui s’y installent : comptabilité, fiscalité, paie et conseil, en français comme en anglais. Vous échangez directement avec l’un de nos deux associés experts-comptables.</p>
           <a class="btn btn--soft" href="rendez-vous.html" data-booking="general">Prendre rendez-vous <i>↗</i></a>
         </div>

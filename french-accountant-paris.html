@@ -114,6 +114,8 @@ h2 span { color: #7a8599; display: block; }
 .hero__grid { display: grid; grid-template-columns: minmax(0, 980px); gap: 72px; align-items: center; }
 .hero h1 { font-size: clamp(2.6rem, 5.2vw, 4.6rem); }
 .hero h1 { margin: 34px 0 30px; }
+.hero h1 { text-wrap: balance; }
+@media (max-width: 480px) { .hero h1 { font-size: 2.15rem; } .hero h1 u { -webkit-box-decoration-break: clone; box-decoration-break: clone; } }
 .hero h1 u { text-decoration: none; background: linear-gradient(var(--accent), var(--accent)) left bottom / 100% 3px no-repeat; padding-bottom: .08em; }
 .hero__lead { max-width: 46ch; margin: 0 0 36px; font-size: 1.05rem; line-height: 1.7; color: var(--muted); }
 .hero__who { display: flex; align-items: center; gap: 14px; margin-top: 44px; font-size: .9rem; }
@@ -365,7 +367,7 @@ h2 span { color: #7a8599; display: block; }
       <div class="hero__grid">
         <div>
           <p class="eyebrow">Accounting firm · Paris</p>
-          <h1>Your chartered accountants<br><u>in France</u></h1>
+          <h1>Chartered accountants in France,<br><u>wherever you come from</u></h1>
           <p class="hero__lead">Meyvin supports business owners and entrepreneurs in France, as well as foreign companies and individuals who settle there: accounting, tax, payroll and advisory, in French and in English. You deal directly with one of our two partners, who are chartered accountants.</p>
           <a class="btn btn--soft" href="book-a-meeting.html" data-booking="general">Book an appointment <i>↗</i></a>
         </div>
