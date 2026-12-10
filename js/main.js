@@ -25,6 +25,7 @@
     addJs('js/final-polish.js');
     addJs('js/ed-motion.js');
     addJs('js/contact-fab.js');
+    addJs('js/fr-typo.js');
     return;
   }
   // The stylesheets are linked in each page's <head>, so the first paint is
@@ -39,6 +40,7 @@
     document.head.appendChild(l);
   });
   addJs('js/contact-fab.js');
+  addJs('js/fr-typo.js');
   if (document.querySelector('.article-body, .blog-card__category')) addJs('js/blog.js');
 
   const upgrade = document.createElement('script');

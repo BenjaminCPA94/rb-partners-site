@@ -63,7 +63,7 @@
   <section class="sec cabinet" id="cabinet">
     <div class="wrap cabinet__grid">
       <div class="cabinet__text">
-        <p class="label">01 / Le cabinet</p>
+        <p class="label">Le cabinet</p>
         <h2>Deux associés qui connaissent votre dossier</h2>
         <p>Rachel Illouz accompagne les entreprises étrangères qui s’implantent en France. Benjamin Haziza conseille les entrepreneurs et dirigeants qui y développent leur activité.</p>
         <a class="link" href="les-associes.html">Rencontrez vos associés <i>↗</i></a>
@@ -81,7 +81,7 @@
   <section class="sec" id="expertises">
     <div class="wrap">
       <div class="sec__head">
-        <div><p class="label">02 / Nos expertises</p><h2>Nos domaines d’expertise</h2></div>
+        <div><p class="label">Nos expertises</p><h2>Nos domaines d’expertise</h2></div>
         <p>Tout ce qui fait la vie administrative et financière d’une entreprise, réuni dans un seul cabinet.</p>
       </div>
       <div class="tiles rv">
@@ -97,7 +97,7 @@
 
   <section class="intl" id="international">
     <div class="wrap">
-      <div class="intl__head"><p class="label">03 / International</p><h2>Implanter et gérer votre société en France</h2></div>
+      <div class="intl__head"><p class="label">International</p><h2>Implanter et gérer votre société en France</h2></div>
       <div class="intl__cols">
         <div class="intl__card"><a class="intl__ph" href="expert-comptable-international.html" tabindex="-1" aria-hidden="true"><img src="assets/photos/intl-paris.jpg" width="960" height="540" alt="" loading="lazy" decoding="async"></a><small>Société étrangère : implantation et suivi en France</small><p>Vous ouvrez une filiale, une succursale ou un bureau de liaison en France ? Nous vous aidons à choisir la structure, puis nous tenons sa comptabilité, sa fiscalité et sa paie. Vos comptes sont présentés à votre maison mère, en français ou en anglais.</p><a class="link" href="expert-comptable-international.html">Implanter votre société en France <i>↗</i></a></div>
         <div class="intl__card"><a class="intl__ph" href="pole-franco-americain.html" tabindex="-1" aria-hidden="true"><img src="assets/photos/intl-newyork.jpg" width="960" height="540" alt="" loading="lazy" decoding="async"></a><small>Obligations en France et aux États-Unis</small><p>Vous êtes une société ou un particulier américain, avec des obligations en France et aux États-Unis ? Meyvin s’occupe de la France. Notre partenaire, expert-comptable français titulaire du diplôme américain de CPA, s’occupe de l’impôt américain, de la société américaine et de l’ITIN.</p><a class="link" href="pole-franco-americain.html">Voir le pôle franco-américain <i>↗</i></a></div>

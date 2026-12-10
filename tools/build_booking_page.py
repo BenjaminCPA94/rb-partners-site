@@ -21,7 +21,7 @@ PAGES = {
   ui=dict(with_='Rendez-vous avec', facts=['30 minutes', 'En visio (Teams)', 'Confirmation par e-mail'], go='Voir les créneaux disponibles', note='La page de réservation s’ouvre dans un nouvel onglet. Une fois le créneau choisi, vous recevez une confirmation par e-mail.',
           noslot='Aucun créneau ne convient ?', see='Voir les disponibilités de', can_f='elle peut prendre ce premier échange.', can_m='il peut prendre ce premier échange.', or_='Ou contactez', direct='directement', call='téléphone', back='Changer de sujet', nojs='Accéder à la page de réservation'),
   names=dict(rachel='Rachel Illouz', benjamin='Benjamin Haziza'),
-  pole=dict(rachel='Pôle international · Implantation en France', benjamin='Pôle clients franco-français'),
+  pole=dict(rachel='Pôle international · Implantation en France', benjamin='Entrepreneurs et dirigeants en France'),
   role=dict(rachel='Associée · Expert-comptable', benjamin='Associé · Expert-comptable'), h2_eyebrow='Étape 1'),
  'en': dict(file='book-a-meeting.html', other='rendez-vous.html', shell='accountant-for-smes-france.html', lang='en', locale='en_US', home='french-accountant-paris.html',
   title='Book a meeting — Meyvin', desc='Book a free first 30-minute conversation with Rachel Illouz or Benjamin Haziza, the chartered-accountant partners of Meyvin.',
@@ -33,7 +33,7 @@ PAGES = {
   ui=dict(with_='Meeting with', facts=['30 minutes', 'By video call (Teams)', 'Confirmation by email'], go='See available times', note='The booking page opens in a new tab. Once you have chosen a time, you receive a confirmation by email.',
           noslot='No time that suits you?', see='See the availability of', can_f='she can take this first conversation.', can_m='he can take this first conversation.', or_='Or contact', direct='directly', call='call', back='Change topic', nojs='Open the booking page'),
   names=dict(rachel='Rachel Illouz', benjamin='Benjamin Haziza'),
-  pole=dict(rachel='International desk · Setting up in France', benjamin='French-market clients desk'),
+  pole=dict(rachel='International desk · Setting up in France', benjamin='Entrepreneurs and business owners in France'),
   role=dict(rachel='Partner · Chartered accountant', benjamin='Partner · Chartered accountant'), h2_eyebrow='Step 1'),
 }
 TEL = {'rachel': '33624126769', 'benjamin': '33761534670'}
