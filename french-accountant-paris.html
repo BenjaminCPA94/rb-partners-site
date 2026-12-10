@@ -117,7 +117,12 @@ h2 span { color: #7a8599; display: block; }
 .hero h1 { text-wrap: balance; }
 @media (max-width: 480px) { .hero h1 { font-size: 2.15rem; } .hero h1 u { -webkit-box-decoration-break: clone; box-decoration-break: clone; } }
 .hero h1 u { text-decoration: none; background: linear-gradient(var(--accent), var(--accent)) left bottom / 100% 3px no-repeat; padding-bottom: .08em; }
-.hero__lead { max-width: 46ch; margin: 0 0 36px; font-size: 1.05rem; line-height: 1.7; color: var(--muted); }
+.hero__lead { max-width: 54ch; margin: 0 0 36px; font-size: 1.05rem; line-height: 1.7; color: var(--muted); }
+.hero__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 30px; }
+.hero__more { display: inline-flex; align-items: center; gap: 10px; padding: 12px 0 4px; border-bottom: 1px solid rgba(255,255,255,.55); color: #fff; font-size: .9rem; font-weight: 500; transition: border-color .25s ease, color .25s ease; }
+.hero__more i { font-style: normal; transition: transform .3s var(--ease); }
+.hero__more:hover { color: var(--accent-soft); border-color: var(--accent-soft); }
+.hero__more:hover i { transform: translateX(3px); }
 .hero__who { display: flex; align-items: center; gap: 14px; margin-top: 44px; font-size: .9rem; }
 .hero__who .dim { display: inline; }
 .hero__avatars { display: flex; }
@@ -154,7 +159,8 @@ h2 span { color: #7a8599; display: block; }
 .cabinet { background: var(--wash); }
 .cabinet__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
 .cabinet__text p { max-width: 38ch; margin: 28px 0 32px; font-size: .95rem; color: var(--muted); }
-.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.duo { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 0; }
+.duo .person { display: grid; grid-row: span 3; grid-template-rows: subgrid; align-content: start; }
 .person { border-top: 1px solid var(--line); }
 .person__ini { display: block; padding-top: 30px; font-size: clamp(3.4rem, 6vw, 5rem); font-weight: 500; letter-spacing: -.07em; line-height: 1; }
 .person__ini::after { content: "."; color: var(--accent); }
@@ -193,7 +199,7 @@ h2 span { color: #7a8599; display: block; }
 /* ---------- contact ---------- */
 .contact { border-top: 1px solid var(--line); }
 .contact__grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 80px; align-items: end; }
-.contact h2 { font-size: clamp(2.6rem, 6vw, 5rem); letter-spacing: -.06em; line-height: 1.02; margin-top: 30px; }
+.contact h2 { font-size: clamp(2.6rem, 6vw, 5rem); letter-spacing: -.06em; line-height: 1.02; margin: 0; }
 .contact p { margin: 0 0 26px; font-size: .92rem; color: var(--muted); max-width: 44ch; }
 .contact .btn { width: 100%; max-width: 460px; }
 .contact__alt { margin-top: 22px; font-size: .85rem; color: var(--muted); }
@@ -264,7 +270,7 @@ h2 span { color: #7a8599; display: block; }
   .sec { padding: 32px 0; }
   .intl { padding: 32px 0; }
   .sec__head { flex-direction: column; align-items: flex-start; gap: 18px; margin-bottom: 40px; }
-  .duo { grid-template-columns: 1fr 1fr; gap: 18px; }
+  .duo { grid-template-columns: 1fr 1fr; column-gap: 18px; }
   .person__name { font-size: .95rem; }
   .res { grid-template-columns: 1fr; gap: 0; }
   .res a { min-height: 0; padding: 22px 0 26px; }
@@ -368,10 +374,12 @@ h2 span { color: #7a8599; display: block; }
     <div class="wrap">
       <div class="hero__grid">
         <div>
-          <p class="eyebrow">Accounting firm · Paris</p>
-          <h1>Chartered accountants in France,<br><u>wherever you come from</u></h1>
-          <p class="hero__lead">Meyvin supports business owners and entrepreneurs in France, as well as foreign companies and individuals who settle there: accounting, tax, payroll and advisory, in French and in English. You deal directly with one of our two partners, who are chartered accountants.</p>
-          <a class="btn btn--soft" href="book-a-meeting.html" data-booking="general">Book an appointment <i>↗</i></a>
+          <h1>Your accounting firm <u>in Paris</u></h1>
+          <p class="hero__lead">Do you run a business in France, or are you preparing to set up in the French market? At Meyvin, one of the two partners personally follows your file. You speak directly with that partner about your accounts, your tax and your plans, in French or in English.</p>
+          <div class="hero__actions">
+            <a class="btn btn--soft" href="book-a-meeting.html" data-booking="general">Book an appointment <i>↗</i></a>
+            <a class="hero__more" href="the-partners.html">Meet the partners <i aria-hidden="true">→</i></a>
+          </div>
         </div>
       </div>
     </div>
@@ -389,13 +397,13 @@ h2 span { color: #7a8599; display: block; }
 
   <section class="sec profiles" id="profils">
     <div class="wrap">
-      <div class="sec__head"><div><p class="label">Your profile</p><h2>Which profile fits you?</h2></div><p>Pick the situation that looks like yours: you land directly on the page that concerns you.</p></div>
+      <div class="sec__head"><div><h2>What is your project?</h2></div></div>
       <ul class="prof rv">
-        <li><a href="company-formation-france.html"><span class="prof__n">01</span><span class="prof__t">Starting a business</span><span class="prof__d">Legal structure, accounting and tax from day one.</span><i aria-hidden="true">↗</i></a></li>
-        <li><a href="accountant-for-smes-france.html"><span class="prof__n">02</span><span class="prof__t">SME owner</span><span class="prof__d">Accounting, tax and management reporting for your business.</span><i aria-hidden="true">↗</i></a></li>
-        <li><a href="startup-accountant-france.html"><span class="prof__n">03</span><span class="prof__t">Start-up</span><span class="prof__d">Accounting, cash and growth management.</span><i aria-hidden="true">↗</i></a></li>
-        <li><a href="international-accountant-france.html"><span class="prof__n">04</span><span class="prof__t">Foreign company</span><span class="prof__d">Accounting, tax and payroll for your French entity.</span><i aria-hidden="true">↗</i></a></li>
-        <li><a href="us-france-desk.html"><span class="prof__n">05</span><span class="prof__t">American company or individual</span><span class="prof__d">US tax, US company, ITIN and France.</span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="company-formation-france.html"><span class="prof__n">01</span><span class="prof__t">Start my business</span><span class="prof__d">Choice of structure, accounting and tax from day one.</span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="accountant-for-smes-france.html"><span class="prof__n">02</span><span class="prof__t">Outsource my SME’s accounting</span><span class="prof__d">Accounting, VAT, corporate income tax, payroll and cash.</span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="startup-accountant-france.html"><span class="prof__n">03</span><span class="prof__t">Structure and monitor my start-up</span><span class="prof__d">Structure, accounting, payroll, cash and reporting for your investors.</span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="international-accountant-france.html"><span class="prof__n">04</span><span class="prof__t">Set up my company in France</span><span class="prof__d">Subsidiary, branch or liaison office: accounting, tax and payroll.</span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="us-france-desk.html"><span class="prof__n">05</span><span class="prof__t">Manage my obligations in France and the US</span><span class="prof__d">France with Meyvin, the United States with our partner who holds the US CPA qualification.</span><i aria-hidden="true">↗</i></a></li>
       </ul>
     </div>
   </section>
@@ -404,8 +412,8 @@ h2 span { color: #7a8599; display: block; }
     <div class="wrap cabinet__grid">
       <div class="cabinet__text">
         <p class="label">01 / The firm</p>
-        <h2>A firm run by two partners who are chartered accountants.</h2>
-        <p>Rachel Illouz and Benjamin Haziza run the firm. Chartered accountants registered with the Ordre, they follow your file themselves: Benjamin with business owners and entrepreneurs in France, Rachel with foreign companies and with American companies or individuals settling in France.</p>
+        <h2>Two partners who know your file</h2>
+        <p>Rachel Illouz supports foreign companies setting up in France. Benjamin Haziza advises the entrepreneurs and business owners who grow their business there.</p>
         <a class="link" href="the-partners.html">Meet your partners <i>↗</i></a>
       </div>
       <div class="cabinet__side">
@@ -421,7 +429,7 @@ h2 span { color: #7a8599; display: block; }
   <section class="sec" id="expertises">
     <div class="wrap">
       <div class="sec__head">
-        <div><p class="label">02 / Our expertise</p><h2>Our areas of expertise.</h2></div>
+        <div><p class="label">02 / Our expertise</p><h2>Our areas of expertise</h2></div>
         <p>Everything that makes up the administrative and financial life of a business, in a single firm.</p>
       </div>
       <div class="tiles rv">
@@ -437,19 +445,19 @@ h2 span { color: #7a8599; display: block; }
 
   <section class="intl" id="international">
     <div class="wrap">
-      <div class="intl__head"><p class="label">03 / Beyond borders</p><h2>Foreign and American companies in France.</h2></div>
+      <div class="intl__head"><p class="label">03 / International</p><h2>Set up and run your company in France</h2></div>
       <div class="intl__cols">
-        <div class="intl__card"><a class="intl__ph" href="international-accountant-france.html" tabindex="-1" aria-hidden="true"><img src="assets/photos/intl-paris.jpg" width="960" height="540" alt="" loading="lazy" decoding="async"></a><small>Foreign companies</small><p>Are you opening a subsidiary, a branch or a liaison office in France? We guide you in choosing the structure, then keep its accounting, tax and payroll. Your accounts are presented to your head office, in French and in English.</p><a class="link" href="international-accountant-france.html">Grow your business in France <i>↗</i></a></div>
-        <div class="intl__card"><a class="intl__ph" href="us-france-desk.html" tabindex="-1" aria-hidden="true"><img src="assets/photos/intl-newyork.jpg" width="960" height="540" alt="" loading="lazy" decoding="async"></a><small>American companies and individuals</small><p>Are you an American company or individual, with obligations on both sides of the Atlantic? We support you end to end: in France for your company and its organisation, and with our partner, a French chartered accountant who also holds the US CPA qualification, for US tax, your US company and the ITIN.</p><a class="link" href="us-france-desk.html">Discover the US–France desk <i>↗</i></a></div>
+        <div class="intl__card"><a class="intl__ph" href="international-accountant-france.html" tabindex="-1" aria-hidden="true"><img src="assets/photos/intl-paris.jpg" width="960" height="540" alt="" loading="lazy" decoding="async"></a><small>Foreign company: set-up and follow-up in France</small><p>Are you opening a subsidiary, a branch or a liaison office in France? We help you choose the structure, then keep its accounting, tax and payroll. Your accounts are presented to your head office, in French or in English.</p><a class="link" href="international-accountant-france.html">Set up your company in France <i>↗</i></a></div>
+        <div class="intl__card"><a class="intl__ph" href="us-france-desk.html" tabindex="-1" aria-hidden="true"><img src="assets/photos/intl-newyork.jpg" width="960" height="540" alt="" loading="lazy" decoding="async"></a><small>Obligations in France and the United States</small><p>Are you an American company or individual, with obligations in France and in the United States? Meyvin takes care of France. Our partner, a French chartered accountant who also holds the US CPA qualification, takes care of US tax, your US company and the ITIN.</p><a class="link" href="us-france-desk.html">See the US–France desk <i>↗</i></a></div>
       </div>
     </div>
   </section>
 
   <section class="sec contact" id="contact">
     <div class="wrap contact__grid">
-      <div><p class="eyebrow">Would you like to discuss a project?</p><h2>Let’s talk about your project.</h2></div>
+      <div><h2>Let’s talk about your project</h2></div>
       <div>
-        <p>A first 30-minute conversation, free of obligation, with one of the two partners.</p>
+        <p>Take 30 minutes with one of the partners to present your business, ask your questions and set out what you would like to entrust to the firm.</p>
         <a class="btn btn--navy" href="book-a-meeting.html" data-booking="general">Book a first conversation <i>↗</i></a>
         <p class="contact__alt">Or write to <a href="mailto:contact@meyvin-experts.com">contact@meyvin-experts.com</a>.<br>Rachel: <a href="tel:+33624126769">06 24 12 67 69</a> · Benjamin: <a href="tel:+33761534670">07 61 53 46 70</a></p>
       </div>

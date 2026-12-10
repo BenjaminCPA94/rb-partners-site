@@ -88,7 +88,12 @@ h2 span { color: #7a8599; display: block; }
 .hero h1 { text-wrap: balance; }
 @media (max-width: 480px) { .hero h1 { font-size: 2.15rem; } .hero h1 u { -webkit-box-decoration-break: clone; box-decoration-break: clone; } }
 .hero h1 u { text-decoration: none; background: linear-gradient(var(--accent), var(--accent)) left bottom / 100% 3px no-repeat; padding-bottom: .08em; }
-.hero__lead { max-width: 46ch; margin: 0 0 36px; font-size: 1.05rem; line-height: 1.7; color: var(--muted); }
+.hero__lead { max-width: 54ch; margin: 0 0 36px; font-size: 1.05rem; line-height: 1.7; color: var(--muted); }
+.hero__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 30px; }
+.hero__more { display: inline-flex; align-items: center; gap: 10px; padding: 12px 0 4px; border-bottom: 1px solid rgba(255,255,255,.55); color: #fff; font-size: .9rem; font-weight: 500; transition: border-color .25s ease, color .25s ease; }
+.hero__more i { font-style: normal; transition: transform .3s var(--ease); }
+.hero__more:hover { color: var(--accent-soft); border-color: var(--accent-soft); }
+.hero__more:hover i { transform: translateX(3px); }
 .hero__who { display: flex; align-items: center; gap: 14px; margin-top: 44px; font-size: .9rem; }
 .hero__who .dim { display: inline; }
 .hero__avatars { display: flex; }
@@ -125,7 +130,8 @@ h2 span { color: #7a8599; display: block; }
 .cabinet { background: var(--wash); }
 .cabinet__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
 .cabinet__text p { max-width: 38ch; margin: 28px 0 32px; font-size: .95rem; color: var(--muted); }
-.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.duo { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 0; }
+.duo .person { display: grid; grid-row: span 3; grid-template-rows: subgrid; align-content: start; }
 .person { border-top: 1px solid var(--line); }
 .person__ini { display: block; padding-top: 30px; font-size: clamp(3.4rem, 6vw, 5rem); font-weight: 500; letter-spacing: -.07em; line-height: 1; }
 .person__ini::after { content: "."; color: var(--accent); }
@@ -164,7 +170,7 @@ h2 span { color: #7a8599; display: block; }
 /* ---------- contact ---------- */
 .contact { border-top: 1px solid var(--line); }
 .contact__grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 80px; align-items: end; }
-.contact h2 { font-size: clamp(2.6rem, 6vw, 5rem); letter-spacing: -.06em; line-height: 1.02; margin-top: 30px; }
+.contact h2 { font-size: clamp(2.6rem, 6vw, 5rem); letter-spacing: -.06em; line-height: 1.02; margin: 0; }
 .contact p { margin: 0 0 26px; font-size: .92rem; color: var(--muted); max-width: 44ch; }
 .contact .btn { width: 100%; max-width: 460px; }
 .contact__alt { margin-top: 22px; font-size: .85rem; color: var(--muted); }
@@ -235,7 +241,7 @@ h2 span { color: #7a8599; display: block; }
   .sec { padding: 32px 0; }
   .intl { padding: 32px 0; }
   .sec__head { flex-direction: column; align-items: flex-start; gap: 18px; margin-bottom: 40px; }
-  .duo { grid-template-columns: 1fr 1fr; gap: 18px; }
+  .duo { grid-template-columns: 1fr 1fr; column-gap: 18px; }
   .person__name { font-size: .95rem; }
   .res { grid-template-columns: 1fr; gap: 0; }
   .res a { min-height: 0; padding: 22px 0 26px; }

@@ -26,10 +26,12 @@
     <div class="wrap">
       <div class="hero__grid">
         <div>
-          <p class="eyebrow">Cabinet d’expertise comptable · Paris</p>
-          <h1>Experts-comptables en France,<br><u>que vous soyez d’ici ou d’ailleurs</u></h1>
-          <p class="hero__lead">Meyvin accompagne les dirigeants et entrepreneurs en France, ainsi que les sociétés et particuliers étrangers qui s’y installent : comptabilité, fiscalité, paie et conseil, en français comme en anglais. Vous échangez directement avec l’un de nos deux associés experts-comptables.</p>
-          <a class="btn btn--soft" href="rendez-vous.html" data-booking="general">Prendre rendez-vous <i>↗</i></a>
+          <h1>Votre cabinet d’expertise comptable <u>à Paris</u></h1>
+          <p class="hero__lead">Vous dirigez une entreprise en France ou préparez votre implantation sur le marché français ? Chez Meyvin, l’un des deux associés suit personnellement votre dossier. Vous échangez directement avec lui sur vos comptes, votre fiscalité et vos projets, en français ou en anglais.</p>
+          <div class="hero__actions">
+            <a class="btn btn--soft" href="rendez-vous.html" data-booking="general">Prendre rendez-vous <i>↗</i></a>
+            <a class="hero__more" href="les-associes.html">Découvrir les associés <i aria-hidden="true">→</i></a>
+          </div>
         </div>
       </div>
     </div>
@@ -47,13 +49,13 @@
 
   <section class="sec profiles" id="profils">
     <div class="wrap">
-      <div class="sec__head"><div><p class="label">Votre profil</p><h2>Quel est votre profil ?</h2></div><p>Choisissez la situation qui ressemble à la vôtre : vous arrivez directement sur la page qui vous concerne.</p></div>
+      <div class="sec__head"><div><h2>Quel est votre projet ?</h2></div></div>
       <ul class="prof rv">
-        <li><a href="creation-entreprise-france.html"><span class="prof__n">01</span><span class="prof__t">Créateur d’entreprise</span><span class="prof__d">Structure juridique, comptabilité et fiscalité dès le départ.</span><i aria-hidden="true">↗</i></a></li>
-        <li><a href="expert-comptable-pme.html"><span class="prof__n">02</span><span class="prof__t">Dirigeant de PME</span><span class="prof__d">Comptabilité, fiscalité et pilotage de votre entreprise.</span><i aria-hidden="true">↗</i></a></li>
-        <li><a href="expert-comptable-startup.html"><span class="prof__n">03</span><span class="prof__t">Start-up</span><span class="prof__d">Comptabilité, trésorerie et pilotage de la croissance.</span><i aria-hidden="true">↗</i></a></li>
-        <li><a href="expert-comptable-international.html"><span class="prof__n">04</span><span class="prof__t">Société étrangère</span><span class="prof__d">Comptabilité, fiscalité et paie de votre entité en France.</span><i aria-hidden="true">↗</i></a></li>
-        <li><a href="pole-franco-americain.html"><span class="prof__n">05</span><span class="prof__t">Société ou particulier américain</span><span class="prof__d">Impôt américain, société américaine, ITIN et France.</span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="creation-entreprise-france.html"><span class="prof__n">01</span><span class="prof__t">Créer mon entreprise</span><span class="prof__d">Choix de la structure, comptabilité et fiscalité dès le départ.</span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="expert-comptable-pme.html"><span class="prof__n">02</span><span class="prof__t">Confier la comptabilité de ma PME</span><span class="prof__d">Comptabilité, TVA, impôt sur les sociétés, paie et trésorerie.</span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="expert-comptable-startup.html"><span class="prof__n">03</span><span class="prof__t">Structurer et suivre ma start-up</span><span class="prof__d">Structure, comptabilité, paie, trésorerie et reporting pour vos investisseurs.</span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="expert-comptable-international.html"><span class="prof__n">04</span><span class="prof__t">Implanter ma société en France</span><span class="prof__d">Filiale, succursale ou bureau de liaison : comptabilité, fiscalité et paie.</span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="pole-franco-americain.html"><span class="prof__n">05</span><span class="prof__t">Gérer mes obligations en France et aux États-Unis</span><span class="prof__d">La France avec Meyvin, les États-Unis avec notre partenaire titulaire du diplôme américain de CPA.</span><i aria-hidden="true">↗</i></a></li>
       </ul>
     </div>
   </section>
@@ -62,14 +64,14 @@
     <div class="wrap cabinet__grid">
       <div class="cabinet__text">
         <p class="label">01 / Le cabinet</p>
-        <h2>Un cabinet dirigé par deux associés experts-comptables.</h2>
-        <p>Rachel Illouz et Benjamin Haziza dirigent le cabinet. Experts-comptables inscrits à l’Ordre, ils suivent eux-mêmes vos dossiers : Benjamin auprès des dirigeants et entrepreneurs en France, Rachel auprès des sociétés étrangères et des sociétés ou particuliers américains qui s’installent en France.</p>
+        <h2>Deux associés qui connaissent votre dossier</h2>
+        <p>Rachel Illouz accompagne les entreprises étrangères qui s’implantent en France. Benjamin Haziza conseille les entrepreneurs et dirigeants qui y développent leur activité.</p>
         <a class="link" href="les-associes.html">Rencontrez vos associés <i>↗</i></a>
       </div>
       <div class="cabinet__side">
         <figure class="cabinet__photo cabinet__photo--duo"><span><img src="assets/team/rachel.jpg" srcset="assets/team/rachel-480.jpg 480w, assets/team/rachel.jpg 900w" sizes="(min-width: 900px) 263px, 50vw" alt="Rachel Illouz, associée expert-comptable du cabinet Meyvin" width="900" height="900" loading="lazy" decoding="async"></span><span><img src="assets/team/benjamin.jpg" srcset="assets/team/benjamin-480.jpg 480w, assets/team/benjamin.jpg 900w" sizes="(min-width: 900px) 263px, 50vw" alt="Benjamin Haziza, associé expert-comptable du cabinet Meyvin" width="900" height="900" loading="lazy" decoding="async"></span></figure>
       <div class="duo">
-        <div class="person"><a class="person__name" href="https://www.linkedin.com/in/rachel-illouz-42932b14a/" target="_blank" rel="noopener" aria-label="Rachel Illouz sur LinkedIn"><span>Rachel Illouz</span><i aria-hidden="true">↗</i></a><small>Associée · Expert-comptable</small><div class="person__focus">Sociétés étrangères &amp; américaines</div></div>
+        <div class="person"><a class="person__name" href="https://www.linkedin.com/in/rachel-illouz-42932b14a/" target="_blank" rel="noopener" aria-label="Rachel Illouz sur LinkedIn"><span>Rachel Illouz</span><i aria-hidden="true">↗</i></a><small>Associée · Experte-comptable</small><div class="person__focus">Sociétés étrangères &amp; américaines</div></div>
         <div class="person"><a class="person__name" href="https://www.linkedin.com/in/benjamin-haziza-924981185/" target="_blank" rel="noopener" aria-label="Benjamin Haziza sur LinkedIn"><span>Benjamin Haziza</span><i aria-hidden="true">↗</i></a><small>Associé · Expert-comptable</small><div class="person__focus">Dirigeants &amp; entrepreneurs en France</div></div>
       </div>
       </div>
@@ -79,7 +81,7 @@
   <section class="sec" id="expertises">
     <div class="wrap">
       <div class="sec__head">
-        <div><p class="label">02 / Nos expertises</p><h2>Nos domaines d’expertise.</h2></div>
+        <div><p class="label">02 / Nos expertises</p><h2>Nos domaines d’expertise</h2></div>
         <p>Tout ce qui fait la vie administrative et financière d’une entreprise, réuni dans un seul cabinet.</p>
       </div>
       <div class="tiles rv">
@@ -95,19 +97,19 @@
 
   <section class="intl" id="international">
     <div class="wrap">
-      <div class="intl__head"><p class="label">03 / Au-delà des frontières</p><h2>Sociétés étrangères et américaines en France.</h2></div>
+      <div class="intl__head"><p class="label">03 / International</p><h2>Implanter et gérer votre société en France</h2></div>
       <div class="intl__cols">
-        <div class="intl__card"><a class="intl__ph" href="expert-comptable-international.html" tabindex="-1" aria-hidden="true"><img src="assets/photos/intl-paris.jpg" width="960" height="540" alt="" loading="lazy" decoding="async"></a><small>Sociétés étrangères</small><p>Vous ouvrez une filiale, une succursale ou un bureau de liaison en France ? Nous vous guidons dans le choix de la structure, puis nous tenons sa comptabilité, sa fiscalité et sa paie. Vos comptes sont présentés à votre maison mère, en français et en anglais.</p><a class="link" href="expert-comptable-international.html">Développer votre activité en France <i>↗</i></a></div>
-        <div class="intl__card"><a class="intl__ph" href="pole-franco-americain.html" tabindex="-1" aria-hidden="true"><img src="assets/photos/intl-newyork.jpg" width="960" height="540" alt="" loading="lazy" decoding="async"></a><small>Sociétés et particuliers américains</small><p>Vous êtes une société ou un particulier américain, avec des obligations des deux côtés de l’Atlantique ? Nous vous accompagnons à 360° : en France pour la société et son organisation, et avec notre partenaire, expert-comptable français titulaire du diplôme américain de CPA, pour l’impôt américain, la société américaine et l’ITIN.</p><a class="link" href="pole-franco-americain.html">Découvrir le pôle franco-américain <i>↗</i></a></div>
+        <div class="intl__card"><a class="intl__ph" href="expert-comptable-international.html" tabindex="-1" aria-hidden="true"><img src="assets/photos/intl-paris.jpg" width="960" height="540" alt="" loading="lazy" decoding="async"></a><small>Société étrangère : implantation et suivi en France</small><p>Vous ouvrez une filiale, une succursale ou un bureau de liaison en France ? Nous vous aidons à choisir la structure, puis nous tenons sa comptabilité, sa fiscalité et sa paie. Vos comptes sont présentés à votre maison mère, en français ou en anglais.</p><a class="link" href="expert-comptable-international.html">Implanter votre société en France <i>↗</i></a></div>
+        <div class="intl__card"><a class="intl__ph" href="pole-franco-americain.html" tabindex="-1" aria-hidden="true"><img src="assets/photos/intl-newyork.jpg" width="960" height="540" alt="" loading="lazy" decoding="async"></a><small>Obligations en France et aux États-Unis</small><p>Vous êtes une société ou un particulier américain, avec des obligations en France et aux États-Unis ? Meyvin s’occupe de la France. Notre partenaire, expert-comptable français titulaire du diplôme américain de CPA, s’occupe de l’impôt américain, de la société américaine et de l’ITIN.</p><a class="link" href="pole-franco-americain.html">Voir le pôle franco-américain <i>↗</i></a></div>
       </div>
     </div>
   </section>
 
   <section class="sec contact" id="contact">
     <div class="wrap contact__grid">
-      <div><p class="eyebrow">Vous souhaitez discuter d’un projet ?</p><h2>Parlons de votre projet.</h2></div>
+      <div><h2>Parlons de votre projet</h2></div>
       <div>
-        <p>Un premier échange de 30 minutes, sans engagement, avec l’un des deux associés.</p>
+        <p>Prenez 30 minutes avec l’un des associés pour présenter votre activité, poser vos questions et préciser ce que vous souhaitez confier au cabinet.</p>
         <a class="btn btn--navy" href="rendez-vous.html" data-booking="general">Réserver un premier échange <i>↗</i></a>
         <p class="contact__alt">Ou écrivez à <a href="mailto:contact@meyvin-experts.com">contact@meyvin-experts.com</a>.<br>Rachel : <a href="tel:+33624126769">06 24 12 67 69</a> · Benjamin : <a href="tel:+33761534670">07 61 53 46 70</a></p>
       </div>
