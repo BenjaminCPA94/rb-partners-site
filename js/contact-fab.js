@@ -50,7 +50,8 @@
 .mw-fab__note{margin:10px 0 0 !important;font-size:.75rem !important;color:#8a94a3 !important}
 body.rb-modal-open .mw-fab{display:none}
 @media (max-width:560px){.mw-fab{left:12px;bottom:12px}.mw-fab__btn{width:52px;height:52px}}
-@media (prefers-reduced-motion:reduce){.mw-fab__btn,.mw-fab__panel,.mw-p__act a{transition:none}}`;
+@media (max-width:760px){.mw-fab{transition:transform .25s ease,opacity .25s ease}.mw-fab.is-away:not(.is-open):not(:focus-within){transform:translateY(90px);opacity:0;pointer-events:none}}
+@media (prefers-reduced-motion:reduce){.mw-fab,.mw-fab__btn,.mw-fab__panel,.mw-p__act a{transition:none}}`;
 
   let root = null;
   const link = (p) => `https://wa.me/${p.tel.replace('+', '')}?text=${encodeURIComponent(p.hello[lang()])}`;
@@ -81,6 +82,19 @@ body.rb-modal-open .mw-fab{display:none}
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && root.classList.contains('is-open')) { set(false); root.querySelector('.mw-fab__btn').focus(); } });
     document.addEventListener('click', (e) => { if (root.classList.contains('is-open') && !root.contains(e.target)) set(false); });
     document.addEventListener('rb:langchange', () => setTimeout(render, 60));
+    // on a phone the button must not cover the text being read: it steps aside while scrolling down and comes back on scroll up
+    const phone = matchMedia('(max-width:760px)');
+    let last = window.scrollY, busy = false;
+    window.addEventListener('scroll', () => {
+      if (busy || !phone.matches) return;
+      busy = true;
+      requestAnimationFrame(() => {
+        const y = window.scrollY, dy = y - last;
+        if (Math.abs(dy) > 8) { root.classList.toggle('is-away', dy > 0 && y > 160); last = y; }
+        if (y <= 160) root.classList.remove('is-away');
+        busy = false;
+      });
+    }, { passive: true });
   };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount); else mount();

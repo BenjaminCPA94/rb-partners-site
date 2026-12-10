@@ -72,3 +72,6 @@
 .sc-board .board__in { border-radius: 0; box-shadow: none; border: 1px solid var(--st-board-line); }
 .sc-copy h2 { font-weight: 400; letter-spacing: -.045em; }
 .sc-copy .sc-kicker { font-weight: 500; letter-spacing: .15em; }
+
+/* sans JavaScript : la première scène reste visible */
+@media (scripting: none) { .sc-board .scene:first-of-type { opacity: 1; transform: none; } }

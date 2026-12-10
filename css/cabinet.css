@@ -192,3 +192,10 @@
   .as-contact__list li { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 420px) { .as-intro h1 { font-size: 2rem; } }
+
+/* cibles tactiles : 44 px minimum sur téléphone */
+@media (max-width: 760px) {
+  .as-link { display: inline-flex; align-items: center; min-height: 44px; padding-bottom: 0; }
+  .as-contact__list a:not(.cab-wa), .cab-contact__list a:not(.cab-wa) { display: inline-block; padding: 10px 0; }
+  .cab-wa { min-height: 44px; }
+}

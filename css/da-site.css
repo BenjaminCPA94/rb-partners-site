@@ -310,7 +310,7 @@ html .article-banner h1 ~ .article-banner__meta { display: block; max-width: 62c
 .simulator-results .sim-chart__seg b { font-size: .72rem; font-weight: 500; line-height: 1; color: var(--navy-900) !important; white-space: nowrap; }
 .sim-chart__seg--gold { background: var(--accent-soft); }
 .sim-chart__seg--light { background: #8fb0f0; }
-.sim-chart__seg--pale { background: #4f78e0; }
+.sim-chart__seg--pale { background: #456ed9; }
 .sim-chart__seg--line { background: #2f4d8f; }
 .simulator-results .sim-chart__seg--pale b, .simulator-results .sim-chart__seg--line b { color: #fff !important; }
 .sim-chart__legend { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 4px 0 0; padding: 0; list-style: none; }
@@ -614,3 +614,29 @@ html .rb-related__card.has-photo .rb-related__ph img { margin: 0 !important; pad
 /* mentions légales : liens lisibles */
 .legal-link { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .legal-link:hover { text-decoration-thickness: 2px; }
+
+/* ===== audit : lisibilité, accessibilité, mobile ===== */
+
+/* texte justifié : jamais sur les chapôs, ni sur mobile (colonnes étroites = trous entre les mots) */
+html body main .is-justify.is-justify.is-justify.is-justify[class*="lead"] { text-align: left !important; }
+@media (max-width: 760px) {
+  html body main .is-justify.is-justify.is-justify.is-justify { text-align: left !important; hyphens: manual !important; -webkit-hyphens: manual !important; }
+}
+
+/* sans JavaScript, tout le contenu reste visible (les révélations au défilement ne servent que si le script tourne) */
+@media (scripting: none) {
+  .reveal, .v3-reveal, .rv { opacity: 1 !important; transform: none !important; }
+}
+
+/* cibles tactiles : 44 px minimum sur téléphone et écrans tactiles */
+@media (max-width: 760px), (pointer: coarse) {
+  .header .logo { padding-block: 2px; }
+  .burger { min-width: 44px; min-height: 44px; }
+  .breadcrumb a { display: inline-block; padding: 13px 0; margin: -13px 0; }
+  .article-nav a { display: inline-flex; align-items: center; min-height: 44px; }
+  .foot5__social a { width: 44px; height: 44px; }
+  .foot5__wa { display: inline-flex; align-items: center; min-height: 44px; }
+  .foot5__col a { display: flex; align-items: center; min-height: 44px; }
+  .foot5__legal a { display: inline-flex; align-items: center; min-height: 44px; }
+  footer a[href*="experts-comptables.fr"] { display: inline-block; padding: 13px 0; margin: -13px 0; }
+}
