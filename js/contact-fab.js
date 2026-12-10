@@ -82,16 +82,25 @@ body.rb-modal-open .mw-fab{display:none}
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && root.classList.contains('is-open')) { set(false); root.querySelector('.mw-fab__btn').focus(); } });
     document.addEventListener('click', (e) => { if (root.classList.contains('is-open') && !root.contains(e.target)) set(false); });
     document.addEventListener('rb:langchange', () => setTimeout(render, 60));
-    // on a phone the button must not cover the text being read: it steps aside while scrolling down and comes back on scroll up
+    // on a phone the button must not cover the text being read: it stays out of the first screen,
+    // steps aside while scrolling down and comes back as soon as the visitor scrolls up
     const phone = matchMedia('(max-width:760px)');
+    const long = () => document.documentElement.scrollHeight > window.innerHeight * 1.6;
     let last = window.scrollY, busy = false;
+    const sync = (dy) => {
+      const y = window.scrollY;
+      if (!phone.matches || !long()) { root.classList.remove('is-away'); return; }
+      root.classList.toggle('is-away', y <= 160 || dy > 0);
+    };
+    sync(0);
+    window.addEventListener('load', () => { sync(0); setTimeout(() => sync(0), 1200); });
+    window.addEventListener('resize', () => sync(0));
     window.addEventListener('scroll', () => {
-      if (busy || !phone.matches) return;
+      if (busy) return;
       busy = true;
       requestAnimationFrame(() => {
         const y = window.scrollY, dy = y - last;
-        if (Math.abs(dy) > 8) { root.classList.toggle('is-away', dy > 0 && y > 160); last = y; }
-        if (y <= 160) root.classList.remove('is-away');
+        if (Math.abs(dy) > 8 || y <= 160) { sync(dy); last = y; }
         busy = false;
       });
     }, { passive: true });

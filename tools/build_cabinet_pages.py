@@ -135,8 +135,8 @@ TX = {
 TITLES = {'fr': ['Création de société', 'Comptabilité au fil de l’eau', 'Tableau de bord', 'Implantation en France'],
           'en': ['Company formation', 'Day-to-day bookkeeping', 'Dashboard', 'Setting up in France']}
 LINK = {  # where each page of a language is, relative to the site root
- 'fr': {'missions': 'index.html#missions', 'intl': 'expert-comptable-international.html', 'fees': 'tarif-expert-comptable.html'},
- 'en': {'missions': 'french-accountant-paris.html#missions', 'intl': 'international-accountant-france.html', 'fees': 'accountant-fees-france.html'}}
+ 'fr': {'missions': 'index.html#expertises', 'intl': 'expert-comptable-international.html', 'fees': 'tarif-expert-comptable.html'},
+ 'en': {'missions': 'french-accountant-paris.html#expertises', 'intl': 'international-accountant-france.html', 'fees': 'accountant-fees-france.html'}}
 
 TEAM_PHOTO = 'assets/associes.jpg'  # photo of the two partners together: shown on the partners page as soon as the file exists
 
@@ -274,7 +274,7 @@ def build(lang, kind):
     if kind == 'partners':
         main_ld = {"@context": "https://schema.org", "@type": "AboutPage", "name": title, "description": desc, "url": url, "inLanguage": lang,
                    "about": {"@id": org},
-                   "mainEntity": [{"@type": "Person", "name": person(lang, k)['name'], "jobTitle": ('Associée, expert-comptable' if k == 'rachel' and lang == 'fr' else 'Associé, expert-comptable' if lang == 'fr' else 'Partner, chartered accountant'),
+                   "mainEntity": [{"@type": "Person", "name": person(lang, k)['name'], "jobTitle": ('Associée, experte-comptable' if k == 'rachel' and lang == 'fr' else 'Associé, expert-comptable' if lang == 'fr' else 'Partner, chartered accountant'),
                                    "image": BASE + person(lang, k)['img'], "sameAs": [person(lang, k)['linkedin']], "worksFor": {"@id": org}} for k in ('rachel', 'benjamin')]}
     else:
         main_ld = {"@context": "https://schema.org", "@type": "WebPage", "name": title, "description": desc, "url": url, "inLanguage": lang, "about": {"@id": org}}

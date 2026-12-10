@@ -640,3 +640,10 @@ html body main .is-justify.is-justify.is-justify.is-justify[class*="lead"] { tex
   .foot5__legal a { display: inline-flex; align-items: center; min-height: 44px; }
   footer a[href*="experts-comptables.fr"] { display: inline-block; padding: 13px 0; margin: -13px 0; }
 }
+
+/* simulateurs : hypothèses du calcul, affichées sous l'avertissement */
+.simulator-assumptions { margin: 14px 0 0; font-size: .86rem; line-height: 1.6; color: var(--gray-600); max-width: 70ch; }
+
+/* liens isolés : au moins 24 px de haut sur écran large aussi */
+.breadcrumb a { display: inline-block; padding: 4px 0; margin: -4px 0; }
+.article-nav a { display: inline-flex; align-items: center; min-height: 32px; }

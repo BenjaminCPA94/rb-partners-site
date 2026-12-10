@@ -22,7 +22,7 @@ PAGES = {
           noslot='Aucun créneau ne convient ?', see='Voir les disponibilités de', can_f='elle peut prendre ce premier échange.', can_m='il peut prendre ce premier échange.', or_='Ou contactez', direct='directement', call='téléphone', back='Changer de sujet', nojs='Accéder à la page de réservation'),
   names=dict(rachel='Rachel Illouz', benjamin='Benjamin Haziza'),
   pole=dict(rachel='Pôle international · Implantation en France', benjamin='Entrepreneurs et dirigeants en France'),
-  role=dict(rachel='Associée · Expert-comptable', benjamin='Associé · Expert-comptable'), h2_eyebrow='Étape 1'),
+  role=dict(rachel='Associée · Experte-comptable', benjamin='Associé · Expert-comptable'), h2_eyebrow='Étape 1'),
  'en': dict(file='book-a-meeting.html', other='rendez-vous.html', shell='accountant-for-smes-france.html', lang='en', locale='en_US', home='french-accountant-paris.html',
   title='Book a meeting — Meyvin', desc='Book a free first 30-minute conversation with Rachel Illouz or Benjamin Haziza, the chartered-accountant partners of Meyvin.',
   crumb='Book a meeting', eyebrow='First conversation', h1='Book a meeting',

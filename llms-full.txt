@@ -20,11 +20,11 @@ Vous dirigez une entreprise en France ou préparez votre implantation sur le mar
 - 03 Structurer et suivre ma start-up Structure, comptabilité, paie, trésorerie et reporting pour vos investisseurs. ↗
 - 04 Implanter ma société en France Filiale, succursale ou bureau de liaison : comptabilité, fiscalité et paie. ↗
 - 05 Gérer mes obligations en France et aux États-Unis La France avec Meyvin, les États-Unis avec notre partenaire titulaire du diplôme américain de CPA. ↗
-01 / Le cabinet
+Le cabinet
 
 ### Deux associés qui connaissent votre dossier
 Rachel Illouz accompagne les entreprises étrangères qui s’implantent en France. Benjamin Haziza conseille les entrepreneurs et dirigeants qui y développent leur activité.
-02 / Nos expertises
+Nos expertises
 
 ### Nos domaines d’expertise
 Tout ce qui fait la vie administrative et financière d’une entreprise, réuni dans un seul cabinet.
@@ -46,7 +46,7 @@ Rémunération du dirigeant, dividendes, holding : des décisions chiffrées ava
 
 #### Facturation électronique
 Choix de la plateforme, paramétrage et organisation de vos flux de facturation pour la réforme.
-03 / International
+International
 
 ### Implanter et gérer votre société en France
 Vous ouvrez une filiale, une succursale ou un bureau de liaison en France ? Nous vous aidons à choisir la structure, puis nous tenons sa comptabilité, sa fiscalité et sa paie. Vos comptes sont présentés à votre maison mère, en français ou en anglais.
@@ -58,7 +58,7 @@ Ou écrivez à contact@meyvin-experts.com . Rachel : 06 24 12 67 69 · Benjamin 
 
 ---
 
-## French Accountant in Paris | Business & International — Meyvin
+## Accountant in Paris: start-ups and international — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/french-accountant-paris.html
 Description: French accounting firm supporting entrepreneurs, start-ups, SMEs and foreign companies setting up and operating in France.
 
@@ -76,11 +76,11 @@ Do you run a business in France, or are you preparing to set up in the French ma
 - 03 Structure and monitor my start-up Structure, accounting, payroll, cash and reporting for your investors. ↗
 - 04 Set up my company in France Subsidiary, branch or liaison office: accounting, tax and payroll. ↗
 - 05 Manage my obligations in France and the US France with Meyvin, the United States with our partner who holds the US CPA qualification. ↗
-01 / The firm
+The firm
 
 ### Two partners who know your file
 Rachel Illouz supports foreign companies setting up in France. Benjamin Haziza advises the entrepreneurs and business owners who grow their business there.
-02 / Our expertise
+Our expertise
 
 ### Our areas of expertise
 Everything that makes up the administrative and financial life of a business, in a single firm.
@@ -102,7 +102,7 @@ Owner-manager pay, dividends, holding company: decisions worked out in numbers b
 
 #### E-invoicing
 Choosing the platform, setting it up and organising your invoice flows for the reform.
-03 / International
+International
 
 ### Set up and run your company in France
 Are you opening a subsidiary, a branch or a liaison office in France? We help you choose the structure, then keep its accounting, tax and payroll. Your accounts are presented to your head office, in French or in English.
@@ -278,7 +278,6 @@ A first 30-minute conversation, free of obligation, with one of the two partners
 URL: https://benjamincpa94.github.io/rb-partners-site/expert-comptable-startup.html
 Description: Expert-comptable pour start-up à Paris : comptabilité, cash, burn rate, reporting investisseurs, paie, fiscalité et accompagnement de la croissance.
 
-Expert-comptable start-up à Paris
 
 ## Expert-comptable pour start-up : comptabilité, trésorerie et pilotage de la croissance
 Meyvin accompagne les fondateurs de start-up et de scale-up : choix de la structure, comptabilité, paie, suivi de trésorerie et reporting pour vos investisseurs et vos banques, avec des outils connectés.
@@ -347,11 +346,10 @@ Parlez-nous de votre activité, de votre stade de développement et de vos proch
 
 ---
 
-## Expert-comptable PME Paris | Compta, paie & pilotage — Meyvin
+## Expert-comptable PME Paris : compta, paie, pilotage — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/expert-comptable-pme.html
 Description: Expert-comptable pour PME à Paris : comptabilité, fiscalité, paie, juridique, tableaux de bord, trésorerie et conseil au dirigeant avec Meyvin.
 
-Expert-comptable PME à Paris
 
 ## Expert-comptable pour PME : comptabilité, fiscalité et pilotage
 Meyvin tient la comptabilité de votre PME, prépare ses déclarations de TVA et d’impôt sur les sociétés, établit la paie et suit sa trésorerie. Votre associé vous reçoit à un rythme régulier pour commenter les chiffres.
@@ -420,11 +418,10 @@ Parlez-nous de votre activité, de vos outils et de votre cabinet actuel. Nous v
 
 ---
 
-## Expert-comptable Paris | Indépendants & international — Meyvin
+## Expert-comptable à Paris : start-up, international — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/expert-comptable-paris.html
 Description: Expert-comptable à Paris pour indépendants, entreprises, start-up et sociétés internationales : comptabilité, fiscalité, paie, reporting et conseil.
 
-Cabinet d'expertise comptable à Paris
 
 ## Expert-comptable à Paris : comptabilité, fiscalité et conseil pour votre entreprise
 Indépendants, professions libérales, dirigeants, start-up, sociétés étrangères : Meyvin tient votre comptabilité, prépare vos déclarations fiscales et sociales et suit votre paie, depuis Paris, en français comme en anglais.
@@ -493,7 +490,7 @@ Parlez-nous de votre activité. Un associé vous répond directement avec une pr
 
 ---
 
-## Expert-comptable international France | Implantation — Meyvin
+## Expert-comptable international en France — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/expert-comptable-international.html
 Description: Sociétés étrangères, sociétés et particuliers américains qui s’implantent en France : création de société, comptabilité, fiscalité, paie, reporting FR/EN.
 
@@ -604,7 +601,7 @@ Un premier échange de 30 minutes, sans engagement, avec Rachel Illouz.
 
 ## Accountant in France for Foreign Companies | Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/international-accountant-france.html
-Description: Accounting firm for foreign companies and American companies or individuals setting up in France: company creation, accounting, tax, payroll and FR/EN reporting.
+Description: Accounting firm for foreign and US companies and individuals setting up in France: company creation, accounting, tax, payroll and FR/EN reporting.
 
 International · Foreign companies
 
@@ -715,7 +712,6 @@ A first 30-minute conversation, free of obligation, with Rachel Illouz.
 URL: https://benjamincpa94.github.io/rb-partners-site/french-accountant-france.html
 Description: Setting up in France: choose the right structure, launch the French entity and put accounting, tax and payroll in place from day one.
 
-Setting up in France · Foreign investors
 
 ## Setting up in France: subsidiary, branch or liaison office
 Meyvin helps foreign investors choose the right structure, launch the French entity and organise accounting, tax and payroll before the first invoice is issued. One bilingual contact, from the market-entry decision to daily operations.
@@ -836,7 +832,6 @@ Tell us about your project, timeline and the structure you are considering. Rach
 URL: https://benjamincpa94.github.io/rb-partners-site/expert-comptable-pennylane.html
 Description: Cabinet expert-comptable utilisant Pennylane : paramétrage, flux comptables, banque, reporting, facturation électronique et accompagnement digital.
 
-Expert-comptable avec Pennylane
 
 ## Expert-comptable Pennylane : une comptabilité connectée, à jour en continu
 Nous utilisons Pennylane comme outil de collaboration pour simplifier la collecte, centraliser les flux, suivre la trésorerie et améliorer la qualité du reporting.
@@ -892,7 +887,7 @@ FAQ
 
 ### Bien choisir son expert-comptable
 Êtes-vous un cabinet utilisant Pennylane ?
-Oui. Pennylane fait partie des outils que nous pouvons utiliser selon le dossier et l’organisation du client.
+Oui. Pennylane fait partie des outils que nous pouvons utiliser selon le dossier et l’organisation de l’entreprise.
 Pouvez-vous reprendre un dossier Pennylane existant ?
 Oui. Nous pouvons reprendre l’environnement existant et vérifier les paramétrages, accès et workflows.
 Pennylane remplace-t-il l’expert-comptable ?
@@ -909,7 +904,6 @@ Nous reprenons votre organisation actuelle, repérons ce qui vous fait perdre du
 URL: https://benjamincpa94.github.io/rb-partners-site/creation-entreprise-france.html
 Description: Meyvin vous accompagne pour créer une entreprise en France : choix de structure, formalités, fiscalité, comptabilité, paie et organisation de démarrage.
 
-Création d'entreprise en France
 
 ## Création d’entreprise : structure juridique, comptabilité et fiscalité dès le départ
 Meyvin accompagne les entrepreneurs français et étrangers dans la création de leur société en France, du choix de la structure à la mise en place des outils et obligations courantes.
@@ -982,7 +976,6 @@ Présentez-nous votre activité et votre situation. Nous vous aidons à structur
 URL: https://benjamincpa94.github.io/rb-partners-site/expertises/comptabilite.html
 Description: Meyvin sécurise votre comptabilité, vos déclarations, vos clôtures et votre reporting en France.
 
-Conformité & comptabilité
 
 ## Comptabilité et conformité en France : tenue, révision, TVA et clôture
 Nous prenons en charge la comptabilité française au quotidien, les déclarations et la clôture, tout en organisant des restitutions utiles au dirigeant ou à la maison mère.
@@ -1032,7 +1025,7 @@ Nous articulons obligations françaises, reporting FR/EN, comptes intragroupe, p
 Nous reprenons les historiques, identifions les sujets ouverts et remettons en place les outils, responsabilités et échéances lors d’un changement de cabinet ou d’une phase de croissance.
 Concrètement
 
-### Ce que comprend notre accompagnement
+### Ce que comprend la mission
 
 #### Calendrier comptable & fiscal
 Un calendrier clair des travaux, déclarations et dates de clôture.
@@ -1113,7 +1106,6 @@ Un premier échange de 30 minutes permet de comprendre votre organisation actuel
 URL: https://benjamincpa94.github.io/rb-partners-site/expertises/fiscalite.html
 Description: Fiscalité des entreprises, TVA, impôt sur les sociétés, flux internationaux et calendrier fiscal : Meyvin sécurise vos obligations fiscales en France.
 
-Fiscalité
 
 ## Fiscalité des entreprises : déclarations, TVA, impôt sur les sociétés et calendrier fiscal
 Nous organisons la fiscalité courante de votre entreprise, anticipons les échéances et traitons les sujets liés aux flux internationaux lorsque votre activité dépasse le cadre français. Vous savez ce qui doit être déclaré, quand, sur quelle base et avec quels justificatifs.
@@ -1160,7 +1152,7 @@ Nous faisons le lien entre les obligations fiscales françaises, les calendriers
 Nous examinons les principaux flux et coordonnons les sujets locaux avec vos conseils dans les autres juridictions lorsque le dossier l’exige.
 Concrètement
 
-### Ce que comprend notre accompagnement
+### Ce que comprend la mission
 
 #### Calendrier fiscal
 Une vue claire des déclarations, acomptes, soldes et dates de clôture relevant de votre dossier.
@@ -1237,11 +1229,10 @@ Un premier échange permet d’identifier vos principales obligations, vos éch�
 
 ---
 
-## Social & RH — Meyvin
+## Paie et obligations sociales en France — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/expertises/social-paie.html
 Description: Paie, déclarations sociales, embauches et administration RH : Meyvin sécurise la gestion sociale de votre entreprise.
 
-Social & RH
 
 ## Paie et obligations sociales en France : bulletins, déclarations et suivi RH
 De la première embauche au départ d’un salarié, nous organisons la paie et l’administration sociale française : bulletins, DSN, contrats, affiliations, absences et événements. Votre équipe sait quoi transmettre, quand et à qui.
@@ -1288,7 +1279,7 @@ Nous structurons la collecte des variables, les absences et les événements sal
 Nous mettons en place la paie et les obligations sociales françaises avec des échanges possibles en anglais. Les situations internationales complexes sont coordonnées avec les conseils spécialisés lorsque nécessaire.
 Concrètement
 
-### Ce que comprend notre accompagnement
+### Ce que comprend la mission
 
 #### Calendrier de paie
 Dates de collecte des variables, production, contrôle et remise des bulletins.
@@ -1369,7 +1360,6 @@ Un premier échange permet de passer en revue vos effectifs, votre convention co
 URL: https://benjamincpa94.github.io/rb-partners-site/expertises/creation-juridique.html
 Description: Création de société, juridique annuel et structuration : Meyvin accompagne la vie juridique courante de votre entreprise.
 
-Juridique & création
 
 ## Création de société et juridique annuel : de l’immatriculation aux formalités courantes
 Choix de la structure, statuts, immatriculation, juridique annuel et opérations courantes : nous coordonnons les étapes pour éviter que le dirigeant jongle entre formalités, fiscalité et comptabilité sans vision d’ensemble.
@@ -1419,7 +1409,7 @@ Nous coordonnons les formalités de création avec l’organisation existante du
 Nous aidons à structurer le véhicule français retenu et à réunir les documents nécessaires, avec coordination de la maison mère. Les opérations complexes sont traitées avec l’avocat du groupe lorsque nécessaire.
 Concrètement
 
-### Ce que comprend notre accompagnement
+### Ce que comprend la mission
 
 #### Schéma de départ
 Une lecture claire des options de forme, fiscalité et organisation.
@@ -1501,7 +1491,6 @@ Un premier échange permet de comprendre l’activité, les associés, l’organ
 URL: https://benjamincpa94.github.io/rb-partners-site/expertises/conseil-gestion.html
 Description: Tableaux de bord, trésorerie, prévisionnels et reporting : Meyvin transforme vos chiffres en outils de décision.
 
-Pilotage & reporting
 
 ## Pilotage et reporting : trésorerie, marges, budgets et scénarios
 Nous transformons la comptabilité en outils de décision : tableaux de bord, prévisionnel, trésorerie, analyse de rentabilité et reporting. Chaque tableau de bord est commenté avec vous : vous savez ce que les chiffres signifient et ce qu’ils changent pour la suite.
@@ -1551,7 +1540,7 @@ Nous reprenons le format du groupe, son calendrier de clôture et ses indicateur
 Recrutement, investissement ou financement bancaire : nous construisons les hypothèses utiles et mesurons leur effet sur le résultat, le BFR et la trésorerie.
 Concrètement
 
-### Ce que comprend notre accompagnement
+### Ce que comprend la mission
 
 #### Dashboard de pilotage
 Les KPI réellement utiles à votre activité, avec comparaison au budget ou à la période précédente.
@@ -1631,15 +1620,16 @@ Un premier échange permet d’identifier les décisions à éclairer, les donn�
 
 ---
 
-## Implantation en France : filiale, succursale, création — Meyvin
+## Implantation en France : filiale, succursale — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/expertises/implantation-france.html
 Description: Sociétés étrangères qui s'implantent en France : filiale ou succursale, création, comptabilité, fiscalité, paie, reporting et coordination locale.
 
-Implantation en France
 
 ## Implantation en France : filiale, succursale ou bureau de liaison
 Meyvin accompagne les groupes et sociétés étrangères avant, pendant et après leur implantation en France. Nous coordonnons la structure, la comptabilité, la fiscalité, la paie, le reporting et les premiers flux pour que la maison mère dispose d’un interlocuteur français identifié.
 Un seul cabinet pour l’ensemble de vos sujets : comptabilité, fiscalité, social, juridique et conseil au dirigeant, coordonnés par les mêmes associés.
+
+### Implantation en France
 Filiale, succursale ou bureau de liaison : nous coordonnons la création, la comptabilité locale et le reporting vers votre siège, en français ou en anglais.
 Ce que nous faisons
 
@@ -1764,7 +1754,6 @@ Présentez-nous votre activité, votre structure actuelle, votre calendrier et l
 URL: https://benjamincpa94.github.io/rb-partners-site/facturation-electronique.html
 Description: Meyvin accompagne les entreprises dans la préparation de la facturation électronique : diagnostic des flux, outils, process et organisation.
 
-Facturation électronique
 
 ## Facturation électronique : préparer la réforme et organiser vos flux de facturation
 La réforme ne se résume pas à choisir une plateforme. Nous cartographions vos ventes, achats, validations et données pour construire un circuit de réception, d’émission et d’e-reporting cohérent avec votre comptabilité et vos équipes.
@@ -1811,7 +1800,7 @@ La plateforme est en place, mais les validations, pièces ou responsabilités n�
 Nous cartographions les flux par entité, y compris les opérations internationales et B2C, puis définissons les responsabilités entre équipes locales, maison mère et outils.
 Concrètement
 
-### Ce que comprend notre accompagnement
+### Ce que comprend la mission
 
 #### Cartographie des flux
 B2B, B2C, international, ventes, achats et responsabilités internes.
@@ -2059,7 +2048,7 @@ Parlons de votre structure d'origine et de vos objectifs avant de vous engager.
 
 ---
 
-## Simulateurs — Meyvin
+## Simulateurs de paie, dividendes et impôt — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/simulateurs/index.html
 Description: Simulateurs d'impôt sur les sociétés, de coût salarié et de rémunération du dirigeant, par Meyvin.
 
@@ -2113,6 +2102,7 @@ Estimez l'indemnité versée au salarié en cas de placement en activité partie
 ### Vos données
 
 ### Estimation
+Hypothèse : indemnité horaire égale à 60 % du taux horaire brut.
 
 ### Un besoin de chiffrer précisément votre situation ?
 Nos associés affinent ces estimations en fonction de votre cas réel.
@@ -2147,6 +2137,7 @@ Estimez vos cotisations sociales de travailleur non salarié à partir de votre 
 ### Vos données
 
 ### Estimation
+Hypothèse : cotisations sociales de 35 % du revenu. Taux moyen, qui varie selon le statut et le niveau de revenu.
 
 ### Un besoin de chiffrer précisément votre situation ?
 Nos associés affinent ces estimations en fonction de votre cas réel.
@@ -2164,6 +2155,7 @@ Calculez le coût total employeur d'une embauche à partir du salaire brut envis
 ### Vos données
 
 ### Estimation
+Hypothèses : charges patronales de 42 % du brut pour un non-cadre et de 45 % pour un cadre ; charges salariales de 22 % et de 25 %. Taux moyens, sans réduction de cotisations ni impôt sur le revenu.
 
 ### Un besoin de chiffrer précisément votre situation ?
 Nos associés affinent ces estimations en fonction de votre cas réel.
@@ -2185,6 +2177,7 @@ Comparez la fiscalité de vos dividendes entre prélèvement forfaitaire unique 
 #### Prélèvement forfaitaire unique (31,4 %)
 
 #### Barème progressif (après abattement de 40 %)
+Hypothèses : prélèvement forfaitaire unique (PFU) de 12,8 % d’impôt et 18,6 % de prélèvements sociaux. Au barème : abattement de 40 %, puis taux marginal choisi, et 18,6 % de prélèvements sociaux.
 
 ### Un besoin de chiffrer précisément votre situation ?
 Nos associés affinent ces estimations en fonction de votre cas réel.
@@ -2202,6 +2195,7 @@ Estimez le montant de vos indemnités kilométriques déductibles selon la puiss
 ### Vos données
 
 ### Estimation
+Hypothèses : barème simplifié par puissance fiscale, de 0,53 € du km pour 3 CV et moins à 0,70 € pour 7 CV et plus (0,60 € pour 4 CV, 0,63 € pour 5 CV, 0,66 € pour 6 CV).
 
 ### Un besoin de chiffrer précisément votre situation ?
 Nos associés affinent ces estimations en fonction de votre cas réel.
@@ -2219,13 +2213,14 @@ Estimez le montant de votre IS en fonction de votre résultat imposable et de vo
 ### Vos données
 
 ### Estimation
+Hypothèses : 15 % jusqu’à 42 500 € de résultat pour les sociétés éligibles au taux réduit, puis 25 % ; 25 % dès le premier euro pour les autres. Crédits et réductions d’impôt non pris en compte.
 
 ### Un besoin de chiffrer précisément votre situation ?
 Nos associés affinent ces estimations en fonction de votre cas réel.
 
 ---
 
-## Jours de RTT — Meyvin
+## Simulateur de jours de RTT — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/simulateurs/jours-rtt.html
 Description: Simulateur de jours de RTT selon la durée hebdomadaire de travail, par Meyvin.
 
@@ -2236,6 +2231,7 @@ Estimez le nombre de jours de RTT générés par un temps de travail hebdomadair
 ### Vos données
 
 ### Estimation
+Hypothèses : base de 35 heures par semaine. Les heures au-delà, multipliées par le nombre de semaines travaillées, sont converties en jours sur une journée égale à la durée hebdomadaire divisée par 5.
 
 ### Un besoin de chiffrer précisément votre situation ?
 Nos associés affinent ces estimations en fonction de votre cas réel.
@@ -2257,6 +2253,7 @@ Comparez la rémunération nette perçue selon que vous êtes président de SASU
 #### SASU — Président assimilé salarié
 
 #### SARL — Gérant majoritaire (TNS)
+Hypothèses : à coût total égal, la rémunération nette représente 55 % du coût pour un président de SASU et 68 % pour un gérant de SARL non salarié (TNS). Ratios moyens, hors impôt sur le revenu.
 
 ### Un besoin de chiffrer précisément votre situation ?
 Nos associés affinent ces estimations en fonction de votre cas réel.
@@ -2274,6 +2271,7 @@ Convertissez un salaire brut mensuel en net estimé, et connaissez le coût empl
 ### Vos données
 
 ### Estimation
+Hypothèses : charges patronales de 42 % du brut pour un non-cadre et de 45 % pour un cadre ; charges salariales de 22 % et de 25 %. Taux moyens, sans réduction de cotisations ni impôt sur le revenu.
 
 ### Un besoin de chiffrer précisément votre situation ?
 Nos associés affinent ces estimations en fonction de votre cas réel.
@@ -2284,7 +2282,6 @@ Nos associés affinent ces estimations en fonction de votre cas réel.
 URL: https://benjamincpa94.github.io/rb-partners-site/conseil-dirigeant.html
 Description: Rémunération, dividendes, holding et trésorerie : Meyvin accompagne les arbitrages du dirigeant avec une vision globale.
 
-Conseil au dirigeant
 
 ## Conseil au dirigeant : rémunération, dividendes, holding et trésorerie
 Rémunération, dividendes, holding, cession, transmission ou fiscalité personnelle : nous comparons les scénarios et leurs conséquences pour l’entreprise comme pour vous, puis coordonnons la mise en œuvre avec vos autres conseils.
@@ -2331,7 +2328,7 @@ Nous travaillons sur les scénarios comptables et fiscaux utiles à la décision
 Nous examinons les conséquences françaises de la situation en lien avec l’entreprise et la rémunération. Les sujets internationaux spécifiques sont coordonnés avec les conseils compétents dans les juridictions concernées.
 Concrètement
 
-### Ce que comprend notre accompagnement
+### Ce que comprend la mission
 
 #### Diagnostic dirigeant / société
 Une lecture coordonnée de votre situation personnelle, de la société et de la trésorerie disponible.
@@ -2415,7 +2412,6 @@ Un premier échange permet de poser la question, d’identifier les données né
 URL: https://benjamincpa94.github.io/rb-partners-site/accountant-for-smes-france.html
 Description: Meyvin supports SMEs in Paris with accounting, tax, payroll, legal compliance, dashboards and cash-flow management.
 
-SME accountant in Paris
 
 ## Accountant for SMEs in France: accounting, tax and management reporting
 Meyvin keeps your SME’s books, prepares its VAT and corporate income tax returns, runs payroll and monitors cash. Your partner meets you at regular intervals to go over the numbers.
@@ -2500,7 +2496,6 @@ Tell us about your business, your tools and your current firm. We will propose a
 URL: https://benjamincpa94.github.io/rb-partners-site/startup-accountant-france.html
 Description: Meyvin supports startups in Paris with accounting, reporting, cash management, tax, payroll, fundraising support and digital tools.
 
-Startup accountant in Paris
 
 ## Startup accountant in France: accounting, cash and growth management
 Meyvin supports start-up and scale-up founders: choice of structure, accounting, payroll, cash monitoring and reporting for your investors and banks, with connected tools.
@@ -2582,7 +2577,6 @@ Tell us about your business, your stage of growth and your next deadlines (fundr
 URL: https://benjamincpa94.github.io/rb-partners-site/chartered-accountant-paris.html
 Description: Meyvin is a Paris accounting firm supporting entrepreneurs, startups, SMEs and international companies.
 
-Accounting firm in Paris
 
 ## Chartered accountant in Paris: accounting, tax and advisory for your business
 Self-employed professionals, business owners, start-ups, foreign companies: Meyvin keeps your books, prepares your tax and social filings and runs your payroll, from Paris, in French and in English.
@@ -2668,7 +2662,6 @@ Tell us about your business. A partner replies to you directly with a clear prop
 URL: https://benjamincpa94.github.io/rb-partners-site/pennylane-accountant-france.html
 Description: Meyvin supports businesses using Pennylane with setup, accounting workflows, reporting, e-invoicing and finance automation.
 
-Accountant using Pennylane
 
 ## Pennylane accountant: connected accounting, always up to date
 We use Pennylane as a collaboration platform to simplify document collection, centralise flows, monitor cash and improve reporting quality.
@@ -2754,7 +2747,6 @@ We can review your current organisation, identify pain points and propose a simp
 URL: https://benjamincpa94.github.io/rb-partners-site/owner-manager-advisory-france.html
 Description: Compensation, dividends, holding structures, sale, succession and personal tax: quantified scenarios coordinated with your other advisers.
 
-Owner-manager advisory
 
 ## Owner-manager advisory: pay, dividends, holding company and cash
 Compensation, dividends, holding structures, sale, succession or personal tax: we compare scenarios and their consequences for both the business and you, then coordinate implementation with your other advisers.
@@ -2885,7 +2877,6 @@ A first conversation frames the question, identifies the information required an
 URL: https://benjamincpa94.github.io/rb-partners-site/company-formation-france.html
 Description: Meyvin supports founders setting up a company in France with legal structure, tax, accounting, payroll and launch organisation.
 
-Set up a company in France
 
 ## Company formation in France: legal structure, accounting and tax from day one
 Meyvin supports French and international founders setting up a company in France, from choosing the legal structure to implementing tools and recurring compliance.
@@ -2967,11 +2958,10 @@ Tell us about your activity and situation. We help structure the key decisions b
 
 ---
 
-## E-invoicing — Meyvin
+## E-invoicing in France: prepare for the reform — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/e-invoicing-france.html
 Description: Mandatory receipt since September 2026, issuance phased by company size: flow diagnostic, accredited platform, e-reporting and Pennylane organisation.
 
-E-invoicing
 
 ## E-invoicing in France: prepare for the reform and organise your invoice flows
 The reform is not simply about choosing a platform. We map sales, purchases, approvals and data to build receipt, issuance and e-reporting workflows that fit your accounting setup and teams.
@@ -3099,7 +3089,6 @@ A first conversation maps your sales, purchases, tools and approval workflows to
 URL: https://benjamincpa94.github.io/rb-partners-site/expertises/accounting-compliance-france.html
 Description: Bookkeeping, VAT, French tax filings, year-end accounts, tax returns and FR/EN group reporting for SMEs and French subsidiaries of international groups.
 
-Compliance & accounting
 
 ## French accounting and compliance: bookkeeping, review, VAT and year-end
 We handle day-to-day French accounting, tax filings and year-end work while organising reporting that is useful to management or headquarters. You get fewer reminders to chase and financial information you can rely on.
@@ -3230,7 +3219,6 @@ A first 30-minute conversation helps us understand your current setup, tools, Fr
 URL: https://benjamincpa94.github.io/rb-partners-site/expertises/management-reporting-france.html
 Description: Dashboards, KPIs, budgets, forecasts, cash management and FR/EN group reporting for SMEs and French subsidiaries of international groups.
 
-Management & reporting
 
 ## Management reporting: cash, margins, budgets and scenarios
 We turn accounting data into decision-making tools: dashboards, forecasts, cash monitoring, profitability analysis and reporting. You do not just receive numbers, you understand what they mean and what they change next.
@@ -3364,7 +3352,6 @@ A first conversation identifies the decisions to support, the data available and
 URL: https://benjamincpa94.github.io/rb-partners-site/expertises/company-formation-legal-france.html
 Description: French SAS, SASU, SARL and EURL formation, articles, registration, annual corporate work and routine changes for SMEs and international groups.
 
-Legal & company formation
 
 ## Company formation and annual legal work: from incorporation to ongoing formalities
 Entity choice, articles, incorporation, annual corporate work and recurring changes: we coordinate the steps so management does not have to juggle legal formalities, tax and accounting without a single view.
@@ -3492,11 +3479,10 @@ A first conversation reviews the activity, shareholders, group structure and for
 
 ---
 
-## French tax compliance & international tax coordination — Meyvin
+## French tax compliance and international tax — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/expertises/french-tax-advisory.html
 Description: French corporate tax, VAT, recurring filings, cross-border flows, tax audits and compliance calendars for SMEs and international groups operating in France.
 
-French tax
 
 ## French business tax: filings, VAT, corporate tax and tax calendar
 We organise your recurring French tax obligations, anticipate deadlines and address cross-border matters when your business extends beyond France. The objective is simple: know what must be filed, when, on which basis and with which supporting information.
@@ -3607,11 +3593,10 @@ A first conversation helps identify your recurring obligations, deadlines, key f
 
 ---
 
-## Payroll & HR — Meyvin
+## Payroll and HR in France — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/expertises/payroll-hr-france.html
 Description: French payroll, DSN, hiring, leavers and social administration for SMEs, French subsidiaries and foreign companies employing in France.
 
-Payroll & HR
 
 ## French payroll & HR: secure every employee, every month.
 From the first hire to an employee’s departure, we organise French payroll and HR administration: payslips, DSN, contracts, registrations, absences and employee events. Your team knows what to send, when and to whom.
@@ -3789,6 +3774,7 @@ Estimate the allowance paid to an employee placed on short-time working.
 ### Your figures
 
 ### Estimate
+Assumption: hourly allowance equal to 60 % of the gross hourly rate.
 
 ### Need a precise figure for your situation?
 Our partners can refine these estimates based on your actual case.
@@ -3824,6 +3810,7 @@ Estimate your social contributions as a self-employed manager (majority SARL man
 ### Your figures
 
 ### Estimate
+Assumption: social contributions of 35 % of income. Average rate, which varies with status and income level.
 
 ### Need a precise figure for your situation?
 Our partners can refine these estimates based on your actual case.
@@ -3841,6 +3828,7 @@ Calculate the total employer cost of a hire based on the planned gross salary.
 ### Your figures
 
 ### Estimate
+Assumptions: employer contributions of 42 % of gross pay for a non-executive and 45 % for an executive; employee contributions of 22 % and 25 %. Average rates, with no contribution reductions and no income tax.
 
 ### Need a precise figure for your situation?
 Our partners can refine these estimates based on your actual case.
@@ -3862,6 +3850,7 @@ Compare the taxation of your dividends between the flat tax (31.4%) and the opti
 #### Flat tax (31.4%)
 
 #### Progressive scale (after 40% allowance)
+Assumptions: flat tax (PFU) of 12.8 % income tax and 18.6 % social levies. Under the progressive scale: 40 % allowance, then the marginal rate chosen, and 18.6 % social levies.
 
 ### Need a precise figure for your situation?
 Our partners can refine these estimates based on your actual case.
@@ -3879,6 +3868,7 @@ Estimate your deductible mileage allowance based on your vehicle's tax horsepowe
 ### Your figures
 
 ### Estimate
+Assumptions: simplified scale by tax horsepower, from €0.53 per km for 3 CV and under to €0.70 for 7 CV and over (€0.60 for 4 CV, €0.63 for 5 CV, €0.66 for 6 CV).
 
 ### Need a precise figure for your situation?
 Our partners can refine these estimates based on your actual case.
@@ -3896,13 +3886,14 @@ Estimate your corporate tax based on your taxable profit and eligibility for the
 ### Your figures
 
 ### Estimate
+Assumptions: 15 % up to €42,500 of profit for companies eligible for the reduced rate, then 25 %; 25 % from the first euro for the others. Tax credits and reductions are not taken into account.
 
 ### Need a precise figure for your situation?
 Our partners can refine these estimates based on your actual case.
 
 ---
 
-## RTT days off — Meyvin
+## RTT days off calculator — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/simulateurs/rtt-days-france.html
 Description: Estimate RTT days off based on your weekly working hours in France, by Meyvin.
 
@@ -3913,6 +3904,7 @@ Estimate the number of RTT days off generated by a weekly working time above 35 
 ### Your figures
 
 ### Estimate
+Assumptions: a 35 hour base week. Hours above it, multiplied by the number of weeks worked, are converted into days, with a day equal to the weekly hours divided by 5.
 
 ### Need a precise figure for your situation?
 Our partners can refine these estimates based on your actual case.
@@ -3934,6 +3926,7 @@ Compare your net take-home pay as a SASU president versus a majority SARL manage
 #### SASU, President (employee-equivalent status)
 
 #### SARL, Majority manager (self-employed)
+Assumptions: for the same total cost, net pay is 55 % of the cost for a SASU president and 68 % for a self-employed (TNS) SARL manager. Average ratios, before income tax.
 
 ### Need a precise figure for your situation?
 Our partners can refine these estimates based on your actual case.
@@ -3951,20 +3944,21 @@ Convert a monthly gross salary into an estimated net amount, and see the associa
 ### Your figures
 
 ### Estimate
+Assumptions: employer contributions of 42 % of gross pay for a non-executive and 45 % for an executive; employee contributions of 22 % and 25 %. Average rates, with no contribution reductions and no income tax.
 
 ### Need a precise figure for your situation?
 Our partners can refine these estimates based on your actual case.
 
 ---
 
-## News & insights — Meyvin
+## Accounting, tax and payroll insights — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/blog/index-en.html
 Description: Regulation, company formation, international expansion: insights and guidance from the Meyvin team.
 
 News
 
 ## News & insights
-Regulations, company formation, international matters : our insights to support you.
+Regulations, company formation, international matters: our insights to support you.
 
 ### All articles
 
@@ -3977,13 +3971,13 @@ Rates, caps, exemptions, reporting duties: how to track social changes without l
 #### Finance Law: how to anticipate yearly tax changes for your business
 Every finance law reshapes business taxation. How to build a useful watch instead of discovering changes after the fact.
 
-#### Mandatory e-invoicing : what's changing for your business
-France's B2B e-invoicing reform : timeline, obligations, and how to prepare.
+#### Mandatory e-invoicing: what's changing for your business
+France's B2B e-invoicing reform: timeline, obligations, and how to prepare.
 
-#### Starting a business in France : the 5 key steps
+#### Starting a business in France: the 5 key steps
 From idea to registration, the path to launching your business with confidence.
 
-#### Subsidiary, branch or liaison office : how to choose your setup structure in France
+#### Subsidiary, branch or liaison office: how to choose your setup structure in France
 Three options, three very different regimes. An overview for foreign companies preparing to enter the French market.
 
 ---
@@ -3993,24 +3987,24 @@ URL: https://benjamincpa94.github.io/rb-partners-site/blog/starting-a-company-in
 Description: From idea to registration: the five key steps to launch your business in France, explained by Meyvin.
 
 
-## Starting a business in France : the 5 key steps
+## Starting a business in France: the 5 key steps
 June 2026 5 min read
 Starting out is an exciting adventure, but it benefits from structure. Here are the five steps we see come up, project after project, with the entrepreneurs we support.
 
 ### 1. Validate and cost out your project
-Before any administrative steps, take the time to formalize your project : who you're serving, how you'll generate revenue, and above all, what financial resources you're committing at launch. Even a simple financial forecast saves you many unpleasant surprises.
+Before any administrative steps, take the time to formalize your project: who you're serving, how you'll generate revenue, and above all, what financial resources you're committing at launch. Even a simple financial forecast saves you many unpleasant surprises.
 
 ### 2. Choose the right legal structure
-Sole proprietorship, micro-business, single-shareholder company, multi-shareholder company : each form carries its own tax, social protection and governance rules. This choice depends on your activity, whether you have co-founders, and your growth plans, it deserves guidance, not a solo decision in front of an online form.
+Sole proprietorship, micro-business, single-shareholder company, multi-shareholder company: each form carries its own tax, social protection and governance rules. This choice depends on your activity, whether you have co-founders, and your growth plans, it deserves guidance, not a solo decision in front of an online form.
 
 ### 3. Draft the bylaws and raise the capital
-If you're forming a company, the bylaws formalize how it operates : capital allocation, the manager's powers, decision-making rules. It's also the time to open a dedicated bank account and deposit the share capital.
+If you're forming a company, the bylaws formalize how it operates: capital allocation, the manager's powers, decision-making rules. It's also the time to open a dedicated bank account and deposit the share capital.
 
 ### 4. Register your company
 Registering with the trade and companies register legally brings your business into existence and lets you obtain your official registration certificate. The formalities are now largely handled online, but care is still needed with the supporting documents requested.
 
 ### 5. Set up your management tools from day one
-Accounting, invoicing, cash flow tracking : the earlier these tools are in place, the easier it is to steer your business in the first months. It's also the ideal time to agree with your accountant on how often you'll check in.
+Accounting, invoicing, cash flow tracking: the earlier these tools are in place, the easier it is to steer your business in the first months. It's also the ideal time to agree with your accountant on how often you'll check in.
 Every project is different, and these steps never quite unfold in the same order. We support founders from their earliest thinking, to secure the choices that matter.
 
 ### Frequently asked questions
@@ -4031,20 +4025,20 @@ URL: https://benjamincpa94.github.io/rb-partners-site/blog/e-invoicing-reform-fr
 Description: France's mandatory B2B e-invoicing reform: timeline, obligations and how to prepare your business, by Meyvin.
 
 
-## Mandatory e-invoicing : what's changing for your business
+## Mandatory e-invoicing: what's changing for your business
 September 2026 6 min read
 Since 1 September 2026, affected businesses must be able to receive electronic invoices through an accredited platform. Issuance is already mandatory for large companies and mid-caps; affected SMEs and micro-businesses must issue by 1 September 2027 at the latest.
 
 ### Why this reform?
-The tax authorities have three stated goals : fighting VAT fraud more effectively, eventually simplifying businesses' reporting obligations, and giving the State near real-time visibility into economic activity. France is aligning with several European neighbors that have already rolled out mandatory e-invoicing.
+The tax authorities have three stated goals: fighting VAT fraud more effectively, eventually simplifying businesses' reporting obligations, and giving the State near real-time visibility into economic activity. France is aligning with several European neighbors that have already rolled out mandatory e-invoicing.
 
 ### Who's affected, and from when?
 Since 1 September 2026, affected businesses must be able to receive electronic invoices. Large companies and mid-caps have also been required to issue them since that date. For affected SMEs and micro-businesses, the issuance deadline is 1 September 2027 at the latest.
-Source officielle : DGFiP, Facturation électronique et plateformes agréées ↗
+Source officielle: DGFiP, Facturation électronique et plateformes agréées ↗
 
 ### Two obligations not to confuse
-- E-invoicing : issuing and receiving structured electronic invoices, transmitted through an approved platform, for your domestic B2B transactions.
-- E-reporting : sending the tax authorities transaction data not covered by e-invoicing (sales to consumers, international transactions), as well as payment data.
+- E-invoicing: issuing and receiving structured electronic invoices, transmitted through an approved platform, for your domestic B2B transactions.
+- E-reporting: sending the tax authorities transaction data not covered by e-invoicing (sales to consumers, international transactions), as well as payment data.
 
 ### How to prepare now
 - Choose an accredited platform suited to your flows and operating model
@@ -4084,25 +4078,25 @@ URL: https://benjamincpa94.github.io/rb-partners-site/blog/setting-up-foreign-st
 Description: Subsidiary, branch or liaison office: three options, three different regimes, for foreign companies entering France.
 
 
-## Subsidiary, branch or liaison office : how to choose your setup structure in France
+## Subsidiary, branch or liaison office: how to choose your setup structure in France
 May 2026 5 min read
-When a foreign company wants to establish itself in France, the first question to settle is structural : subsidiary, branch, or liaison office? This choice shapes your taxation, your level of liability, and the type of activities you're allowed to carry out.
+When a foreign company wants to establish itself in France, the first question to settle is structural: subsidiary, branch, or liaison office? This choice shapes your taxation, your level of liability, and the type of activities you're allowed to carry out.
 
-### The subsidiary : a fully-fledged French company
+### The subsidiary: a fully-fledged French company
 Legally independent from its parent company, a subsidiary is registered in France like any French company (SAS, SARL...). It is taxed locally on its own results, and its liability is generally limited to its own assets, which protects the parent company. It's the best-suited structure for a lasting, self-standing commercial activity.
 
-### The branch : an extension of the foreign company
-A branch has no separate legal personality : it's an establishment of the foreign company on French soil. It's faster and cheaper to set up than a subsidiary, but the parent company remains liable for its commitments in France. A sound choice for testing an activity before structuring more permanently.
+### The branch: an extension of the foreign company
+A branch has no separate legal personality: it's an establishment of the foreign company on French soil. It's faster and cheaper to set up than a subsidiary, but the parent company remains liable for its commitments in France. A sound choice for testing an activity before structuring more permanently.
 
-### The liaison office : a presence without commercial activity
+### The liaison office: a presence without commercial activity
 A liaison office allows a presence in France, market monitoring, representation, coordination with local partners, but without carrying out revenue-generating commercial activity. It isn't taxed in France for an activity it doesn't perform, making it a good entry-level option before a more structured project.
 
 ### How to choose
 - The degree of autonomy you want from the parent company
 - The level of liability you're willing to take on in France
-- The nature of the activity : simple representation or genuine commercial activity
-- Your time horizon : market test or lasting setup
-There's no universal right answer : the best choice depends on your strategy, your industry and your timeline. That's exactly what our first conversation with the leaders of foreign companies we support is about.
+- The nature of the activity: simple representation or genuine commercial activity
+- Your time horizon: market test or lasting setup
+There's no universal right answer: the best choice depends on your strategy, your industry and your timeline. That's exactly what our first conversation with the leaders of foreign companies we support is about.
 
 ### Frequently asked questions
 What is the difference between a subsidiary and a branch?
@@ -4137,7 +4131,7 @@ Une mesure votée en fin d'année ne produit pas toujours ses effets immédiatem
 
 ### Comment organiser sa veille sans y passer son temps
 Vous n'avez pas à lire le texte de loi vous-même pour rester informé. L'essentiel est de disposer d'un point de contact qui identifie, parmi toutes les mesures votées, celles qui concernent réellement votre situation, et qui vous explique leur impact concret plutôt que leur seul contenu juridique.
-C'est précisément le rôle que nous jouons auprès de nos clients : transformer chaque loi de finances en une liste claire de ce qui change pour vous, et non en une accumulation de textes à déchiffrer seul.
+C'est précisément le rôle que nous jouons auprès des entreprises que nous suivons : transformer chaque loi de finances en une liste claire de ce qui change pour vous, et non en une accumulation de textes à déchiffrer seul.
 
 ### Questions fréquentes
 Quand la loi de finances est-elle adoptée ?
@@ -4180,7 +4174,7 @@ La paie ne se limite pas au calcul des cotisations : elle s'accompagne d'un cale
 
 ### Faire de la paie un outil de pilotage, pas seulement une contrainte
 Bien organisée, la fonction paie devient une source d'information utile sur votre masse salariale et son évolution, plutôt qu'une simple obligation mensuelle. Cela suppose des outils connectés et un point de contact capable d'anticiper les changements avant qu'ils ne deviennent urgents.
-Nous accompagnons nos clients sur l'ensemble de cette chaîne, du calcul des bulletins à la veille réglementaire, pour que les évolutions sociales soient anticipées plutôt que subies.
+Nous prenons en charge l'ensemble de cette chaîne, du calcul des bulletins à la veille réglementaire, pour que les évolutions sociales soient anticipées plutôt que subies.
 
 ### Questions fréquentes
 Pourquoi le bulletin de paie change-t-il en début d'année ?
@@ -4266,7 +4260,7 @@ A measure voted at year-end does not always take effect immediately: some provis
 
 ### Keeping watch without spending all your time on it
 You do not need to read the text of the law yourself to stay informed. What matters is having a point of contact who identifies, among all the measures passed, the ones that genuinely concern your situation, and who explains their practical impact rather than just their legal content.
-This is precisely the role we play for our clients: turning each finance law into a clear list of what changes for you, rather than a pile of texts to decode on your own.
+This is precisely the role we play for the companies we work with: turning each finance law into a clear list of what changes for you, rather than a pile of texts to decode on your own.
 
 ### Frequently asked questions
 When is the French finance law adopted?
@@ -4281,7 +4275,7 @@ Let's talk about your situation and what actually applies to your business.
 
 ---
 
-## Payroll and social contributions: organise your watch — Meyvin
+## Payroll and social contributions: regulatory watch — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/blog/payroll-social-contributions-watch.html
 Description: Contribution rates, caps, exemptions, reporting duties: how to track French social security changes without losing the thread, by Meyvin.
 
@@ -4301,7 +4295,7 @@ Payroll is not limited to calculating contributions: it comes with a calendar of
 
 ### Turning payroll into a steering tool, not just a constraint
 When well organised, the payroll function becomes a useful source of information about your workforce cost and how it evolves, rather than a simple monthly obligation. That requires connected tools and a point of contact able to anticipate changes before they become urgent.
-We support our clients across this whole chain, from payslip calculation to regulatory watch, so that social changes are anticipated rather than endured.
+We take care of this whole chain, from payslip calculation to regulatory watch, so that social changes are anticipated rather than endured.
 
 ### Frequently asked questions
 Why does the payslip change at the start of the year?
@@ -4355,7 +4349,6 @@ Let's talk about your intragroup organisation and your reporting obligations.
 URL: https://benjamincpa94.github.io/rb-partners-site/daf-externalise.html
 Description: Meyvin propose un DAF externalisé pour les PME et start-up : reporting, trésorerie, prévisionnels, préparation aux levées de fonds et cessions.
 
-DAF externalisé
 
 ## DAF externalisé : une direction financière à temps partagé
 Meyvin met à disposition des dirigeants et PME en croissance une direction financière externalisée : reporting, trésorerie, prévisionnel et structuration financière, sans recruter un DAF à temps plein.
@@ -4440,7 +4433,6 @@ Parlons de votre activité, de votre organisation actuelle et du niveau de pilot
 URL: https://benjamincpa94.github.io/rb-partners-site/outsourced-cfo-france.html
 Description: Meyvin offers outsourced CFO services in France: reporting, cash forecasting, budgets and fundraising preparation for growth companies and subsidiaries.
 
-Outsourced CFO
 
 ## Outsourced CFO: part-time financial leadership for your business
 Meyvin provides growth-stage companies and French subsidiaries of international groups with outsourced CFO support: reporting, cash management, forecasting and financial structuring, without hiring a full-time finance director.
@@ -4522,11 +4514,10 @@ Tell us about your business, your current setup and the level of financial steer
 
 ---
 
-## Immatriculation TVA en France pour société étrangère — Meyvin
+## Immatriculation TVA en France, société étrangère — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/immatriculation-tva-france.html
 Description: Meyvin accompagne les sociétés étrangères pour l'immatriculation à la TVA en France, les déclarations périodiques et la représentation fiscale.
 
-TVA & sociétés étrangères
 
 ## Immatriculation à la TVA française pour votre société étrangère.
 Meyvin accompagne les sociétés étrangères qui doivent s'immatriculer à la TVA en France : analyse de l'obligation, démarches auprès de l'administration, déclarations périodiques et représentation fiscale si nécessaire.
@@ -4611,7 +4602,6 @@ Décrivez-nous votre activité en France : nous analysons votre obligation et no
 URL: https://benjamincpa94.github.io/rb-partners-site/vat-registration-france.html
 Description: Meyvin helps foreign companies register for VAT in France, handle periodic VAT returns and arrange fiscal representation where required.
 
-VAT & foreign companies
 
 ## French VAT registration for foreign companies selling into or operating in France.
 Meyvin helps foreign companies determine whether they need to register for VAT in France, handles the registration with French tax authorities, and manages ongoing VAT returns and fiscal representation where required.
@@ -4697,7 +4687,6 @@ Tell us about your activity in France — we will assess the obligation and hand
 URL: https://benjamincpa94.github.io/rb-partners-site/changer-expert-comptable.html
 Description: Changer d'expert-comptable sans perdre l'historique ni les échéances : lettre de mission, préavis, reprise du dossier et transfert des outils.
 
-Changer d'expert-comptable
 
 ## Changer d'expert-comptable, sans rupture dans vos comptes.
 Vous pouvez changer de cabinet dans les conditions prévues par votre lettre de mission. Meyvin organise la reprise : échanges avec votre ancien cabinet, récupération de l'historique comptable et continuité des déclarations.
@@ -4786,7 +4775,6 @@ Envoyez-nous votre lettre de mission actuelle ou décrivez votre situation : nou
 URL: https://benjamincpa94.github.io/rb-partners-site/switch-accountant-france.html
 Description: How to change your accountant in France: engagement letter, notice period, handover of accounting records and payroll, with English-speaking partners.
 
-Switching accountants in France
 
 ## Switching accountant in France: an organised transition, without a gap in your books
 A French company can change accounting firm under the terms of its engagement letter (lettre de mission). Meyvin runs the handover in English: contact with your current firm, transfer of the accounting history and continuity of French filings.
@@ -4875,7 +4863,6 @@ Send us your current engagement letter or describe your situation: we will tell 
 URL: https://benjamincpa94.github.io/rb-partners-site/expert-comptable-en-ligne.html
 Description: Expert-comptable en ligne avec deux associés joignables : comptabilité sur Pennylane, paie sur Silae, rendez-vous en visio partout en France.
 
-Expert-comptable en ligne
 
 ## Expert-comptable en ligne : un cabinet digital, dirigé par ses associés
 Meyvin travaille à distance avec des entreprises partout en France : pièces collectées en ligne, comptabilité tenue sur des outils connectés, rendez-vous en visio. Avec une différence : vous échangez directement avec l'un des deux associés du cabinet, Rachel Illouz ou Benjamin Haziza.
@@ -4963,7 +4950,6 @@ Un premier échange en visio suffit pour comprendre votre activité et vous prop
 URL: https://benjamincpa94.github.io/rb-partners-site/online-accountant-france.html
 Description: An online French accounting firm with two named partners: Pennylane bookkeeping, Silae payroll, video meetings in English.
 
-Online accountant in France
 
 ## Online accountant in France: a digital firm, run by its partners
 Meyvin works remotely with companies across France and with founders based abroad: documents collected online, books kept on connected tools, meetings by video. You deal directly with one of the firm's two partners, in English or French.
@@ -5051,10 +5037,9 @@ A first video call is enough to understand your activity and propose a clear sco
 URL: https://benjamincpa94.github.io/rb-partners-site/tarif-expert-comptable.html
 Description: Combien coûte un expert-comptable ? Volume de pièces, salariés, missions confiées : ce qui fait varier les honoraires et comment lire une lettre de mission.
 
-Tarifs & honoraires
 
 ## Tarifs d’un expert-comptable : les critères qui déterminent les honoraires
-Les honoraires d'un expert-comptable sont libres : ils sont convenus avec chaque client et fixés par écrit dans une lettre de mission. Voici ce qui les fait varier, et comment comparer deux propositions. Chez Meyvin, le devis est établi après un premier échange, sur votre situation réelle.
+Les honoraires d'un expert-comptable sont libres : ils sont convenus avec chaque entreprise et fixés par écrit dans une lettre de mission. Voici ce qui les fait varier, et comment comparer deux propositions. Chez Meyvin, le devis est établi après un premier échange, sur votre situation réelle.
 Les trois facteurs
 
 ### Ce qui fait varier les honoraires d'un cabinet
@@ -5139,7 +5124,6 @@ Décrivez-nous votre activité : forme juridique, salariés, volume de factures.
 URL: https://benjamincpa94.github.io/rb-partners-site/accountant-fees-france.html
 Description: How much does an accountant cost in France? Transaction volume, payroll, group reporting: what drives fees and how to read a French engagement letter.
 
-Fees & quotes
 
 ## Accountant fees in France: what determines the price
 Accounting fees in France are not regulated: they are agreed with each client and set out in writing in an engagement letter (lettre de mission). Here is what makes them vary, and how to compare two proposals. At Meyvin, a quote follows a first conversation about your actual situation.
@@ -5223,13 +5207,12 @@ Tell us about the entity: legal form, employees, invoice volume. You receive a w
 
 ---
 
-## Pôle franco-américain : France et États-Unis à 360° — Meyvin
+## Pôle franco-américain : France et États-Unis — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/pole-franco-americain.html
-Description: Accompagnement franco-américain à 360° : IRPP américain, société aux États-Unis, ITIN avec notre partenaire CPA, et société en France avec Meyvin.
+Description: IRPP américain, société aux États-Unis, ITIN : notre partenaire CPA s’occupe des États-Unis, Meyvin de la France. Une seule équipe à appeler.
 
-Pôle franco-américain
 
-## Un accompagnement franco-américain à 360°.
+## Vos obligations en France et aux États-Unis, suivies ensemble.
 Vous êtes une société ou un particulier américain installé en France, ou un entrepreneur qui a des obligations aux États-Unis ? Meyvin s’occupe de la France. Notre partenaire, expert-comptable français titulaire du diplôme américain de CPA, s’occupe des États-Unis. Nous coordonnons les deux, pour que vous n’ayez qu’une seule équipe à appeler.
 À qui nous nous adressons
 
@@ -5318,11 +5301,10 @@ Un premier échange pour comprendre votre situation, des deux côtés de l’Atl
 
 ---
 
-## US–France Desk: End-to-End Support in France and the US — Meyvin
+## US–France desk: France and US obligations — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/us-france-desk.html
 Description: End-to-end US–France support: US individual tax, US company set-up and compliance, ITIN with our CPA partner, and your French company with Meyvin.
 
-US–France desk
 
 ## End-to-end US–France support.
 Are you an American company or individual living in France, or an entrepreneur with obligations in the United States? Meyvin looks after France. Our partner, a French chartered accountant who also holds the US CPA qualification, looks after the United States. We coordinate the two, so that you only have one team to call.
@@ -5415,7 +5397,6 @@ A first conversation to understand your situation on both sides of the Atlantic.
 URL: https://benjamincpa94.github.io/rb-partners-site/itin-numero-fiscal-americain.html
 Description: ITIN : à quoi sert ce numéro fiscal américain, qui doit le demander et comment l’obtenir (formulaire W-7). Accompagnement avec Meyvin et notre partenaire CPA.
 
-International · ITIN
 
 ## ITIN : votre numéro d’identification fiscale américain.
 L’ITIN (Individual Taxpayer Identification Number) permet aux personnes qui ne peuvent pas obtenir de numéro de Sécurité sociale américain de remplir leurs obligations fiscales aux États-Unis. Nous vous accompagnons de la demande à la déclaration, avec notre partenaire CPA.
@@ -5485,11 +5466,10 @@ Un premier échange pour vérifier si vous avez besoin d’un ITIN et préparer 
 
 ---
 
-## ITIN: Your US Individual Taxpayer Identification Number — Meyvin
+## ITIN: your US taxpayer identification number — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/itin-us-taxpayer-number.html
 Description: ITIN explained: what the US taxpayer number is for, who must apply and how to obtain it (Form W-7). Support from Meyvin and our CPA partner.
 
-International · ITIN
 
 ## ITIN: your US individual taxpayer identification number.
 The ITIN (Individual Taxpayer Identification Number) lets people who cannot obtain a US Social Security number meet their tax obligations in the United States. We support you from the application to the tax return, with our CPA partner.
