@@ -102,6 +102,15 @@ if (nav) nav.querySelectorAll('a').forEach((link) => {
   });
 });
 
+// Échap referme le menu mobile et rend le focus au bouton
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && nav && nav.classList.contains('is-open')) {
+    nav.classList.remove('is-open');
+    burger?.setAttribute('aria-expanded', 'false');
+    burger?.focus();
+  }
+});
+
 // Call dropdown
 const callToggle = document.getElementById('call-toggle');
 const callPanel = document.getElementById('call-panel');

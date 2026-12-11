@@ -306,4 +306,4 @@ h2 span { color: #7a8599; display: block; }
 .intl__cols h3 { margin: 0 0 14px; color: #fff; font-size: 1.3rem; letter-spacing: -.02em; text-wrap: balance; }
 .intl__cols p { text-align: left; hyphens: manual; -webkit-hyphens: manual; }
 .intl__card:hover .intl__ph img { transform: none; }
-.sec__head p:not(.label) { text-align: left; }
+.sec__head p:not(.label), .contact p { text-align: left; hyphens: manual; -webkit-hyphens: manual; }
