@@ -134,7 +134,7 @@
   /* justified body copy on every inner page (long paragraphs and list items only; hero leads, labels, buttons and tools stay left-aligned) */
   const justify = () => {
     if (/\/simulateurs\//.test(location.pathname)) return;
-    const skip = 'header, footer, nav, form, .btn, .rdv-alt, .rdv-note, .eyebrow, .cab-person__pole, .cab-person__role, .cab-scope, .as-role, .as-for, .as-bio, .as-more, .as-actions, .as-contact__list, [class*="hero"], .da-assure, .cab-tags, .cab-facts, .cab-actions, .breadcrumb, .da-rail, button, summary, figcaption';
+    const skip = 'header, footer, nav, form, .btn, .rdv-alt, .rdv-note, .eyebrow, .cab-person__pole, .cab-person__role, .cab-scope, .as-role, .as-for, .as-bio, .as-more, .seo-copy--plain, .as-actions, .as-contact__list, [class*="hero"], .da-assure, .cab-tags, .cab-facts, .cab-actions, .breadcrumb, .da-rail, button, summary, figcaption';
     main.querySelectorAll('p, li, dd').forEach((el) => {
       if ((el.closest(skip) && !(el.matches('[class*="lead"]') && !el.closest('header, footer, nav, form, .btn, .da-assure'))) || el.closest('.cab-person__promise') || el.classList.contains('cab-person__promise') || el.querySelector('p, li, ul, ol')) return;
       const r = el.getBoundingClientRect();

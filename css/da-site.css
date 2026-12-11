@@ -647,3 +647,11 @@ html body main .is-justify.is-justify.is-justify.is-justify[class*="lead"] { tex
 /* liens isolés : au moins 24 px de haut sur écran large aussi */
 .breadcrumb a { display: inline-block; padding: 4px 0; margin: -4px 0; }
 .article-nav a { display: inline-flex; align-items: center; min-height: 32px; }
+
+/* pages « Paris » : bloc cabinet, lecture à gauche, paragraphes espacés, lien lisible */
+.seo-copy--plain p { margin: 0 0 14px; text-align: left !important; hyphens: manual !important; max-width: 62ch; }
+.seo-copy--plain h2 + p { margin-top: 18px; }
+.seo-copy--plain p:last-child { margin: 22px 0 0; }
+.seo-copy--plain p:last-child a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; color: var(--mission-navy); text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; }
+.seo-copy--plain p:last-child a:hover { color: var(--mission-gold); }
+.seo-copy--plain p:last-child a:focus-visible { outline: 2px solid var(--mission-gold); outline-offset: 3px; }

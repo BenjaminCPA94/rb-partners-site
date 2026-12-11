@@ -2,11 +2,11 @@
   const langNow = () => window.rbI18n?.getLang?.() || document.documentElement.lang || 'fr';
   const pageId = () => {
     const n = location.pathname.split('/').pop() || '';
-    if (n.includes('expert-comptable-paris')) return 'paris';
-    if (n.includes('expert-comptable-startup')) return 'startup';
-    if (n.includes('expert-comptable-pme')) return 'pme';
-    if (n.includes('expert-comptable-pennylane')) return 'pennylane';
-    if (n.includes('creation-entreprise-france')) return 'creation';
+    if (n.includes('expert-comptable-paris') || n.includes('chartered-accountant-paris')) return 'paris';
+    if (n.includes('expert-comptable-startup') || n.includes('startup-accountant-france')) return 'startup';
+    if (n.includes('expert-comptable-pme') || n.includes('accountant-for-smes-france')) return 'pme';
+    if (n.includes('expert-comptable-pennylane') || n.includes('pennylane-accountant-france')) return 'pennylane';
+    if (n.includes('creation-entreprise-france') || n.includes('company-formation-france')) return 'creation';
     return null;
   };
 
@@ -18,13 +18,11 @@
           ['Votre entreprise grandit','Ajouter du reporting, du suivi de trésorerie, de la paie ou du conseil sans multiplier les interlocuteurs.'],
           ['Vous avez une dimension internationale','Coordonner les obligations françaises avec les attentes d’une maison mère ou de partenaires étrangers.']
         ],
-        deliverables:[
-          ['Calendrier clair','Les échéances comptables, fiscales, sociales et juridiques sont identifiées et suivies.'],
-          ['Comptabilité exploitable','Des comptes tenus et révisés pour ne pas attendre le bilan annuel avant de comprendre la situation.'],
-          ['Interlocuteur identifié','Un point de contact qui connaît le dossier et peut mobiliser les bonnes compétences selon le sujet.'],
-          ['Outils organisés','Collecte, factures, banque, paie et reporting sont structurés pour limiter les relances et les doubles saisies.']
-        ],
+        deliverables:[],
         faq:[
+          ['Où se trouve le cabinet\u00a0?','Meyvin est installé au 3 rue Jules Lefebvre, 75009 Paris.'],
+          ['Qui suit mon dossier\u00a0?','L’un des deux associés suit personnellement votre dossier. Rachel Illouz accompagne les sociétés étrangères qui s’implantent en France. Benjamin Haziza accompagne les entrepreneurs et dirigeants en France.'],
+          ['Comment se passe le premier échange\u00a0?','Vous prenez 30 minutes avec l’un des associés pour présenter votre activité, poser vos questions et préciser ce que vous souhaitez confier au cabinet.'],
           ['Pouvez-vous reprendre un dossier en cours d’année ?','Oui. Nous organisons la reprise avec le précédent cabinet, récupérons les éléments utiles et sécurisons les prochaines échéances.'],
           ['Accompagnez-vous les sociétés en dehors de Paris ?','Oui. L’organisation est largement digitale et permet d’accompagner des entreprises partout en France.'],
           ['Pouvez-vous gérer comptabilité, paie et juridique ?','Oui, selon le périmètre retenu. L’objectif est d’éviter des circuits séparés lorsque les sujets sont liés.'],
@@ -111,8 +109,8 @@
     en: {
       paris: {
         situations:[['Changing accounting firm','Take over the file without losing deadlines, history or access to key tools.'],['Your company is growing','Add reporting, cash monitoring, payroll or advisory without multiplying providers.'],['You operate internationally','Connect French compliance with head-office or foreign stakeholder expectations.']],
-        deliverables:[['Clear calendar','Accounting, tax, payroll and recurring legal deadlines are identified and monitored.'],['Usable accounts','Accounts are maintained and reviewed so management does not have to wait for year-end to understand the business.'],['Named contact','A point of contact who knows the file and brings in the right expertise when needed.'],['Organised tools','Invoices, banking, payroll and reporting are structured to reduce chasing and duplicate work.']],
-        faq:[['Can you take over during the year?','Yes. We organise the handover with the previous firm, collect the relevant data and secure upcoming deadlines.'],['Do you support companies outside Paris?','Yes. Our largely digital operating model allows us to work with companies throughout France.'],['Can you handle accounting, payroll and legal work?','Yes, depending on the agreed scope, especially where those topics need to be coordinated.'],['Can you work in English?','Yes. Communication and selected reporting can be organised in French or English.']]
+        deliverables:[],
+        faq:[['Where is the firm located?','Meyvin is based at 3 rue Jules Lefebvre, 75009 Paris.'],['Who will follow my file?','One of the two partners follows your file personally. Rachel Illouz works with foreign companies setting up in France. Benjamin Haziza works with entrepreneurs and business owners in France.'],['What happens at the first meeting?','You spend 30 minutes with one of the partners to present your business, ask your questions and set out what you would like to entrust to the firm.'],['Can you take over during the year?','Yes. We organise the handover with the previous firm, collect the relevant data and secure upcoming deadlines.'],['Do you support companies outside Paris?','Yes. Our largely digital operating model allows us to work with companies throughout France.'],['Can you handle accounting, payroll and legal work?','Yes, depending on the agreed scope, especially where those topics need to be coordinated.'],['Can you work in English?','Yes. Communication and selected reporting can be organised in French or English.']]
       },
       startup: {
         situations:[['Launching the business','Choose the structure and set up the tools and accounting obligations from the start, on a base that will hold as you grow.'],['Preparing a funding round','Strengthen cash forecasts, KPIs and financial data requested by investors.'],['Scaling the company','Structure payroll, reporting, closings and responsibilities as teams and volumes grow.']],
@@ -169,40 +167,37 @@
   }
 
   function renderDepth(lang){
-    document.querySelectorAll('.seo-depth').forEach(x=>x.remove());
     const id=pageId(), d=extra[lang]?.[id];
     if(!d || document.querySelector('.international-hero')) return;
 
-    const sections=[...document.querySelectorAll('main > section')];
-    const why=sections[1], mission=sections[2], final=document.querySelector('.expertise-cta');
-    if(!why || !mission || !final) return;
-
-    const situations=section(
-      lang==='en'?'Typical situations':'Situations concrètes',
-      lang==='en'?'When to call on us':'Dans quels cas faire appel à nous',
-      'seo-depth-grid',
-      d.situations.map((x,i)=>`<article class="seo-depth-card"><span>0${i+1}</span><h3>${x[0]}</h3><p>${x[1]}</p></article>`).join(''),
-      ''
-    );
-    why.after(situations);
-
-    const deliverables=section(
-      lang==='en'?'What you receive':'Ce que vous obtenez',
-      lang==='en'?'Our deliverables':'Nos livrables',
-      'seo-output-grid',
-      d.deliverables.map((x,i)=>`<article class="seo-output-card"><b>0${i+1}</b><div><h3>${x[0]}</h3><p>${x[1]}</p></div></article>`).join(''),
-      'cream'
-    );
-    mission.after(deliverables);
-
-    const faq=section(
-      'FAQ',
-      lang==='en'?'Questions before choosing your accountant.':'Bien choisir son expert-comptable',
-      'faq-list seo-depth-faq',
-      d.faq.map(x=>`<details class="faq-item"><summary>${x[0]}</summary><p>${x[1]}</p></details>`).join(''),
-      ''
-    );
-    final.before(faq);
+    // Chaque section « seo-depth » déjà présente dans la page est réécrite à sa place,
+    // dans la langue demandée. Une section absente de la page n'est jamais ajoutée.
+    const make={
+      'seo-depth-grid':()=>d.situations?.length&&section(
+        lang==='en'?'Typical situations':'Situations concrètes',
+        lang==='en'?'When to call on us':'Dans quels cas faire appel à nous',
+        'seo-depth-grid',
+        d.situations.map((x,i)=>`<article class="seo-depth-card"><span>0${i+1}</span><h3>${x[0]}</h3><p>${x[1]}</p></article>`).join(''),
+        ''),
+      'seo-output-grid':()=>d.deliverables?.length&&section(
+        lang==='en'?'What you receive':'Ce que vous obtenez',
+        lang==='en'?'Our deliverables':'Nos livrables',
+        'seo-output-grid',
+        d.deliverables.map((x,i)=>`<article class="seo-output-card"><b>0${i+1}</b><div><h3>${x[0]}</h3><p>${x[1]}</p></div></article>`).join(''),
+        'cream'),
+      'seo-depth-faq':()=>d.faq?.length&&section(
+        'FAQ',
+        lang==='en'?'Questions before choosing your accountant.':'Bien choisir son expert-comptable',
+        'faq-list seo-depth-faq',
+        d.faq.map(x=>`<details class="faq-item"><summary>${x[0]}</summary><p>${x[1]}</p></details>`).join(''),
+        '')
+    };
+    document.querySelectorAll('.seo-depth').forEach(old=>{
+      const kind=Object.keys(make).find(k=>old.querySelector('.'+k));
+      if(!kind) return;
+      const fresh=make[kind]();
+      if(fresh) old.replaceWith(fresh); else old.remove();
+    });
 
     document.dispatchEvent(new CustomEvent('rb:content-upgraded'));
   }
