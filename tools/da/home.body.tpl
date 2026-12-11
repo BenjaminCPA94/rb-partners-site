@@ -20,29 +20,19 @@
 </header>
 
 <main id="contenu">
-  <section class="hero hero--video">
-    <video class="hero__video" id="hero-video" muted loop playsinline preload="none" poster="assets/paris-hero-poster.jpg" aria-hidden="true" tabindex="-1"></video>
-    <div class="hero__veil" aria-hidden="true"></div>
-    <div class="wrap">
-      <div class="hero__grid">
-        <div>
-          <h1>Votre cabinet d’expertise comptable <u>à Paris</u></h1>
-          <p class="hero__lead">Vous dirigez une entreprise en France ou préparez votre implantation sur le marché français ? Chez Meyvin, l’un des deux associés suit personnellement votre dossier. Vous échangez directement avec lui sur vos comptes, votre fiscalité et vos projets, en français ou en anglais.</p>
-          <div class="hero__actions">
-            <a class="btn btn--soft" href="rendez-vous.html" data-booking="general">Prendre rendez-vous <i>↗</i></a>
-            <a class="hero__more" href="les-associes.html">Découvrir les associés <i aria-hidden="true">→</i></a>
-          </div>
+  <section class="hero" id="cabinet">
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <h1>Votre cabinet d’expertise comptable <u>à Paris</u></h1>
+        <p class="hero__lead"><span class="hero__row"><span class="hero__q">Vous créez ou dirigez une entreprise en France ?</span><span class="hero__a"><a href="les-associes.html#benjamin">Benjamin Haziza</a> suit votre dossier.</span></span><span class="hero__row"><span class="hero__q">Vous représentez une société étrangère qui s’implante en France ?</span><span class="hero__a"><a href="les-associes.html#rachel">Rachel Illouz</a> vous accompagne, en français ou en anglais.</span></span></p>
+        <div class="hero__actions">
+          <a class="btn btn--soft" href="rendez-vous.html" data-booking="general">Prendre rendez-vous <i>↗</i></a>
+          <a class="hero__more" href="les-associes.html">Découvrir les associés <i aria-hidden="true">→</i></a>
         </div>
       </div>
-    </div>
-  </section>
-  <section class="pts">
-    <div class="wrap">
-      <ul class="points">
-        <li><small>01</small>Un lien direct avec les associés</li>
-        <li><small>02</small>Un accompagnement FR / EN</li>
-        <li><small>03</small>Des outils connectés</li>
-        <li><small>04</small>Pilotage et conseil</li>
+      <ul class="hero__duo">
+        <li><a class="who" href="les-associes.html#rachel"><span class="who__ph"><img src="assets/team/rachel.jpg" srcset="assets/team/rachel-480.jpg 480w, assets/team/rachel.jpg 900w" sizes="(min-width: 1061px) 270px, 44vw" alt="Portrait de Rachel Illouz" width="900" height="900" fetchpriority="high" decoding="async"></span><span class="who__name">Rachel Illouz</span><span class="who__role">Associée · Experte-comptable</span></a></li>
+        <li><a class="who" href="les-associes.html#benjamin"><span class="who__ph"><img src="assets/team/benjamin.jpg" srcset="assets/team/benjamin-480.jpg 480w, assets/team/benjamin.jpg 900w" sizes="(min-width: 1061px) 270px, 44vw" alt="Portrait de Benjamin Haziza" width="900" height="900" fetchpriority="high" decoding="async"></span><span class="who__name">Benjamin Haziza</span><span class="who__role">Associé · Expert-comptable</span></a></li>
       </ul>
     </div>
   </section>
@@ -50,57 +40,36 @@
   <section class="sec profiles" id="profils">
     <div class="wrap">
       <div class="sec__head"><div><h2>Quel est votre projet ?</h2></div></div>
-      <ul class="prof rv">
-        <li><a href="creation-entreprise-france.html"><span class="prof__n">01</span><span class="prof__t">Créer mon entreprise</span><span class="prof__d">Choix de la structure, comptabilité et fiscalité dès le départ.</span><i aria-hidden="true">↗</i></a></li>
-        <li><a href="expert-comptable-pme.html"><span class="prof__n">02</span><span class="prof__t">Confier la comptabilité de ma PME</span><span class="prof__d">Comptabilité, TVA, impôt sur les sociétés, paie et trésorerie.</span><i aria-hidden="true">↗</i></a></li>
-        <li><a href="expert-comptable-startup.html"><span class="prof__n">03</span><span class="prof__t">Structurer et suivre ma start-up</span><span class="prof__d">Structure, comptabilité, paie, trésorerie et reporting pour vos investisseurs.</span><i aria-hidden="true">↗</i></a></li>
-        <li><a href="expert-comptable-international.html"><span class="prof__n">04</span><span class="prof__t">Implanter ma société en France</span><span class="prof__d">Filiale, succursale ou bureau de liaison : comptabilité, fiscalité et paie.</span><i aria-hidden="true">↗</i></a></li>
-        <li><a href="pole-franco-americain.html"><span class="prof__n">05</span><span class="prof__t">Gérer mes obligations en France et aux États-Unis</span><span class="prof__d">La France avec Meyvin, les États-Unis avec notre partenaire titulaire du diplôme américain de CPA.</span><i aria-hidden="true">↗</i></a></li>
+      <ul class="prof">
+        <li><a href="creation-entreprise-france.html"><span class="prof__t">Créer mon entreprise</span><span class="prof__d">Choix de la structure, comptabilité et fiscalité dès le départ.</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="expert-comptable-pme.html"><span class="prof__t">Confier la comptabilité de ma PME</span><span class="prof__d">Comptabilité, TVA, impôt sur les sociétés, paie et trésorerie.</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="expert-comptable-startup.html"><span class="prof__t">Structurer et suivre ma start-up</span><span class="prof__d">Structure, comptabilité, paie, trésorerie et reporting pour vos investisseurs.</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="expert-comptable-international.html"><span class="prof__t">Implanter ma société en France</span><span class="prof__d">Filiale, succursale ou bureau de liaison : comptabilité, fiscalité et paie.</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="pole-franco-americain.html"><span class="prof__t">Gérer mes obligations en France et aux États-Unis</span><span class="prof__d">La France avec Meyvin, les États-Unis avec notre partenaire titulaire du diplôme américain de CPA.</span><i aria-hidden="true">→</i></a></li>
       </ul>
-    </div>
-  </section>
-
-  <section class="sec cabinet" id="cabinet">
-    <div class="wrap cabinet__grid">
-      <div class="cabinet__text">
-        <p class="label">Le cabinet</p>
-        <h2>Deux associés qui connaissent votre dossier</h2>
-        <p>Rachel Illouz accompagne les entreprises étrangères qui s’implantent en France. Benjamin Haziza conseille les entrepreneurs et dirigeants qui y développent leur activité.</p>
-        <a class="link" href="les-associes.html">Rencontrez vos associés <i>↗</i></a>
-      </div>
-      <div class="cabinet__side">
-        <figure class="cabinet__photo cabinet__photo--duo"><span><img src="assets/team/rachel.jpg" srcset="assets/team/rachel-480.jpg 480w, assets/team/rachel.jpg 900w" sizes="(min-width: 900px) 263px, 50vw" alt="Rachel Illouz, associée expert-comptable du cabinet Meyvin" width="900" height="900" loading="lazy" decoding="async"></span><span><img src="assets/team/benjamin.jpg" srcset="assets/team/benjamin-480.jpg 480w, assets/team/benjamin.jpg 900w" sizes="(min-width: 900px) 263px, 50vw" alt="Benjamin Haziza, associé expert-comptable du cabinet Meyvin" width="900" height="900" loading="lazy" decoding="async"></span></figure>
-      <div class="duo">
-        <div class="person"><a class="person__name" href="https://www.linkedin.com/in/rachel-illouz-42932b14a/" target="_blank" rel="noopener" aria-label="Rachel Illouz sur LinkedIn"><span>Rachel Illouz</span><i aria-hidden="true">↗</i></a><small>Associée · Experte-comptable</small><div class="person__focus">Sociétés étrangères &amp; américaines</div></div>
-        <div class="person"><a class="person__name" href="https://www.linkedin.com/in/benjamin-haziza-924981185/" target="_blank" rel="noopener" aria-label="Benjamin Haziza sur LinkedIn"><span>Benjamin Haziza</span><i aria-hidden="true">↗</i></a><small>Associé · Expert-comptable</small><div class="person__focus">Dirigeants &amp; entrepreneurs en France</div></div>
-      </div>
-      </div>
     </div>
   </section>
 
   <section class="sec" id="expertises">
     <div class="wrap">
-      <div class="sec__head">
-        <div><p class="label">Nos expertises</p><h2>Nos domaines d’expertise</h2></div>
-        <p>Tout ce qui fait la vie administrative et financière d’une entreprise, réuni dans un seul cabinet.</p>
-      </div>
-      <div class="tiles rv">
-        <a class="tile" href="expertises/comptabilite.html"><span class="tile__ph"><img src="assets/photos/tax-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><small>01</small><h3>Comptabilité &amp; fiscalité</h3><p>Tenue de la comptabilité, déclarations de TVA, acomptes d’impôt sur les sociétés, comptes annuels et liasse fiscale.</p><em>Découvrir <i>↗</i></em></span></a>
-        <a class="tile" href="expertises/conseil-gestion.html"><span class="tile__ph"><img src="assets/photos/dashboard-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><small>02</small><h3>Pilotage &amp; reporting</h3><p>Suivi de trésorerie, tableaux de bord, budget et prévisionnel, commentés avec vous lors de rendez-vous réguliers.</p><em>Découvrir <i>↗</i></em></span></a>
-        <a class="tile" href="expertises/social-paie.html"><span class="tile__ph"><img src="assets/photos/meeting-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><small>03</small><h3>Social &amp; ressources humaines</h3><p>Bulletins de paie, déclarations sociales, contrats de travail et formalités d’embauche.</p><em>Découvrir <i>↗</i></em></span></a>
-        <a class="tile" href="expertises/creation-juridique.html"><span class="tile__ph"><img src="assets/photos/signing-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><small>04</small><h3>Juridique &amp; création</h3><p>Choix de la forme juridique, création de la société, approbation annuelle des comptes et formalités courantes.</p><em>Découvrir <i>↗</i></em></span></a>
-        <a class="tile" href="conseil-dirigeant.html"><span class="tile__ph"><img src="assets/photos/suit-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><small>05</small><h3>Conseil au dirigeant</h3><p>Rémunération du dirigeant, dividendes, holding : des décisions chiffrées avant d’être prises.</p><em>Découvrir <i>↗</i></em></span></a>
-        <a class="tile" href="facturation-electronique.html"><span class="tile__ph"><img src="assets/photos/laptop-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><small>06</small><h3>Facturation électronique</h3><p>Choix de la plateforme, paramétrage et organisation de vos flux de facturation pour la réforme.</p><em>Découvrir <i>↗</i></em></span></a>
-      </div>
+      <div class="sec__head"><div><h2>Nos domaines d’expertise</h2></div></div>
+      <ul class="xp">
+        <li><a href="expertises/comptabilite.html"><h3>Comptabilité &amp; fiscalité</h3><p>Tenue de la comptabilité, déclarations de TVA, acomptes d’impôt sur les sociétés, comptes annuels et liasse fiscale.</p></a></li>
+        <li><a href="expertises/conseil-gestion.html"><h3>Pilotage &amp; reporting</h3><p>Suivi de trésorerie, tableaux de bord, budget et prévisionnel, commentés avec vous lors de rendez-vous réguliers.</p></a></li>
+        <li><a href="expertises/social-paie.html"><h3>Social &amp; ressources humaines</h3><p>Bulletins de paie, déclarations sociales, contrats de travail et formalités d’embauche.</p></a></li>
+        <li><a href="expertises/creation-juridique.html"><h3>Juridique &amp; création</h3><p>Choix de la forme juridique, création de la société, approbation annuelle des comptes et formalités courantes.</p></a></li>
+        <li><a href="conseil-dirigeant.html"><h3>Conseil au dirigeant</h3><p>Rémunération du dirigeant, dividendes, holding : des décisions chiffrées avant d’être prises.</p></a></li>
+        <li><a href="facturation-electronique.html"><h3>Facturation électronique</h3><p>Choix de la plateforme, paramétrage et organisation de vos flux de facturation pour la réforme.</p></a></li>
+      </ul>
     </div>
   </section>
 
   <section class="intl" id="international">
     <div class="wrap">
-      <div class="intl__head"><p class="label">International</p><h2>Implanter et gérer votre société en France</h2></div>
+      <div class="intl__head"><h2>Implanter et gérer votre société en France</h2></div>
       <div class="intl__cols">
-        <div class="intl__card"><a class="intl__ph" href="expert-comptable-international.html" tabindex="-1" aria-hidden="true"><img src="assets/photos/intl-paris.jpg" width="960" height="540" alt="" loading="lazy" decoding="async"></a><small>Société étrangère : implantation et suivi en France</small><p>Vous ouvrez une filiale, une succursale ou un bureau de liaison en France ? Nous vous aidons à choisir la structure, puis nous tenons sa comptabilité, sa fiscalité et sa paie. Vos comptes sont présentés à votre maison mère, en français ou en anglais.</p><a class="link" href="expert-comptable-international.html">Implanter votre société en France <i>↗</i></a></div>
-        <div class="intl__card"><a class="intl__ph" href="pole-franco-americain.html" tabindex="-1" aria-hidden="true"><img src="assets/photos/intl-newyork.jpg" width="960" height="540" alt="" loading="lazy" decoding="async"></a><small>Obligations en France et aux États-Unis</small><p>Vous êtes une société ou un particulier américain, avec des obligations en France et aux États-Unis ? Meyvin s’occupe de la France. Notre partenaire, expert-comptable français titulaire du diplôme américain de CPA, s’occupe de l’impôt américain, de la société américaine et de l’ITIN.</p><a class="link" href="pole-franco-americain.html">Voir le pôle franco-américain <i>↗</i></a></div>
+        <div class="intl__card"><a class="intl__ph" href="expert-comptable-international.html" tabindex="-1" aria-hidden="true"><img src="assets/photos/intl-paris.jpg" width="960" height="540" alt="" loading="lazy" decoding="async"></a><h3>Société étrangère : implantation et suivi en France</h3><p>Vous ouvrez une filiale, une succursale ou un bureau de liaison en France ? Nous vous aidons à choisir la structure, puis nous tenons sa comptabilité, sa fiscalité et sa paie. Vos comptes sont présentés à votre maison mère, en français ou en anglais.</p><a class="link" href="expert-comptable-international.html">Implanter votre société en France <i>↗</i></a></div>
+        <div class="intl__card"><a class="intl__ph" href="pole-franco-americain.html" tabindex="-1" aria-hidden="true"><img src="assets/photos/intl-newyork.jpg" width="960" height="540" alt="" loading="lazy" decoding="async"></a><h3>Obligations en France et aux États-Unis</h3><p>Vous êtes une société ou un particulier américain, avec des obligations en France et aux États-Unis ? Meyvin s’occupe de la France. Notre partenaire, expert-comptable français titulaire du diplôme américain de CPA, s’occupe de l’impôt américain, de la société américaine et de l’ITIN.</p><a class="link" href="pole-franco-americain.html">Voir le pôle franco-américain <i>↗</i></a></div>
       </div>
     </div>
   </section>
@@ -139,13 +108,6 @@
   const OLD = { 'v4-booking': 'contact', 'v2-founders': 'cabinet', equipe: 'cabinet', 'v4-why': 'expertises', expertises: 'expertises', accompagnement: 'expertises', international: 'international', 'v2-international': 'international', 'v2-faq': 'contact', associes: 'cabinet', missions: 'expertises', aud: 'expertises', intl: 'international', guides: 'expertises', faq: 'contact' };
   const remap = () => { const w = OLD[location.hash.slice(1)]; if (w) location.replace('#' + w); };
   remap(); addEventListener('hashchange', remap);
-  // hero video: only on wide screens, never with reduced motion or data saver
-  (() => {
-    const v = document.getElementById('hero-video');
-    if (!v || matchMedia('(prefers-reduced-motion: reduce)').matches || innerWidth < 700 || (navigator.connection && navigator.connection.saveData)) return;
-    v.innerHTML = '<source src="assets/paris-hero.webm" type="video/webm"><source src="assets/paris-hero.mp4" type="video/mp4">';
-    v.load(); const p = v.play(); if (p && p.catch) p.catch(() => {});
-  })();
   document.getElementById('year').textContent = new Date().getFullYear();
   // mobile menu
   const top = document.querySelector('.top'), burger = document.querySelector('.burger');

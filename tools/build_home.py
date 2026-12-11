@@ -37,6 +37,11 @@ TXT = {
  'Votre cabinet d’expertise comptable': 'Your accounting firm', 'à Paris': 'in Paris',
  'Vous dirigez une entreprise en France ou préparez votre implantation sur le marché français ? Chez Meyvin, l’un des deux associés suit personnellement votre dossier. Vous échangez directement avec lui sur vos comptes, votre fiscalité et vos projets, en français ou en anglais.':
    'Do you run a business in France, or are you preparing to set up in the French market? At Meyvin, one of the two partners personally follows your file. You speak directly with that partner about your accounts, your tax and your plans, in French or in English.',
+ # --- accueil v2 : texte du hero
+ 'Vous créez ou dirigez une entreprise en France ?': 'Do you start or run a business in France?',
+ 'suit votre dossier.': 'handles your file.',
+ 'Vous représentez une société étrangère qui s’implante en France ?': 'Do you represent a foreign company setting up in France?',
+ 'vous accompagne, en français ou en anglais.': 'supports you, in French or English.',
  'Découvrir les associés': 'Meet the partners',
  'Quel est votre projet ?': 'What is your project?',
  'Créer mon entreprise': 'Start my business', 'Confier la comptabilité de ma PME': 'Outsource my SME’s accounting', 'Structurer et suivre ma start-up': 'Structure and monitor my start-up',
@@ -109,7 +114,7 @@ TXT = {
  'Indépendants d’esprit. Partenaires de votre avenir.': 'Independent in spirit. Partners in your future.', 'Tout en haut ↑': 'Back to top ↑',
  'Meyvin · Expertise comptable à Paris': 'Meyvin · French accounting in Paris', 'Mentions légales': 'Legal notice', 'Confidentialité': 'Privacy',
 }
-SAME = {'International', 'Ordre des experts-comptables', 'Contact', 'WhatsApp', 'Rachel · 06 24 12 67 69', 'Benjamin · 07 61 53 46 70', 'Paris, France', 'RI', 'BH', 'M', 'Meyvin', 'meyvin', 'Rachel Illouz', 'Benjamin Haziza', 'contact@meyvin-experts.com', '©', '2026', '↗', '/', '.', 'FR', 'EN', 'International ↗', '48°51′ N — 2°21′ E', '01', '02', '03', '04', '05', '06', '−', '+'}
+SAME = {'Benjamin Haziza', 'Rachel Illouz', 'International', 'Ordre des experts-comptables', 'Contact', 'WhatsApp', 'Rachel · 06 24 12 67 69', 'Benjamin · 07 61 53 46 70', 'Paris, France', 'RI', 'BH', 'M', 'Meyvin', 'meyvin', 'Rachel Illouz', 'Benjamin Haziza', 'contact@meyvin-experts.com', '©', '2026', '↗', '/', '.', 'FR', 'EN', 'International ↗', '48°51′ N — 2°21′ E', '01', '02', '03', '04', '05', '06', '−', '+'}
 ATTR = {
  'Rachel Illouz et Benjamin Haziza, associés du cabinet Meyvin': 'Rachel Illouz and Benjamin Haziza, partners of Meyvin',
  'Portrait de Rachel Illouz': 'Portrait of Rachel Illouz', 'Portrait de Benjamin Haziza': 'Portrait of Benjamin Haziza',
@@ -121,7 +126,7 @@ HREF = [  # French page -> its English counterpart
  ('pole-franco-americain.html', 'us-france-desk.html'), ('itin-numero-fiscal-americain.html', 'itin-us-taxpayer-number.html'), ('creation-entreprise-france.html', 'company-formation-france.html'), ('rendez-vous.html', 'book-a-meeting.html'),
  ('expert-comptable-paris.html', 'chartered-accountant-paris.html'), ('expert-comptable-pme.html', 'accountant-for-smes-france.html'), ('expert-comptable-startup.html', 'startup-accountant-france.html'), ('expert-comptable-pennylane.html', 'pennylane-accountant-france.html'), ('daf-externalise.html', 'outsourced-cfo-france.html'), ('immatriculation-tva-france.html', 'vat-registration-france.html'), ('expertises/implantation-france.html', 'french-accountant-france.html'), ('mentions-legales.html', 'mentions-legales.html'),
  ('expert-comptable-international.html#clients-americains', 'international-accountant-france.html#us-clients'),
- ('index.html', 'french-accountant-paris.html'), ('les-associes.html', 'the-partners.html'), ('notre-approche.html', 'our-approach.html'),
+ ('index.html', 'french-accountant-paris.html'), ('les-associes.html#rachel', 'the-partners.html#rachel'), ('les-associes.html#benjamin', 'the-partners.html#benjamin'), ('les-associes.html', 'the-partners.html'), ('notre-approche.html', 'our-approach.html'),
  ('expertises/comptabilite.html', 'expertises/accounting-compliance-france.html'), ('expertises/conseil-gestion.html', 'expertises/management-reporting-france.html'),
  ('expertises/social-paie.html', 'expertises/payroll-hr-france.html'), ('expertises/creation-juridique.html', 'expertises/company-formation-legal-france.html'),
  ('conseil-dirigeant.html', 'owner-manager-advisory-france.html'), ('facturation-electronique.html', 'e-invoicing-france.html'),
@@ -160,7 +165,7 @@ def to_english(b):
 def page(lang, body):
     head, ld = head_of(SRC[lang])
     return (head + '<link rel="preload" href="assets/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>\n'
-            '<link rel="preload" href="assets/paris-hero-poster.jpg" as="image" fetchpriority="high">\n<link rel="stylesheet" href="css/fonts.css">\n<style>\n' + css + '</style>\n' + ld + '</head>\n<body>\n' + body + '</body>\n</html>\n')
+            '<link rel="stylesheet" href="css/fonts.css">\n<style>\n' + css + '</style>\n' + ld + '</head>\n<body>\n' + body + '</body>\n</html>\n')
 
 fr = page('fr', body_fr)
 en = page('en', to_english(body_fr))

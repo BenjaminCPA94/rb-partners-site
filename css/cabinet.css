@@ -199,3 +199,38 @@
   .as-contact__list a:not(.cab-wa), .cab-contact__list a:not(.cab-wa) { display: inline-block; padding: 10px 0; }
   .cab-wa { min-height: 44px; }
 }
+
+/* ---------- v5 : fiches courtes, photo 4/5, liens du bas sans vignettes ---------- */
+.as-profile { padding: 52px 0; }
+.as-profile__grid { grid-template-columns: 320px minmax(0, 1fr); gap: 64px; align-items: center; }
+.as-profile__img { aspect-ratio: 4 / 5; object-position: 50% 12%; }
+.as-profile h2 { font-size: clamp(2rem, 3.4vw, 2.8rem); }
+.as-role { margin: 8px 0 22px; }
+.as-for { max-width: 62ch; margin: 0 0 16px; font-size: 1.03rem; line-height: 1.6; color: var(--ink); }
+.as-for b { font-weight: 500; }
+.as-bio p { text-align: left; hyphens: manual; text-wrap: pretty; }
+.as-bio p.as-note { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--border); font-size: .93rem; line-height: 1.6; }
+.as-more { padding: 36px 0 52px; border-top: 1px solid var(--border); }
+.as-more ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 48px; margin: 0; padding: 0; list-style: none; }
+.as-more a { display: block; padding: 6px 0; }
+.as-more b { display: block; font-size: 1.05rem; font-weight: 500; transition: color .2s ease; }
+.as-more span { display: block; margin-top: 4px; font-size: .92rem; line-height: 1.55; color: var(--gray-600); }
+.as-more a:hover b { color: var(--accent); }
+@media (max-width: 1000px) {
+  .as-profile__grid { grid-template-columns: 240px minmax(0, 1fr); gap: 40px; }
+  .as-more ul { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+}
+@media (max-width: 760px) {
+  .as-profile { padding: 40px 0; }
+  .as-profile__grid { grid-template-columns: minmax(0, 1fr); gap: 22px; align-items: start; }
+  .as-profile__photo { max-width: 210px; }
+  .as-more { padding: 28px 0 36px; }
+}
+
+/* introduction plus compacte : le premier portrait remonte dans l'écran */
+.as-intro { padding: 30px 0 34px; }
+.as-intro .breadcrumb { margin-bottom: 18px; }
+.as-intro h1 { font-size: clamp(2rem, 3.6vw, 2.9rem); }
+.as-intro__lead { max-width: 64ch; margin-top: 14px; font-size: 1.05rem; line-height: 1.65; }
+.as-profile { padding: 44px 0; }
+@media (max-width: 760px) { .as-intro { padding: 24px 0 28px; } .as-intro h1 { font-size: 1.9rem; } .as-profile { padding: 34px 0; } }

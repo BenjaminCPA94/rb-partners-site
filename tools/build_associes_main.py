@@ -13,19 +13,19 @@ C = {
   nav_label='Fil d’Ariane', h1='Les associés de Meyvin',
   lead='Rachel Illouz et Benjamin Haziza ont fondé Meyvin à Paris. Tous deux inscrits à l’Ordre des experts-comptables, ils suivent personnellement leurs clients. Dès le premier rendez-vous, vous échangez avec l’associé qui vous accompagnera.',
   persons=dict(
-    rachel=dict(name='Rachel Illouz', first='Rachel', alt='Portrait de Rachel Illouz, associée expert-comptable',
-      role='Associée, experte-comptable · Implantation en France et groupes internationaux',
-      bio=['Avant de cofonder Meyvin, Rachel a accompagné, au sein de cabinets internationaux, des sociétés européennes, américaines et asiatiques qui s’implantaient en France.',
-           'Chez Meyvin, elle travaille avec les dirigeants de filiales et leurs équipes au siège. Du choix de la structure à la première paie, elle les aide à organiser leur activité en France. Elle suit ensuite la comptabilité et la fiscalité de l’entité française et présente ses comptes à la maison mère, en français ou en anglais.',
-           'Pour les entreprises et les particuliers qui ont également des obligations aux États-Unis, Rachel travaille avec le partenaire du <a href="pole-franco-americain.html">pôle franco-américain</a>, titulaire du diplôme américain de CPA.'],
-      book='Prendre rendez-vous avec Rachel', li_text='Profil LinkedIn de Rachel', li='https://www.linkedin.com/in/rachel-illouz-42932b14a/',
+    rachel=dict(name='Rachel Illouz', first='Rachel', alt='Portrait de Rachel Illouz, associée experte-comptable',
+      role='Associée · Experte-comptable',
+      for_label='Elle accompagne', for_text='les sociétés étrangères qui s’implantent en France, leurs filiales et les groupes internationaux.',
+      bio=['Avant de cofonder Meyvin, Rachel a accompagné, au sein de cabinets internationaux, des sociétés européennes, américaines et asiatiques qui s’implantaient en France. Chez Meyvin, elle suit la comptabilité et la fiscalité de leur entité française et présente leurs comptes à la maison mère, en français ou en anglais.'],
+      note='Pour les obligations aux États-Unis, Rachel travaille avec le partenaire du <a href="pole-franco-americain.html">pôle franco-américain</a>, titulaire du diplôme américain de CPA.',
+      book='Échanger avec Rachel', li_text='Profil LinkedIn de Rachel', li='https://www.linkedin.com/in/rachel-illouz-42932b14a/',
       tel='33624126769', tel_disp='06 24 12 67 69', wa='Bonjour%20Rachel%2C%20je%20vous%20contacte%20depuis%20le%20site%20Meyvin.'),
     benjamin=dict(name='Benjamin Haziza', first='Benjamin', alt='Portrait de Benjamin Haziza, associé expert-comptable',
-      role='Associé, expert-comptable · Entrepreneurs et dirigeants en France',
-      bio=['Benjamin a débuté sa carrière chez Ernst &amp; Young, en audit auprès de grands comptes, avant de se tourner vers l’expertise comptable pour travailler directement avec les entrepreneurs.',
-           'Chez Meyvin, il accompagne des indépendants, des professions libérales, des PME et des start-up. Ses clients le sollicitent aussi bien pour choisir la forme de leur société que pour fixer leur rémunération ou évaluer le coût d’une première embauche.',
-           'Tout au long de l’année, il suit leurs comptes et leur trésorerie. Lorsqu’une décision se présente, il chiffre avec eux les différentes options.'],
-      book='Prendre rendez-vous avec Benjamin', li_text='Profil LinkedIn de Benjamin', li='https://www.linkedin.com/in/benjamin-haziza-924981185/',
+      role='Associé · Expert-comptable',
+      for_label='Il accompagne', for_text='les entrepreneurs et dirigeants en France : indépendants, professions libérales, PME et start-up.',
+      bio=['Benjamin a débuté sa carrière chez Ernst &amp; Young, en audit auprès de grands comptes, avant de se tourner vers l’expertise comptable pour travailler directement avec les entrepreneurs. Chez Meyvin, il suit leurs comptes et leur trésorerie, et chiffre avec eux les décisions : forme de société, rémunération, coût d’une première embauche.'],
+      note='',
+      book='Échanger avec Benjamin', li_text='Profil LinkedIn de Benjamin', li='https://www.linkedin.com/in/benjamin-haziza-924981185/',
       tel='33761534670', tel_disp='07 61 53 46 70', wa='Bonjour%20Benjamin%2C%20je%20vous%20contacte%20depuis%20le%20site%20Meyvin.')),
   r_eyebrow='Pour aller plus loin', r_h2='Voir aussi', r_p='Trois pages pour mieux connaître le cabinet.',
   related=[('notre-approche.html', 'Notre approche', 'Quatre étapes, un même cabinet : créer, tenir, piloter, s’implanter.'),
@@ -40,18 +40,18 @@ C = {
   lead='Rachel Illouz and Benjamin Haziza founded Meyvin in Paris. Both are registered with the Ordre des experts-comptables, and they follow their clients personally. From your first meeting, you speak with the partner who will work with you.',
   persons=dict(
     rachel=dict(name='Rachel Illouz', first='Rachel', alt='Portrait of Rachel Illouz, chartered accountant and partner',
-      role='Partner, chartered accountant · Setting up in France and international groups',
-      bio=['Before co-founding Meyvin, Rachel worked in international firms, supporting European, American and Asian companies setting up in France.',
-           'At Meyvin, she works with the managers of subsidiaries and their teams at head office. From choosing the structure to the first payroll, she helps them organise their activity in France. She then follows the accounting and tax of the French entity and presents its accounts to the parent company, in French or in English.',
-           'For companies and individuals who also have obligations in the United States, Rachel works with the partner of the <a href="us-france-desk.html">US–France desk</a>, who holds the US CPA qualification.'],
-      book='Book a meeting with Rachel', li_text='Rachel on LinkedIn', li='https://www.linkedin.com/in/rachel-illouz-42932b14a/',
+      role='Partner · Chartered accountant',
+      for_label='She works with', for_text='foreign companies setting up in France, their subsidiaries and international groups.',
+      bio=['Before co-founding Meyvin, Rachel worked in international firms, supporting European, American and Asian companies setting up in France. At Meyvin, she follows the accounting and tax of their French entity and presents its accounts to the parent company, in French or in English.'],
+      note='For obligations in the United States, Rachel works with the partner of the <a href="us-france-desk.html">US–France desk</a>, who holds the US CPA qualification.',
+      book='Speak with Rachel', li_text='Rachel on LinkedIn', li='https://www.linkedin.com/in/rachel-illouz-42932b14a/',
       tel='33624126769', tel_disp='06 24 12 67 69', wa='Hello%20Rachel%2C%20I%20am%20contacting%20you%20from%20the%20Meyvin%20website.'),
     benjamin=dict(name='Benjamin Haziza', first='Benjamin', alt='Portrait of Benjamin Haziza, chartered accountant and partner',
-      role='Partner, chartered accountant · Entrepreneurs and business owners in France',
-      bio=['Benjamin began his career at Ernst &amp; Young, auditing large corporate accounts, before moving into chartered accountancy to work directly with entrepreneurs.',
-           'At Meyvin, he works with freelancers, liberal professionals, SMEs and start-ups. His clients turn to him to choose the legal form of their company, set their own pay or estimate the cost of a first hire.',
-           'Throughout the year, he follows their accounts and cash flow. When a decision comes up, he works out the options with them in figures.'],
-      book='Book a meeting with Benjamin', li_text='Benjamin on LinkedIn', li='https://www.linkedin.com/in/benjamin-haziza-924981185/',
+      role='Partner · Chartered accountant',
+      for_label='He works with', for_text='entrepreneurs and business owners in France: freelancers, liberal professionals, SMEs and start-ups.',
+      bio=['Benjamin began his career at Ernst &amp; Young, auditing large corporate accounts, before moving into chartered accountancy to work directly with entrepreneurs. At Meyvin, he follows their accounts and cash flow, and works out the decisions with them in figures: legal form, pay, the cost of a first hire.'],
+      note='',
+      book='Speak with Benjamin', li_text='Benjamin on LinkedIn', li='https://www.linkedin.com/in/benjamin-haziza-924981185/',
       tel='33761534670', tel_disp='07 61 53 46 70', wa='Hello%20Benjamin%2C%20I%20am%20contacting%20you%20from%20the%20Meyvin%20website.')),
   r_eyebrow='Going further', r_h2='See also', r_p='Three pages to get to know the firm.',
   related=[('our-approach.html', 'Our approach', 'Four steps, one firm: launch, run, steer, land in France.'),
@@ -72,21 +72,23 @@ def build(lang):
     rdv = lambda k: f'{BOOK[lang]}?with={k}'
     wa = lambda k, cls='cab-wa': f'<a class="{cls}" href="https://wa.me/{P[k]["tel"]}?text={P[k]["wa"]}" target="_blank" rel="noopener" aria-label="WhatsApp {P[k]["first"]}">{SVG}WhatsApp</a>'
     img = lambda k: (f'<img class="as-profile__img" src="assets/team/{k}.jpg" srcset="assets/team/{k}-480.jpg 480w, assets/team/{k}.jpg 900w" '
-                     f'sizes="(max-width:760px) 70vw, 360px" width="900" height="900" alt="{P[k]["alt"]}" decoding="async">')
+                     f'sizes="(max-width:760px) 55vw, 320px" width="900" height="900" alt="{P[k]["alt"]}" decoding="async">')
     intro = (f'<section class="as-intro"><div class="container">'
              f'<nav class="breadcrumb da-crumb" aria-label="{c["nav_label"]}"><a href="{c["home"]}">{c["crumb_home"]}</a> <span aria-hidden="true">/</span> '
              f'<a href="{c["firm"]}">{c["crumb_firm"]}</a> <span aria-hidden="true">/</span> <span aria-current="page">{c["crumb_here"]}</span></nav>'
              f'<h1>{c["h1"]}</h1><p class="as-intro__lead">{c["lead"]}</p></div></section>')
     def profile(k, mod=''):
         d = P[k]
+        note = f'<p class="as-note">{d["note"]}</p>' if d['note'] else ''
         return (f'<section class="as-profile{mod}" id="{k}"><div class="container as-profile__grid">'
                 f'<div class="as-profile__photo">{img(k)}</div>'
                 f'<div class="as-profile__body"><h2>{d["name"]}</h2><p class="as-role">{d["role"]}</p>'
-                f'<div class="as-bio">' + ''.join(f'<p>{x}</p>' for x in d['bio']) + '</div>'
+                f'<p class="as-for"><b>{d["for_label"]}</b> {d["for_text"]}</p>'
+                f'<div class="as-bio">' + ''.join(f'<p>{x}</p>' for x in d['bio']) + note + '</div>'
                 f'<div class="as-actions"><a class="btn btn--primary" href="{rdv(k)}" data-booking="{k}">{d["book"]}</a>'
                 f'<a class="as-link" href="{d["li"]}" target="_blank" rel="noopener">{d["li_text"]} ↗</a></div></div></div></section>')
-    related = (f'<section class="rb-related"><div class="container"><div class="rb-related__head"><div><p class="eyebrow">{c["r_eyebrow"]}</p><h2>{c["r_h2"]}</h2></div><p>{c["r_p"]}</p></div><div class="rb-related__grid">'
-               + ''.join(f'<a class="rb-related__card" href="{h}"><small>0{i+1}</small><h3>{t}</h3><p>{p}</p></a>' for i, (h, t, p) in enumerate(c['related'])) + '</div></div></section>')
+    related = (f'<nav class="as-more" aria-label="{c["r_h2"]}"><div class="container"><ul>'
+               + ''.join(f'<li><a href="{h}"><b>{t}</b><span>{p}</span></a></li>' for (h, t, p) in c['related']) + '</ul></div></nav>')
     row = lambda k: (f'<li><b>{P[k]["name"]}</b><span class="as-contact__row"><a href="tel:+{P[k]["tel"]}">{P[k]["tel_disp"]}</a>{wa(k)}</span></li>')
     contact = (f'<section class="as-contact"><div class="container as-contact__grid"><div class="as-contact__text"><h2>{c["c_h2"]}</h2><p>{c["c_p"]}</p></div>'
                f'<ul class="as-contact__list">{row("rachel")}{row("benjamin")}'

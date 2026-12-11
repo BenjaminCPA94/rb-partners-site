@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Expert-comptable Paris, start-up & international — Meyvin</title>
-<meta name="description" content="Cabinet d'expertise comptable à Paris pour indépendants, entreprises, start-up et sociétés étrangères : comptabilité, fiscalité, paie et implantation en France.">
+<meta name="description" content="Cabinet d’expertise comptable à Paris. Un associé suit personnellement votre dossier : entrepreneurs et dirigeants en France, sociétés étrangères qui s’implantent.">
 <link rel="canonical" href="https://benjamincpa94.github.io/rb-partners-site/">
 <link rel="alternate" hreflang="fr" href="https://benjamincpa94.github.io/rb-partners-site/">
 <link rel="alternate" hreflang="en" href="https://benjamincpa94.github.io/rb-partners-site/french-accountant-paris.html">
@@ -24,7 +24,6 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <script>/* Visiteur ayant choisi l'anglais sur une autre page : version anglaise de l'accueil (?lang=fr pour revenir au français) */(function(){try{if(/[?&]lang=fr/.test(location.search))localStorage.setItem('rb-lang','fr');else if(localStorage.getItem('rb-lang')==='en')location.replace('french-accountant-paris.html'+location.hash)}catch(e){}})();</script>
 <link rel="preload" href="assets/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/paris-hero-poster.jpg" as="image" fetchpriority="high">
 <link rel="stylesheet" href="css/fonts.css">
 <style>
 /* Homepage: "DA Figma" direction. DM Sans, white, one cobalt accent, a navy block, hairlines.
@@ -53,9 +52,6 @@ section[id] { scroll-margin-top: 84px; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
 /* ---------- type ---------- */
-.eyebrow { margin: 0; font-size: .75rem; font-weight: 500; letter-spacing: .15em; text-transform: uppercase; color: var(--ink); }
-.eyebrow::before { content: ""; display: inline-block; width: 6px; height: 6px; margin-right: 10px; border-radius: 50%; background: var(--accent); vertical-align: 2px; }
-.label { margin: 0 0 28px; font-size: .75rem; font-weight: 500; letter-spacing: .15em; text-transform: uppercase; color: var(--muted); }
 h1, h2, h3 { margin: 0; font-weight: 400; color: var(--ink); text-wrap: balance; }
 h1 { font-size: clamp(2.8rem, 6.4vw, 5.3rem); font-weight: 500; line-height: 1.02; letter-spacing: -.065em; }
 h2 { font-size: clamp(2rem, 4vw, 3.4rem); line-height: 1.1; letter-spacing: -.05em; }
@@ -95,22 +91,8 @@ h2 span { color: #7a8599; display: block; }
 .burger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
 .burger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
-/* ---------- hero ---------- */
+/* ---------- hero (voir en bas : texte + deux associés) ---------- */
 .hero { padding: 76px 0 0; }
-.hero--video { position: relative; display: flex; align-items: flex-end; min-height: min(80vh, 760px); padding: 0; overflow: hidden; color: #fff; background: #0b1a33 url(assets/paris-hero-poster.jpg) center / cover no-repeat; }
-.hero__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.hero__veil { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,24,48,.86) 0%, rgba(10,24,48,.58) 50%, rgba(10,24,48,.18) 100%), linear-gradient(0deg, rgba(10,24,48,.5), rgba(10,24,48,0) 45%); }
-.hero--video > .wrap { position: relative; z-index: 2; padding-top: 120px; padding-bottom: 84px; }
-.hero--video .eyebrow, .hero--video h1 { color: #fff; }
-.hero--video .eyebrow::before { background: var(--accent-soft); }
-.hero--video h1 u { background: linear-gradient(var(--accent-soft), var(--accent-soft)) left bottom / 100% 3px no-repeat; }
-.hero--video .hero__lead { color: rgba(255,255,255,.88); }
-.hero--video .hero__who { color: #fff; }
-.hero--video .hero__who .dim { color: rgba(255,255,255,.72); }
-.hero--video .hero__avatars span { border-color: transparent; background: rgba(255,255,255,.9); color: var(--ink); }
-.hero--video .hero__avatars span + span { background: var(--accent-soft); }
-.pts { padding: 0 0 8px; }
-.pts .points { margin-top: 0; border-top: 0; }
 .hero__grid { display: grid; grid-template-columns: minmax(0, 980px); gap: 72px; align-items: center; }
 .hero h1 { font-size: clamp(2.6rem, 5.2vw, 4.6rem); }
 .hero h1 { margin: 34px 0 30px; }
@@ -123,63 +105,22 @@ h2 span { color: #7a8599; display: block; }
 .hero__more i { font-style: normal; transition: transform .3s var(--ease); }
 .hero__more:hover { color: var(--accent-soft); border-color: var(--accent-soft); }
 .hero__more:hover i { transform: translateX(3px); }
-.hero__who { display: flex; align-items: center; gap: 14px; margin-top: 44px; font-size: .9rem; }
-.hero__who .dim { display: inline; }
-.hero__avatars { display: flex; }
-.hero__avatars span { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--wash); border: 2px solid #fff; font-size: .62rem; font-weight: 600; letter-spacing: .04em; }
-.hero__avatars span + span { margin-left: -9px; background: var(--accent-soft); }
-.points { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 72px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-.points li { list-style: none; display: flex; align-items: baseline; gap: 12px; padding: 24px 22px; font-size: .88rem; }
-.points li + li { border-left: 1px solid var(--line); }
-.points li:first-child { padding-left: 0; }
-.points small { font-size: .75rem; color: var(--soft-ink); letter-spacing: .08em; }
-.points { margin-bottom: 0; padding: 0; }
 
 /* ---------- expertises ---------- */
 .sec { padding: 40px 0; }
 .sec__head { display: flex; justify-content: space-between; align-items: end; gap: 40px; margin-bottom: 30px; }
 .sec__head p:not(.label) { max-width: 30ch; margin: 0; font-size: .85rem; color: var(--muted); }
-.acc { border-top: 1px solid var(--line); }
-.acc details { border-bottom: 1px solid var(--line); }
-.acc summary { display: grid; grid-template-columns: 70px 1fr 36px; align-items: center; padding: 26px 0; cursor: pointer; list-style: none; }
-.acc summary::-webkit-details-marker { display: none; }
-.acc summary small { font-size: .75rem; color: var(--soft-ink); letter-spacing: .08em; }
-.acc summary h3 { font-size: clamp(1.4rem, 2.3vw, 1.9rem); letter-spacing: -.03em; }
-.acc summary i { display: grid; place-items: center; width: 32px; height: 32px; border: 1px solid var(--line); border-radius: 50%; font-style: normal; font-size: 1rem; transition: background .2s; }
-.acc summary i::before { content: "+"; }
-.acc details[open] summary i { background: var(--accent-soft); border-color: var(--accent-soft); }
-.acc details[open] summary i::before { content: "−"; }
-.acc summary:hover h3 { color: var(--accent); }
-.acc__body { display: grid; grid-template-columns: 70px 1fr 1.3fr auto; gap: 28px; align-items: start; padding: 0 0 32px; font-size: .88rem; }
-.acc__body > span { grid-column: 2; font-weight: 500; }
-.acc__body p { grid-column: 3; margin: 0; color: var(--muted); max-width: 52ch; }
-.acc__body .link { grid-column: 4; }
 
 /* ---------- cabinet ---------- */
-.cabinet { background: var(--wash); }
-.cabinet__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
-.cabinet__text p { max-width: 38ch; margin: 28px 0 32px; font-size: .95rem; color: var(--muted); }
-.duo { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 0; }
-.duo .person { display: grid; grid-row: span 3; grid-template-rows: subgrid; align-content: start; }
-.person { border-top: 1px solid var(--line); }
-.person__ini { display: block; padding-top: 30px; font-size: clamp(3.4rem, 6vw, 5rem); font-weight: 500; letter-spacing: -.07em; line-height: 1; }
-.person__ini::after { content: "."; color: var(--accent); }
-.person__name { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 34px; font-size: 1.05rem; }
-.person__name:hover { color: var(--accent); }
-.person small { display: block; margin: 4px 0 18px; color: var(--soft-ink); font-size: .8rem; }
-.person__focus { padding-top: 16px; border-top: 1px solid var(--line); font-size: .85rem; }
 
 /* ---------- international ---------- */
 .intl { background: var(--navy); color: #fff; padding: 40px 0; }
-.intl .label { color: rgba(255,255,255,.7); }
 .intl h2 { color: #fff; }
 .intl h2 span { color: var(--accent-soft); }
-.intl__grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 80px; align-items: end; }
 .intl p { margin: 0 0 30px; max-width: 46ch; font-size: .95rem; color: rgba(255,255,255,.85); }
 .intl .link { color: #fff; }
 .intl__head { max-width: 760px; }
 .intl__cols { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; margin-top: 40px; padding-top: 32px; border-top: 1px solid rgba(255,255,255,.22); }
-.intl__cols small { display: block; margin-bottom: 14px; font-size: .75rem; font-weight: 500; letter-spacing: .15em; text-transform: uppercase; color: var(--accent-soft); }
 .intl__cols p { max-width: 52ch; }
 .intl__card { display: flex; flex-direction: column; align-items: flex-start; }
 .intl__ph { display: block; width: 100%; aspect-ratio: 16 / 9; margin-bottom: 26px; overflow: hidden; background: #0b1a33; }
@@ -189,12 +130,6 @@ h2 span { color: #7a8599; display: block; }
 
 
 /* ---------- ressources ---------- */
-.res { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; }
-.res a { display: flex; flex-direction: column; gap: 22px; padding-top: 22px; border-top: 1px solid var(--line); min-height: 210px; }
-.res small { font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: var(--soft-ink); }
-.res h3 { font-size: 1.35rem; letter-spacing: -.03em; line-height: 1.3; }
-.res span { margin-top: auto; display: flex; justify-content: space-between; font-size: .82rem; }
-.res a:hover h3 { color: var(--accent); }
 
 /* ---------- contact ---------- */
 .contact { border-top: 1px solid var(--line); }
@@ -281,7 +216,6 @@ h2 span { color: #7a8599; display: block; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
 
 
-.person__bio { margin: 0 0 16px; font-size: .85rem; line-height: 1.6; color: var(--muted); }
 /* justified text on the home page */
 .sec__head > p, .cabinet__text > p, .acc__body p, .intl__cols p, .contact p, .person__bio { text-align: justify; hyphens: auto; -webkit-hyphens: auto; text-wrap: pretty; }
 @media (max-width: 760px) { .sec__head > p, .cabinet__text > p, .acc__body p, .intl__cols p, .contact p, .person__bio { text-align: left; hyphens: manual; -webkit-hyphens: manual; } }
@@ -296,14 +230,6 @@ h2 span { color: #7a8599; display: block; }
 .foot5__brand .logo__m { width: 46px; height: 46px; margin-right: 14px; }
 
 
-.cabinet__side { display: grid; gap: 28px; align-content: start; }
-.cabinet__photo { margin: 0; }
-.cabinet__photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 14%; background: #e9edf4; }
-.cabinet__photo--duo { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-.cabinet__photo--duo span { display: block; }
-.cabinet__photo--duo img { aspect-ratio: 4 / 5; object-position: 50% 16%; }
-.cabinet__side .person { border-top: 0; }
-.cabinet__side .person__name { margin-top: 0; }
 
 .hero__lead { text-align: left; hyphens: manual; -webkit-hyphens: manual; text-wrap: pretty; }
 
@@ -314,19 +240,6 @@ h2 span { color: #7a8599; display: block; }
 .contact__alt a { display: inline-block; padding-block: 8px; }
 
 /* photo tiles (expertises) and profile cards */
-.tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
-.tile { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); overflow: hidden; transition: box-shadow .25s ease, transform .25s ease, border-color .25s ease; }
-.tile:hover { box-shadow: 0 18px 40px rgba(16, 43, 87, .12); transform: translateY(-4px); border-color: var(--accent-soft); }
-.tile__ph { display: block; overflow: hidden; aspect-ratio: 3 / 2; background: #e9edf4; }
-.tile__ph img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
-.tile:hover .tile__ph img { transform: scale(1.06); }
-.tile__body { display: flex; flex-direction: column; flex: 1; padding: 22px 24px 24px; }
-.tile__body small { font-size: .75rem; letter-spacing: .08em; color: var(--soft-ink); }
-.tile__body h3 { margin: 6px 0 10px; font-size: 1.35rem; letter-spacing: -.02em; }
-.tile__body p { margin: 0 0 18px; color: var(--muted); font-size: .92rem; line-height: 1.55; }
-.tile__body em { margin-top: auto; font-style: normal; font-weight: 500; font-size: .9rem; color: var(--accent); }
-.tile__body em i { font-style: normal; display: inline-block; transition: transform .2s ease; }
-.tile:hover .tile__body em i { transform: translate(3px, -3px); }
 @media (max-width: 900px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 620px) { .tiles { grid-template-columns: 1fr; gap: 20px; } }
 
@@ -335,7 +248,6 @@ h2 span { color: #7a8599; display: block; }
 .prof li { border-bottom: 1px solid var(--line); }
 .prof a { display: grid; grid-template-columns: 56px minmax(0, 1.1fr) minmax(0, 1.2fr) 40px; align-items: center; gap: 24px; padding: 28px 0; color: var(--ink); transition: background .25s ease, padding .25s ease; }
 .prof a:hover { background: var(--wash); padding-left: 16px; padding-right: 16px; }
-.prof__n { font-size: .78rem; letter-spacing: .12em; color: var(--accent); font-weight: 500; }
 .prof__t { font-size: clamp(1.35rem, 2.3vw, 2rem); letter-spacing: -.025em; line-height: 1.15; }
 .prof__d { color: var(--muted); font-size: .97rem; line-height: 1.55; }
 .prof i { justify-self: end; display: grid; place-items: center; width: 38px; height: 38px; border: 1px solid var(--line); border-radius: 50%; font-style: normal; transition: background .25s ease, color .25s ease, border-color .25s ease, transform .25s ease; }
@@ -353,6 +265,76 @@ h2 span { color: #7a8599; display: block; }
   .foot5__legal a { display: inline-flex; align-items: center; min-height: 44px; }
   footer a[href*="experts-comptables.fr"] { display: inline-block; padding: 13px 0; margin: -13px 0; }
 }
+
+
+/* ====== accueil v2 : hero texte + deux associés, listes sobres ====== */
+.hero { padding: 0; background: var(--navy); color: #fff; }
+.hero__grid { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 72px; align-items: center; padding-block: 84px 92px; }
+.hero h1 { margin: 0 0 26px; color: #fff; font-size: clamp(2.2rem, 3.7vw, 3.25rem); line-height: 1.1; letter-spacing: -.035em; text-wrap: balance; }
+.hero h1 u { text-decoration: none; background: linear-gradient(var(--accent-soft), var(--accent-soft)) left bottom / 100% 3px no-repeat; padding-bottom: .08em; }
+.hero__lead { max-width: 52ch; margin: 0 0 36px; text-align: left; }
+.hero__row, .hero__q, .hero__a { display: block; }
+.hero__row + .hero__row { margin-top: 20px; }
+.hero__q { font-size: .98rem; line-height: 1.5; color: rgba(255, 255, 255, .74); }
+.hero__a { margin-top: 2px; font-size: 1.18rem; line-height: 1.5; color: #fff; }
+.hero__a a { font-weight: 500; text-decoration: underline; text-decoration-color: rgba(197, 220, 255, .55); text-underline-offset: 4px; }
+.hero__a a:hover { text-decoration-color: #fff; }
+.hero__duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin: 0; padding: 0; list-style: none; }
+.who { display: block; color: #fff; }
+.who__ph { display: block; aspect-ratio: 4 / 5; overflow: hidden; background: #0b1a33; }
+.who__ph img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; }
+.who__name { display: block; margin-top: 16px; font-size: 1.12rem; font-weight: 500; letter-spacing: -.01em; }
+.who__role { display: block; margin-top: 2px; font-size: .86rem; color: rgba(255, 255, 255, .74); }
+.who:hover .who__name { text-decoration: underline; text-decoration-color: var(--accent-soft); text-underline-offset: 4px; }
+.hero :focus-visible { outline-color: var(--accent-soft); }
+@media (max-width: 1060px) {
+  .hero__grid { grid-template-columns: minmax(0, 1fr); gap: 44px; padding-block: 56px 64px; }
+  .hero__duo { max-width: 560px; }
+}
+@media (max-width: 640px) {
+  .hero { padding-top: 0; }
+  .hero__grid { gap: 34px; padding-block: 32px 48px; }
+  .hero h1 { margin-bottom: 18px; font-size: 2.1rem; }
+  .hero__lead { margin-bottom: 26px; }
+  .hero__q { font-size: .92rem; }
+  .hero__a { font-size: 1.08rem; }
+  .hero__row + .hero__row { margin-top: 16px; }
+  .hero__duo { gap: 12px; }
+  .who__name { margin-top: 12px; font-size: 1rem; }
+  .who__role { font-size: .8rem; }
+}
+
+/* quel est votre projet : liste sans numéros ni pastilles */
+.prof a { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) 28px; gap: 8px 40px; padding: 26px 0; }
+.prof__t { font-size: clamp(1.2rem, 1.9vw, 1.6rem); text-wrap: balance; transition: color .2s ease; }
+.prof i { justify-self: end; width: auto; height: auto; border: 0; border-radius: 0; background: none; font-size: 1.25rem; color: var(--accent); }
+.prof a:hover { background: none; padding: 26px 0; }
+.prof a:hover .prof__t { color: var(--accent); }
+.prof a:hover i { background: none; border: 0; color: var(--accent); transform: translateX(4px); }
+@media (max-width: 760px) {
+  .prof a, .prof a:hover { grid-template-columns: minmax(0, 1fr) 24px; gap: 4px 14px; padding: 20px 0; }
+  .prof__d { grid-column: 1; grid-row: 2; }
+  .prof i { grid-column: 2; grid-row: 1 / span 2; width: auto; height: auto; }
+}
+
+/* nos domaines d'expertise : liste à deux colonnes, sans vignettes */
+.xp { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 72px; margin: 0; padding: 0; list-style: none; }
+.xp li { border-top: 1px solid var(--line); }
+.xp a { display: block; padding: 26px 0 30px; }
+.xp h3 { margin: 0 0 8px; font-size: 1.3rem; letter-spacing: -.02em; transition: color .2s ease; }
+.xp p { margin: 0; max-width: 52ch; font-size: .95rem; line-height: 1.6; color: var(--muted); text-align: left; hyphens: manual; }
+.xp a:hover h3 { color: var(--accent); }
+@media (max-width: 760px) {
+  .xp { grid-template-columns: minmax(0, 1fr); }
+  .xp a { padding: 20px 0 22px; }
+  .xp li:last-child { border-bottom: 1px solid var(--line); }
+}
+
+/* international : vrais titres de carte, texte aligné à gauche, pas de zoom au survol */
+.intl__cols h3 { margin: 0 0 14px; color: #fff; font-size: 1.3rem; letter-spacing: -.02em; text-wrap: balance; }
+.intl__cols p { text-align: left; hyphens: manual; -webkit-hyphens: manual; }
+.intl__card:hover .intl__ph img { transform: none; }
+.sec__head p:not(.label) { text-align: left; }
 </style>
 <script type="application/ld+json" id="rb-schema-main">
 {"@context":"https://schema.org","@graph":[{"@type":"AccountingService","address":{"@type":"PostalAddress","streetAddress":"3 rue Jules Lefebvre","postalCode":"75009","addressLocality":"Paris","addressCountry":"FR"},"name":"Meyvin","email":"contact@meyvin-experts.com","areaServed":{"@type":"Country","name":"France"},"availableLanguage":["fr","en"],"@id":"#accounting-service","description":"Cabinet d’expertise comptable à Paris pour indépendants, professions libérales, dirigeants, entreprises, start-up et sociétés étrangères souhaitant s’implanter en France."},{"@type":"WebSite","@id":"#website","name":"Meyvin","inLanguage":["fr","en"]}]}
@@ -382,29 +364,19 @@ h2 span { color: #7a8599; display: block; }
 </header>
 
 <main id="contenu">
-  <section class="hero hero--video">
-    <video class="hero__video" id="hero-video" muted loop playsinline preload="none" poster="assets/paris-hero-poster.jpg" aria-hidden="true" tabindex="-1"></video>
-    <div class="hero__veil" aria-hidden="true"></div>
-    <div class="wrap">
-      <div class="hero__grid">
-        <div>
-          <h1>Votre cabinet d’expertise comptable <u>à Paris</u></h1>
-          <p class="hero__lead">Vous dirigez une entreprise en France ou préparez votre implantation sur le marché français&nbsp;? Chez Meyvin, l’un des deux associés suit personnellement votre dossier. Vous échangez directement avec lui sur vos comptes, votre fiscalité et vos projets, en français ou en anglais.</p>
-          <div class="hero__actions">
-            <a class="btn btn--soft" href="rendez-vous.html" data-booking="general">Prendre rendez-vous <i>↗</i></a>
-            <a class="hero__more" href="les-associes.html">Découvrir les associés <i aria-hidden="true">→</i></a>
-          </div>
+  <section class="hero" id="cabinet">
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <h1>Votre cabinet d’expertise comptable <u>à Paris</u></h1>
+        <p class="hero__lead"><span class="hero__row"><span class="hero__q">Vous créez ou dirigez une entreprise en France&nbsp;?</span><span class="hero__a"><a href="les-associes.html#benjamin">Benjamin Haziza</a> suit votre dossier.</span></span><span class="hero__row"><span class="hero__q">Vous représentez une société étrangère qui s’implante en France&nbsp;?</span><span class="hero__a"><a href="les-associes.html#rachel">Rachel Illouz</a> vous accompagne, en français ou en anglais.</span></span></p>
+        <div class="hero__actions">
+          <a class="btn btn--soft" href="rendez-vous.html" data-booking="general">Prendre rendez-vous <i>↗</i></a>
+          <a class="hero__more" href="les-associes.html">Découvrir les associés <i aria-hidden="true">→</i></a>
         </div>
       </div>
-    </div>
-  </section>
-  <section class="pts">
-    <div class="wrap">
-      <ul class="points">
-        <li><small>01</small>Un lien direct avec les associés</li>
-        <li><small>02</small>Un accompagnement FR / EN</li>
-        <li><small>03</small>Des outils connectés</li>
-        <li><small>04</small>Pilotage et conseil</li>
+      <ul class="hero__duo">
+        <li><a class="who" href="les-associes.html#rachel"><span class="who__ph"><img src="assets/team/rachel.jpg" srcset="assets/team/rachel-480.jpg 480w, assets/team/rachel.jpg 900w" sizes="(min-width: 1061px) 270px, 44vw" alt="Portrait de Rachel Illouz" width="900" height="900" fetchpriority="high" decoding="async"></span><span class="who__name">Rachel Illouz</span><span class="who__role">Associée · Experte-comptable</span></a></li>
+        <li><a class="who" href="les-associes.html#benjamin"><span class="who__ph"><img src="assets/team/benjamin.jpg" srcset="assets/team/benjamin-480.jpg 480w, assets/team/benjamin.jpg 900w" sizes="(min-width: 1061px) 270px, 44vw" alt="Portrait de Benjamin Haziza" width="900" height="900" fetchpriority="high" decoding="async"></span><span class="who__name">Benjamin Haziza</span><span class="who__role">Associé · Expert-comptable</span></a></li>
       </ul>
     </div>
   </section>
@@ -412,57 +384,36 @@ h2 span { color: #7a8599; display: block; }
   <section class="sec profiles" id="profils">
     <div class="wrap">
       <div class="sec__head"><div><h2>Quel est votre projet&nbsp;?</h2></div></div>
-      <ul class="prof rv">
-        <li><a href="creation-entreprise-france.html"><span class="prof__n">01</span><span class="prof__t">Créer mon entreprise</span><span class="prof__d">Choix de la structure, comptabilité et fiscalité dès le départ.</span><i aria-hidden="true">↗</i></a></li>
-        <li><a href="expert-comptable-pme.html"><span class="prof__n">02</span><span class="prof__t">Confier la comptabilité de ma PME</span><span class="prof__d">Comptabilité, TVA, impôt sur les sociétés, paie et trésorerie.</span><i aria-hidden="true">↗</i></a></li>
-        <li><a href="expert-comptable-startup.html"><span class="prof__n">03</span><span class="prof__t">Structurer et suivre ma start-up</span><span class="prof__d">Structure, comptabilité, paie, trésorerie et reporting pour vos investisseurs.</span><i aria-hidden="true">↗</i></a></li>
-        <li><a href="expert-comptable-international.html"><span class="prof__n">04</span><span class="prof__t">Implanter ma société en France</span><span class="prof__d">Filiale, succursale ou bureau de liaison&nbsp;: comptabilité, fiscalité et paie.</span><i aria-hidden="true">↗</i></a></li>
-        <li><a href="pole-franco-americain.html"><span class="prof__n">05</span><span class="prof__t">Gérer mes obligations en France et aux États-Unis</span><span class="prof__d">La France avec Meyvin, les États-Unis avec notre partenaire titulaire du diplôme américain de CPA.</span><i aria-hidden="true">↗</i></a></li>
+      <ul class="prof">
+        <li><a href="creation-entreprise-france.html"><span class="prof__t">Créer mon entreprise</span><span class="prof__d">Choix de la structure, comptabilité et fiscalité dès le départ.</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="expert-comptable-pme.html"><span class="prof__t">Confier la comptabilité de ma PME</span><span class="prof__d">Comptabilité, TVA, impôt sur les sociétés, paie et trésorerie.</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="expert-comptable-startup.html"><span class="prof__t">Structurer et suivre ma start-up</span><span class="prof__d">Structure, comptabilité, paie, trésorerie et reporting pour vos investisseurs.</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="expert-comptable-international.html"><span class="prof__t">Implanter ma société en France</span><span class="prof__d">Filiale, succursale ou bureau de liaison&nbsp;: comptabilité, fiscalité et paie.</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="pole-franco-americain.html"><span class="prof__t">Gérer mes obligations en France et aux États-Unis</span><span class="prof__d">La France avec Meyvin, les États-Unis avec notre partenaire titulaire du diplôme américain de CPA.</span><i aria-hidden="true">→</i></a></li>
       </ul>
-    </div>
-  </section>
-
-  <section class="sec cabinet" id="cabinet">
-    <div class="wrap cabinet__grid">
-      <div class="cabinet__text">
-        <p class="label">Le cabinet</p>
-        <h2>Deux associés qui connaissent votre dossier</h2>
-        <p>Rachel Illouz accompagne les entreprises étrangères qui s’implantent en France. Benjamin Haziza conseille les entrepreneurs et dirigeants qui y développent leur activité.</p>
-        <a class="link" href="les-associes.html">Rencontrez vos associés <i>↗</i></a>
-      </div>
-      <div class="cabinet__side">
-        <figure class="cabinet__photo cabinet__photo--duo"><span><img src="assets/team/rachel.jpg" srcset="assets/team/rachel-480.jpg 480w, assets/team/rachel.jpg 900w" sizes="(min-width: 900px) 263px, 50vw" alt="Rachel Illouz, associée expert-comptable du cabinet Meyvin" width="900" height="900" loading="lazy" decoding="async"></span><span><img src="assets/team/benjamin.jpg" srcset="assets/team/benjamin-480.jpg 480w, assets/team/benjamin.jpg 900w" sizes="(min-width: 900px) 263px, 50vw" alt="Benjamin Haziza, associé expert-comptable du cabinet Meyvin" width="900" height="900" loading="lazy" decoding="async"></span></figure>
-      <div class="duo">
-        <div class="person"><a class="person__name" href="https://www.linkedin.com/in/rachel-illouz-42932b14a/" target="_blank" rel="noopener" aria-label="Rachel Illouz sur LinkedIn"><span>Rachel Illouz</span><i aria-hidden="true">↗</i></a><small>Associée · Experte-comptable</small><div class="person__focus">Sociétés étrangères &amp; américaines</div></div>
-        <div class="person"><a class="person__name" href="https://www.linkedin.com/in/benjamin-haziza-924981185/" target="_blank" rel="noopener" aria-label="Benjamin Haziza sur LinkedIn"><span>Benjamin Haziza</span><i aria-hidden="true">↗</i></a><small>Associé · Expert-comptable</small><div class="person__focus">Dirigeants &amp; entrepreneurs en France</div></div>
-      </div>
-      </div>
     </div>
   </section>
 
   <section class="sec" id="expertises">
     <div class="wrap">
-      <div class="sec__head">
-        <div><p class="label">Nos expertises</p><h2>Nos domaines d’expertise</h2></div>
-        <p>Tout ce qui fait la vie administrative et financière d’une entreprise, réuni dans un seul cabinet.</p>
-      </div>
-      <div class="tiles rv">
-        <a class="tile" href="expertises/comptabilite.html"><span class="tile__ph"><img src="assets/photos/tax-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><small>01</small><h3>Comptabilité &amp; fiscalité</h3><p>Tenue de la comptabilité, déclarations de TVA, acomptes d’impôt sur les sociétés, comptes annuels et liasse fiscale.</p><em>Découvrir <i>↗</i></em></span></a>
-        <a class="tile" href="expertises/conseil-gestion.html"><span class="tile__ph"><img src="assets/photos/dashboard-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><small>02</small><h3>Pilotage &amp; reporting</h3><p>Suivi de trésorerie, tableaux de bord, budget et prévisionnel, commentés avec vous lors de rendez-vous réguliers.</p><em>Découvrir <i>↗</i></em></span></a>
-        <a class="tile" href="expertises/social-paie.html"><span class="tile__ph"><img src="assets/photos/meeting-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><small>03</small><h3>Social &amp; ressources humaines</h3><p>Bulletins de paie, déclarations sociales, contrats de travail et formalités d’embauche.</p><em>Découvrir <i>↗</i></em></span></a>
-        <a class="tile" href="expertises/creation-juridique.html"><span class="tile__ph"><img src="assets/photos/signing-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><small>04</small><h3>Juridique &amp; création</h3><p>Choix de la forme juridique, création de la société, approbation annuelle des comptes et formalités courantes.</p><em>Découvrir <i>↗</i></em></span></a>
-        <a class="tile" href="conseil-dirigeant.html"><span class="tile__ph"><img src="assets/photos/suit-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><small>05</small><h3>Conseil au dirigeant</h3><p>Rémunération du dirigeant, dividendes, holding&nbsp;: des décisions chiffrées avant d’être prises.</p><em>Découvrir <i>↗</i></em></span></a>
-        <a class="tile" href="facturation-electronique.html"><span class="tile__ph"><img src="assets/photos/laptop-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><small>06</small><h3>Facturation électronique</h3><p>Choix de la plateforme, paramétrage et organisation de vos flux de facturation pour la réforme.</p><em>Découvrir <i>↗</i></em></span></a>
-      </div>
+      <div class="sec__head"><div><h2>Nos domaines d’expertise</h2></div></div>
+      <ul class="xp">
+        <li><a href="expertises/comptabilite.html"><h3>Comptabilité &amp; fiscalité</h3><p>Tenue de la comptabilité, déclarations de TVA, acomptes d’impôt sur les sociétés, comptes annuels et liasse fiscale.</p></a></li>
+        <li><a href="expertises/conseil-gestion.html"><h3>Pilotage &amp; reporting</h3><p>Suivi de trésorerie, tableaux de bord, budget et prévisionnel, commentés avec vous lors de rendez-vous réguliers.</p></a></li>
+        <li><a href="expertises/social-paie.html"><h3>Social &amp; ressources humaines</h3><p>Bulletins de paie, déclarations sociales, contrats de travail et formalités d’embauche.</p></a></li>
+        <li><a href="expertises/creation-juridique.html"><h3>Juridique &amp; création</h3><p>Choix de la forme juridique, création de la société, approbation annuelle des comptes et formalités courantes.</p></a></li>
+        <li><a href="conseil-dirigeant.html"><h3>Conseil au dirigeant</h3><p>Rémunération du dirigeant, dividendes, holding&nbsp;: des décisions chiffrées avant d’être prises.</p></a></li>
+        <li><a href="facturation-electronique.html"><h3>Facturation électronique</h3><p>Choix de la plateforme, paramétrage et organisation de vos flux de facturation pour la réforme.</p></a></li>
+      </ul>
     </div>
   </section>
 
   <section class="intl" id="international">
     <div class="wrap">
-      <div class="intl__head"><p class="label">International</p><h2>Implanter et gérer votre société en France</h2></div>
+      <div class="intl__head"><h2>Implanter et gérer votre société en France</h2></div>
       <div class="intl__cols">
-        <div class="intl__card"><a class="intl__ph" href="expert-comptable-international.html" tabindex="-1" aria-hidden="true"><img src="assets/photos/intl-paris.jpg" width="960" height="540" alt="" loading="lazy" decoding="async"></a><small>Société étrangère&nbsp;: implantation et suivi en France</small><p>Vous ouvrez une filiale, une succursale ou un bureau de liaison en France&nbsp;? Nous vous aidons à choisir la structure, puis nous tenons sa comptabilité, sa fiscalité et sa paie. Vos comptes sont présentés à votre maison mère, en français ou en anglais.</p><a class="link" href="expert-comptable-international.html">Implanter votre société en France <i>↗</i></a></div>
-        <div class="intl__card"><a class="intl__ph" href="pole-franco-americain.html" tabindex="-1" aria-hidden="true"><img src="assets/photos/intl-newyork.jpg" width="960" height="540" alt="" loading="lazy" decoding="async"></a><small>Obligations en France et aux États-Unis</small><p>Vous êtes une société ou un particulier américain, avec des obligations en France et aux États-Unis&nbsp;? Meyvin s’occupe de la France. Notre partenaire, expert-comptable français titulaire du diplôme américain de CPA, s’occupe de l’impôt américain, de la société américaine et de l’ITIN.</p><a class="link" href="pole-franco-americain.html">Voir le pôle franco-américain <i>↗</i></a></div>
+        <div class="intl__card"><a class="intl__ph" href="expert-comptable-international.html" tabindex="-1" aria-hidden="true"><img src="assets/photos/intl-paris.jpg" width="960" height="540" alt="" loading="lazy" decoding="async"></a><h3>Société étrangère&nbsp;: implantation et suivi en France</h3><p>Vous ouvrez une filiale, une succursale ou un bureau de liaison en France&nbsp;? Nous vous aidons à choisir la structure, puis nous tenons sa comptabilité, sa fiscalité et sa paie. Vos comptes sont présentés à votre maison mère, en français ou en anglais.</p><a class="link" href="expert-comptable-international.html">Implanter votre société en France <i>↗</i></a></div>
+        <div class="intl__card"><a class="intl__ph" href="pole-franco-americain.html" tabindex="-1" aria-hidden="true"><img src="assets/photos/intl-newyork.jpg" width="960" height="540" alt="" loading="lazy" decoding="async"></a><h3>Obligations en France et aux États-Unis</h3><p>Vous êtes une société ou un particulier américain, avec des obligations en France et aux États-Unis&nbsp;? Meyvin s’occupe de la France. Notre partenaire, expert-comptable français titulaire du diplôme américain de CPA, s’occupe de l’impôt américain, de la société américaine et de l’ITIN.</p><a class="link" href="pole-franco-americain.html">Voir le pôle franco-américain <i>↗</i></a></div>
       </div>
     </div>
   </section>
@@ -501,13 +452,6 @@ h2 span { color: #7a8599; display: block; }
   const OLD = { 'v4-booking': 'contact', 'v2-founders': 'cabinet', equipe: 'cabinet', 'v4-why': 'expertises', expertises: 'expertises', accompagnement: 'expertises', international: 'international', 'v2-international': 'international', 'v2-faq': 'contact', associes: 'cabinet', missions: 'expertises', aud: 'expertises', intl: 'international', guides: 'expertises', faq: 'contact' };
   const remap = () => { const w = OLD[location.hash.slice(1)]; if (w) location.replace('#' + w); };
   remap(); addEventListener('hashchange', remap);
-  // hero video: only on wide screens, never with reduced motion or data saver
-  (() => {
-    const v = document.getElementById('hero-video');
-    if (!v || matchMedia('(prefers-reduced-motion: reduce)').matches || innerWidth < 700 || (navigator.connection && navigator.connection.saveData)) return;
-    v.innerHTML = '<source src="assets/paris-hero.webm" type="video/webm"><source src="assets/paris-hero.mp4" type="video/mp4">';
-    v.load(); const p = v.play(); if (p && p.catch) p.catch(() => {});
-  })();
   document.getElementById('year').textContent = new Date().getFullYear();
   // mobile menu
   const top = document.querySelector('.top'), burger = document.querySelector('.burger');
