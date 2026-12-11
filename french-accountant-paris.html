@@ -368,18 +368,16 @@ h2 span { color: #7a8599; display: block; }
   .prof i { grid-column: 2; grid-row: 1 / span 2; width: auto; height: auto; }
 }
 
-/* nos domaines d'expertise : liste à deux colonnes, sans vignettes */
-.xp { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 72px; margin: 0; padding: 0; list-style: none; }
-.xp li { border-top: 1px solid var(--line); }
-.xp a { display: block; padding: 26px 0 30px; }
-.xp h3 { margin: 0 0 8px; font-size: 1.3rem; letter-spacing: -.02em; transition: color .2s ease; }
-.xp p { margin: 0; max-width: 52ch; font-size: .95rem; line-height: 1.6; color: var(--muted); text-align: left; hyphens: manual; }
-.xp a:hover h3 { color: var(--accent); }
-@media (max-width: 760px) {
-  .xp { grid-template-columns: minmax(0, 1fr); }
-  .xp a { padding: 20px 0 22px; }
-  .xp li:last-child { border-bottom: 1px solid var(--line); }
-}
+/* nos domaines d'expertise : vignettes photo, sans numéros */
+.tiles { gap: 32px; }
+.tile { border-color: var(--line); }
+.tile:hover { transform: translateY(-3px); box-shadow: 0 16px 36px rgba(16, 43, 87, .10); }
+.tile__body { padding: 22px 26px 26px; }
+.tile__body h3 { margin: 0 0 10px; text-wrap: balance; }
+.tile__body p { text-align: left; hyphens: manual; -webkit-hyphens: manual; }
+.tile__body em i { transition: transform .2s ease; }
+.tile:hover .tile__body em i { transform: translateX(3px); }
+@media (prefers-reduced-motion: reduce) { .tile, .tile__ph img, .tile__body em i { transition: none; } .tile:hover { transform: none; } .tile:hover .tile__ph img { transform: none; } }
 
 /* international : vrais titres de carte, texte aligné à gauche, pas de zoom au survol */
 .intl__cols h3 { margin: 0 0 14px; color: #fff; font-size: 1.3rem; letter-spacing: -.02em; text-wrap: balance; }
@@ -476,14 +474,14 @@ h2 span { color: #7a8599; display: block; }
   <section class="sec" id="expertises">
     <div class="wrap">
       <div class="sec__head"><div><h2>Our areas of expertise</h2></div></div>
-      <ul class="xp">
-        <li><a href="expertises/accounting-compliance-france.html"><h3>Accounting &amp; tax</h3><p>Bookkeeping, VAT returns, corporate income tax instalments, annual accounts and tax return package.</p></a></li>
-        <li><a href="expertises/management-reporting-france.html"><h3>Management &amp; reporting</h3><p>Cash monitoring, dashboards, budget and forecast, reviewed with you in regular meetings.</p></a></li>
-        <li><a href="expertises/payroll-hr-france.html"><h3>Payroll &amp; human resources</h3><p>Payslips, social security filings, employment contracts and hiring formalities.</p></a></li>
-        <li><a href="expertises/company-formation-legal-france.html"><h3>Legal &amp; company formation</h3><p>Choice of legal form, company creation, annual approval of the accounts and ongoing formalities.</p></a></li>
-        <li><a href="owner-manager-advisory-france.html"><h3>Owner-manager advisory</h3><p>Owner-manager pay, dividends, holding company: decisions worked out in numbers before they are made.</p></a></li>
-        <li><a href="e-invoicing-france.html"><h3>E-invoicing</h3><p>Choosing the platform, setting it up and organising your invoice flows for the reform.</p></a></li>
-      </ul>
+      <div class="tiles rv">
+        <a class="tile" href="expertises/accounting-compliance-france.html"><span class="tile__ph"><img src="assets/photos/tax-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><h3>Accounting &amp; tax</h3><p>Bookkeeping, VAT returns, corporate income tax instalments, annual accounts and tax return package.</p><em>Discover <i aria-hidden="true">→</i></em></span></a>
+        <a class="tile" href="expertises/management-reporting-france.html"><span class="tile__ph"><img src="assets/photos/dashboard-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><h3>Management &amp; reporting</h3><p>Cash monitoring, dashboards, budget and forecast, reviewed with you in regular meetings.</p><em>Discover <i aria-hidden="true">→</i></em></span></a>
+        <a class="tile" href="expertises/payroll-hr-france.html"><span class="tile__ph"><img src="assets/photos/notebooks-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><h3>Payroll &amp; human resources</h3><p>Payslips, social security filings, employment contracts and hiring formalities.</p><em>Discover <i aria-hidden="true">→</i></em></span></a>
+        <a class="tile" href="expertises/company-formation-legal-france.html"><span class="tile__ph"><img src="assets/photos/signing-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><h3>Legal &amp; company formation</h3><p>Choice of legal form, company creation, annual approval of the accounts and ongoing formalities.</p><em>Discover <i aria-hidden="true">→</i></em></span></a>
+        <a class="tile" href="owner-manager-advisory-france.html"><span class="tile__ph"><img src="assets/photos/handshake-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><h3>Owner-manager advisory</h3><p>Owner-manager pay, dividends, holding company: decisions worked out in numbers before they are made.</p><em>Discover <i aria-hidden="true">→</i></em></span></a>
+        <a class="tile" href="e-invoicing-france.html"><span class="tile__ph"><img src="assets/photos/laptop-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><h3>E-invoicing</h3><p>Choosing the platform, setting it up and organising your invoice flows for the reform.</p><em>Discover <i aria-hidden="true">→</i></em></span></a>
+      </div>
     </div>
   </section>
 

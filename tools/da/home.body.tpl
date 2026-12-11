@@ -81,14 +81,14 @@
   <section class="sec" id="expertises">
     <div class="wrap">
       <div class="sec__head"><div><h2>Nos domaines d’expertise</h2></div></div>
-      <ul class="xp">
-        <li><a href="expertises/comptabilite.html"><h3>Comptabilité &amp; fiscalité</h3><p>Tenue de la comptabilité, déclarations de TVA, acomptes d’impôt sur les sociétés, comptes annuels et liasse fiscale.</p></a></li>
-        <li><a href="expertises/conseil-gestion.html"><h3>Pilotage &amp; reporting</h3><p>Suivi de trésorerie, tableaux de bord, budget et prévisionnel, commentés avec vous lors de rendez-vous réguliers.</p></a></li>
-        <li><a href="expertises/social-paie.html"><h3>Social &amp; ressources humaines</h3><p>Bulletins de paie, déclarations sociales, contrats de travail et formalités d’embauche.</p></a></li>
-        <li><a href="expertises/creation-juridique.html"><h3>Juridique &amp; création</h3><p>Choix de la forme juridique, création de la société, approbation annuelle des comptes et formalités courantes.</p></a></li>
-        <li><a href="conseil-dirigeant.html"><h3>Conseil au dirigeant</h3><p>Rémunération du dirigeant, dividendes, holding : des décisions chiffrées avant d’être prises.</p></a></li>
-        <li><a href="facturation-electronique.html"><h3>Facturation électronique</h3><p>Choix de la plateforme, paramétrage et organisation de vos flux de facturation pour la réforme.</p></a></li>
-      </ul>
+      <div class="tiles rv">
+        <a class="tile" href="expertises/comptabilite.html"><span class="tile__ph"><img src="assets/photos/tax-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><h3>Comptabilité &amp; fiscalité</h3><p>Tenue de la comptabilité, déclarations de TVA, acomptes d’impôt sur les sociétés, comptes annuels et liasse fiscale.</p><em>Découvrir <i aria-hidden="true">→</i></em></span></a>
+        <a class="tile" href="expertises/conseil-gestion.html"><span class="tile__ph"><img src="assets/photos/dashboard-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><h3>Pilotage &amp; reporting</h3><p>Suivi de trésorerie, tableaux de bord, budget et prévisionnel, commentés avec vous lors de rendez-vous réguliers.</p><em>Découvrir <i aria-hidden="true">→</i></em></span></a>
+        <a class="tile" href="expertises/social-paie.html"><span class="tile__ph"><img src="assets/photos/notebooks-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><h3>Social &amp; ressources humaines</h3><p>Bulletins de paie, déclarations sociales, contrats de travail et formalités d’embauche.</p><em>Découvrir <i aria-hidden="true">→</i></em></span></a>
+        <a class="tile" href="expertises/creation-juridique.html"><span class="tile__ph"><img src="assets/photos/signing-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><h3>Juridique &amp; création</h3><p>Choix de la forme juridique, création de la société, approbation annuelle des comptes et formalités courantes.</p><em>Découvrir <i aria-hidden="true">→</i></em></span></a>
+        <a class="tile" href="conseil-dirigeant.html"><span class="tile__ph"><img src="assets/photos/handshake-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><h3>Conseil au dirigeant</h3><p>Rémunération du dirigeant, dividendes, holding : des décisions chiffrées avant d’être prises.</p><em>Découvrir <i aria-hidden="true">→</i></em></span></a>
+        <a class="tile" href="facturation-electronique.html"><span class="tile__ph"><img src="assets/photos/laptop-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><h3>Facturation électronique</h3><p>Choix de la plateforme, paramétrage et organisation de vos flux de facturation pour la réforme.</p><em>Découvrir <i aria-hidden="true">→</i></em></span></a>
+      </div>
     </div>
   </section>
 
