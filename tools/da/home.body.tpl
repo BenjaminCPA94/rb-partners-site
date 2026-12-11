@@ -20,21 +20,29 @@
 </header>
 
 <main id="contenu">
-  <section class="hero hero--video" id="cabinet">
+  <section class="hero hero--video">
     <video class="hero__video" id="hero-video" muted loop playsinline preload="none" poster="assets/paris-hero-poster.jpg" aria-hidden="true" tabindex="-1"></video>
     <div class="hero__veil" aria-hidden="true"></div>
-    <div class="wrap hero__grid">
-      <div class="hero__copy">
-        <h1>Votre cabinet d’expertise comptable <u>à Paris</u></h1>
-        <p class="hero__lead"><span class="hero__row"><span class="hero__q">Vous créez ou dirigez une entreprise en France ?</span><span class="hero__a"><a href="les-associes.html#benjamin">Benjamin Haziza</a> suit votre dossier.</span></span><span class="hero__row"><span class="hero__q">Vous représentez une société étrangère qui s’implante en France ?</span><span class="hero__a"><a href="les-associes.html#rachel">Rachel Illouz</a> vous accompagne, en français ou en anglais.</span></span></p>
-        <div class="hero__actions">
-          <a class="btn btn--soft" href="rendez-vous.html" data-booking="general">Prendre rendez-vous <i>↗</i></a>
-          <a class="hero__more" href="les-associes.html">Découvrir les associés <i aria-hidden="true">→</i></a>
+    <div class="wrap">
+      <div class="hero__grid">
+        <div>
+          <h1>Votre cabinet d’expertise comptable <u>à Paris</u></h1>
+          <p class="hero__lead">Vous dirigez une entreprise en France ou préparez votre implantation sur le marché français ? Chez Meyvin, l’un des deux associés suit personnellement votre dossier. Vous échangez directement avec lui sur vos comptes, votre fiscalité et vos projets, en français ou en anglais.</p>
+          <div class="hero__actions">
+            <a class="btn btn--soft" href="rendez-vous.html" data-booking="general">Prendre rendez-vous <i>↗</i></a>
+            <a class="hero__more" href="les-associes.html">Découvrir les associés <i aria-hidden="true">→</i></a>
+          </div>
         </div>
       </div>
-      <ul class="hero__duo">
-        <li><a class="who" href="les-associes.html#rachel"><span class="who__ph"><img src="assets/team/rachel.jpg" srcset="assets/team/rachel-480.jpg 480w, assets/team/rachel.jpg 900w" sizes="(min-width: 1061px) 270px, 44vw" alt="Portrait de Rachel Illouz" width="900" height="900" fetchpriority="high" decoding="async"></span><span class="who__name">Rachel Illouz</span><span class="who__role">Associée · Experte-comptable</span></a></li>
-        <li><a class="who" href="les-associes.html#benjamin"><span class="who__ph"><img src="assets/team/benjamin.jpg" srcset="assets/team/benjamin-480.jpg 480w, assets/team/benjamin.jpg 900w" sizes="(min-width: 1061px) 270px, 44vw" alt="Portrait de Benjamin Haziza" width="900" height="900" fetchpriority="high" decoding="async"></span><span class="who__name">Benjamin Haziza</span><span class="who__role">Associé · Expert-comptable</span></a></li>
+    </div>
+  </section>
+  <section class="pts">
+    <div class="wrap">
+      <ul class="points">
+        <li><small>01</small>Un lien direct avec les associés</li>
+        <li><small>02</small>Un accompagnement FR / EN</li>
+        <li><small>03</small>Des outils connectés</li>
+        <li><small>04</small>Pilotage et conseil</li>
       </ul>
     </div>
   </section>
@@ -49,6 +57,24 @@
         <li><a href="expert-comptable-international.html"><span class="prof__t">Implanter ma société en France</span><span class="prof__d">Filiale, succursale ou bureau de liaison : comptabilité, fiscalité et paie.</span><i aria-hidden="true">→</i></a></li>
         <li><a href="pole-franco-americain.html"><span class="prof__t">Gérer mes obligations en France et aux États-Unis</span><span class="prof__d">La France avec Meyvin, les États-Unis avec notre partenaire titulaire du diplôme américain de CPA.</span><i aria-hidden="true">→</i></a></li>
       </ul>
+    </div>
+  </section>
+
+  <section class="sec cabinet" id="cabinet">
+    <div class="wrap cabinet__grid">
+      <div class="cabinet__text">
+        <p class="label">Le cabinet</p>
+        <h2>Deux associés qui connaissent votre dossier</h2>
+        <p>Rachel Illouz accompagne les entreprises étrangères qui s’implantent en France. Benjamin Haziza conseille les entrepreneurs et dirigeants qui y développent leur activité.</p>
+        <a class="link" href="les-associes.html">Rencontrez vos associés <i>↗</i></a>
+      </div>
+      <div class="cabinet__side">
+        <figure class="cabinet__photo cabinet__photo--duo"><span><img src="assets/team/rachel.jpg" srcset="assets/team/rachel-480.jpg 480w, assets/team/rachel.jpg 900w" sizes="(min-width: 900px) 263px, 50vw" alt="Rachel Illouz, associée expert-comptable du cabinet Meyvin" width="900" height="900" loading="lazy" decoding="async"></span><span><img src="assets/team/benjamin.jpg" srcset="assets/team/benjamin-480.jpg 480w, assets/team/benjamin.jpg 900w" sizes="(min-width: 900px) 263px, 50vw" alt="Benjamin Haziza, associé expert-comptable du cabinet Meyvin" width="900" height="900" loading="lazy" decoding="async"></span></figure>
+      <div class="duo">
+        <div class="person"><a class="person__name" href="https://www.linkedin.com/in/rachel-illouz-42932b14a/" target="_blank" rel="noopener" aria-label="Rachel Illouz sur LinkedIn"><span>Rachel Illouz</span><i aria-hidden="true">↗</i></a><small>Associée · Experte-comptable</small><div class="person__focus">Sociétés étrangères &amp; américaines</div></div>
+        <div class="person"><a class="person__name" href="https://www.linkedin.com/in/benjamin-haziza-924981185/" target="_blank" rel="noopener" aria-label="Benjamin Haziza sur LinkedIn"><span>Benjamin Haziza</span><i aria-hidden="true">↗</i></a><small>Associé · Expert-comptable</small><div class="person__focus">Dirigeants &amp; entrepreneurs en France</div></div>
+      </div>
+      </div>
     </div>
   </section>
 
