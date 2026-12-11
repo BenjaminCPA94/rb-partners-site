@@ -20,7 +20,9 @@
 </header>
 
 <main id="contenu">
-  <section class="hero" id="cabinet">
+  <section class="hero hero--video" id="cabinet">
+    <video class="hero__video" id="hero-video" muted loop playsinline preload="none" poster="assets/paris-hero-poster.jpg" aria-hidden="true" tabindex="-1"></video>
+    <div class="hero__veil" aria-hidden="true"></div>
     <div class="wrap hero__grid">
       <div class="hero__copy">
         <h1>Votre cabinet d’expertise comptable <u>à Paris</u></h1>
@@ -108,6 +110,13 @@
   const OLD = { 'v4-booking': 'contact', 'v2-founders': 'cabinet', equipe: 'cabinet', 'v4-why': 'expertises', expertises: 'expertises', accompagnement: 'expertises', international: 'international', 'v2-international': 'international', 'v2-faq': 'contact', associes: 'cabinet', missions: 'expertises', aud: 'expertises', intl: 'international', guides: 'expertises', faq: 'contact' };
   const remap = () => { const w = OLD[location.hash.slice(1)]; if (w) location.replace('#' + w); };
   remap(); addEventListener('hashchange', remap);
+  // hero video: only on wide screens, never with reduced motion or data saver
+  (() => {
+    const v = document.getElementById('hero-video');
+    if (!v || matchMedia('(prefers-reduced-motion: reduce)').matches || innerWidth < 700 || (navigator.connection && navigator.connection.saveData)) return;
+    v.innerHTML = '<source src="assets/paris-hero.webm" type="video/webm"><source src="assets/paris-hero.mp4" type="video/mp4">';
+    v.load(); const p = v.play(); if (p && p.catch) p.catch(() => {});
+  })();
   document.getElementById('year').textContent = new Date().getFullYear();
   // mobile menu
   const top = document.querySelector('.top'), burger = document.querySelector('.burger');

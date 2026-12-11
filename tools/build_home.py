@@ -165,7 +165,7 @@ def to_english(b):
 def page(lang, body):
     head, ld = head_of(SRC[lang])
     return (head + '<link rel="preload" href="assets/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>\n'
-            '<link rel="stylesheet" href="css/fonts.css">\n<style>\n' + css + '</style>\n' + ld + '</head>\n<body>\n' + body + '</body>\n</html>\n')
+            '<link rel="preload" href="assets/paris-hero-poster.jpg" as="image" fetchpriority="high">\n<link rel="stylesheet" href="css/fonts.css">\n<style>\n' + css + '</style>\n' + ld + '</head>\n<body>\n' + body + '</body>\n</html>\n')
 
 fr = page('fr', body_fr)
 en = page('en', to_english(body_fr))
