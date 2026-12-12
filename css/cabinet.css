@@ -208,7 +208,7 @@
 .as-role { margin: 8px 0 22px; }
 .as-for { max-width: 62ch; margin: 0 0 16px; font-size: 1.03rem; line-height: 1.6; color: var(--ink); }
 .as-for b { font-weight: 500; }
-.as-bio p { text-align: left; hyphens: manual; text-wrap: pretty; }
+.as-bio p, .as-for { text-align: justify; hyphens: auto; -webkit-hyphens: auto; text-wrap: pretty; }
 .as-bio p.as-note { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--border); font-size: .93rem; line-height: 1.6; }
 .as-more { padding: 36px 0 52px; border-top: 1px solid var(--border); }
 .as-more ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 48px; margin: 0; padding: 0; list-style: none; }

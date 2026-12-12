@@ -169,7 +169,7 @@ h2 span { color: #7a8599; display: block; }
 
 /* ---------- contact ---------- */
 .contact { border-top: 1px solid var(--line); }
-.contact__grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 80px; align-items: end; }
+.contact__grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 80px; align-items: center; }
 .contact h2 { font-size: clamp(2.6rem, 6vw, 5rem); letter-spacing: -.06em; line-height: 1.02; margin: 0; }
 .contact p { margin: 0 0 26px; font-size: .92rem; color: var(--muted); max-width: 44ch; }
 .contact .btn { width: 100%; max-width: 460px; }
@@ -255,7 +255,6 @@ h2 span { color: #7a8599; display: block; }
 .person__bio { margin: 0 0 16px; font-size: .85rem; line-height: 1.6; color: var(--muted); }
 /* justified text on the home page */
 .sec__head > p, .cabinet__text > p, .acc__body p, .intl__cols p, .contact p, .person__bio { text-align: justify; hyphens: auto; -webkit-hyphens: auto; text-wrap: pretty; }
-@media (max-width: 760px) { .sec__head > p, .cabinet__text > p, .acc__body p, .intl__cols p, .contact p, .person__bio { text-align: left; hyphens: manual; -webkit-hyphens: manual; } }
 
 .contact .contact__alt { margin-top: 30px; }
 
@@ -276,7 +275,7 @@ h2 span { color: #7a8599; display: block; }
 .cabinet__side .person { border-top: 0; }
 .cabinet__side .person__name { margin-top: 0; }
 
-.hero__lead { text-align: left; hyphens: manual; -webkit-hyphens: manual; text-wrap: pretty; }
+.hero__lead, .prof__d, .tile__body p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; text-wrap: pretty; }
 
 .lang a { display: inline-block; padding: 10px 8px; margin: -10px -8px; }
 .foot5__contact > a, .foot5__legal a { padding-block: 10px; }
@@ -345,13 +344,10 @@ h2 span { color: #7a8599; display: block; }
 .tile:hover { transform: translateY(-3px); box-shadow: 0 16px 36px rgba(16, 43, 87, .10); }
 .tile__body { padding: 22px 26px 26px; }
 .tile__body h3 { margin: 0 0 10px; text-wrap: balance; }
-.tile__body p { text-align: left; hyphens: manual; -webkit-hyphens: manual; }
 .tile__body em i { transition: transform .2s ease; }
 .tile:hover .tile__body em i { transform: translateX(3px); }
 @media (prefers-reduced-motion: reduce) { .tile, .tile__ph img, .tile__body em i { transition: none; } .tile:hover { transform: none; } .tile:hover .tile__ph img { transform: none; } }
 
 /* international : vrais titres de carte, texte aligné à gauche, pas de zoom au survol */
 .intl__cols h3 { margin: 0 0 14px; color: #fff; font-size: 1.3rem; letter-spacing: -.02em; text-wrap: balance; }
-.intl__cols p { text-align: left; hyphens: manual; -webkit-hyphens: manual; }
 .intl__card:hover .intl__ph img { transform: none; }
-.sec__head p:not(.label), .contact p { text-align: left; hyphens: manual; -webkit-hyphens: manual; }

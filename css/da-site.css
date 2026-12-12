@@ -506,7 +506,6 @@ html .mission-page .mission-situations .eyebrow, html .mission-page .mission-lan
 
 /* justified body copy on inner pages (class added by js/da-layout.js) */
 html body main .is-justify.is-justify.is-justify.is-justify { text-align: justify !important; text-justify: inter-word; hyphens: auto !important; -webkit-hyphens: auto !important; text-wrap: pretty; }
-html body main .is-justify.is-justify.is-justify.is-justify[class*="lead"] { hyphens: manual !important; -webkit-hyphens: manual !important; }
 
 /* accessibility: skip link, larger tap targets, minimum 12px text */
 .skip { position: fixed; left: 12px; top: -60px; z-index: 200; padding: 12px 18px; background: var(--navy-900, #102b57); color: #fff; font-weight: 600; transition: top .2s; }
@@ -617,12 +616,6 @@ html .rb-related__card.has-photo .rb-related__ph img { margin: 0 !important; pad
 
 /* ===== audit : lisibilité, accessibilité, mobile ===== */
 
-/* texte justifié : jamais sur les chapôs, ni sur mobile (colonnes étroites = trous entre les mots) */
-html body main .is-justify.is-justify.is-justify.is-justify[class*="lead"] { text-align: left !important; }
-@media (max-width: 760px) {
-  html body main .is-justify.is-justify.is-justify.is-justify { text-align: left !important; hyphens: manual !important; -webkit-hyphens: manual !important; }
-}
-
 /* sans JavaScript, tout le contenu reste visible (les révélations au défilement ne servent que si le script tourne) */
 @media (scripting: none) {
   .reveal, .v3-reveal, .rv { opacity: 1 !important; transform: none !important; }
@@ -649,7 +642,7 @@ html body main .is-justify.is-justify.is-justify.is-justify[class*="lead"] { tex
 .article-nav a { display: inline-flex; align-items: center; min-height: 32px; }
 
 /* pages « Paris » : bloc cabinet, lecture à gauche, paragraphes espacés, lien lisible */
-.seo-copy--plain p { margin: 0 0 14px; text-align: left !important; hyphens: manual !important; max-width: 62ch; }
+.seo-copy--plain p { margin: 0 0 14px; max-width: 62ch; }
 .seo-copy--plain h2 + p { margin-top: 18px; }
 .seo-copy--plain p:last-child { margin: 22px 0 0; }
 .seo-copy--plain p:last-child a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; color: var(--mission-navy); text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; }

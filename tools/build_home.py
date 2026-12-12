@@ -47,6 +47,13 @@ TXT = {
  'Créer mon entreprise': 'Start my business', 'Confier la comptabilité de ma PME': 'Outsource my SME’s accounting', 'Structurer et suivre ma start-up': 'Structure and monitor my start-up',
  'Implanter ma société en France': 'Set up my company in France', 'Gérer mes obligations en France et aux États-Unis': 'Manage my obligations in France and the US',
  'Choix de la structure, comptabilité et fiscalité dès le départ.': 'Choice of structure, accounting and tax from day one.',
+ # --- accueil : « Quel est votre projet ? » revu
+ 'Choix de la structure, formalités, comptabilité et fiscalité dès le départ.': 'Choice of structure, formalities, accounting and tax from day one.',
+ 'Comptabilité, TVA, impôt sur les sociétés, paie et trésorerie, avec un point régulier sur vos chiffres.': 'Accounting, VAT, corporate income tax, payroll and cash, with a regular review of your figures.',
+ 'Structurer et suivre ma start‑up ou ma société en croissance': 'Structure and monitor my start‑up or growing company',
+ 'Structure, comptabilité, paie, trésorerie et reporting pour vos investisseurs et vos banques, à chaque étape de la croissance.': 'Structure, accounting, payroll, cash and reporting for your investors and banks, at every stage of growth.',
+ 'Filiale, succursale ou bureau de liaison : comptabilité, fiscalité, paie et comptes présentés à votre maison mère.': 'Subsidiary, branch or liaison office: accounting, tax, payroll and accounts presented to your parent company.',
+ 'Accompagnement 360° de vos obligations entre la France et les États-Unis': '360° support for your obligations between France and the United States',
  'Comptabilité, TVA, impôt sur les sociétés, paie et trésorerie.': 'Accounting, VAT, corporate income tax, payroll and cash.',
  'Structure, comptabilité, paie, trésorerie et reporting pour vos investisseurs.': 'Structure, accounting, payroll, cash and reporting for your investors.',
  'Filiale, succursale ou bureau de liaison : comptabilité, fiscalité et paie.': 'Subsidiary, branch or liaison office: accounting, tax and payroll.',

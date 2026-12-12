@@ -51,11 +51,11 @@
     <div class="wrap">
       <div class="sec__head"><div><h2>Quel est votre projet ?</h2></div></div>
       <ul class="prof">
-        <li><a href="creation-entreprise-france.html"><span class="prof__t">Créer mon entreprise</span><span class="prof__d">Choix de la structure, comptabilité et fiscalité dès le départ.</span><i aria-hidden="true">→</i></a></li>
-        <li><a href="expert-comptable-pme.html"><span class="prof__t">Confier la comptabilité de ma PME</span><span class="prof__d">Comptabilité, TVA, impôt sur les sociétés, paie et trésorerie.</span><i aria-hidden="true">→</i></a></li>
-        <li><a href="expert-comptable-startup.html"><span class="prof__t">Structurer et suivre ma start-up</span><span class="prof__d">Structure, comptabilité, paie, trésorerie et reporting pour vos investisseurs.</span><i aria-hidden="true">→</i></a></li>
-        <li><a href="expert-comptable-international.html"><span class="prof__t">Implanter ma société en France</span><span class="prof__d">Filiale, succursale ou bureau de liaison : comptabilité, fiscalité et paie.</span><i aria-hidden="true">→</i></a></li>
-        <li><a href="pole-franco-americain.html"><span class="prof__t">Gérer mes obligations en France et aux États-Unis</span><span class="prof__d">La France avec Meyvin, les États-Unis avec notre partenaire titulaire du diplôme américain de CPA.</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="creation-entreprise-france.html"><span class="prof__t">Créer mon entreprise</span><span class="prof__d">Choix de la structure, formalités, comptabilité et fiscalité dès le départ.</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="expert-comptable-pme.html"><span class="prof__t">Confier la comptabilité de ma PME</span><span class="prof__d">Comptabilité, TVA, impôt sur les sociétés, paie et trésorerie, avec un point régulier sur vos chiffres.</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="expert-comptable-startup.html"><span class="prof__t">Structurer et suivre ma start‑up ou ma société en croissance</span><span class="prof__d">Structure, comptabilité, paie, trésorerie et reporting pour vos investisseurs et vos banques, à chaque étape de la croissance.</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="expert-comptable-international.html"><span class="prof__t">Implanter ma société en France</span><span class="prof__d">Filiale, succursale ou bureau de liaison : comptabilité, fiscalité, paie et comptes présentés à votre maison mère.</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="pole-franco-americain.html"><span class="prof__t">Accompagnement 360° de vos obligations entre la France et les États-Unis</span><span class="prof__d">La France avec Meyvin, les États-Unis avec notre partenaire titulaire du diplôme américain de CPA.</span><i aria-hidden="true">→</i></a></li>
       </ul>
     </div>
   </section>

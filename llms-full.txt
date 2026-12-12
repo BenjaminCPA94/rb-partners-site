@@ -4,7 +4,7 @@
 
 ## Expert-comptable Paris, start-up & international — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/
-Description: Cabinet d'expertise comptable à Paris pour indépendants, entreprises, start-up et sociétés étrangères : comptabilité, fiscalité, paie et implantation en France.
+Description: Cabinet d’expertise comptable à Paris. Un associé suit personnellement votre dossier : dirigeants en France, sociétés étrangères qui s’implantent.
 
 
 ## Votre cabinet d’expertise comptable à Paris
@@ -15,19 +15,17 @@ Vous dirigez une entreprise en France ou préparez votre implantation sur le mar
 - 04 Pilotage et conseil
 
 ### Quel est votre projet ?
-- 01 Créer mon entreprise Choix de la structure, comptabilité et fiscalité dès le départ. ↗
-- 02 Confier la comptabilité de ma PME Comptabilité, TVA, impôt sur les sociétés, paie et trésorerie. ↗
-- 03 Structurer et suivre ma start-up Structure, comptabilité, paie, trésorerie et reporting pour vos investisseurs. ↗
-- 04 Implanter ma société en France Filiale, succursale ou bureau de liaison : comptabilité, fiscalité et paie. ↗
-- 05 Gérer mes obligations en France et aux États-Unis La France avec Meyvin, les États-Unis avec notre partenaire titulaire du diplôme américain de CPA. ↗
+- Créer mon entreprise Choix de la structure, formalités, comptabilité et fiscalité dès le départ. →
+- Confier la comptabilité de ma PME Comptabilité, TVA, impôt sur les sociétés, paie et trésorerie, avec un point régulier sur vos chiffres. →
+- Structurer et suivre ma start-up ou ma société en croissance Structure, comptabilité, paie, trésorerie et reporting pour vos investisseurs et vos banques, à chaque étape de la croissance. →
+- Implanter ma société en France Filiale, succursale ou bureau de liaison : comptabilité, fiscalité, paie et comptes présentés à votre maison mère. →
+- Accompagnement 360° de vos obligations entre la France et les États-Unis La France avec Meyvin, les États-Unis avec notre partenaire titulaire du diplôme américain de CPA. →
 Le cabinet
 
 ### Deux associés qui connaissent votre dossier
 Rachel Illouz accompagne les entreprises étrangères qui s’implantent en France. Benjamin Haziza conseille les entrepreneurs et dirigeants qui y développent leur activité.
-Nos expertises
 
 ### Nos domaines d’expertise
-Tout ce qui fait la vie administrative et financière d’une entreprise, réuni dans un seul cabinet.
 
 #### Comptabilité & fiscalité
 Tenue de la comptabilité, déclarations de TVA, acomptes d’impôt sur les sociétés, comptes annuels et liasse fiscale.
@@ -46,10 +44,13 @@ Rémunération du dirigeant, dividendes, holding : des décisions chiffrées ava
 
 #### Facturation électronique
 Choix de la plateforme, paramétrage et organisation de vos flux de facturation pour la réforme.
-International
 
 ### Implanter et gérer votre société en France
+
+#### Société étrangère : implantation et suivi en France
 Vous ouvrez une filiale, une succursale ou un bureau de liaison en France ? Nous vous aidons à choisir la structure, puis nous tenons sa comptabilité, sa fiscalité et sa paie. Vos comptes sont présentés à votre maison mère, en français ou en anglais.
+
+#### Obligations en France et aux États-Unis
 Vous êtes une société ou un particulier américain, avec des obligations en France et aux États-Unis ? Meyvin s’occupe de la France. Notre partenaire, expert-comptable français titulaire du diplôme américain de CPA, s’occupe de l’impôt américain, de la société américaine et de l’ITIN.
 
 ### Parlons de votre projet
@@ -60,7 +61,7 @@ Ou écrivez à contact@meyvin-experts.com . Rachel : 06 24 12 67 69 · Benjamin 
 
 ## Accountant in Paris: start-ups and international — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/french-accountant-paris.html
-Description: French accounting firm supporting entrepreneurs, start-ups, SMEs and foreign companies setting up and operating in France.
+Description: Accounting firm in Paris. One partner follows your file: business owners in France and foreign companies setting up here. French or English.
 
 
 ## Your accounting firm in Paris
@@ -71,19 +72,17 @@ Do you run a business in France, or are you preparing to set up in the French ma
 - 04 Management and advisory
 
 ### What is your project?
-- 01 Start my business Choice of structure, accounting and tax from day one. ↗
-- 02 Outsource my SME’s accounting Accounting, VAT, corporate income tax, payroll and cash. ↗
-- 03 Structure and monitor my start-up Structure, accounting, payroll, cash and reporting for your investors. ↗
-- 04 Set up my company in France Subsidiary, branch or liaison office: accounting, tax and payroll. ↗
-- 05 Manage my obligations in France and the US France with Meyvin, the United States with our partner who holds the US CPA qualification. ↗
+- Start my business Choice of structure, formalities, accounting and tax from day one. →
+- Outsource my SME’s accounting Accounting, VAT, corporate income tax, payroll and cash, with a regular review of your figures. →
+- Structure and monitor my start-up or growing company Structure, accounting, payroll, cash and reporting for your investors and banks, at every stage of growth. →
+- Set up my company in France Subsidiary, branch or liaison office: accounting, tax, payroll and accounts presented to your parent company. →
+- 360° support for your obligations between France and the United States France with Meyvin, the United States with our partner who holds the US CPA qualification. →
 The firm
 
 ### Two partners who know your file
 Rachel Illouz supports foreign companies setting up in France. Benjamin Haziza advises the entrepreneurs and business owners who grow their business there.
-Our expertise
 
 ### Our areas of expertise
-Everything that makes up the administrative and financial life of a business, in a single firm.
 
 #### Accounting & tax
 Bookkeeping, VAT returns, corporate income tax instalments, annual accounts and tax return package.
@@ -102,10 +101,13 @@ Owner-manager pay, dividends, holding company: decisions worked out in numbers b
 
 #### E-invoicing
 Choosing the platform, setting it up and organising your invoice flows for the reform.
-International
 
 ### Set up and run your company in France
+
+#### Foreign company: set-up and follow-up in France
 Are you opening a subsidiary, a branch or a liaison office in France? We help you choose the structure, then keep its accounting, tax and payroll. Your accounts are presented to your head office, in French or in English.
+
+#### Obligations in France and the United States
 Are you an American company or individual, with obligations in France and in the United States? Meyvin takes care of France. Our partner, a French chartered accountant who also holds the US CPA qualification, takes care of US tax, your US company and the ITIN.
 
 ### Let’s talk about your project
@@ -123,29 +125,15 @@ Description: Rachel Illouz (implantation en France, groupes internationaux) et B
 Rachel Illouz et Benjamin Haziza ont fondé Meyvin à Paris. Tous deux inscrits à l’Ordre des experts-comptables, ils suivent personnellement leurs clients. Dès le premier rendez-vous, vous échangez avec l’associé qui vous accompagnera.
 
 ### Rachel Illouz
-Associée, experte-comptable · Implantation en France et groupes internationaux
-Avant de cofonder Meyvin, Rachel a accompagné, au sein de cabinets internationaux, des sociétés européennes, américaines et asiatiques qui s’implantaient en France.
-Chez Meyvin, elle travaille avec les dirigeants de filiales et leurs équipes au siège. Du choix de la structure à la première paie, elle les aide à organiser leur activité en France. Elle suit ensuite la comptabilité et la fiscalité de l’entité française et présente ses comptes à la maison mère, en français ou en anglais.
-Pour les entreprises et les particuliers qui ont également des obligations aux États-Unis, Rachel travaille avec le partenaire du pôle franco-américain , titulaire du diplôme américain de CPA.
+Associée · Experte-comptable
+Elle accompagne les sociétés étrangères qui s’implantent en France, leurs filiales et les groupes internationaux.
+Avant de cofonder Meyvin, Rachel a accompagné, au sein de cabinets internationaux, des sociétés européennes, américaines et asiatiques qui s’implantaient en France. Chez Meyvin, elle suit la comptabilité et la fiscalité de leur entité française et présente leurs comptes à la maison mère, en français ou en anglais.
+Pour les obligations aux États-Unis, Rachel travaille avec le partenaire du pôle franco-américain , titulaire du diplôme américain de CPA.
 
 ### Benjamin Haziza
-Associé, expert-comptable · Entrepreneurs et dirigeants en France
-Benjamin a débuté sa carrière chez Ernst & Young, en audit auprès de grands comptes, avant de se tourner vers l’expertise comptable pour travailler directement avec les entrepreneurs.
-Chez Meyvin, il accompagne des indépendants, des professions libérales, des PME et des start-up. Ses clients le sollicitent aussi bien pour choisir la forme de leur société que pour fixer leur rémunération ou évaluer le coût d’une première embauche.
-Tout au long de l’année, il suit leurs comptes et leur trésorerie. Lorsqu’une décision se présente, il chiffre avec eux les différentes options.
-Pour aller plus loin
-
-### Voir aussi
-Trois pages pour mieux connaître le cabinet.
-
-#### Notre approche
-Quatre étapes, un même cabinet : créer, tenir, piloter, s’implanter.
-
-#### Nos missions
-Six missions coordonnées par les mêmes associés.
-
-#### Implantation en France
-Un point d’entrée local pour les groupes étrangers.
+Associé · Expert-comptable
+Il accompagne les entrepreneurs et dirigeants en France : indépendants, professions libérales, PME et start-up.
+Benjamin a débuté sa carrière chez Ernst & Young, en audit auprès de grands comptes, avant de se tourner vers l’expertise comptable pour travailler directement avec les entrepreneurs. Chez Meyvin, il suit leurs comptes et leur trésorerie, et chiffre avec eux les décisions : forme de société, rémunération, coût d’une première embauche.
 
 ### Nous contacter
 Un premier échange de 30 minutes, sans engagement, avec l’un des deux associés.
@@ -165,29 +153,14 @@ Description: Rachel Illouz (setting up in France, international groups) and Benj
 Rachel Illouz and Benjamin Haziza founded Meyvin in Paris. Both are registered with the Ordre des experts-comptables, and they follow their clients personally. From your first meeting, you speak with the partner who will work with you.
 
 ### Rachel Illouz
-Partner, chartered accountant · Setting up in France and international groups
-Before co-founding Meyvin, Rachel worked in international firms, supporting European, American and Asian companies setting up in France.
-At Meyvin, she works with the managers of subsidiaries and their teams at head office. From choosing the structure to the first payroll, she helps them organise their activity in France. She then follows the accounting and tax of the French entity and presents its accounts to the parent company, in French or in English.
-For companies and individuals who also have obligations in the United States, Rachel works with the partner of the US–France desk , who holds the US CPA qualification.
+Partner · Chartered accountant
+She works with foreign companies setting up in France, their subsidiaries and international groups.
+Before co-founding Meyvin, Rachel worked in international firms, supporting European, American and Asian companies setting up in France. At Meyvin, she follows the accounting and tax of their French entity and presents its accounts to the parent company, in French or in English.
+For obligations in the United States, Rachel works with the partner of the US–France desk , who holds the US CPA qualification.
 
 ### Benjamin Haziza
-Partner, chartered accountant · Entrepreneurs and business owners in France
-Benjamin began his career at Ernst & Young, auditing large corporate accounts, before moving into chartered accountancy to work directly with entrepreneurs.
-At Meyvin, he works with freelancers, liberal professionals, SMEs and start-ups. His clients turn to him to choose the legal form of their company, set their own pay or estimate the cost of a first hire.
-Throughout the year, he follows their accounts and cash flow. When a decision comes up, he works out the options with them in figures.
-Going further
-
-### See also
-Three pages to get to know the firm.
-
-#### Our approach
-Four steps, one firm: launch, run, steer, land in France.
-
-#### Our services
-Six services coordinated by the same partners.
-
-#### Setting up in France
-A local point of entry for foreign groups.
+He works with entrepreneurs and business owners in France: freelancers, liberal professionals, SMEs and start-ups.
+Benjamin began his career at Ernst & Young, auditing large corporate accounts, before moving into chartered accountancy to work directly with entrepreneurs. At Meyvin, he follows their accounts and cash flow, and works out the decisions with them in figures: legal form, pay, the cost of a first hire.
 
 ### Contact us
 A first 30-minute conversation, free of obligation, with one of the two partners.
@@ -424,19 +397,12 @@ Description: Expert-comptable à Paris pour indépendants, entreprises, start-up
 
 
 ## Expert-comptable à Paris : comptabilité, fiscalité et conseil pour votre entreprise
-Indépendants, professions libérales, dirigeants, start-up, sociétés étrangères : Meyvin tient votre comptabilité, prépare vos déclarations fiscales et sociales et suit votre paie, depuis Paris, en français comme en anglais.
-Pourquoi Meyvin
+Meyvin est un cabinet d’expertise comptable installé dans le 9 e arrondissement de Paris. L’un des deux associés suit personnellement votre dossier, en français ou en anglais. Cette page répond aux questions pratiques avant de choisir un cabinet.
 
-### Un cabinet à taille humaine, équipé d’outils modernes
-
-#### Interlocuteur dédié
-Des échanges directs avec une équipe qui connaît votre dossier et votre activité.
-
-#### Digital
-Collecte, outils connectés, reporting et échanges organisés pour gagner du temps.
-
-#### France & international
-Un accompagnement en français et en anglais pour vos enjeux locaux et transfrontaliers.
+### Le cabinet à Paris
+Meyvin est installé au 3 rue Jules Lefebvre, 75009 Paris. Rachel Illouz accompagne les sociétés étrangères qui s’implantent en France. Benjamin Haziza accompagne les entrepreneurs et dirigeants en France.
+Le premier échange dure 30 minutes. Vous présentez votre activité, vous posez vos questions et vous précisez ce que vous souhaitez confier au cabinet.
+Rencontrer les associés
 Situations concrètes
 
 ### Dans quels cas faire appel à nous
@@ -455,27 +421,18 @@ Nos missions
 Nous tenons la comptabilité, déclarons la TVA, préparons les comptes annuels et la liasse fiscale, et suivons chaque échéance avec vous.
 Selon vos besoins, nous complétons ce socle par la paie, le juridique annuel, les tableaux de bord, la trésorerie et le conseil au dirigeant.
 Notre organisation permet également d'accompagner les sociétés étrangères qui s'implantent en France ou les groupes français ayant des enjeux internationaux.
-Ce que vous obtenez
-
-### Nos livrables
-
-#### Calendrier clair
-Les échéances comptables, fiscales, sociales et juridiques sont identifiées et suivies.
-
-#### Comptabilité exploitable
-Des comptes tenus et révisés pour ne pas attendre le bilan annuel avant de comprendre la situation.
-
-#### Interlocuteur identifié
-Un point de contact qui connaît le dossier et peut mobiliser les bonnes compétences selon le sujet.
-
-#### Outils organisés
-Collecte, factures, banque, paie et reporting sont structurés pour limiter les relances et les doubles saisies.
 Selon votre profil
 
 ### Un accompagnement adapté à votre entreprise
 FAQ
 
 ### Bien choisir son expert-comptable
+Où se trouve le cabinet ?
+Meyvin est installé au 3 rue Jules Lefebvre, 75009 Paris.
+Qui suit mon dossier ?
+L’un des deux associés suit personnellement votre dossier. Rachel Illouz accompagne les sociétés étrangères qui s’implantent en France. Benjamin Haziza accompagne les entrepreneurs et dirigeants en France.
+Comment se passe le premier échange ?
+Vous prenez 30 minutes avec l’un des associés pour présenter votre activité, poser vos questions et préciser ce que vous souhaitez confier au cabinet.
 Pouvez-vous reprendre un dossier en cours d’année ?
 Oui. Nous organisons la reprise avec le précédent cabinet, récupérons les éléments utiles et sécurisons les prochaines échéances.
 Accompagnez-vous les sociétés en dehors de Paris ?
@@ -2573,25 +2530,18 @@ Tell us about your business, your stage of growth and your next deadlines (fundr
 
 ---
 
-## Accountant in Paris — Meyvin
+## Accountant in Paris: SMEs, start-ups, international — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/chartered-accountant-paris.html
-Description: Meyvin is a Paris accounting firm supporting entrepreneurs, startups, SMEs and international companies.
+Description: Accounting firm in Paris, 9th district: accounting, tax, payroll and advisory for entrepreneurs, SMEs, start-ups and foreign companies. French or English.
 
 
 ## Chartered accountant in Paris: accounting, tax and advisory for your business
-Self-employed professionals, business owners, start-ups, foreign companies: Meyvin keeps your books, prepares your tax and social filings and runs your payroll, from Paris, in French and in English.
-Why Meyvin
+Meyvin is an accounting firm based in the 9th arrondissement of Paris. One of the two partners follows your file personally, in French or in English. This page answers the practical questions to ask before choosing a firm.
 
-### A human-sized firm equipped with modern tools
-
-#### Dedicated contact
-Direct communication with a team that understands your business and your files.
-
-#### Digital-first
-Connected tools, organised document flows and reporting that save time.
-
-#### France & international
-Support in French and English for local and cross-border matters.
+### The firm in Paris
+Meyvin is based at 3 rue Jules Lefebvre, 75009 Paris. Rachel Illouz works with foreign companies setting up in France. Benjamin Haziza works with entrepreneurs and business owners in France.
+The first meeting lasts 30 minutes. You present your business, ask your questions and set out what you would like to entrust to the firm.
+Meet the partners
 Typical situations
 
 ### When to call on us
@@ -2610,27 +2560,18 @@ Our services
 We keep the books, file VAT returns, prepare the annual accounts and the tax return package, and follow every deadline with you.
 Depending on your needs, we add payroll, annual legal work, dashboards, cash monitoring and management support.
 We also support foreign companies establishing operations in France and French groups with international issues.
-What you receive
-
-### Our deliverables
-
-#### Clear calendar
-Accounting, tax, payroll and recurring legal deadlines are identified and monitored.
-
-#### Usable accounts
-Accounts are maintained and reviewed so management does not have to wait for year-end to understand the business.
-
-#### Named contact
-A point of contact who knows the file and brings in the right expertise when needed.
-
-#### Organised tools
-Invoices, banking, payroll and reporting are structured to reduce chasing and duplicate work.
 By company profile
 
 ### Support tailored to your business
 FAQ
 
 ### Questions before choosing your accountant.
+Where is the firm located?
+Meyvin is based at 3 rue Jules Lefebvre, 75009 Paris.
+Who will follow my file?
+One of the two partners follows your file personally. Rachel Illouz works with foreign companies setting up in France. Benjamin Haziza works with entrepreneurs and business owners in France.
+What happens at the first meeting?
+You spend 30 minutes with one of the partners to present your business, ask your questions and set out what you would like to entrust to the firm.
 Can you take over during the year?
 Yes. We organise the handover with the previous firm, collect the relevant data and secure upcoming deadlines.
 Do you support companies outside Paris?

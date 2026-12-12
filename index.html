@@ -198,7 +198,7 @@ h2 span { color: #7a8599; display: block; }
 
 /* ---------- contact ---------- */
 .contact { border-top: 1px solid var(--line); }
-.contact__grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 80px; align-items: end; }
+.contact__grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 80px; align-items: center; }
 .contact h2 { font-size: clamp(2.6rem, 6vw, 5rem); letter-spacing: -.06em; line-height: 1.02; margin: 0; }
 .contact p { margin: 0 0 26px; font-size: .92rem; color: var(--muted); max-width: 44ch; }
 .contact .btn { width: 100%; max-width: 460px; }
@@ -284,7 +284,6 @@ h2 span { color: #7a8599; display: block; }
 .person__bio { margin: 0 0 16px; font-size: .85rem; line-height: 1.6; color: var(--muted); }
 /* justified text on the home page */
 .sec__head > p, .cabinet__text > p, .acc__body p, .intl__cols p, .contact p, .person__bio { text-align: justify; hyphens: auto; -webkit-hyphens: auto; text-wrap: pretty; }
-@media (max-width: 760px) { .sec__head > p, .cabinet__text > p, .acc__body p, .intl__cols p, .contact p, .person__bio { text-align: left; hyphens: manual; -webkit-hyphens: manual; } }
 
 .contact .contact__alt { margin-top: 30px; }
 
@@ -305,7 +304,7 @@ h2 span { color: #7a8599; display: block; }
 .cabinet__side .person { border-top: 0; }
 .cabinet__side .person__name { margin-top: 0; }
 
-.hero__lead { text-align: left; hyphens: manual; -webkit-hyphens: manual; text-wrap: pretty; }
+.hero__lead, .prof__d, .tile__body p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; text-wrap: pretty; }
 
 .lang a { display: inline-block; padding: 10px 8px; margin: -10px -8px; }
 .foot5__contact > a, .foot5__legal a { padding-block: 10px; }
@@ -374,16 +373,13 @@ h2 span { color: #7a8599; display: block; }
 .tile:hover { transform: translateY(-3px); box-shadow: 0 16px 36px rgba(16, 43, 87, .10); }
 .tile__body { padding: 22px 26px 26px; }
 .tile__body h3 { margin: 0 0 10px; text-wrap: balance; }
-.tile__body p { text-align: left; hyphens: manual; -webkit-hyphens: manual; }
 .tile__body em i { transition: transform .2s ease; }
 .tile:hover .tile__body em i { transform: translateX(3px); }
 @media (prefers-reduced-motion: reduce) { .tile, .tile__ph img, .tile__body em i { transition: none; } .tile:hover { transform: none; } .tile:hover .tile__ph img { transform: none; } }
 
 /* international : vrais titres de carte, texte aligné à gauche, pas de zoom au survol */
 .intl__cols h3 { margin: 0 0 14px; color: #fff; font-size: 1.3rem; letter-spacing: -.02em; text-wrap: balance; }
-.intl__cols p { text-align: left; hyphens: manual; -webkit-hyphens: manual; }
 .intl__card:hover .intl__ph img { transform: none; }
-.sec__head p:not(.label), .contact p { text-align: left; hyphens: manual; -webkit-hyphens: manual; }
 </style>
 <script type="application/ld+json" id="rb-schema-main">
 {"@context":"https://schema.org","@graph":[{"@type":"AccountingService","address":{"@type":"PostalAddress","streetAddress":"3 rue Jules Lefebvre","postalCode":"75009","addressLocality":"Paris","addressCountry":"FR"},"name":"Meyvin","email":"contact@meyvin-experts.com","areaServed":{"@type":"Country","name":"France"},"availableLanguage":["fr","en"],"@id":"#accounting-service","description":"Cabinet d’expertise comptable à Paris pour indépendants, professions libérales, dirigeants, entreprises, start-up et sociétés étrangères souhaitant s’implanter en France."},{"@type":"WebSite","@id":"#website","name":"Meyvin","inLanguage":["fr","en"]}]}
@@ -444,11 +440,11 @@ h2 span { color: #7a8599; display: block; }
     <div class="wrap">
       <div class="sec__head"><div><h2>Quel est votre projet&nbsp;?</h2></div></div>
       <ul class="prof">
-        <li><a href="creation-entreprise-france.html"><span class="prof__t">Créer mon entreprise</span><span class="prof__d">Choix de la structure, comptabilité et fiscalité dès le départ.</span><i aria-hidden="true">→</i></a></li>
-        <li><a href="expert-comptable-pme.html"><span class="prof__t">Confier la comptabilité de ma PME</span><span class="prof__d">Comptabilité, TVA, impôt sur les sociétés, paie et trésorerie.</span><i aria-hidden="true">→</i></a></li>
-        <li><a href="expert-comptable-startup.html"><span class="prof__t">Structurer et suivre ma start-up</span><span class="prof__d">Structure, comptabilité, paie, trésorerie et reporting pour vos investisseurs.</span><i aria-hidden="true">→</i></a></li>
-        <li><a href="expert-comptable-international.html"><span class="prof__t">Implanter ma société en France</span><span class="prof__d">Filiale, succursale ou bureau de liaison&nbsp;: comptabilité, fiscalité et paie.</span><i aria-hidden="true">→</i></a></li>
-        <li><a href="pole-franco-americain.html"><span class="prof__t">Gérer mes obligations en France et aux États-Unis</span><span class="prof__d">La France avec Meyvin, les États-Unis avec notre partenaire titulaire du diplôme américain de CPA.</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="creation-entreprise-france.html"><span class="prof__t">Créer mon entreprise</span><span class="prof__d">Choix de la structure, formalités, comptabilité et fiscalité dès le départ.</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="expert-comptable-pme.html"><span class="prof__t">Confier la comptabilité de ma PME</span><span class="prof__d">Comptabilité, TVA, impôt sur les sociétés, paie et trésorerie, avec un point régulier sur vos chiffres.</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="expert-comptable-startup.html"><span class="prof__t">Structurer et suivre ma start‑up ou ma société en croissance</span><span class="prof__d">Structure, comptabilité, paie, trésorerie et reporting pour vos investisseurs et vos banques, à chaque étape de la croissance.</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="expert-comptable-international.html"><span class="prof__t">Implanter ma société en France</span><span class="prof__d">Filiale, succursale ou bureau de liaison&nbsp;: comptabilité, fiscalité, paie et comptes présentés à votre maison mère.</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="pole-franco-americain.html"><span class="prof__t">Accompagnement 360° de vos obligations entre la France et les États-Unis</span><span class="prof__d">La France avec Meyvin, les États-Unis avec notre partenaire titulaire du diplôme américain de CPA.</span><i aria-hidden="true">→</i></a></li>
       </ul>
     </div>
   </section>

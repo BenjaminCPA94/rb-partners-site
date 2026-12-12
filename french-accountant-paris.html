@@ -198,7 +198,7 @@ h2 span { color: #7a8599; display: block; }
 
 /* ---------- contact ---------- */
 .contact { border-top: 1px solid var(--line); }
-.contact__grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 80px; align-items: end; }
+.contact__grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 80px; align-items: center; }
 .contact h2 { font-size: clamp(2.6rem, 6vw, 5rem); letter-spacing: -.06em; line-height: 1.02; margin: 0; }
 .contact p { margin: 0 0 26px; font-size: .92rem; color: var(--muted); max-width: 44ch; }
 .contact .btn { width: 100%; max-width: 460px; }
@@ -284,7 +284,6 @@ h2 span { color: #7a8599; display: block; }
 .person__bio { margin: 0 0 16px; font-size: .85rem; line-height: 1.6; color: var(--muted); }
 /* justified text on the home page */
 .sec__head > p, .cabinet__text > p, .acc__body p, .intl__cols p, .contact p, .person__bio { text-align: justify; hyphens: auto; -webkit-hyphens: auto; text-wrap: pretty; }
-@media (max-width: 760px) { .sec__head > p, .cabinet__text > p, .acc__body p, .intl__cols p, .contact p, .person__bio { text-align: left; hyphens: manual; -webkit-hyphens: manual; } }
 
 .contact .contact__alt { margin-top: 30px; }
 
@@ -305,7 +304,7 @@ h2 span { color: #7a8599; display: block; }
 .cabinet__side .person { border-top: 0; }
 .cabinet__side .person__name { margin-top: 0; }
 
-.hero__lead { text-align: left; hyphens: manual; -webkit-hyphens: manual; text-wrap: pretty; }
+.hero__lead, .prof__d, .tile__body p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; text-wrap: pretty; }
 
 .lang a { display: inline-block; padding: 10px 8px; margin: -10px -8px; }
 .foot5__contact > a, .foot5__legal a { padding-block: 10px; }
@@ -374,16 +373,13 @@ h2 span { color: #7a8599; display: block; }
 .tile:hover { transform: translateY(-3px); box-shadow: 0 16px 36px rgba(16, 43, 87, .10); }
 .tile__body { padding: 22px 26px 26px; }
 .tile__body h3 { margin: 0 0 10px; text-wrap: balance; }
-.tile__body p { text-align: left; hyphens: manual; -webkit-hyphens: manual; }
 .tile__body em i { transition: transform .2s ease; }
 .tile:hover .tile__body em i { transform: translateX(3px); }
 @media (prefers-reduced-motion: reduce) { .tile, .tile__ph img, .tile__body em i { transition: none; } .tile:hover { transform: none; } .tile:hover .tile__ph img { transform: none; } }
 
 /* international : vrais titres de carte, texte aligné à gauche, pas de zoom au survol */
 .intl__cols h3 { margin: 0 0 14px; color: #fff; font-size: 1.3rem; letter-spacing: -.02em; text-wrap: balance; }
-.intl__cols p { text-align: left; hyphens: manual; -webkit-hyphens: manual; }
 .intl__card:hover .intl__ph img { transform: none; }
-.sec__head p:not(.label), .contact p { text-align: left; hyphens: manual; -webkit-hyphens: manual; }
 </style>
 <script type="application/ld+json" id="rb-schema-main">
 {"@context":"https://schema.org","@graph":[{"@type":"AccountingService","address":{"@type":"PostalAddress","streetAddress":"3 rue Jules Lefebvre","postalCode":"75009","addressLocality":"Paris","addressCountry":"FR"},"name":"Meyvin","email":"contact@meyvin-experts.com","areaServed":{"@type":"Country","name":"France"},"availableLanguage":["fr","en"],"@id":"#accounting-service","description":"Accounting firm in Paris. One partner follows your file: business owners in France and foreign companies setting up here. French or English."},{"@type":"WebSite","@id":"#website","name":"Meyvin","inLanguage":["fr","en"]}]}
@@ -444,11 +440,11 @@ h2 span { color: #7a8599; display: block; }
     <div class="wrap">
       <div class="sec__head"><div><h2>What is your project?</h2></div></div>
       <ul class="prof">
-        <li><a href="company-formation-france.html"><span class="prof__t">Start my business</span><span class="prof__d">Choice of structure, accounting and tax from day one.</span><i aria-hidden="true">→</i></a></li>
-        <li><a href="accountant-for-smes-france.html"><span class="prof__t">Outsource my SME’s accounting</span><span class="prof__d">Accounting, VAT, corporate income tax, payroll and cash.</span><i aria-hidden="true">→</i></a></li>
-        <li><a href="startup-accountant-france.html"><span class="prof__t">Structure and monitor my start-up</span><span class="prof__d">Structure, accounting, payroll, cash and reporting for your investors.</span><i aria-hidden="true">→</i></a></li>
-        <li><a href="international-accountant-france.html"><span class="prof__t">Set up my company in France</span><span class="prof__d">Subsidiary, branch or liaison office: accounting, tax and payroll.</span><i aria-hidden="true">→</i></a></li>
-        <li><a href="us-france-desk.html"><span class="prof__t">Manage my obligations in France and the US</span><span class="prof__d">France with Meyvin, the United States with our partner who holds the US CPA qualification.</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="company-formation-france.html"><span class="prof__t">Start my business</span><span class="prof__d">Choice of structure, formalities, accounting and tax from day one.</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="accountant-for-smes-france.html"><span class="prof__t">Outsource my SME’s accounting</span><span class="prof__d">Accounting, VAT, corporate income tax, payroll and cash, with a regular review of your figures.</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="startup-accountant-france.html"><span class="prof__t">Structure and monitor my start‑up or growing company</span><span class="prof__d">Structure, accounting, payroll, cash and reporting for your investors and banks, at every stage of growth.</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="international-accountant-france.html"><span class="prof__t">Set up my company in France</span><span class="prof__d">Subsidiary, branch or liaison office: accounting, tax, payroll and accounts presented to your parent company.</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="us-france-desk.html"><span class="prof__t">360° support for your obligations between France and the United States</span><span class="prof__d">France with Meyvin, the United States with our partner who holds the US CPA qualification.</span><i aria-hidden="true">→</i></a></li>
       </ul>
     </div>
   </section>
