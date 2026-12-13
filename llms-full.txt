@@ -18,7 +18,7 @@ Premier échange de 30 minutes en visioconférence, sans engagement.
 ### Quel est votre projet ?
 - Créer mon entreprise Choix de la structure, formalités, comptabilité et fiscalité dès le départ. →
 - Confier la comptabilité de ma PME Comptabilité, TVA, impôt sur les sociétés, paie et trésorerie, avec un point régulier sur vos chiffres. →
-- Structurer et suivre ma start‑up ou ma société en croissance Structure, comptabilité, paie, trésorerie et reporting pour vos investisseurs et vos banques, à chaque étape de la croissance. →
+- Structurer et suivre ma start‑up ou ma société en croissance Structure, comptabilité, paie, trésorerie et reporting pour vos investisseurs et vos banques. →
 - Changer d’expert-comptable Lettre de mission, préavis, échanges avec votre ancien cabinet : nous organisons la reprise de votre dossier sans trou dans vos déclarations. →
 - Implanter ma société en France Filiale, succursale ou bureau de liaison : comptabilité, fiscalité, paie et comptes présentés à votre maison mère. →
 - Accompagnement 360° de vos obligations entre la France et les États-Unis La France avec Meyvin, les États-Unis avec notre partenaire titulaire du diplôme américain de CPA. →
@@ -74,10 +74,10 @@ A first 30-minute video call, with no obligation.
 - 03 Connected tools
 - 04 Management and advisory
 
-### What is your project?
+### How can we help your business in France?
 - Start my business Choice of structure, formalities, accounting and tax from day one. →
 - Outsource my SME’s accounting Accounting, VAT, corporate income tax, payroll and cash, with a regular review of your figures. →
-- Structure and monitor my start‑up or growing company Structure, accounting, payroll, cash and reporting for your investors and banks, at every stage of growth. →
+- Plan cash flow and report to investors Structure, accounting, payroll, cash and reporting for your investors and banks. →
 - Switching accountants Engagement letter, notice period, exchanges with your previous firm: we organise the handover of your file so no filing is missed. →
 - Set up my company in France Subsidiary, branch or liaison office: accounting, tax, payroll and accounts presented to your parent company. →
 - 360° support for your obligations between France and the United States France with Meyvin, the United States with our partner who holds the US CPA qualification. →
@@ -286,7 +286,7 @@ Fiabiliser la trésorerie, les prévisions, les indicateurs et les données dema
 Structurer la paie, le reporting, les clôtures et les responsabilités lorsque l’équipe et les flux augmentent.
 Notre accompagnement
 
-### Les missions utiles à chaque étape de votre croissance
+### Les missions qui reviennent le plus souvent chez une start-up
 Au démarrage, nous vous aidons à choisir la structure, à cadrer vos obligations comptables et fiscales et à installer les bons outils, pour partir sur une comptabilité propre dès les premiers mois.
 En phase de croissance, nous renforçons le suivi : trésorerie, marge, budget, reporting et préparation des données financières nécessaires à vos échanges avec investisseurs, banques ou partenaires.
 Paie, fiscalité, juridique annuel et structuration peuvent être coordonnés par le même associé, qui reste votre interlocuteur au fil des étapes.
@@ -1926,7 +1926,7 @@ Description: De l'idée à l'immatriculation, les 5 étapes clés pour lancer vo
 
 
 ## Créer son entreprise en France : les 5 étapes clés
-Juin 2026 5 min de lecture
+1er décembre 2026 Par Benjamin Haziza 5 min de lecture
 Se lancer est une aventure enthousiasmante, mais elle gagne à être structurée. Voici les cinq étapes que nous voyons revenir, projet après projet, chez les entrepreneurs que nous accompagnons.
 
 ### 1. Valider et chiffrer votre projet
@@ -1972,7 +1972,7 @@ Description: Réforme de la facturation électronique en B2B : calendrier, oblig
 
 
 ## Facturation électronique obligatoire : ce qui change pour votre entreprise
-Septembre 2026 6 min de lecture
+3 décembre 2026 Par Rachel Illouz 6 min de lecture
 Depuis le 1er septembre 2026, les entreprises concernées doivent être capables de recevoir des factures électroniques via une plateforme agréée. L’émission est déjà obligatoire pour les grandes entreprises et les ETI ; les PME et micro-entreprises concernées devront émettre au plus tard le 1er septembre 2027.
 
 ### Pourquoi cette réforme ?
@@ -2020,7 +2020,7 @@ Description: Filiale, succursale ou bureau de liaison : comment choisir sa struc
 
 
 ## Filiale, succursale ou bureau de liaison : comment choisir sa structure d'implantation en France
-Mai 2026 5 min de lecture
+30 novembre 2026 Par Rachel Illouz 5 min de lecture
 Lorsqu'une société étrangère souhaite s'implanter en France, la première question à trancher est structurelle : filiale, succursale ou bureau de liaison ? Ce choix conditionne votre fiscalité, votre niveau de responsabilité et la nature des activités que vous pourrez exercer.
 
 ### La filiale : une société de droit français à part entière
@@ -2602,7 +2602,7 @@ Strengthen cash forecasts, KPIs and financial data requested by investors.
 Structure payroll, reporting, closings and responsibilities as teams and volumes grow.
 How we help
 
-### Support that evolves with every stage of growth
+### The assignments start-ups ask us for most often
 At launch, we help you choose the structure, set up your accounting and tax obligations and install the right tools, so that your books are clean from the first months.
 As you grow, we strengthen cash tracking, margins, budgets, reporting and the financial data needed for investors, banks and other stakeholders.
 Payroll, tax, annual legal work and structuring can be coordinated by the same partner, who stays your contact as the company evolves.
@@ -4154,7 +4154,7 @@ Description: From idea to registration: the five key steps to launch your busine
 
 
 ## Starting a business in France: the 5 key steps
-June 2026 5 min read
+1 December 2026 By Benjamin Haziza 5 min read
 Starting out is an exciting adventure, but it benefits from structure. Here are the five steps we see come up, project after project, with the entrepreneurs we support.
 
 ### 1. Validate and cost out your project
@@ -4192,7 +4192,7 @@ Description: France's mandatory B2B e-invoicing reform: timeline, obligations an
 
 
 ## Mandatory e-invoicing: what's changing for your business
-September 2026 6 min read
+3 December 2026 By Rachel Illouz 6 min read
 Since 1 September 2026, affected businesses must be able to receive electronic invoices through an accredited platform. Issuance is already mandatory for large companies and mid-caps; affected SMEs and micro-businesses must issue by 1 September 2027 at the latest.
 
 ### Why this reform?
@@ -4245,7 +4245,7 @@ Description: Subsidiary, branch or liaison office: three options, three differen
 
 
 ## Subsidiary, branch or liaison office: how to choose your setup structure in France
-May 2026 5 min read
+30 November 2026 By Rachel Illouz 5 min read
 When a foreign company wants to establish itself in France, the first question to settle is structural: subsidiary, branch, or liaison office? This choice shapes your taxation, your level of liability, and the type of activities you're allowed to carry out.
 
 ### The subsidiary: a fully-fledged French company
@@ -4283,7 +4283,7 @@ Description: Comment structurer une veille fiscale utile et anticiper l'impact d
 
 
 ## Loi de finances : comment anticiper chaque année les changements fiscaux de votre entreprise
-Octobre 2026 5 min de lecture
+7 décembre 2026 Par Benjamin Haziza 5 min de lecture
 Chaque fin d'année, la loi de finances redessine une partie du paysage fiscal applicable aux entreprises. Plutôt que de découvrir les nouveautés au moment de leur entrée en vigueur, mieux vaut structurer une veille régulière et anticiper leur impact sur votre activité.
 
 ### Pourquoi la loi de finances concerne toutes les entreprises
@@ -4326,7 +4326,7 @@ Description: Taux, plafonds, exonérations, obligations déclaratives : comment 
 
 
 ## Cotisations sociales et paie : comment organiser votre veille réglementaire
-Octobre 2026 5 min de lecture
+9 décembre 2026 Par Benjamin Haziza 5 min de lecture
 Taux de cotisations, plafonds, exonérations, obligations déclaratives : la réglementation sociale évolue en continu, avec des conséquences directes sur votre bulletin de paie et votre masse salariale. Voici comment s'organiser pour ne pas être pris de court.
 
 ### Pourquoi les paramètres de paie changent régulièrement
@@ -4374,7 +4374,7 @@ Description: Flux intragroupe, documentation, reporting au siège : ce qu'une fi
 
 
 ## Reporting international et prix de transfert : ce que les filiales françaises doivent anticiper
-Octobre 2026 6 min de lecture
+11 décembre 2026 Par Rachel Illouz 6 min de lecture
 Pour une filiale française d'un groupe étranger, la conformité fiscale ne s'arrête pas aux frontières nationales. Les transactions avec la maison mère ou les autres entités du groupe, le reporting consolidé et les obligations documentaires liées aux prix de transfert forment un ensemble d'exigences spécifiques, à anticiper dès la structuration de l'implantation.
 
 ### Pourquoi les prix de transfert concernent aussi les PME de groupe
@@ -4417,7 +4417,7 @@ Description: How to build a useful tax watch and anticipate the impact of France
 
 
 ## Finance Law: how to anticipate yearly tax changes for your business
-October 2026 5 min read
+7 December 2026 By Benjamin Haziza 5 min read
 Each year-end, France's annual finance law reshapes part of the tax landscape that applies to businesses. Rather than discovering new rules once they take effect, it pays to set up a regular watch and anticipate their impact on your activity.
 
 ### Why the finance law concerns every business
@@ -4452,7 +4452,7 @@ Description: Contribution rates, caps, exemptions, reporting duties: how to trac
 
 
 ## Payroll and social contributions: how to organise your regulatory watch
-October 2026 5 min read
+9 December 2026 By Benjamin Haziza 5 min read
 Contribution rates, caps, exemptions, reporting obligations: social regulations change continuously, with a direct impact on payslips and your total payroll cost. Here is how to stay organised instead of being caught off guard.
 
 ### Why payroll parameters change regularly
@@ -4492,7 +4492,7 @@ Description: Intragroup flows, documentation, reporting to headquarters: what a 
 
 
 ## International reporting and transfer pricing: what French subsidiaries need to anticipate
-October 2026 6 min read
+11 December 2026 By Rachel Illouz 6 min read
 For a French subsidiary of a foreign group, tax compliance does not stop at national borders. Transactions with the parent company or other group entities, consolidated reporting and transfer-pricing documentation form a specific set of requirements, worth anticipating from the moment the French entity is structured.
 
 ### Why transfer pricing concerns smaller group entities too

@@ -22,7 +22,8 @@ def fix(html):
         v = [float(x) for x in vb.group(1).split()]
         if len(v) < 4 or max(v[2], v[3]) > 64:
             return m.group(0)
-        return '<svg' + a + ' aria-hidden="true" focusable="false">'
+        extra = ' aria-hidden="true"' + ('' if 'focusable=' in a else ' focusable="false"')
+        return '<svg' + a + extra + '>'
     return head + re.sub(r'<svg\b([^>]*)>', sub, body)
 
 n = 0
