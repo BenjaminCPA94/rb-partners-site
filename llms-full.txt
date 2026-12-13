@@ -2,13 +2,14 @@
 
 > Plain-text version of the pages listed in llms.txt, for language models. Each section starts with the page URL. French pages are in French, English pages in English.
 
-## Expert-comptable Paris, start-up & international — Meyvin
+## Expert-comptable à Paris, en français et en anglais — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/
-Description: Cabinet d’expertise comptable à Paris. Un associé suit personnellement votre dossier : dirigeants en France, sociétés étrangères qui s’implantent.
+Description: Expert-comptable à Paris, en français et en anglais. Deux associés suivent personnellement votre dossier : dirigeants en France et sociétés étrangères.
 
 
-## Votre cabinet d’expertise comptable à Paris
-Vous dirigez une entreprise en France ou préparez votre implantation sur le marché français ? Chez Meyvin, l’un des deux associés suit personnellement votre dossier. Vous échangez directement avec lui sur vos comptes, votre fiscalité et vos projets, en français ou en anglais.
+## Votre expert-comptable à Paris , en français et en anglais
+Chez Meyvin, l’associé que vous rencontrez suit ensuite votre dossier. Vous pouvez l’appeler pour préparer une embauche, faire le point sur votre trésorerie ou présenter les comptes de votre filiale à votre siège.
+Premier échange de 30 minutes en visioconférence, sans engagement.
 - 01 Un lien direct avec les associés
 - 02 Un accompagnement FR / EN
 - 03 Des outils connectés
@@ -17,7 +18,8 @@ Vous dirigez une entreprise en France ou préparez votre implantation sur le mar
 ### Quel est votre projet ?
 - Créer mon entreprise Choix de la structure, formalités, comptabilité et fiscalité dès le départ. →
 - Confier la comptabilité de ma PME Comptabilité, TVA, impôt sur les sociétés, paie et trésorerie, avec un point régulier sur vos chiffres. →
-- Structurer et suivre ma start-up ou ma société en croissance Structure, comptabilité, paie, trésorerie et reporting pour vos investisseurs et vos banques, à chaque étape de la croissance. →
+- Structurer et suivre ma start‑up ou ma société en croissance Structure, comptabilité, paie, trésorerie et reporting pour vos investisseurs et vos banques, à chaque étape de la croissance. →
+- Changer d’expert-comptable Lettre de mission, préavis, échanges avec votre ancien cabinet : nous organisons la reprise de votre dossier sans trou dans vos déclarations. →
 - Implanter ma société en France Filiale, succursale ou bureau de liaison : comptabilité, fiscalité, paie et comptes présentés à votre maison mère. →
 - Accompagnement 360° de vos obligations entre la France et les États-Unis La France avec Meyvin, les États-Unis avec notre partenaire titulaire du diplôme américain de CPA. →
 Le cabinet
@@ -59,13 +61,14 @@ Ou écrivez à contact@meyvin-experts.com . Rachel : 06 24 12 67 69 · Benjamin 
 
 ---
 
-## Accountant in Paris: start-ups and international — Meyvin
+## English-speaking accountant in Paris — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/french-accountant-paris.html
-Description: Accounting firm in Paris. One partner follows your file: business owners in France and foreign companies setting up here. French or English.
+Description: Accounting firm in Paris run by two partners, both chartered accountants. Business owners in France and foreign companies, in English or French.
 
 
-## Your accounting firm in Paris
-Do you run a business in France, or are you preparing to set up in the French market? At Meyvin, one of the two partners personally follows your file. You speak directly with that partner about your accounts, your tax and your plans, in French or in English.
+## Your accountant in Paris , in English and French
+At Meyvin, the partner you meet stays your contact afterwards. Call them to prepare a hire, review your cash position, or present your subsidiary’s accounts to your head office.
+A first 30-minute video call, with no obligation.
 - 01 A direct line to the partners
 - 02 French / English support
 - 03 Connected tools
@@ -74,7 +77,8 @@ Do you run a business in France, or are you preparing to set up in the French ma
 ### What is your project?
 - Start my business Choice of structure, formalities, accounting and tax from day one. →
 - Outsource my SME’s accounting Accounting, VAT, corporate income tax, payroll and cash, with a regular review of your figures. →
-- Structure and monitor my start-up or growing company Structure, accounting, payroll, cash and reporting for your investors and banks, at every stage of growth. →
+- Structure and monitor my start‑up or growing company Structure, accounting, payroll, cash and reporting for your investors and banks, at every stage of growth. →
+- Switching accountants Engagement letter, notice period, exchanges with your previous firm: we organise the handover of your file so no filing is missed. →
 - Set up my company in France Subsidiary, branch or liaison office: accounting, tax, payroll and accounts presented to your parent company. →
 - 360° support for your obligations between France and the United States France with Meyvin, the United States with our partner who holds the US CPA qualification. →
 The firm
@@ -314,6 +318,12 @@ Oui. Pennylane peut être intégré à l’organisation comptable et aux circuit
 Pouvez-vous suivre la trésorerie et le runway ?
 Oui, lorsque cette mission fait partie du périmètre. Le niveau de détail est adapté à vos besoins de pilotage.
 
+### Pour aller plus loin
+- DAF externalisé : une direction financière à temps partagé
+- Créer une entreprise en France : les 5 étapes clés
+- Expert-comptable à Paris
+- Simulateur : rémunération du dirigeant
+
 ### Vous souhaitez discuter de votre start-up ?
 Parlez-nous de votre activité, de votre stade de développement et de vos prochaines échéances (levée de fonds, recrutements, clôture). Nous vous proposons un accompagnement adapté.
 
@@ -386,6 +396,12 @@ Oui, selon le périmètre convenu, afin de coordonner les données sociales et c
 Pouvez-vous accompagner une PME avec plusieurs sociétés ?
 Oui. Nous pouvons organiser le suivi par entité et la lecture globale du groupe, selon sa structure.
 
+### Pour aller plus loin
+- DAF externalisé : une direction financière à temps partagé
+- Expert-comptable Pennylane : une comptabilité connectée
+- Expert-comptable à Paris
+- Simulateur : coût d’un salarié
+
 ### Vous souhaitez discuter de votre PME ?
 Parlez-nous de votre activité, de vos outils et de votre cabinet actuel. Nous vous proposons une reprise de dossier claire, avec un calendrier.
 
@@ -441,6 +457,12 @@ Pouvez-vous gérer comptabilité, paie et juridique ?
 Oui, selon le périmètre retenu. L’objectif est d’éviter des circuits séparés lorsque les sujets sont liés.
 Travaillez-vous en anglais ?
 Oui. Les échanges et certains reportings peuvent être organisés en français ou en anglais.
+
+### Pour aller plus loin
+- Fiscalité des entreprises : déclarations, TVA et impôt sur les sociétés
+- Tarifs d’un expert-comptable : ce qui détermine les honoraires
+- Changer d’expert-comptable sans rupture dans vos comptes
+- Implantation en France : filiale, succursale ou bureau de liaison
 
 ### Vous souhaitez discuter de votre projet à Paris ?
 Parlez-nous de votre activité. Un associé vous répond directement avec une proposition claire.
@@ -778,6 +800,9 @@ Do you support a French branch as well as a subsidiary?
 Yes. The accounting and compliance setup depends on the form of French presence and the activities carried out locally, so we first review the intended operating model.
 Can you provide reporting in English?
 Yes. Periodic reporting and communication can be organised in English, with formats adapted to the information expected by headquarters.
+
+### Go further
+- French VAT registration for foreign companies
 Your French market entry
 
 ### Would you like to discuss your set-up in France?
@@ -924,6 +949,11 @@ Idéalement avant le démarrage, afin d’anticiper la structure, les outils, la
 Accompagnez-vous les fondateurs étrangers ?
 Oui. Nous pouvons coordonner la création et le fonctionnement comptable, fiscal et social de la structure française.
 
+### Pour aller plus loin
+- Créer une entreprise en France : les 5 étapes clés
+- Simulateur : quel statut juridique choisir ?
+- Simulateur : cotisations sociales des travailleurs non salariés
+
 ### Vous souhaitez discuter de votre projet de création ?
 Présentez-nous votre activité et votre situation. Nous vous aidons à structurer les premières décisions avant de lancer les formalités.
 
@@ -1054,6 +1084,10 @@ Un accompagnement complet du quotidien aux décisions de gestion.
 #### Implantation en France
 Le point d’entrée local des sociétés et groupes étrangers.
 
+### Pour aller plus loin
+- Fiscalité des entreprises : déclarations, TVA et impôt sur les sociétés
+- Expert-comptable à Paris
+
 ### Vous souhaitez faire le point sur votre comptabilité ?
 Un premier échange de 30 minutes permet de comprendre votre organisation actuelle, vos outils, vos échéances fiscales et, le cas échéant, les attentes de votre maison mère.
 
@@ -1181,6 +1215,11 @@ Comptabilité, fiscalité, paie et pilotage au quotidien.
 #### Comptabilité & reporting
 Des données fiables pour préparer déclarations, clôture et reporting.
 
+### Pour aller plus loin
+- Immatriculation à la TVA française pour une société étrangère
+- Simulateur : impôt sur les sociétés
+- Simulateur : dividendes, PFU ou barème progressif
+
 ### Vous souhaitez faire le point sur votre fiscalité ?
 Un premier échange permet d’identifier vos principales obligations, vos échéances, les flux à surveiller et les éventuels sujets ouverts avant de définir le bon périmètre d’accompagnement.
 
@@ -1307,6 +1346,13 @@ Paie française et obligations sociales pour les groupes étrangers.
 
 #### Expert-comptable start-up
 Paie, recrutements et croissance des équipes.
+
+### Pour aller plus loin
+- Simulateur : salaire brut et net
+- Simulateur : coût d’un salarié
+- Simulateur : activité partielle
+- Simulateur : jours de RTT
+- Simulateur : indemnités kilométriques
 
 ### Vous souhaitez organiser votre paie ?
 Un premier échange permet de passer en revue vos effectifs, votre convention collective, votre organisation actuelle et les événements que vous devez gérer.
@@ -1438,6 +1484,10 @@ Filiale, succursale et organisation locale.
 
 #### Immatriculation TVA
 Immatriculation à la TVA française pour sociétés étrangères.
+
+### Pour aller plus loin
+- Créer une entreprise en France : les 5 étapes clés
+- Simulateur : quel statut juridique choisir ?
 
 ### Vous souhaitez discuter de la création de votre société ?
 Un premier échange permet de comprendre l’activité, les associés, l’organisation du groupe et les formalités à prévoir avant de lancer la création.
@@ -1701,6 +1751,9 @@ Structurer et immatriculer une société française.
 
 #### Social & RH
 Mettre en place la paie et les premiers processus sociaux en France.
+
+### Pour aller plus loin
+- Immatriculation à la TVA française pour une société étrangère
 
 ### Vous souhaitez discuter de votre implantation en France ?
 Présentez-nous votre activité, votre structure actuelle, votre calendrier et les attentes du siège. Nous identifions les étapes à organiser pour rendre l’entité française réellement opérationnelle.
@@ -2061,6 +2114,11 @@ Estimez l'indemnité versée au salarié en cas de placement en activité partie
 ### Estimation
 Hypothèse : indemnité horaire égale à 60 % du taux horaire brut.
 
+### Pour aller plus loin
+- Simulateur : salaire brut et net
+- Simulateur : coût d’un salarié
+- Simulateur : jours de RTT
+
 ### Un besoin de chiffrer précisément votre situation ?
 Nos associés affinent ces estimations en fonction de votre cas réel.
 
@@ -2077,6 +2135,12 @@ Répondez à quelques questions pour obtenir une première orientation sur le st
 ### Votre projet
 
 ### Piste envisageable
+
+### Pour aller plus loin
+- Simulateur : cotisations sociales des travailleurs non salariés
+- Simulateur : impôt sur les sociétés
+- Simulateur : rémunération du dirigeant
+- Création d’entreprise : structure juridique, comptabilité et fiscalité
 
 ### Un besoin de chiffrer précisément votre situation ?
 Nos associés affinent ces estimations en fonction de votre cas réel.
@@ -2096,6 +2160,11 @@ Estimez vos cotisations sociales de travailleur non salarié à partir de votre 
 ### Estimation
 Hypothèse : cotisations sociales de 35 % du revenu. Taux moyen, qui varie selon le statut et le niveau de revenu.
 
+### Pour aller plus loin
+- Simulateur : rémunération du dirigeant
+- Simulateur : dividendes, PFU ou barème progressif
+- Simulateur : quel statut juridique choisir ?
+
 ### Un besoin de chiffrer précisément votre situation ?
 Nos associés affinent ces estimations en fonction de votre cas réel.
 
@@ -2113,6 +2182,11 @@ Calculez le coût total employeur d'une embauche à partir du salaire brut envis
 
 ### Estimation
 Hypothèses : charges patronales de 42 % du brut pour un non-cadre et de 45 % pour un cadre ; charges salariales de 22 % et de 25 %. Taux moyens, sans réduction de cotisations ni impôt sur le revenu.
+
+### Pour aller plus loin
+- Simulateur : salaire brut et net
+- Simulateur : activité partielle
+- Simulateur : jours de RTT
 
 ### Un besoin de chiffrer précisément votre situation ?
 Nos associés affinent ces estimations en fonction de votre cas réel.
@@ -2136,6 +2210,11 @@ Comparez la fiscalité de vos dividendes entre prélèvement forfaitaire unique 
 #### Barème progressif (après abattement de 40 %)
 Hypothèses : prélèvement forfaitaire unique (PFU) de 12,8 % d’impôt et 18,6 % de prélèvements sociaux. Au barème : abattement de 40 %, puis taux marginal choisi, et 18,6 % de prélèvements sociaux.
 
+### Pour aller plus loin
+- Simulateur : rémunération du dirigeant
+- Simulateur : impôt sur les sociétés
+- Simulateur : cotisations sociales des travailleurs non salariés
+
 ### Un besoin de chiffrer précisément votre situation ?
 Nos associés affinent ces estimations en fonction de votre cas réel.
 
@@ -2153,6 +2232,11 @@ Estimez le montant de vos indemnités kilométriques déductibles selon la puiss
 
 ### Estimation
 Hypothèses : barème simplifié par puissance fiscale, de 0,53 € du km pour 3 CV et moins à 0,70 € pour 7 CV et plus (0,60 € pour 4 CV, 0,63 € pour 5 CV, 0,66 € pour 6 CV).
+
+### Pour aller plus loin
+- Simulateur : salaire brut et net
+- Simulateur : coût d’un salarié
+- Simulateur : rémunération du dirigeant
 
 ### Un besoin de chiffrer précisément votre situation ?
 Nos associés affinent ces estimations en fonction de votre cas réel.
@@ -2172,6 +2256,12 @@ Estimez le montant de votre IS en fonction de votre résultat imposable et de vo
 ### Estimation
 Hypothèses : 15 % jusqu’à 42 500 € de résultat pour les sociétés éligibles au taux réduit, puis 25 % ; 25 % dès le premier euro pour les autres. Crédits et réductions d’impôt non pris en compte.
 
+### Pour aller plus loin
+- Simulateur : dividendes, PFU ou barème progressif
+- Simulateur : rémunération du dirigeant
+- Simulateur : quel statut juridique choisir ?
+- Fiscalité des entreprises : déclarations, TVA et impôt sur les sociétés
+
 ### Un besoin de chiffrer précisément votre situation ?
 Nos associés affinent ces estimations en fonction de votre cas réel.
 
@@ -2189,6 +2279,11 @@ Estimez le nombre de jours de RTT générés par un temps de travail hebdomadair
 
 ### Estimation
 Hypothèses : base de 35 heures par semaine. Les heures au-delà, multipliées par le nombre de semaines travaillées, sont converties en jours sur une journée égale à la durée hebdomadaire divisée par 5.
+
+### Pour aller plus loin
+- Simulateur : salaire brut et net
+- Simulateur : coût d’un salarié
+- Simulateur : activité partielle
 
 ### Un besoin de chiffrer précisément votre situation ?
 Nos associés affinent ces estimations en fonction de votre cas réel.
@@ -2212,6 +2307,12 @@ Comparez la rémunération nette perçue selon que vous êtes président de SASU
 #### SARL — Gérant majoritaire (TNS)
 Hypothèses : à coût total égal, la rémunération nette représente 55 % du coût pour un président de SASU et 68 % pour un gérant de SARL non salarié (TNS). Ratios moyens, hors impôt sur le revenu.
 
+### Pour aller plus loin
+- Simulateur : dividendes, PFU ou barème progressif
+- Simulateur : cotisations sociales des travailleurs non salariés
+- Simulateur : impôt sur les sociétés
+- Simulateur : quel statut juridique choisir ?
+
 ### Un besoin de chiffrer précisément votre situation ?
 Nos associés affinent ces estimations en fonction de votre cas réel.
 
@@ -2229,6 +2330,11 @@ Convertissez un salaire brut mensuel en net estimé, et connaissez le coût empl
 
 ### Estimation
 Hypothèses : charges patronales de 42 % du brut pour un non-cadre et de 45 % pour un cadre ; charges salariales de 22 % et de 25 %. Taux moyens, sans réduction de cotisations ni impôt sur le revenu.
+
+### Pour aller plus loin
+- Simulateur : coût d’un salarié
+- Simulateur : jours de RTT
+- Simulateur : activité partielle
 
 ### Un besoin de chiffrer précisément votre situation ?
 Nos associés affinent ces estimations en fonction de votre cas réel.
@@ -2360,6 +2466,12 @@ Cash, reporting, structuration, paie et accompagnement de la croissance.
 #### DAF externalisé
 Reporting, trésorerie et prévisionnels pour piloter l'entreprise sans recruter un DAF à temps plein.
 
+### Pour aller plus loin
+- Fiscalité des entreprises : déclarations, TVA et impôt sur les sociétés
+- Simulateur : rémunération du dirigeant
+- Simulateur : dividendes, PFU ou barème progressif
+- Simulateur : cotisations sociales des travailleurs non salariés
+
 ### Vous souhaitez discuter d’une décision de dirigeant ?
 Un premier échange permet de poser la question, d’identifier les données nécessaires et de déterminer les scénarios à comparer avec vos autres conseils.
 
@@ -2444,6 +2556,12 @@ A digital and collaborative accounting workflow.
 #### Accountant for start-ups
 Cash, reporting, structuring, payroll and growth support.
 
+### Go further
+- Outsourced CFO: part-time financial leadership
+- Pennylane accountant: connected bookkeeping
+- Chartered accountant in Paris
+- Calculator: cost of an employee
+
 ### Would you like to discuss your SME?
 Tell us about your business, your tools and your current firm. We will propose a clear handover with a timeline.
 
@@ -2525,6 +2643,13 @@ Accounting, tax, payroll and management support for businesses operating in Pari
 #### Create a company in France
 Structure, register and launch your French business.
 
+### Go further
+- Outsourced CFO: part-time financial leadership
+- Starting a business in France: the 5 key steps
+- Pennylane accountant: connected bookkeeping
+- Chartered accountant in Paris
+- Calculator: owner-manager’s pay
+
 ### Would you like to discuss your start-up?
 Tell us about your business, your stage of growth and your next deadlines (fundraising, hiring, year-end). We will propose support tailored to your needs.
 
@@ -2593,6 +2718,12 @@ End-to-end support from recurring compliance to management decisions.
 
 #### Setting up in France
 A local point of contact for foreign companies and international groups.
+
+### Go further
+- French business tax: filings, VAT and corporate tax
+- Accountant fees in France: what determines the price
+- Switching accountant in France without a gap in your accounts
+- Setting up in France: subsidiary, branch or liaison office
 
 ### Would you like to discuss your project in Paris?
 Tell us about your business. A partner replies to you directly with a clear proposal.
@@ -2809,6 +2940,12 @@ Cash, reporting, structuring, payroll and growth support.
 #### Outsourced CFO
 Reporting, cash forecasting and fundraising preparation without a full-time finance director.
 
+### Go further
+- French business tax: filings, VAT and corporate tax
+- Calculator: owner-manager’s pay
+- Calculator: dividends, flat tax or progressive scale
+- Calculator: self-employed social contributions
+
 ### Would you like to discuss an owner-manager decision?
 A first conversation frames the question, identifies the information required and determines which scenarios should be compared with your other advisers.
 
@@ -2893,6 +3030,11 @@ Accounting, tax, payroll and management support for businesses operating in Pari
 
 #### Accountant for start-ups
 Cash, reporting, structuring, payroll and growth support.
+
+### Go further
+- Starting a business in France: the 5 key steps
+- Calculator: which legal structure to choose?
+- Calculator: self-employed social contributions
 
 ### Would you like to discuss your set-up in France?
 Tell us about your activity and situation. We help structure the key decisions before formal incorporation starts.
@@ -3150,6 +3292,10 @@ End-to-end support from recurring compliance to management decisions.
 
 #### Setting up in France
 A local point of contact for foreign companies and international groups.
+
+### Go further
+- French business tax: filings, VAT and corporate tax
+- Chartered accountant in Paris
 
 ### Would you like to review your accounting set-up?
 A first 30-minute conversation helps us understand your current setup, tools, French tax deadlines and, where relevant, the reporting requirements of your parent company.
@@ -3415,6 +3561,10 @@ A local point of contact for foreign companies and international groups.
 #### VAT registration
 French VAT registration, returns and fiscal representation for foreign companies.
 
+### Go further
+- Starting a business in France: the 5 key steps
+- Calculator: which legal structure to choose?
+
 ### Would you like to discuss your company formation?
 A first conversation reviews the activity, shareholders, group structure and formalities to address before incorporation begins.
 
@@ -3528,6 +3678,11 @@ What happens if the French tax authorities contact us?
 We organise the available information, review the request within our engagement scope and prepare the required information with you. Disputes or legal matters can be coordinated with a tax lawyer.
 Can you work directly with our finance team or headquarters?
 Yes. We can work with French or foreign finance teams and align reporting with the group calendar.
+
+### Go further
+- French VAT registration for foreign companies
+- Calculator: corporate tax (IS)
+- Calculator: dividends, flat tax or progressive scale
 
 ### Would you like to review your tax set-up?
 A first conversation helps identify your recurring obligations, deadlines, key flows and any open matters before defining the right scope of support.
@@ -3656,6 +3811,13 @@ A local point of contact for foreign companies and international groups.
 #### Accountant for start-ups
 Cash, reporting, structuring, payroll and growth support.
 
+### Go further
+- Calculator: gross to net salary
+- Calculator: cost of an employee
+- Calculator: short-time working
+- Calculator: RTT days off
+- Calculator: mileage allowance
+
 ### Would you like to organise your payroll?
 A first conversation reviews your headcount, collective agreement, current organisation and the employee events you need to manage.
 
@@ -3717,6 +3879,12 @@ Estimate the allowance paid to an employee placed on short-time working.
 ### Estimate
 Assumption: hourly allowance equal to 60 % of the gross hourly rate.
 
+### Go further
+- Calculator: gross to net salary
+- Calculator: cost of an employee
+- Calculator: RTT days off
+- Payroll and social obligations in France
+
 ### Need a precise figure for your situation?
 Our partners can refine these estimates based on your actual case.
 
@@ -3734,6 +3902,12 @@ Answer a few questions to get a first steer on the structure suited to your proj
 
 ### Possible direction
 A simplified regime suited to modest activity, with no need to set up a company from the start. Revenue thresholds need to be watched closely.
+
+### Go further
+- Calculator: self-employed social contributions
+- Calculator: corporate tax (IS)
+- Calculator: owner-manager’s pay
+- Company formation in France: legal structure, accounting and tax
 
 ### Need a precise figure for your situation?
 Our partners can refine these estimates based on your actual case.
@@ -3753,6 +3927,12 @@ Estimate your social contributions as a self-employed manager (majority SARL man
 ### Estimate
 Assumption: social contributions of 35 % of income. Average rate, which varies with status and income level.
 
+### Go further
+- Calculator: owner-manager’s pay
+- Calculator: dividends, flat tax or progressive scale
+- Calculator: which legal structure to choose?
+- Owner-manager advisory: pay, dividends, holding company and cash
+
 ### Need a precise figure for your situation?
 Our partners can refine these estimates based on your actual case.
 
@@ -3770,6 +3950,12 @@ Calculate the total employer cost of a hire based on the planned gross salary.
 
 ### Estimate
 Assumptions: employer contributions of 42 % of gross pay for a non-executive and 45 % for an executive; employee contributions of 22 % and 25 %. Average rates, with no contribution reductions and no income tax.
+
+### Go further
+- Calculator: gross to net salary
+- Calculator: short-time working
+- Calculator: RTT days off
+- Payroll and social obligations in France
 
 ### Need a precise figure for your situation?
 Our partners can refine these estimates based on your actual case.
@@ -3793,6 +3979,12 @@ Compare the taxation of your dividends between the flat tax (31.4%) and the opti
 #### Progressive scale (after 40% allowance)
 Assumptions: flat tax (PFU) of 12.8 % income tax and 18.6 % social levies. Under the progressive scale: 40 % allowance, then the marginal rate chosen, and 18.6 % social levies.
 
+### Go further
+- Calculator: owner-manager’s pay
+- Calculator: corporate tax (IS)
+- Calculator: self-employed social contributions
+- Owner-manager advisory: pay, dividends, holding company and cash
+
 ### Need a precise figure for your situation?
 Our partners can refine these estimates based on your actual case.
 
@@ -3810,6 +4002,12 @@ Estimate your deductible mileage allowance based on your vehicle's tax horsepowe
 
 ### Estimate
 Assumptions: simplified scale by tax horsepower, from €0.53 per km for 3 CV and under to €0.70 for 7 CV and over (€0.60 for 4 CV, €0.63 for 5 CV, €0.66 for 6 CV).
+
+### Go further
+- Calculator: gross to net salary
+- Calculator: cost of an employee
+- Calculator: owner-manager’s pay
+- Payroll and social obligations in France
 
 ### Need a precise figure for your situation?
 Our partners can refine these estimates based on your actual case.
@@ -3829,6 +4027,12 @@ Estimate your corporate tax based on your taxable profit and eligibility for the
 ### Estimate
 Assumptions: 15 % up to €42,500 of profit for companies eligible for the reduced rate, then 25 %; 25 % from the first euro for the others. Tax credits and reductions are not taken into account.
 
+### Go further
+- Calculator: dividends, flat tax or progressive scale
+- Calculator: owner-manager’s pay
+- Calculator: which legal structure to choose?
+- French business tax: filings, VAT and corporate tax
+
 ### Need a precise figure for your situation?
 Our partners can refine these estimates based on your actual case.
 
@@ -3846,6 +4050,12 @@ Estimate the number of RTT days off generated by a weekly working time above 35 
 
 ### Estimate
 Assumptions: a 35 hour base week. Hours above it, multiplied by the number of weeks worked, are converted into days, with a day equal to the weekly hours divided by 5.
+
+### Go further
+- Calculator: gross to net salary
+- Calculator: cost of an employee
+- Calculator: short-time working
+- Payroll and social obligations in France
 
 ### Need a precise figure for your situation?
 Our partners can refine these estimates based on your actual case.
@@ -3869,6 +4079,13 @@ Compare your net take-home pay as a SASU president versus a majority SARL manage
 #### SARL, Majority manager (self-employed)
 Assumptions: for the same total cost, net pay is 55 % of the cost for a SASU president and 68 % for a self-employed (TNS) SARL manager. Average ratios, before income tax.
 
+### Go further
+- Calculator: dividends, flat tax or progressive scale
+- Calculator: self-employed social contributions
+- Calculator: corporate tax (IS)
+- Calculator: which legal structure to choose?
+- Owner-manager advisory: pay, dividends, holding company and cash
+
 ### Need a precise figure for your situation?
 Our partners can refine these estimates based on your actual case.
 
@@ -3886,6 +4103,12 @@ Convert a monthly gross salary into an estimated net amount, and see the associa
 
 ### Estimate
 Assumptions: employer contributions of 42 % of gross pay for a non-executive and 45 % for an executive; employee contributions of 22 % and 25 %. Average rates, with no contribution reductions and no income tax.
+
+### Go further
+- Calculator: cost of an employee
+- Calculator: RTT days off
+- Calculator: short-time working
+- Payroll and social obligations in France
 
 ### Need a precise figure for your situation?
 Our partners can refine these estimates based on your actual case.
@@ -4133,6 +4356,11 @@ The déclaration sociale nominative is the filing the employer sends every month
 How can payroll errors be avoided after a rule change?
 By relying on payroll software that is kept up to date, checking payslips after each parameter change and setting out a calendar of filing deadlines.
 
+### Pour aller plus loin
+- Simulateur : salaire brut et net
+- Simulateur : cotisations sociales des travailleurs non salariés
+- Simulateur : coût d’un salarié
+
 ### Vos paramètres de paie sont-ils à jour ?
 Faisons un point sur votre organisation sociale actuelle et les points de vigilance à anticiper.
 
@@ -4245,6 +4473,11 @@ What is the DSN?
 The déclaration sociale nominative is the filing the employer sends every month from payroll data. It is used to declare contributions and to give the social bodies the information relating to employees.
 How can payroll errors be avoided after a rule change?
 By relying on payroll software that is kept up to date, checking payslips after each parameter change and setting out a calendar of filing deadlines.
+
+### Go further
+- Calculator: gross to net salary
+- Calculator: self-employed social contributions
+- Calculator: cost of an employee
 
 ### Are your payroll parameters up to date?
 Let's review your current social setup and the points to anticipate.
@@ -4364,6 +4597,7 @@ Le suivi de gestion au quotidien.
 
 #### International
 Reporting groupe et filiales étrangères en France.
+- Expert-comptable à Paris
 
 ### Vous souhaitez discuter d’un DAF externalisé ?
 Parlons de votre activité, de votre organisation actuelle et du niveau de pilotage dont vous avez besoin.
@@ -4449,6 +4683,9 @@ Day-to-day management support.
 
 #### International
 Group reporting for foreign subsidiaries in France.
+
+### Go further
+- Chartered accountant in Paris
 
 ### Would you like to discuss an outsourced CFO?
 Tell us about your business, your current setup and the level of financial steering you need.
@@ -5237,6 +5474,9 @@ Non. Meyvin est un cabinet d’expertise comptable à Paris. La partie américai
 Peut-on échanger en anglais ?
 Oui. Les échanges se font en français ou en anglais.
 
+### Pour aller plus loin
+- Implantation en France : filiale, succursale ou bureau de liaison
+
 ### Vous souhaitez discuter d’un projet franco-américain ?
 Un premier échange pour comprendre votre situation, des deux côtés de l’Atlantique.
 
@@ -5328,6 +5568,9 @@ Is Meyvin an American firm?
 No. Meyvin is an accounting firm in Paris. The American side is handled by our partner, a French chartered accountant who holds the US CPA qualification.
 Can we talk in English?
 Yes. Discussions can be held in French or in English.
+
+### Go further
+- Setting up in France: subsidiary, branch or liaison office
 
 ### Would you like to discuss a US–France project?
 A first conversation to understand your situation on both sides of the Atlantic.

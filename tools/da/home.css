@@ -88,8 +88,10 @@ h2 span { color: #7a8599; display: block; }
 .hero h1 { text-wrap: balance; }
 @media (max-width: 480px) { .hero h1 { font-size: 2.15rem; } .hero h1 u { -webkit-box-decoration-break: clone; box-decoration-break: clone; } }
 .hero h1 u { text-decoration: none; background: linear-gradient(var(--accent), var(--accent)) left bottom / 100% 3px no-repeat; padding-bottom: .08em; }
+.hero h1 u { white-space: nowrap; }
 .hero__lead { max-width: 54ch; margin: 0 0 36px; font-size: 1.05rem; line-height: 1.7; color: var(--muted); }
 .hero__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 30px; }
+.hero__note { margin: 22px 0 0; font-size: .86rem; color: rgba(255,255,255,.74); }
 .hero__more { display: inline-flex; align-items: center; gap: 10px; padding: 12px 0 4px; border-bottom: 1px solid rgba(255,255,255,.55); color: #fff; font-size: .9rem; font-weight: 500; transition: border-color .25s ease, color .25s ease; }
 .hero__more i { font-style: normal; transition: transform .3s var(--ease); }
 .hero__more:hover { color: var(--accent-soft); border-color: var(--accent-soft); }

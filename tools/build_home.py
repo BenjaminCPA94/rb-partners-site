@@ -34,17 +34,19 @@ SRC = {'fr': git_show('index.html'), 'en': git_show('french-accountant-paris.htm
 TXT = {
  'Aller au contenu': 'Skip to content', 'Accueil': 'Home',
  # --- accueil (textes v4)
- 'Votre cabinet d’expertise comptable': 'Your accounting firm', 'à Paris': 'in Paris',
- 'Vous dirigez une entreprise en France ou préparez votre implantation sur le marché français ? Chez Meyvin, l’un des deux associés suit personnellement votre dossier. Vous échangez directement avec lui sur vos comptes, votre fiscalité et vos projets, en français ou en anglais.':
-   'Do you run a business in France, or are you preparing to set up in the French market? At Meyvin, one of the two partners personally follows your file. You speak directly with that partner about your accounts, your tax and your plans, in French or in English.',
+ 'Votre expert-comptable': 'Your accountant', 'à Paris': 'in Paris', ', en français et en anglais': ', in English and French',
+ 'Chez Meyvin, l’associé que vous rencontrez suit ensuite votre dossier. Vous pouvez l’appeler pour préparer une embauche, faire le point sur votre trésorerie ou présenter les comptes de votre filiale à votre siège.':
+   'At Meyvin, the partner you meet stays your contact afterwards. Call them to prepare a hire, review your cash position, or present your subsidiary’s accounts to your head office.',
+ 'Premier échange de 30 minutes en visioconférence, sans engagement.': 'A first 30-minute video call, with no obligation.',
  # --- accueil v2 : texte du hero
  'Vous créez ou dirigez une entreprise en France ?': 'Do you start or run a business in France?',
  'suit votre dossier.': 'handles your file.',
  'Vous représentez une société étrangère qui s’implante en France ?': 'Do you represent a foreign company setting up in France?',
  'vous accompagne, en français ou en anglais.': 'supports you, in French or English.',
- 'Découvrir les associés': 'Meet the partners',
+ 'Rencontrer les associés': 'Meet the partners',
  'Quel est votre projet ?': 'What is your project?',
  'Créer mon entreprise': 'Start my business', 'Confier la comptabilité de ma PME': 'Outsource my SME’s accounting', 'Structurer et suivre ma start-up': 'Structure and monitor my start-up',
+ 'Changer d’expert-comptable': 'Switch accountants', 'Lettre de mission, préavis, échanges avec votre ancien cabinet : nous organisons la reprise de votre dossier sans trou dans vos déclarations.': 'Engagement letter, notice period, exchanges with your previous firm: we organise the handover of your file so no filing is missed.',
  'Implanter ma société en France': 'Set up my company in France', 'Gérer mes obligations en France et aux États-Unis': 'Manage my obligations in France and the US',
  'Choix de la structure, comptabilité et fiscalité dès le départ.': 'Choice of structure, accounting and tax from day one.',
  # --- accueil : « Quel est votre projet ? » revu
@@ -89,7 +91,7 @@ TXT = {
  'Facturation électronique': 'E-invoicing', 'Ressources': 'Resources', 'Blog': 'Blog', 'Simulateurs': 'Calculators',
  'Tarifs d’un expert-comptable': 'Accountant fees', 'Changer d’expert-comptable': 'Switching accountants', 'Expert-comptable en ligne': 'Online accountant',
  'Parlons de votre projet': 'Let’s talk about your project','en France': 'in France',
- 'Prendre rendez-vous': 'Book an appointment', 'Un associé.': 'One partner.', 'Pas un numéro de dossier.': 'Not a file number.',
+ 'Prendre rendez-vous': 'Book a call', 'Un associé.': 'One partner.', 'Pas un numéro de dossier.': 'Not a file number.',
  'Ancrés à Paris. Ouverts sur le monde.': 'Rooted in Paris. Open to the world.',
  'Un lien direct avec les associés': 'A direct line to the partners', 'Un accompagnement FR / EN': 'French / English support',
  'Des outils connectés': 'Connected tools', 'Pilotage et conseil': 'Management and advisory',
