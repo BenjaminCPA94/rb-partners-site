@@ -224,7 +224,7 @@ const RB_TRANSLATIONS = {
     'blog.note_label': 'Point de vigilance',
 
     'blog.facturation.category': 'Fiscalité',
-    'blog.facturation.date': 'Septembre 2026',
+    'blog.facturation.date': '3 décembre 2026',
     'blog.facturation.readtime': '6 min de lecture',
     'blog.facturation.title': 'Facturation électronique obligatoire&nbsp;: ce qui change pour votre entreprise',
     'blog.facturation.excerpt': 'Réforme de la facturation électronique en B2B&nbsp;: calendrier, obligations et comment vous y préparer.',
@@ -247,7 +247,7 @@ const RB_TRANSLATIONS = {
     'blog.facturation.cta_text': 'Nous vous aidons à comprendre votre calendrier et à préparer votre entreprise.',
 
     'blog.creation.category': "Création d'entreprise",
-    'blog.creation.date': 'Juin 2026',
+    'blog.creation.date': '1er décembre 2026',
     'blog.creation.readtime': '5 min de lecture',
     'blog.creation.title': 'Créer son entreprise en France&nbsp;: les 5 étapes clés',
     'blog.creation.excerpt': "De l'idée à l'immatriculation, le parcours pour lancer votre activité en toute sérénité.",
@@ -267,7 +267,7 @@ const RB_TRANSLATIONS = {
     'blog.creation.cta_text': 'Parlons-en avant que vous ne posiez la première pierre administrative.',
 
     'blog.financeLaw.category': 'Fiscalité',
-    'blog.financeLaw.date': 'Octobre 2026',
+    'blog.financeLaw.date': '7 décembre 2026',
     'blog.financeLaw.readtime': '5 min de lecture',
     'blog.financeLaw.title': 'Loi de finances\u00a0: comment anticiper chaque ann\u00e9e les changements fiscaux de votre entreprise',
     'blog.financeLaw.excerpt': "Chaque loi de finances fait \u00e9voluer la fiscalit\u00e9 des entreprises. Comment structurer une veille utile plut\u00f4t que de d\u00e9couvrir les changements a posteriori.",
@@ -285,7 +285,7 @@ const RB_TRANSLATIONS = {
     'blog.financeLaw.cta_text': "Parlons de votre situation et de ce qui s'applique r\u00e9ellement \u00e0 votre entreprise.",
 
     'blog.payrollWatch.category': 'Social',
-    'blog.payrollWatch.date': 'Octobre 2026',
+    'blog.payrollWatch.date': '9 décembre 2026',
     'blog.payrollWatch.readtime': '5 min de lecture',
     'blog.payrollWatch.title': 'Cotisations sociales et paie\u00a0: comment organiser votre veille r\u00e9glementaire',
     'blog.payrollWatch.excerpt': "Taux, plafonds, exon\u00e9rations, obligations d\u00e9claratives\u00a0: comment suivre les \u00e9volutions sociales sans perdre le fil.",
@@ -303,7 +303,7 @@ const RB_TRANSLATIONS = {
     'blog.payrollWatch.cta_text': "Faisons un point sur votre organisation sociale actuelle et les points de vigilance \u00e0 anticiper.",
 
     'blog.transferPricing.category': 'International',
-    'blog.transferPricing.date': 'Octobre 2026',
+    'blog.transferPricing.date': '11 décembre 2026',
     'blog.transferPricing.readtime': '6 min de lecture',
     'blog.transferPricing.title': 'Reporting international et prix de transfert\u00a0: ce que les filiales fran\u00e7aises doivent anticiper',
     'blog.transferPricing.excerpt': "Flux intragroupe, documentation, reporting au si\u00e8ge\u00a0: ce qu'une filiale fran\u00e7aise doit anticiper d\u00e8s sa structuration.",
@@ -321,7 +321,7 @@ const RB_TRANSLATIONS = {
     'blog.transferPricing.cta_text': "Pr\u00e9sentez-nous votre organisation intragroupe et vos obligations de reporting.",
 
     'blog.implantation.category': 'International',
-    'blog.implantation.date': 'Mai 2026',
+    'blog.implantation.date': '30 novembre 2026',
     'blog.implantation.readtime': '5 min de lecture',
     'blog.implantation.title': 'Filiale, succursale ou bureau de liaison&nbsp;: comment choisir sa structure d’implantation en France',
     'blog.implantation.excerpt': "Trois options, trois régimes très différents. Un panorama pour les sociétés étrangères qui préparent leur arrivée en France.",
@@ -725,7 +725,7 @@ const RB_TRANSLATIONS = {
     'blog.note_label': 'Please note',
 
     'blog.facturation.category': 'Tax',
-    'blog.facturation.date': 'September 2026',
+    'blog.facturation.date': '3 December 2026',
     'blog.facturation.readtime': '6 min read',
     'blog.facturation.title': "Mandatory e-invoicing&nbsp;: what's changing for your business",
     'blog.facturation.excerpt': "France's B2B e-invoicing reform&nbsp;: timeline, obligations, and how to prepare.",
@@ -748,7 +748,7 @@ const RB_TRANSLATIONS = {
     'blog.facturation.cta_text': "We'll help you understand your timeline and prepare your business.",
 
     'blog.creation.category': 'Company Formation',
-    'blog.creation.date': 'June 2026',
+    'blog.creation.date': '1 December 2026',
     'blog.creation.readtime': '5 min read',
     'blog.creation.title': 'Starting a business in France&nbsp;: the 5 key steps',
     'blog.creation.excerpt': 'From idea to registration, the path to launching your business with confidence.',
@@ -768,7 +768,7 @@ const RB_TRANSLATIONS = {
     'blog.creation.cta_text': "Let's talk before you take the first administrative step.",
 
     'blog.financeLaw.category': 'Tax',
-    'blog.financeLaw.date': 'October 2026',
+    'blog.financeLaw.date': '7 December 2026',
     'blog.financeLaw.readtime': '5 min read',
     'blog.financeLaw.title': 'Finance Law: how to anticipate yearly tax changes for your business',
     'blog.financeLaw.excerpt': "Every finance law reshapes business taxation. How to build a useful watch instead of discovering changes after the fact.",
@@ -786,7 +786,7 @@ const RB_TRANSLATIONS = {
     'blog.financeLaw.cta_text': "Let's talk about your situation and what actually applies to your business.",
 
     'blog.payrollWatch.category': 'Social & HR',
-    'blog.payrollWatch.date': 'October 2026',
+    'blog.payrollWatch.date': '9 December 2026',
     'blog.payrollWatch.readtime': '5 min read',
     'blog.payrollWatch.title': 'Payroll and social contributions: how to organise your regulatory watch',
     'blog.payrollWatch.excerpt': "Rates, caps, exemptions, reporting duties: how to track social changes without losing the thread.",
@@ -804,7 +804,7 @@ const RB_TRANSLATIONS = {
     'blog.payrollWatch.cta_text': "Let's review your current social setup and the points to anticipate.",
 
     'blog.transferPricing.category': 'International',
-    'blog.transferPricing.date': 'October 2026',
+    'blog.transferPricing.date': '11 December 2026',
     'blog.transferPricing.readtime': '6 min read',
     'blog.transferPricing.title': 'International reporting and transfer pricing: what French subsidiaries need to anticipate',
     'blog.transferPricing.excerpt': "Intragroup flows, documentation, reporting to headquarters: what a French subsidiary should anticipate from day one.",
@@ -822,7 +822,7 @@ const RB_TRANSLATIONS = {
     'blog.transferPricing.cta_text': "Let's talk about your intragroup organisation and your reporting obligations.",
 
     'blog.implantation.category': 'International',
-    'blog.implantation.date': 'May 2026',
+    'blog.implantation.date': '30 November 2026',
     'blog.implantation.readtime': '5 min read',
     'blog.implantation.title': 'Subsidiary, branch or liaison office&nbsp;: how to choose your setup structure in France',
     'blog.implantation.excerpt': 'Three options, three very different regimes. An overview for foreign companies preparing to enter the French market.',
