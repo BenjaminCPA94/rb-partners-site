@@ -1,0 +1,51 @@
+---
+name: meyvin-site
+description: Règles de rédaction, de design, de référencement et de publication du site Meyvin (cabinet d'expertise comptable à Paris, GitHub Pages, pages FR/EN). À charger avant toute modification de texte, de mise en page, de métadonnées ou de déploiement dans ce dépôt.
+---
+
+# Site Meyvin : règles du projet
+
+## Qui est Meyvin
+- Cabinet d'expertise comptable indépendant à Paris, fondé par **Rachel Illouz** (sociétés étrangères et groupes internationaux, implantation en France) et **Benjamin Haziza** (entrepreneurs et dirigeants en France : TPE, PME, start-up, professions libérales).
+- Atout principal : le visiteur échange directement avec l'associé qui suit son dossier.
+- Les missions américaines ne sont **pas** assurées par Meyvin : elles sont confiées à un partenaire titulaire du diplôme américain de CPA. Ne jamais attribuer ce titre à Rachel, à Benjamin ou au cabinet. Ne jamais dire que le cabinet est commissaire aux comptes.
+- Adresses : siège (Ordre) 2 quai Pierre Brossolette, 94340 Joinville-le-Pont. Présence à Paris : 3 rue Jules Lefebvre, 75009. Les deux apparaissent dans le pied de page, les données structurées, les mentions légales et la page des associés.
+
+## Ce qu'on n'invente jamais
+Témoignages, avis, clients, chiffres commerciaux, tarifs et honoraires, diplômes, certifications, distinctions, références, photos d'équipe fabriquées. Pas de générateur d'image. Ne pas toucher aux visages ni aux portraits des associés. Si une information manque, la signaler dans `tools/docs/05-statut-des-demandes.md` au lieu de la deviner.
+
+## Ton et rédaction
+- Un expert-comptable qui explique son travail à un dirigeant : phrases courtes, précises, naturelles. Un exemple concret vaut mieux qu'un adjectif.
+- Éviter le mot « client » pour décrire la relation avec le cabinet (préférer « dirigeants », « entreprises », « vous »).
+- À ne pas écrire : accompagnement sur mesure, partenaire de confiance, partenaire de votre réussite, approche personnalisée, au cœur de vos enjeux, solutions innovantes, expertise reconnue, bien plus qu'un expert-comptable, à chaque étape de votre croissance, libérez votre potentiel, concentrez-vous sur l'essentiel, naviguer dans la complexité, solutions adaptées à vos besoins, « que vous soyez d'ici ou d'ailleurs », « pôle franco-franco ».
+- Exception voulue par les associés : l'entrée « Accompagnement 360° de vos obligations entre la France et les États-Unis » de la liste « Quel est votre projet ? » sur l'accueil.
+- Typographie française : espace insécable avant `? : ; !` et dans les nombres ; guillemets « » ; apostrophe typographique. Lancer `python3 tools/frtypo.py` après toute génération.
+- Anglais : idiomatique, pas de calque. « Remains your main point of contact », pas « follows your file ».
+
+## Design
+- Identité conservée : logo et monogramme M, bleu marine `#102b57`, bleu accent `#2856d8`, bleu clair `#c5dcff`, blanc, polices du site, portraits des associés. Pas de nouvelle teinte.
+- Éviter : cartes toutes identiques, pictogrammes génériques, dégradés, effets lumineux, badges décoratifs, numéros 01/02/03, animations systématiques, photos de banque d'images qui ne servent qu'à meubler.
+- Le texte courant est **justifié** (voulu par les associés) : le script `js/da-layout.js` ajoute la classe `is-justify`. Les titres, les questions de FAQ et les rangées de liens restent alignés à gauche.
+- Animations discrètes, désactivées si `prefers-reduced-motion`.
+
+## Organisation du code
+- Pages statiques FR/EN jumelles (hreflang). L'accueil (`index.html`, `french-accountant-paris.html`) et la page des associés sont **générés** : modifier `tools/build_home.py`, `tools/da/home.body.tpl`, `tools/da/home.css`, `tools/build_associes_main.py`, jamais les HTML à la main.
+- Après une génération : `python3 tools/add_photos.py`, `python3 tools/frtypo.py`, `python3 tools/a11y_svg.py`, `python3 tools/build_assets.py` (assemble `css/site.css`, nouveau `?v=`), `python3 tools/build_llms_full.py`.
+- Les pages de service portent un bloc `window.RB_SEO_PAGE` dont le texte est appliqué au chargement : garder ce bloc et le HTML statique synchronisés.
+- Le dossier `tools/` n'est pas publié. Le dossier `.claude/` non plus (exclu du déploiement).
+
+## Référencement
+- Une page = un titre, une description, un H1 uniques. Canonique, hreflang réciproque FR/EN, `x-default`.
+- Conserver les URL existantes. Pas de changement de domaine ni de DNS sans accord des associés (le domaine `meyvin-experts.com` est à la main des associés).
+- Données structurées : une entité `AccountingService` (`#organization`) + les deux `Person`, reprises sur toutes les pages ; `BlogPosting` sur les articles avec date et auteur.
+- Plan de mots-clés, calendrier éditorial et plan 90 jours : `tools/docs/01` à `03`.
+
+## Vérifier avant de proposer la mise en ligne
+1. Rendu des 91 pages en 1440 et 390 px : 0 erreur JS, 0 débordement, 0 image cassée.
+2. Liens internes, ancres, réciprocité FR/EN.
+3. Données structurées valides.
+4. Liens de rendez-vous nominatifs de Rachel et de Benjamin ouverts sur le bon calendrier.
+5. Ne pas lancer de serveur local si le système le refuse : ouvrir les fichiers en `file://` avec Playwright.
+
+## Publication
+Travailler sur une branche. **La mise en ligne est décidée par les associés.** Après fusion dans `main`, le déploiement GitHub Pages peut demander un déclenchement manuel (`workflow_dispatch` de `deploy-pages.yml`). Aucun outil de mesure d'audience ni de suivi ne s'installe sans validation (consentement, choix de l'outil).

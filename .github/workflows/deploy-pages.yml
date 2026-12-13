@@ -33,7 +33,7 @@ jobs:
         run: |
           mkdir _site
           tar -cf - \
-            --exclude='./.git' --exclude='./.github' --exclude='./_site' \
+            --exclude='./.git' --exclude='./.github' --exclude='./.claude' --exclude='./_site' \
             --exclude='./tools' \
             --exclude='./SEO-GEO-AUDIT.md' --exclude='./README.md' \
             --exclude='./logos.html' --exclude='./proposition-interactive.html' \

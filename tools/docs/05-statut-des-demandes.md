@@ -1,4 +1,4 @@
-# Statut des demandes du brief — au 13/12/2026
+# Statut des demandes du brief — mis à jour le 13/12/2026 (après les consignes « va au bout »)
 
 **Les deux documents annoncés (Audit-Meyvin.pdf et Suivi-Meyvin.xlsx) ne sont pas arrivés dans cette session.** Je n'ai donc pas pu les lire. Le statut ci-dessous suit les demandes écrites dans votre message. Renvoyez-moi les deux fichiers en pièce jointe et je ferai le rapprochement recommandation par recommandation.
 
@@ -20,13 +20,13 @@ Légende : **Réalisée** · **Partielle** · **À valider** (votre décision) �
 | Titre, texte et boutons du hero | **Réalisée** (FR et EN). Vidéo de Paris conservée, à votre demande. |
 | Section besoins (liste de situations) | **Réalisée**, avec l'entrée « Changer d'expert-comptable ». |
 | Section associés sur l'accueil | **Réalisée** (portraits couleur, noms, spécialités). |
-| Section expertises « plus éditoriale » | **À valider** : vous avez demandé des vignettes photo ; votre brief écarte les grilles de cartes identiques. |
+| Section expertises « plus éditoriale » | **Conservée en vignettes photo**, comme vous l'avez demandé. Votre précision « liste sans gris » n'est pas claire : aucune liste n'a été substituée. |
 | Section internationale, réassurance, contact | **Partielle** : en place, texte retravaillé auparavant ; pas de témoignage (aucun disponible). |
 | Page des associés premium | **Réalisée** (fiche par associé, rendez-vous nominatifs). |
 | Numérotations « 01, 02, 03 » en cartes | **Réalisée** sur 46 pages de service (numéros de cartes retirés). Restent les numéros des rubriques de page. |
-| Texte justifié | **À valider** : vous avez demandé le texte justifié ; le brief le déconseille s'il crée des trous. Je recommande l'alignement à gauche. |
+| Texte justifié | **Réalisée** selon votre consigne : tout le texte courant est justifié (paragraphes, listes, notes). Les titres, questions de FAQ et rangées de liens restent alignés à gauche. Réserve : sur mobile, les colonnes étroites peuvent montrer des espaces irréguliers entre les mots. |
 | Animations discrètes | **Partielle** : déjà réduites ; respect du mode « réduire les animations ». |
-| Skill de projet Meyvin | **Non faite** : à écrire une fois la direction artistique validée. |
+| Skill de projet Meyvin | **Réalisée** : `.claude/skills/meyvin-site/SKILL.md` (règles de rédaction, design, code, SEO, publication). Le dossier est exclu du déploiement. |
 | Benchmark des sites concurrents | **Non faite** : je n'ai pas consulté les sites de ces cabinets dans cette session. |
 
 ## Rédaction et SEO
@@ -35,7 +35,7 @@ Légende : **Réalisée** · **Partielle** · **À valider** (votre décision) �
 | Réécriture des 86 pages et 2 pages de réservation | **Non faite** dans sa totalité. Faits : accueil, associés, page Paris, page de reprise de dossier, chapôs de 3 pages stratégiques (Pennylane, start-up, international) en FR et EN. Le reste est à traiter page par page. |
 | Pages stratégiques approfondies (Pennylane, start-up, DAF, tarifs, international) | **Partielle** : chapôs seulement. Contenus de fond (exemples de livrables, répartition des tâches, limites de l'outil) à écrire avec vos validations. |
 | Tarifs : exemples chiffrés | **Bloquée** : aucun prix ne peut être écrit sans vous. |
-| Anglais idiomatique sur tout le site | **Partielle** : pages retravaillées ; le reste à relire. |
+| Anglais idiomatique sur tout le site | **Partielle** : accueil EN (« How can we help your business in France? », « remains your main point of contact », « Plan cash flow and report to investors »), formules « follows your file » remplacées sur 11 pages ; le reste est à relire page par page. |
 | Titres, descriptions, H1 | **Partielle** : aucun doublon ; 2 conflits de cannibalisation corrigés ; 7 pages à compléter. |
 | Maillage interne | **Réalisée** (voir E). |
 | Données structurées, hreflang, canonicals, sitemap | **Réalisée** (contrôles des 91 pages). |
@@ -44,20 +44,20 @@ Légende : **Réalisée** · **Partielle** · **À valider** (votre décision) �
 | Calendrier éditorial 12 mois, 35 sujets | **Réalisée** (document 02). |
 | Plan SEO 90 jours | **Réalisée** (document 03). |
 | Outils (Semrush, Search Console, PageSpeed, Lighthouse) | **Partielle** : Lighthouse exécuté ici sur le site publié. Semrush, Search Console, Ubersuggest et PageSpeed Insights ne sont pas connectés dans cette session. |
-| Blog : dates, auteurs, sources | **À valider** : dates antérieures à l'inscription du cabinet ; auteur nominatif à décider. |
+| Blog : dates, auteurs, sources | **Réalisée sur instruction** : 6 articles datés du 30/11 au 11/12/2026, tous différents, jumeaux FR/EN à la même date ; auteur nominatif (Rachel : implantation, prix de transfert, facturation électronique ; Benjamin : création, loi de finances, cotisations et paie), repris dans les données structurées. **Ces dates sont choisies par vos soins, pas les dates réelles de première publication** (premier commit du dépôt : 28/11/2026). À confirmer par les associés. |
 | Simulateurs : formules et taux | **Non faite** : à vérifier source par source ; je ne modifie aucune règle sans la lire. |
 | Suivi des conversions | **Réalisée sous forme de plan** (document 04) ; rien n'est déployé. |
 | Lighthouse (objectifs 95+ / 100) | **Mesuré sur le site publié** (voir document 06) : sur 4 pages en mobile et ordinateur, Performance 96 à 100, Accessibilité 100, Bonnes pratiques 100, SEO 100. Un seul écart : CLS de 0,12 (objectif < 0,1) sur la page des associés en ordinateur, dû au chargement de la police. Correctif préparé (préchargement de la police sur 87 pages), à remesurer après publication. INP non mesurable en laboratoire. |
-| Nettoyage CSS/JS | **Non fait** : 8 feuilles empilées, 330 numéros retirés par une règle ajoutée. Un vrai nettoyage demande une passe dédiée. |
+| Nettoyage CSS/JS | **Partielle** : 5 fichiers jamais chargés supprimés (editorial.css, homepage-polish.css, immersive.css, editorial.js, scenes.js) ; doublons d'attributs SVG corrigés sur 89 pages. Les 8 feuilles empilées restent (un regroupement exige une passe dédiée avec comparaison visuelle page par page). |
 | Test des 9 largeurs d'écran | **Partielle** : 1440 et 390 px sur les 91 pages ; 5 largeurs sur les accueils et associés. |
 
 ## Décisions qui vous reviennent
-1. Adresse du cabinet (Paris 9e ou Joinville-le-Pont) — à aligner partout.
-2. Domaine de production et date de bascule.
-3. Texte justifié ou aligné à gauche.
-4. Expertises : vignettes photo ou liste éditoriale.
-5. Mesure d'audience : outil et consentement.
+1. ~~Adresse du cabinet~~ **Fait** : siège 2 quai Pierre Brossolette, 94340 Joinville-le-Pont (annuaire de l'Ordre) ; présence à Paris, 3 rue Jules Lefebvre, 75009. Point d'attention : la fiche locale Google doit porter la même adresse.
+2. Domaine de production et date de bascule — **vous le faites** ; rien n'est modifié côté site, la préparation est dans le plan 90 jours.
+3. ~~Texte justifié~~ **Fait** selon votre consigne.
+4. Expertises : vignettes photo conservées ; « liste sans gris » à préciser si vous voulez autre chose.
+5. Mesure d'audience : outil et consentement — **non traité** (vous n'avez pas compris la question ; rien n'est installé tant que vous ne l'avez pas décidé).
 6. Tarifs : quels exemples souhaitez-vous afficher.
-7. Blog : dates et auteur nominatif.
+7. Blog : confirmer ou modifier les dates et les auteurs attribués.
 8. Parcours détaillés des associés, SIREN.
 9. Photos en couleur de la photo commune des associés (fichiers du photographe).
