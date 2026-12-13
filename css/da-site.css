@@ -671,3 +671,6 @@ html .mission-question-card > span:first-child { display: none !important; }
 html .mission-page .mission-question-card,
 html .mission-question-card { padding: 22px 26px !important; min-height: 0 !important; }
 html .seo-point, html .seo-depth-card { min-height: 0 !important; }
+
+/* Texte justifié : notes courtes qui ne passent pas par le script de mise en forme. */
+html body .hero p.hero__note { text-align: justify !important; text-justify: inter-word; hyphens: auto !important; -webkit-hyphens: auto !important; }
