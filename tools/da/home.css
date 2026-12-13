@@ -189,8 +189,9 @@ h2 span { color: #7a8599; display: block; }
 .foot5__social { display: flex; gap: 10px; margin-top: 22px; }
 .foot5__social a { display: grid; place-items: center; width: 38px; height: 38px; border: 1px solid rgba(255,255,255,.28); color: #fff; }
 .foot5__social a:hover { background: rgba(255,255,255,.12); text-decoration: none; }
-.foot5__ordre { display: inline-flex; align-items: center; min-height: 44px; margin-top: 12px; line-height: 0; }
-.foot5__ordre img { display: block; width: 171px; max-width: 100%; height: auto; }
+.foot5__brand a.foot5__ordre { display: inline-flex; flex-direction: column; align-items: flex-end; margin-top: 16px; padding: 11px 16px; border: 1px solid rgba(255,255,255,.28); color: #fff; font-size: .72rem; font-weight: 700; letter-spacing: .05em; line-height: 1.25; text-transform: uppercase; text-decoration: none; }
+.foot5__brand a.foot5__ordre:hover { background: rgba(255,255,255,.12); text-decoration: none; }
+.foot5__ordre span { display: block; }
 .foot5__contact { min-width: 300px; }
 .foot5__contact > a { display: block; padding: 5px 0; font-size: .95rem; }
 .foot5__line { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; padding: 5px 0; font-size: .95rem; }
