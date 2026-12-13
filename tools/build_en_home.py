@@ -80,7 +80,7 @@ T = {
  "Conformité française":"French compliance", "Reporting groupe":"Group reporting", "Découvrir l'implantation en France":"Explore our France market-entry services",
  "MAISON MÈRE":"HEAD OFFICE", "TVA &amp; fiscalité":"VAT &amp; tax",
  "Deux associés, des expertises complémentaires.":"Two partners, complementary expertise.",
- "Vous échangez directement avec l'associé qui suit votre dossier, en français ou en anglais.":"You speak directly with the partner handling your file, in French or in English.",
+ "Vous échangez directement avec l'associé qui suit votre dossier, en français ou en anglais.":"You speak directly with the partner in charge of your business, in French or in English.",
  "Associée · Expert-comptable":"Partner · Chartered Accountant", "Associé · Expert-comptable":"Partner · Chartered Accountant",
  "International et implantation en France : création de filiales, obligations locales et reporting vers la maison mère.":"International and setting up in France: subsidiary formation, local obligations and reporting to head office.",
  "Start-up, entrepreneurs et indépendants : comptabilité, fiscalité, financement et structuration.":"Start-ups, entrepreneurs and independent professionals: accounting, tax, financing and structuring.",

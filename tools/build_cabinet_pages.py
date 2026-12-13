@@ -94,7 +94,7 @@ TX = {
   p_title='The partners: Rachel Illouz and Benjamin Haziza — Meyvin',
   p_desc='Rachel Illouz (international, France market entry) and Benjamin Haziza (start-ups, entrepreneurs, independents): the two partners of Meyvin, a Paris accounting firm.',
   p_eyebrow='The firm', p_h1='Two partners, complementary expertise.',
-  p_lead='You deal directly with the partner who follows your file, in French or in English.',
+  p_lead='You deal directly with the partner who remains your main point of contact, in French or in English.',
   a_title='Our approach: from creation to setting up in France — Meyvin',
   a_desc='Four steps, one firm: set up your company, keep your books, steer with reliable numbers and land in France. How we work.',
   a_eyebrow='The firm', a_h1='Our approach: from company creation to setting up in France.',
@@ -105,7 +105,7 @@ TX = {
   m_rows=[('I am starting or growing my business','benjamin'),('Self-employed or liberal profession','benjamin'),('Foreign company setting up in France','rachel'),('French subsidiary of a group','rachel')],
   m_out='Your contact: ', m_out_f='Your contact: ', see='See profile',
   pts_eyebrow='How we work', pts_h2='What you can expect from the firm',
-  pts=[('Two partners, one point of contact','You deal directly with the partner who follows your file.'),
+  pts=[('Two partners, one point of contact','You deal directly with the partner who remains your main point of contact.'),
        ('French and English','Our international support is designed to make exchanges easier with foreign teams and head offices.'),
        ('Connected tools','Accounting, VAT, payroll and filings are kept up to date throughout the year on connected tools (Pennylane, Silae).')],
   steps_link='Discover',
@@ -130,7 +130,7 @@ TX = {
   c_h3='Meet us', c_p='A first 30-minute conversation, free of obligation, with one of the two partners.',
   c_city='3 rue Jules Lefebvre, 75009 Paris', c_mail='Email', c_phone='Phone',
   role_f='Partner · Chartered accountant', photo_alt='Portrait of', role_m='Partner · Chartered accountant', f_title='Title', f_title_v='Chartered accountant registered with the Ordre des experts-comptables', f_lang='Languages', f_lang_v='French, English', team_alt='Rachel Illouz and Benjamin Haziza, partners of Meyvin',
-  hero_promise='You deal <b>directly</b> with the partner who follows your file, in <b>French or in English</b>.'),
+  hero_promise='You deal <b>directly</b> with the partner who remains your main point of contact, in <b>French or in English</b>.'),
 }
 TITLES = {'fr': ['Création de société', 'Comptabilité au fil de l’eau', 'Tableau de bord', 'Implantation en France'],
           'en': ['Company formation', 'Day-to-day bookkeeping', 'Dashboard', 'Setting up in France']}

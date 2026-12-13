@@ -239,7 +239,7 @@ PAGES = {
       ("Branch", "An establishment of the foreign company in France, without a separate legal personality. The foreign company remains directly liable, and French obligations apply to the establishment.", "No separate company", None, None),
       ("Subsidiary", "A separate French company, owned by the foreign company, with its own accounts, its own manager and its own obligations. It is the most common choice for a lasting activity.", "French company", None, None)]),
    ('whys', 'What your head office receives', "A contact in France, accounts that make sense at head office.",
-     [("An identified contact", "A partner follows your file over time: you know who to call."),
+     [("An identified contact", "The same partner stays on your business over time: you know who to call."),
       ("Accounts under French rules", "Compliant bookkeeping and filings, with reporting presented in English."),
       ("A clear local calendar", "VAT, corporate income tax, payroll, social filings: deadlines are communicated in advance."),
       ("A pace that fits the group", "Closings, monthly or quarterly reporting, answers to the group’s auditors.")]),
