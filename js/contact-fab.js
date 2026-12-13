@@ -7,10 +7,10 @@
   const lang = () => ((window.rbI18n?.getLang?.() || document.documentElement.lang || 'fr') === 'en' ? 'en' : 'fr');
 
   const PEOPLE = [
-    { id: 'rachel', name: 'Rachel Illouz', tel: '+33624126769', shown: '06 24 12 67 69', photo: 'assets/rachel-rb.jpg',
+    { id: 'rachel', name: 'Rachel Illouz', tel: '+33624126769', shown: '06 24 12 67 69', photo: 'assets/team/rachel-240.jpg',
       role: { fr: 'International & implantation en France', en: 'International & setting up in France' },
       hello: { fr: 'Bonjour Rachel, je vous contacte depuis le site Meyvin.', en: 'Hello Rachel, I am contacting you from the Meyvin website.' } },
-    { id: 'benjamin', name: 'Benjamin Haziza', tel: '+33761534670', shown: '07 61 53 46 70', photo: 'assets/benjamin-rb.jpg',
+    { id: 'benjamin', name: 'Benjamin Haziza', tel: '+33761534670', shown: '07 61 53 46 70', photo: 'assets/team/benjamin-240.jpg',
       role: { fr: 'Start-up, entrepreneurs & indépendants', en: 'Start-ups, entrepreneurs & independent professionals' },
       hello: { fr: 'Bonjour Benjamin, je vous contacte depuis le site Meyvin.', en: 'Hello Benjamin, I am contacting you from the Meyvin website.' } },
   ];

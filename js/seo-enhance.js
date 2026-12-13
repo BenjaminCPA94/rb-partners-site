@@ -53,7 +53,8 @@
 
   function addMeta(){
     const description = document.querySelector('meta[name="description"]')?.content || '';
-    ensureMeta('name','robots','index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1');
+    // Une instruction robots déjà posée dans le HTML (noindex, par exemple) n'est jamais remplacée.
+    if(!document.head.querySelector('meta[name="robots"]')) ensureMeta('name','robots','index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1');
     ensureMeta('property','og:type','website');
     ensureMeta('property','og:site_name','Meyvin');
     ensureMeta('property','og:title',document.title);
@@ -77,7 +78,12 @@
     const description=document.querySelector('meta[name="description"]')?.content || '';
     const isHome=!!document.querySelector('main#top .hero');
     const serviceName=document.querySelector('h1')?.textContent?.trim() || document.title;
-    const provider={
+    // L'entité du cabinet est définie une seule fois par page (bloc rb-schema-entity) ; les autres blocs la référencent par son @id.
+    let graph=[];
+    try{ graph=JSON.parse(document.getElementById('rb-schema-entity')?.textContent||'{}')['@graph']||[]; }catch(e){}
+    const orgId=graph.find(n=>n['@type']==='AccountingService')?.['@id'];
+    const siteId=graph.find(n=>n['@type']==='WebSite')?.['@id'];
+    const provider=orgId?{'@id':orgId}:{
       '@type':'AccountingService',
       name:'Meyvin',
       email:'contact@meyvin-experts.com',
@@ -86,12 +92,17 @@
     };
 
     if(isHome){
+      const canonical=document.querySelector('link[rel="canonical"]')?.href||location.href.split('#')[0];
       replaceSchema('rb-schema-main',{
         '@context':'https://schema.org',
-        '@graph':[
-          {...provider,'@id':'#accounting-service',description},
-          {'@type':'WebSite','@id':'#website',name:'Meyvin',inLanguage:['fr','en']}
-        ]
+        '@type':'WebPage',
+        '@id':canonical+'#webpage',
+        url:canonical,
+        name:document.title,
+        description,
+        inLanguage:l,
+        ...(siteId?{isPartOf:{'@id':siteId}}:{}),
+        ...(orgId?{about:{'@id':orgId}}:{})
       });
     } else if(!location.pathname.includes('/blog/') && (document.body.classList.contains('mission-page') || /expert-comptable|creation-entreprise|facturation-electronique|conseil-dirigeant/.test(location.pathname))){
       replaceSchema('rb-schema-main',{
@@ -126,7 +137,7 @@
     const path=cleanPath();
     const keys=sets[path];
     if(!keys) return;
-    const l=getLang(), t=pages[l], prefix=location.pathname.includes('/expertises/') ? '../' : '';
+    const l=getLang(), t=pages[l], prefix=/\/(expertises|blog|simulateurs)\//.test(location.pathname) ? '../' : '';
     const target=document.querySelector('.mission-final, .intl-final, .expertise-cta');
     if(!target) return;
 

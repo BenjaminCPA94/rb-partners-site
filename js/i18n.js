@@ -1,6 +1,18 @@
 // Bilingual content (FR/EN) — language choice persisted in localStorage.
 const RB_LANG_KEY = 'rb-lang';
 
+// Une page qui a une version jumelle dans l'autre langue (lien hreflang vers un autre fichier) garde la langue de son URL.
+// La préférence mémorisée ne la traduit pas sur place ; le sélecteur de langue ouvre la version jumelle.
+const RB_AUTHORED_LANG = document.documentElement.lang === 'en' ? 'en' : 'fr';
+const RB_TWIN_FILE = (() => {
+  const other = RB_AUTHORED_LANG === 'en' ? 'fr' : 'en';
+  const link = document.head.querySelector(`link[rel="alternate"][hreflang="${other}"]`);
+  if (!link) return null;
+  const file = (link.getAttribute('href') || '').split('#')[0].split('?')[0].split('/').pop();
+  const here = location.pathname.split('/').pop() || 'index.html';
+  return file && file !== here ? file : null;
+})();
+
 const RB_TRANSLATIONS = {
   fr: {
     'topbar.account': 'Espace client',
@@ -1006,6 +1018,7 @@ const RB_TRANSLATIONS = {
 };
 
 function rbGetLang() {
+  if (RB_TWIN_FILE) return RB_AUTHORED_LANG;
   const stored = localStorage.getItem(RB_LANG_KEY);
   return stored === 'en' ? 'en' : 'fr';
 }
@@ -1064,7 +1077,13 @@ document.addEventListener('DOMContentLoaded', () => {
   const toggle = document.getElementById('lang-switch');
   if (toggle) {
     toggle.addEventListener('change', (e) => {
-      rbSetLang(e.target.checked ? 'en' : 'fr');
+      const lang = e.target.checked ? 'en' : 'fr';
+      if (RB_TWIN_FILE && lang !== RB_AUTHORED_LANG) {
+        try { localStorage.setItem(RB_LANG_KEY, lang); } catch (_) {}
+        window.location.href = RB_TWIN_FILE;
+        return;
+      }
+      rbSetLang(lang);
     });
   }
 });

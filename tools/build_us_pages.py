@@ -280,7 +280,7 @@ def build(key):
     faq_items = c['faq']
     faq = [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq_items]
     svc = {"@context": "https://schema.org", "@type": "Service", "name": c['svc'], "url": url, "inLanguage": c['lang'],
-           "provider": {"@type": "AccountingService", "name": "Meyvin", "url": BASE}, "areaServed": [{"@type": "Country", "name": "France"}, {"@type": "Country", "name": "United States"}],
+           "provider": {"@id": BASE + "#organization"}, "areaServed": [{"@type": "Country", "name": "France"}, {"@type": "Country", "name": "United States"}],
            "audience": {"@type": "Audience", "audienceType": "American companies and individuals subject to US tax"}, "description": c['desc']}
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": c['crumb'][0], "item": BASE + c['home']}] + (
