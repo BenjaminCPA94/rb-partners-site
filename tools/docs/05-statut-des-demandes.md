@@ -43,11 +43,11 @@ Légende : **Réalisée** · **Partielle** · **À valider** (votre décision) �
 | Cartographie des mots-clés | **Réalisée** (document 01). |
 | Calendrier éditorial 12 mois, 35 sujets | **Réalisée** (document 02). |
 | Plan SEO 90 jours | **Réalisée** (document 03). |
-| Outils (Semrush, Search Console, PageSpeed, Lighthouse) | **Bloquée** : non connectés dans cette session. |
+| Outils (Semrush, Search Console, PageSpeed, Lighthouse) | **Partielle** : Lighthouse exécuté ici sur le site publié. Semrush, Search Console, Ubersuggest et PageSpeed Insights ne sont pas connectés dans cette session. |
 | Blog : dates, auteurs, sources | **À valider** : dates antérieures à l'inscription du cabinet ; auteur nominatif à décider. |
 | Simulateurs : formules et taux | **Non faite** : à vérifier source par source ; je ne modifie aucune règle sans la lire. |
 | Suivi des conversions | **Réalisée sous forme de plan** (document 04) ; rien n'est déployé. |
-| Lighthouse (objectifs 95+ / 100) | **Non mesuré**. |
+| Lighthouse (objectifs 95+ / 100) | **Mesuré sur le site publié** (voir document 06) : sur 4 pages en mobile et ordinateur, Performance 96 à 100, Accessibilité 100, Bonnes pratiques 100, SEO 100. Un seul écart : CLS de 0,12 (objectif < 0,1) sur la page des associés en ordinateur, dû au chargement de la police. Correctif préparé (préchargement de la police sur 87 pages), à remesurer après publication. INP non mesurable en laboratoire. |
 | Nettoyage CSS/JS | **Non fait** : 8 feuilles empilées, 330 numéros retirés par une règle ajoutée. Un vrai nettoyage demande une passe dédiée. |
 | Test des 9 largeurs d'écran | **Partielle** : 1440 et 390 px sur les 91 pages ; 5 largeurs sur les accueils et associés. |
 
