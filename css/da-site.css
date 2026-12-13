@@ -663,3 +663,11 @@ html .rb-related__card.has-photo .rb-related__ph img { margin: 0 !important; pad
 .see-also a:hover { color: var(--accent); }
 .see-also a:hover::after { transform: translateX(4px); }
 @media (prefers-reduced-motion: reduce) { .see-also a::after { transition: none; } .see-also a:hover::after { transform: none; } }
+
+/* Cartes sans numéros d'ordre (01, 02, 03…) : le titre et le texte suffisent, un filet fin ouvre chaque carte. */
+html .seo-point > span:first-child,
+html .seo-depth-card > span:first-child,
+html .mission-question-card > span:first-child { display: none !important; }
+html .mission-page .mission-question-card,
+html .mission-question-card { padding: 22px 26px !important; min-height: 0 !important; }
+html .seo-point, html .seo-depth-card { min-height: 0 !important; }

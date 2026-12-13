@@ -2,9 +2,9 @@
 
 > Plain-text version of the pages listed in llms.txt, for language models. Each section starts with the page URL. French pages are in French, English pages in English.
 
-## Expert-comptable à Paris, en français et en anglais — Meyvin
+## Meyvin, cabinet d’expertise comptable à Paris
 URL: https://benjamincpa94.github.io/rb-partners-site/
-Description: Expert-comptable à Paris, en français et en anglais. Deux associés suivent personnellement votre dossier : dirigeants en France et sociétés étrangères.
+Description: Cabinet d’expertise comptable à Paris, en français et en anglais. Deux associés suivent votre dossier : dirigeants en France et sociétés étrangères.
 
 
 ## Votre expert-comptable à Paris , en français et en anglais
@@ -687,7 +687,7 @@ A first 30-minute conversation, free of obligation, with Rachel Illouz.
 
 ---
 
-## Set Up a Company in France | Market Entry — Meyvin
+## Market entry in France: subsidiary or branch — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/french-accountant-france.html
 Description: Setting up in France: choose the right structure, launch the French entity and put accounting, tax and payroll in place from day one.
 
