@@ -31,7 +31,7 @@ C = {
   related=[('notre-approche.html', 'Notre approche', 'Quatre étapes, un même cabinet : créer, tenir, piloter, s’implanter.'),
            ('index.html#expertises', 'Nos missions', 'Six missions coordonnées par les mêmes associés.'),
            ('expert-comptable-international.html', 'Implantation en France', 'Un point d’entrée local pour les groupes étrangers.')],
-  c_h2='Nous contacter', c_p='Un premier échange de 30 minutes, sans engagement, avec l’un des deux associés.', c_city='3 rue Jules Lefebvre, 75009 Paris', c_mail='E-mail',
+  c_h2='Nous contacter', c_p='Un premier échange de 30 minutes, sans engagement, avec l’un des deux associés.', c_city='3 rue Jules Lefebvre, 75009', c_seat='Siège', c_mail='E-mail',
   desc_old='Benjamin Haziza (création, indépendants, start-up) et Rachel Illouz (sociétés étrangères, implantation en France) : les deux associés de Meyvin.',
   desc_new='Rachel Illouz (implantation en France, groupes internationaux) et Benjamin Haziza (entrepreneurs et dirigeants en France) : les associés de Meyvin, à Paris.'),
 'en': dict(
@@ -57,7 +57,7 @@ C = {
   related=[('our-approach.html', 'Our approach', 'Four steps, one firm: launch, run, steer, land in France.'),
            ('french-accountant-paris.html#expertises', 'Our services', 'Six services coordinated by the same partners.'),
            ('international-accountant-france.html', 'Setting up in France', 'A local point of entry for foreign groups.')],
-  c_h2='Contact us', c_p='A first 30-minute conversation, free of obligation, with one of the two partners.', c_city='3 rue Jules Lefebvre, 75009 Paris', c_mail='Email',
+  c_h2='Contact us', c_p='A first 30-minute conversation, free of obligation, with one of the two partners.', c_city='3 rue Jules Lefebvre, 75009', c_seat='Registered office', c_mail='Email',
   desc_old='Benjamin Haziza (business creation, independents, start-ups) and Rachel Illouz (foreign companies, France market entry): Meyvin’s two partners.',
   desc_new='Rachel Illouz (setting up in France, international groups) and Benjamin Haziza (entrepreneurs and business owners in France): the partners of Meyvin, in Paris.'),
 }
@@ -93,6 +93,7 @@ def build(lang):
     contact = (f'<section class="as-contact"><div class="container as-contact__grid"><div class="as-contact__text"><h2>{c["c_h2"]}</h2><p>{c["c_p"]}</p></div>'
                f'<ul class="as-contact__list">{row("rachel")}{row("benjamin")}'
                f'<li><b>{c["c_mail"]}</b><a href="mailto:contact@meyvin-experts.com">contact@meyvin-experts.com</a></li>'
+               f'<li><b>{c["c_seat"]}</b><span>2 quai Pierre Brossolette, 94340 Joinville-le-Pont</span></li>'
                f'<li><b>Paris</b><span>{c["c_city"]}</span></li></ul></div></section>')
     main = '<main id="contenu">\n' + '\n'.join([intro, profile('rachel'), profile('benjamin', ' as-profile--alt'), related, contact]) + '\n'
     s = s[:m0] + main + s[m1:]
