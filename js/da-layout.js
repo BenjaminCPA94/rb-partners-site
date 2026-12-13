@@ -133,7 +133,7 @@
 
   /* justified body copy on every inner page (long paragraphs and list items only; hero leads, labels, buttons and tools stay left-aligned) */
   const justify = () => {
-    const skip = 'header, footer, nav, form, .btn, .rdv-alt, .rdv-note, .eyebrow, .cab-person__pole, .cab-person__role, .cab-scope, .as-role, .as-more, .as-actions, .as-contact__list, .da-assure, .cab-tags, .cab-facts, .cab-actions, .breadcrumb, .da-rail, button, summary, figcaption';
+    const skip = 'header, footer, nav, form, .btn, .rdv-alt, .rdv-note, .eyebrow, .cab-person__pole, .cab-person__role, .cab-scope, .as-role, .as-more, .as-actions, .as-contact__list, .da-assure, .cab-tags, .cab-facts, .cab-actions, .breadcrumb, .article-banner__meta, .da-rail, button, summary, figcaption';
     main.querySelectorAll('p, li, dd, .simulator-disclaimer, .simulator-form__hint, .article-body__note').forEach((el) => {
       if ((el.closest(skip) && !(el.matches('[class*="lead"]') && !el.closest('header, footer, nav, form, .btn, .da-assure'))) || el.closest('.cab-person__promise') || el.classList.contains('cab-person__promise') || el.querySelector('p, li, ul, ol')) return;
       const r = el.getBoundingClientRect();
