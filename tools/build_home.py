@@ -144,7 +144,11 @@ HREF = [  # French page -> its English counterpart
  ('blog/index.html', 'blog/index-en.html'), ('simulateurs/index.html', 'simulateurs/index-en.html'),
 ]
 
+FR_ADDR = '<span class="foot5__addr">Siège&nbsp;: 2 quai Pierre Brossolette<br>94340 Joinville-le-Pont<br>Paris&nbsp;: 3 rue Jules Lefebvre, 75009</span>'
+EN_ADDR = '<span class="foot5__addr">Registered office: 2 quai Pierre Brossolette<br>94340 Joinville-le-Pont<br>Paris: 3 rue Jules Lefebvre, 75009</span>'
+
 def to_english(b):
+    b = b.replace(FR_ADDR, '<!--ADDR-->')
     missing = []
     def text(m):
         raw = m.group(1)
@@ -166,6 +170,7 @@ def to_english(b):
         out.append(p)
     assert not missing, sorted(set(missing))
     s = ''.join(out)
+    s = s.replace('<!--ADDR-->', EN_ADDR)
     s = s.replace('<span class="lang"><b>FR</b> / <a href="french-accountant-paris.html" hreflang="en" lang="en">EN</a></span>',
                   '<span class="lang"><a href="index.html?lang=fr" hreflang="fr" lang="fr">FR</a> / <b>EN</b></span>')
     s = s.replace('<html lang="fr">', '<html lang="en">')
