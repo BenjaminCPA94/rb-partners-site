@@ -156,7 +156,7 @@ def person_card(lang, key, t):
     loc_lab = ('Basée à' if key == 'rachel' else 'Basé à') if lang == 'fr' else 'Based in'
     book = f'<a class="btn btn--primary btn--sm" href="{BOOK}" target="_blank" rel="noopener" data-booking="general">{t["book"]}</a>'
     alt = ('Portrait de ' + d['name'] + (', associée' if key == 'rachel' else ', associé')) if lang == 'fr' else ('Portrait of ' + d['name'] + ', partner')
-    ph = f'<div class="cab-person__ph"><img src="assets/team/{key}.jpg" srcset="assets/team/{key}-480.jpg 480w, assets/team/{key}.jpg 900w" sizes="(max-width:760px) 100vw, 260px" width="900" height="900" loading="lazy" decoding="async" alt="{alt}"></div>'
+    ph = f'<div class="cab-person__ph"><img src="assets/team/{key}.jpg" srcset="assets/team/{key}-480.jpg 480w, assets/team/{key}.jpg 900w" sizes="(max-width:760px) 100vw, 260px" width="900" height="1125" loading="lazy" decoding="async" alt="{alt}"></div>'
     return f'''<article class="cab-person" id="{key}">
 {ph}
 <h2>{d['name']}</h2>

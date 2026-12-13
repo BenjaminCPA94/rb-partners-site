@@ -72,7 +72,7 @@ def build(lang):
     rdv = lambda k: f'{BOOK[lang]}?with={k}'
     wa = lambda k, cls='cab-wa': f'<a class="{cls}" href="https://wa.me/{P[k]["tel"]}?text={P[k]["wa"]}" target="_blank" rel="noopener" aria-label="WhatsApp {P[k]["first"]}">{SVG}WhatsApp</a>'
     img = lambda k: (f'<img class="as-profile__img" src="assets/team/{k}.jpg" srcset="assets/team/{k}-480.jpg 480w, assets/team/{k}.jpg 900w" '
-                     f'sizes="(max-width:760px) 55vw, 320px" width="900" height="900" alt="{P[k]["alt"]}" decoding="async">')
+                     f'sizes="(max-width:760px) 55vw, 320px" width="900" height="1125" alt="{P[k]["alt"]}" decoding="async">')
     intro = (f'<section class="as-intro"><div class="container">'
              f'<nav class="breadcrumb da-crumb" aria-label="{c["nav_label"]}"><a href="{c["home"]}">{c["crumb_home"]}</a> <span aria-hidden="true">/</span> '
              f'<a href="{c["firm"]}">{c["crumb_firm"]}</a> <span aria-hidden="true">/</span> <span aria-current="page">{c["crumb_here"]}</span></nav>'

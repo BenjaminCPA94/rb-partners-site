@@ -81,7 +81,7 @@ def build(k):
     hero = f'<section class="seo-hero"><div class="container seo-hero__inner">{crumb}<p class="eyebrow">{esc(c["eyebrow"])}</p><h1>{esc(c["h1"])}</h1><p class="seo-hero__lead">{esc(c["lead"])}</p></div></section>'
     def card(who):
         tl = ''.join(f'<button type="button" class="rdv-topic" data-who="{w}">{esc(t)}</button>' for w, t in c['topics'] if w == who)
-        return (f'<article class="rdv-card"><div class="rdv-card__head"><img src="assets/team/{who}-480.jpg" width="480" height="480" alt="" loading="lazy" decoding="async">'
+        return (f'<article class="rdv-card"><div class="rdv-card__head"><img src="assets/team/{who}-480.jpg" width="480" height="600" alt="" loading="lazy" decoding="async">'
                 f'<div><p class="rdv-card__pole">{esc(c["pole"][who])}</p><h2>{esc(c["names"][who])}</h2><p class="rdv-card__role">{esc(c["role"][who])}</p></div></div>'
                 f'<div class="rdv-topics">{tl}</div></article>')
     facts = ''.join(f'<li>{esc(x)}</li>' for x in c['ui']['facts'])
@@ -101,7 +101,7 @@ def build(k):
   function show(who) {
     var other = who === 'rachel' ? 'benjamin' : 'rachel', url = who === 'rachel' ? rl : bl, tel = C.tel[who];
     var otherF = other === 'rachel' ? U.can_f : U.can_m;
-    panel.innerHTML = '<div class="rdv-panel__ph"><img src="assets/team/' + who + '-480.jpg" width="480" height="480" alt="' + C.names[who] + '"></div><div class="rdv-panel__body"><h2>' + U.with_ + ' ' + C.names[who] + '</h2><ul>' + U.facts.map(function (f) { return '<li>' + f + '</li>'; }).join('') + '</ul>' +
+    panel.innerHTML = '<div class="rdv-panel__ph"><img src="assets/team/' + who + '-480.jpg" width="480" height="600" alt="' + C.names[who] + '"></div><div class="rdv-panel__body"><h2>' + U.with_ + ' ' + C.names[who] + '</h2><ul>' + U.facts.map(function (f) { return '<li>' + f + '</li>'; }).join('') + '</ul>' +
       '<a class="btn btn--primary" href="' + url + '" target="_blank" rel="noopener">' + U.go + ' ↗</a><p class="rdv-note">' + U.note + '</p>' +
       '<p class="rdv-alt">' + U.noslot + ' <button type="button" data-who="' + other + '">' + U.see + ' ' + first(C.names[other]) + '</button> : ' + otherF + ' ' + U.or_ + ' ' + first(C.names[who]) + ' ' + U.direct + ' : ' +
       '<a href="tel:+' + tel + '">' + U.call + '</a> · <a href="https://wa.me/' + tel + '" target="_blank" rel="noopener">WhatsApp</a>.</p>' +
