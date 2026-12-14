@@ -215,6 +215,13 @@ h2 span { color: #7a8599; display: block; }
 .foot5__legal a { color: rgba(255,255,255,.78); }
 @media (max-width: 900px) { .foot5__cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 620px) { .foot5__cols { grid-template-columns: 1fr; gap: 28px; } .foot5__contact { min-width: 0; } .footer[data-footer="v6"], .foot[data-footer="v6"] { padding-top: 56px; } }
+
+/* Colonne Contact : dernière colonne de la rangée du bas, à droite des liens resserrés à gauche. */
+.foot5__cols > .foot5__contact { grid-column: 1 / -1; min-width: 0; }
+@media (min-width: 1280px) {
+  .foot5__cols { grid-template-columns: repeat(4, max-content) 1fr; column-gap: clamp(32px, 4vw, 72px); }
+  .foot5__cols > .foot5__contact { grid-column: 5; justify-self: end; min-width: 300px; }
+}
 .foot5 .logo b { background: var(--accent-soft); }
 .foot5 .logo b { background: var(--accent-soft); }
 
