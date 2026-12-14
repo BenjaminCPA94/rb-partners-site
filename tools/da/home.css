@@ -358,3 +358,10 @@ h2 span { color: #7a8599; display: block; }
 /* international : vrais titres de carte, texte aligné à gauche, pas de zoom au survol */
 .intl__cols h3 { margin: 0 0 14px; color: #fff; font-size: 1.3rem; letter-spacing: -.02em; text-wrap: balance; }
 .intl__card:hover .intl__ph img { transform: none; }
+/* côte à côte : les deux cartes partagent les mêmes rangées (photo, titre, paragraphes, lien),
+   donc les textes restent alignés quelle que soit la longueur des titres */
+@media (min-width: 1061px) {
+  .intl__cols { row-gap: 0; }
+  .intl__card { display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 0; justify-items: start; align-content: start; }
+  .intl__card .link { margin-top: 0; align-self: end; }
+}
