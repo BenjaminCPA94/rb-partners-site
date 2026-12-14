@@ -203,14 +203,6 @@ h2 span { color: #7a8599; display: block; }
 /* ---------- contact ---------- */
 .contact { border-top: 1px solid var(--line); }
 .contact__grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 80px; align-items: center; }
-@media (min-width: 1061px) {
-  .contact__grid { grid-template-columns: 1.2fr 1fr; grid-template-areas: "titre titre" "texte action" "texte alt"; column-gap: 80px; row-gap: 0; align-items: start; }
-  .contact__grid > div:first-child { grid-area: titre; margin-bottom: 40px; }
-  .contact__grid > div:last-child { display: contents; }
-  .contact__grid > div:last-child > p:not(.contact__alt) { grid-area: texte; max-width: none; margin: 0; }
-  .contact__grid > div:last-child > .btn { grid-area: action; align-self: start; }
-  .contact__grid > div:last-child > .contact__alt { grid-area: alt; }
-}
 .contact h2 { font-size: clamp(2.6rem, 6vw, 5rem); letter-spacing: -.06em; line-height: 1.02; margin: 0; }
 .contact p { margin: 0 0 26px; font-size: .92rem; color: var(--muted); max-width: 44ch; }
 .contact .btn { width: 100%; max-width: 460px; }
