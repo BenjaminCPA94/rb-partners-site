@@ -154,7 +154,7 @@ h2 span { color: #7a8599; display: block; }
 .intl__head { max-width: 760px; }
 .intl__cols { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; margin-top: 40px; padding-top: 32px; border-top: 1px solid rgba(255,255,255,.22); }
 .intl__cols small { display: block; margin-bottom: 14px; font-size: .75rem; font-weight: 500; letter-spacing: .15em; text-transform: uppercase; color: var(--accent-soft); }
-.intl__cols p { max-width: 52ch; }
+.intl__cols p { max-width: none; }
 .intl__card { display: flex; flex-direction: column; align-items: flex-start; }
 .intl__ph { display: block; width: 100%; aspect-ratio: 16 / 9; margin-bottom: 26px; overflow: hidden; background: #0b1a33; }
 .intl__ph img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
@@ -356,7 +356,9 @@ h2 span { color: #7a8599; display: block; }
 @media (prefers-reduced-motion: reduce) { .tile, .tile__ph img, .tile__body em i { transition: none; } .tile:hover { transform: none; } .tile:hover .tile__ph img { transform: none; } }
 
 /* international : vrais titres de carte, texte aligné à gauche, pas de zoom au survol */
-.intl__cols h3 { margin: 0 0 14px; color: #fff; font-size: 1.3rem; letter-spacing: -.02em; text-wrap: balance; }
+.intl__cols h3 { margin: 0 0 14px; color: #fff; font-size: 1.2rem; letter-spacing: -.02em; text-wrap: pretty; }
+/* titres de carte justifiés, sur toute la largeur de la carte comme la photo et les paragraphes */
+.intl__cols h3 { max-width: none; text-align: justify; }
 .intl__card:hover .intl__ph img { transform: none; }
 /* côte à côte : les deux cartes partagent les mêmes rangées (photo, titre, paragraphes, lien),
    donc les textes restent alignés quelle que soit la longueur des titres */
