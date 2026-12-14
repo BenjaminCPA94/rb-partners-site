@@ -26,7 +26,7 @@ Témoignages, avis, clients, chiffres commerciaux, tarifs et honoraires, diplôm
 ## Design
 - Identité conservée : logo et monogramme M, bleu marine `#102b57`, bleu accent `#2856d8`, bleu clair `#c5dcff`, blanc, polices du site, portraits des associés. Pas de nouvelle teinte.
 - Éviter : cartes toutes identiques, pictogrammes génériques, dégradés, effets lumineux, badges décoratifs, numéros 01/02/03, animations systématiques, photos de banque d'images qui ne servent qu'à meubler.
-- Le texte courant est **justifié** (voulu par les associés) : le script `js/da-layout.js` ajoute la classe `is-justify`. Les titres, les questions de FAQ et les rangées de liens restent alignés à gauche.
+- **Tout le texte est justifié, titres compris** (demande des associés, « sans exception ») : la règle `text-align: justify` est posée sur `body` dans `css/da-site.css` et `tools/da/home.css`, avec `hyphens: auto` et `text-wrap: wrap` (jamais `balance` ni `pretty`, qui creusent les espaces). Exceptions volontaires, alignées à gauche : menus et navigation, sommaire d'article, rail latéral, rangées « Voir aussi », fil d'Ariane, étiquettes des simulateurs et étiquettes de pôle des cartes de rendez-vous. Pas de césure sur la signature, les adresses et les étiquettes. Le script `js/da-layout.js` ne gère plus la justification.
 - Animations discrètes, désactivées si `prefers-reduced-motion`.
 
 ## Organisation du code

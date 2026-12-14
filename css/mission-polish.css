@@ -287,7 +287,7 @@
   .mission-page .mission-promise__head>p:last-child,
   .mission-page .mission-v7-head>p:last-child,
   .mission-page .mission-process__lead{
-    text-align:left;
+    text-align: justify;
   }
 }
 
@@ -369,7 +369,7 @@
   font-size:1rem;
   line-height:1.72;
   text-align:center!important;
-  text-justify:auto!important;
+  text-justify: inter-word!important;
 }
 .mission-page .mission-final__actions{
   justify-content:center;

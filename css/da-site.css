@@ -85,7 +85,7 @@ img { max-width: 100%; }
 /* ---------- section rhythm ---------- */
 .section { padding: 104px 0; background: #fff; }
 .section--cream { background: var(--wash); }
-.section__head { max-width: 760px; margin: 0 0 56px; text-align: left; }
+.section__head { max-width: 760px; margin: 0 0 56px; text-align: justify; }
 .section__head h2, .section h2 { font-size: clamp(1.9rem, 3.6vw, 3rem); }
 .section__lead, .section__head p { color: var(--gray-600); font-size: 1.02rem; max-width: 60ch; }
 .eyebrow, .eyebrow--light, .kicker { display: inline-block; margin: 0 0 18px; font-family: var(--font-body); font-size: .75rem; font-weight: 500; letter-spacing: .15em; text-transform: uppercase; color: var(--gray-600); background: none; border: 0; padding: 0; }
@@ -95,7 +95,7 @@ img { max-width: 100%; }
 /* ---------- heroes of the inner pages ---------- */
 .seo-hero, .mission-hero, .expertise-banner, .article-banner, .page-hero, .simulator-hero { background: #fff !important; color: var(--ink); padding: 84px 0 64px; border-bottom: 1px solid var(--border); }
 .seo-hero__inner, .mission-hero__inner, .article-banner__inner { max-width: 900px; }
-.seo-hero h1, .mission-hero h1, .expertise-banner h1, .article-banner h1, .page-hero h1 { color: var(--ink); font-size: clamp(2.4rem, 5.2vw, 4.4rem); font-weight: 500; letter-spacing: -.06em; line-height: 1.04; margin: 0 0 24px; text-wrap: balance; }
+.seo-hero h1, .mission-hero h1, .expertise-banner h1, .article-banner h1, .page-hero h1 { color: var(--ink); font-size: clamp(2.4rem, 5.2vw, 4.4rem); font-weight: 500; letter-spacing: -.06em; line-height: 1.04; margin: 0 0 24px; text-wrap: wrap; }
 .seo-hero__lead, .mission-hero__lead, .article-banner p, .expertise-banner p { color: var(--gray-600); font-size: 1.1rem; max-width: 62ch; }
 .seo-hero__actions, .mission-hero__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
 .article-banner__meta, .blog-card__category { display: inline-block; margin: 0 0 18px; padding: 0; background: none !important; color: var(--accent) !important; font-size: .75rem; font-weight: 500; letter-spacing: .15em; text-transform: uppercase; }
@@ -126,7 +126,7 @@ img { max-width: 100%; }
 .faq-item p { color: var(--gray-600); padding: 0 0 24px; max-width: 70ch; }
 
 /* ---------- call to action (navy block) ---------- */
-.expertise-cta, .mission-final, .cta-final { background: var(--navy-900) !important; color: #fff; padding: 100px 0; text-align: left; border-radius: 0; }
+.expertise-cta, .mission-final, .cta-final { background: var(--navy-900) !important; color: #fff; padding: 100px 0; text-align: justify; border-radius: 0; }
 .expertise-cta .container, .mission-final .container { max-width: 1280px; }
 .expertise-cta h2, .mission-final h2 { color: #fff; font-size: clamp(2rem, 4.2vw, 3.4rem); letter-spacing: -.05em; margin: 0 0 18px; max-width: 18ch; text-transform: none; }
 .expertise-cta p, .mission-final p { color: rgba(255,255,255,.82); max-width: 56ch; margin: 0 0 30px; }
@@ -178,7 +178,7 @@ img { max-width: 100%; }
 .seo-hero__inner, .mission-hero__inner, .article-banner__inner { max-width: 1280px; margin-left: auto; margin-right: auto; }
 .seo-hero__inner > *, .mission-hero__inner > *, .article-banner__inner > * { max-width: 900px; }
 .mission-hero__inner > .mission-hero__proofs, .mission-hero__inner > .mission-hero__full-service { max-width: 760px; }
-p, li, dd { text-align: left !important; -webkit-hyphens: none; hyphens: none; }
+p, li, dd { text-align: justify !important; -webkit-hyphens: auto; hyphens: auto; }
 /* any grid of boxes inside the mission pages becomes a hairline list */
 .mission-scope-grid > *, .mission-promise-grid > *, .mission-process-grid > *, .mission-lane-grid > *, .mission-situations__grid > *, .mission-question-grid > *, .mission-deliverables__grid > *, .seo-points > *, .seo-depth-grid > *, .seo-output-grid > *, .rb-related__grid > *, .seo-crosslinks > *, .blog-grid > * {
   background: transparent; border: 0; border-top: 1px solid var(--border); border-radius: 0; box-shadow: none; padding: 24px 0 6px; }
@@ -188,7 +188,7 @@ p, li, dd { text-align: left !important; -webkit-hyphens: none; hyphens: none; }
 .mission-v7-head--light h2, .mission-v7-head--light p { color: #fff; }
 
 /* ---------- third pass: win over the older, more specific rules ---------- */
-* { -webkit-hyphens: none !important; hyphens: none !important; }
+* { -webkit-hyphens: auto !important; hyphens: auto !important; }
 html .mission-scope-grid > *, html .mission-promise-grid > *, html .mission-process-grid > *, html .mission-lane-grid > *, html .mission-situations__grid > *,
 html .mission-question-grid > *, html .mission-deliverables__grid > *, html .seo-points > *, html .seo-depth-grid > *, html .seo-output-grid > *,
 html .rb-related__grid > *, html .seo-crosslinks > *, html .blog-grid > *, html .mission-question-card, html .seo-depth-card, html .seo-output-card, html .seo-point, html .seo-card {
@@ -272,13 +272,13 @@ html .expertise-cta .btn.btn--primary, html .mission-final .btn.btn--primary, ht
 html .mission-page .mission-final .container { max-width: 1280px; padding: 0 28px; }
 html .mission-page .mission-final .container::before { display: none !important; }
 html .mission-page .mission-final h2 { max-width: 18ch; margin: 0 0 18px; font-size: clamp(2rem, 4.2vw, 3.4rem); line-height: 1.05; letter-spacing: -.05em; }
-html .mission-page .mission-final p { max-width: 56ch; margin: 0; text-align: left !important; color: rgba(255,255,255,.82); }
+html .mission-page .mission-final p { max-width: 56ch; margin: 0; text-align: justify !important; color: rgba(255,255,255,.82); }
 html .mission-page .mission-final__actions { justify-content: flex-start; }
 html .mission-page .mission-final .btn { min-width: 0; border-radius: 0; }
 html .mission-page .mission-final::before, html .mission-page .mission-final::after { display: none !important; }
 
 /* sixth pass: texts that were white on the former dark hero / featured card */
-html .mission-page .mission-hero__full-service { color: var(--gray-600); text-align: left; hyphens: manual; max-width: 760px; border-top: 1px solid var(--border); font-size: .95rem; }
+html .mission-page .mission-hero__full-service { color: var(--gray-600); text-align: justify; hyphens: auto; max-width: 760px; border-top: 1px solid var(--border); font-size: .95rem; }
 html .mission-page .mission-hero__proofs { display: flex; flex-wrap: wrap; gap: 8px 28px; }
 html .mission-page .mission-hero__proofs > *, html .mission-page .mission-hero__proofs span {
   color: var(--ink) !important; background: transparent !important; border: 0 !important; border-radius: 0 !important; padding: 0 !important; font-size: .9rem; font-weight: 500; backdrop-filter: none; box-shadow: none; }
@@ -292,7 +292,7 @@ html .intl-structure-card small { border-top: 0; padding-top: 14px; }
 
 /* process section: it was a dark band, it is now a light wash */
 html .mission-page .mission-process h2, html .mission-page .mission-process h3 { color: var(--ink) !important; }
-html .mission-page .mission-process p, html .mission-page .mission-process .mission-process__lead, html .mission-page .mission-process-grid p { color: var(--gray-600) !important; text-align: left !important; hyphens: manual !important; }
+html .mission-page .mission-process p, html .mission-page .mission-process .mission-process__lead, html .mission-page .mission-process-grid p { color: var(--gray-600) !important; text-align: justify !important; hyphens: auto !important; }
 html .mission-page .mission-process-grid b { color: var(--accent) !important; }
 html .mission-page .mission-process .eyebrow { color: var(--accent) !important; }
 
@@ -395,15 +395,15 @@ html { scroll-behavior: smooth; }
 /* fixes for the organisation layer */
 html .mission-page .da-crumb { display: block !important; }
 main.da-ruled { overflow: clip !important; }
-html .mission-page main :is(p, li), html main .seo-copy p { text-align: left !important; text-justify: auto !important; hyphens: manual !important; }
+html .mission-page main :is(p, li), html main .seo-copy p { text-align: justify !important; text-justify: inter-word !important; hyphens: auto !important; }
 html .mission-hero__full-service { border-top: 0 !important; padding-top: 14px; margin-top: 0; }
 html .mission-hero__proofs { margin-bottom: 0; }
 html .mission-scope-grid > * > span, html .mission-process-grid > * > b, html .mission-promise-grid > * > span { display: block; margin: 0 0 12px !important; }
 html .mission-scope-grid > * h3, html .mission-process-grid > * h3, html .mission-promise-grid > * h3 { margin-top: 0 !important; }
 html .da-crumb { border: 0 !important; padding: 0 !important; background: none !important; margin-bottom: 28px; }
 .da-rail { padding-top: 64px; box-sizing: border-box; }
-html .mission-page main .container :is(p, li), html main .seo-copy :is(p, li), html main .container .seo-point p, html main .container .rb-related__card p { text-align: left !important; text-justify: auto !important; hyphens: manual !important; }
-html body main .container :is(p, li) { text-align: left !important; text-justify: auto !important; hyphens: manual !important; }
+html .mission-page main .container :is(p, li), html main .seo-copy :is(p, li), html main .container .seo-point p, html main .container .rb-related__card p { text-align: justify !important; text-justify: inter-word !important; hyphens: auto !important; }
+html body main .container :is(p, li) { text-align: justify !important; text-justify: inter-word !important; hyphens: auto !important; }
 html .international-hero .seo-hero__inner { max-width: 1280px !important; margin-inline: auto !important; padding-inline: 28px !important; }
 html .eyebrow[data-n] { font-size: .75rem !important; letter-spacing: .15em !important; }
 html .mission-page .mission-lane-grid span { color: var(--accent) !important; background: transparent !important; border: 1px solid var(--border) !important; border-radius: 0 !important; }
@@ -508,9 +508,6 @@ html .mission-page .mission-situations .eyebrow, html .mission-page .mission-lan
 
 .foot5__addr { display: block; padding: 5px 0 9px; font-size: .95rem; line-height: 1.5; color: #fff; }
 
-/* justified body copy on inner pages (class added by js/da-layout.js) */
-html body main .is-justify.is-justify.is-justify.is-justify { text-align: justify !important; text-justify: inter-word; hyphens: auto !important; -webkit-hyphens: auto !important; text-wrap: pretty; }
-
 /* accessibility: skip link, larger tap targets, minimum 12px text */
 .skip { position: fixed; left: 12px; top: -60px; z-index: 200; padding: 12px 18px; background: var(--navy-900, #102b57); color: #fff; font-weight: 600; transition: top .2s; }
 .skip:focus { top: 12px; }
@@ -536,7 +533,7 @@ html body main .is-justify.is-justify.is-justify.is-justify { text-align: justif
 .rdv-card h2 { margin: 0 0 6px; font-size: clamp(1.5rem, 2.4vw, 2rem); letter-spacing: -.03em; }
 .rdv-card__role { margin: 0; color: var(--gray-500); font-size: .9rem; }
 .rdv-topics { display: grid; gap: 0; border-top: 1px solid var(--border); }
-.rdv-topic { position: relative; padding: 17px 44px 17px 0; border: 0; border-bottom: 1px solid var(--border); background: none; color: var(--ink); font: inherit; text-align: left; cursor: pointer; transition: color .2s ease, padding-left .2s ease; }
+.rdv-topic { position: relative; padding: 17px 44px 17px 0; border: 0; border-bottom: 1px solid var(--border); background: none; color: var(--ink); font: inherit; text-align: justify; cursor: pointer; transition: color .2s ease, padding-left .2s ease; }
 .rdv-topic::after { content: "→"; position: absolute; right: 4px; top: 50%; transform: translateY(-50%); color: var(--accent); transition: transform .2s ease; }
 .rdv-topic:hover, .rdv-topic:focus-visible { color: var(--accent); padding-left: 8px; outline: none; }
 .rdv-topic:hover::after, .rdv-topic:focus-visible::after { transform: translate(4px, -50%); }
@@ -658,7 +655,7 @@ html .rb-related__card.has-photo .rb-related__ph img { margin: 0 !important; pad
 .see-also h2 { margin: 0 0 18px; font-size: clamp(1.25rem, 1.1rem + .6vw, 1.6rem); font-weight: 400; letter-spacing: -.01em; color: var(--ink); }
 .see-also ul { list-style: none; margin: 0; padding: 0; max-width: 760px; border-top: 1px solid var(--border); }
 .see-also li { border-bottom: 1px solid var(--border); }
-.see-also a { display: flex; justify-content: space-between; align-items: center; gap: 20px; min-height: 52px; padding-block: 12px; color: var(--ink); text-decoration: none; text-align: left; }
+.see-also a { display: flex; justify-content: space-between; align-items: center; gap: 20px; min-height: 52px; padding-block: 12px; color: var(--ink); text-decoration: none; text-align: justify; }
 .see-also a::after { content: "\2192"; flex: none; color: var(--accent); transition: transform .2s ease; }
 .see-also a:hover { color: var(--accent); }
 .see-also a:hover::after { transform: translateX(4px); }
@@ -674,3 +671,18 @@ html .seo-point, html .seo-depth-card { min-height: 0 !important; }
 
 /* Texte justifié : notes courtes qui ne passent pas par le script de mise en forme. */
 html body p.hero__note, html body .simulator-form__hint { text-align: justify !important; text-justify: inter-word; hyphens: auto !important; -webkit-hyphens: auto !important; }
+
+/* ---------- Texte justifié partout ----------
+   Titres, paragraphes, listes, questions de FAQ, légendes et pied de page héritent de la justification.
+   Un texte d'une seule ligne n'est pas modifié (la dernière ligne reste alignée à gauche). Seuls les éléments
+   centrés ou alignés à droite à dessein (tableaux de chiffres, boutons, pastilles) gardent leur alignement. */
+html body { text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto; text-wrap: wrap; }
+
+/* Exceptions : navigation et étiquettes d'interface (sommaire d'article, rail latéral, liens « Voir aussi », fil d'Ariane,
+   menus, étiquettes de résultat). Ce sont des commandes de 2 à 3 mots par ligne : la justification y écarte les mots
+   à plusieurs fois leur écart normal. Le reste du texte (paragraphes, titres, cartes, FAQ, pied de page) est justifié. */
+html body :is(nav, .post-toc, .da-rail, .see-also, .breadcrumb, .da-crumb, .simulator-result__label, .rdv-card__pole),
+html body :is(nav, .post-toc, .da-rail, .see-also, .breadcrumb, .da-crumb, .simulator-result__label, .rdv-card__pole) * { text-align: left !important; }
+
+/* Pas de césure sur les noms propres, la signature, les adresses et les étiquettes. */
+html body :is(.article-banner__meta, .foot5__addr, .foot5__contact, .rdv-card__pole, .eyebrow, address, .link, .btn, .button) { hyphens: manual; -webkit-hyphens: manual; }
