@@ -458,11 +458,22 @@ html .mission-page .mission-situations .eyebrow, html .mission-page .mission-lan
 @media (max-width: 900px) { .foot5__cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 620px) { .foot5__cols { grid-template-columns: 1fr; gap: 28px; } .foot5__contact { min-width: 0; } .footer[data-footer="v6"], .foot[data-footer="v6"] { padding-top: 56px; } }
 
-/* Colonne Contact : dernière colonne de la rangée du bas, à droite des liens resserrés à gauche. */
+/* Pied de page sur une seule rangée : marque, quatre colonnes de liens, contact. */
+.foot5__cols { padding-top: 0; border-top: 0; }
+.foot5__cols > .foot5__brand { grid-column: 1 / -1; max-width: none; padding-bottom: 36px; border-bottom: 1px solid rgba(255,255,255,.16); }
+.foot5__brand p { max-width: 400px; }
 .foot5__cols > .foot5__contact { grid-column: 1 / -1; min-width: 0; }
 @media (min-width: 1280px) {
-  .foot5__cols { grid-template-columns: repeat(4, max-content) 1fr; column-gap: clamp(32px, 4vw, 72px); }
-  .foot5__cols > .foot5__contact { grid-column: 5; justify-self: end; min-width: 300px; }
+  .foot5__cols { grid-template-columns: 190px repeat(4, max-content) 285px; justify-content: space-between; column-gap: 32px; }
+  .foot5__cols > .foot5__brand { grid-column: 1; padding-bottom: 0; border-bottom: 0; }
+  .foot5__brand p { max-width: none; }
+  .foot5__cols > .foot5__contact { grid-column: 6; }
+  .foot5__col a { font-size: .9rem; }
+  .foot5__brand p { font-size: .9rem; }
+  .foot5__contact > a, .foot5__addr, .foot5__line { font-size: .9rem; }
+  .foot5__brand a.foot5__ordre { padding-right: 36px; }
+  .foot5__line .foot5__wa { padding-inline: 8px; }
+  .foot5__ordre span { white-space: nowrap; }
 }
 
 .logo { gap: 0; }

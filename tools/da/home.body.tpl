@@ -118,13 +118,11 @@
 </main>
 
 <footer class="foot" data-footer="v6">
-  <div class="wrap foot5">
+
+  <div class="wrap foot5__cols">
     <div class="foot5__brand"><a class="logo" href="#top" aria-label="Meyvin, haut de page"><span class="logo__m" aria-hidden="true"><svg viewBox="0 0 40 40" focusable="false"><path d="M10.5 29.6V10.2L20 22L29.5 10.2V29.6M20 22V29.6" fill="none" stroke="#202733" stroke-width="3.6" stroke-linejoin="miter"/></svg></span><span class="logo__w">meyvin<b></b></span></a>
       <p>Cabinet d’expertise comptable à Paris. Deux associés, un interlocuteur dédié, en français comme en anglais.</p>
       <a class="foot5__ordre" href="https://annuaire.experts-comptables.org/expert-comptable/41745-meyvin-joinville-le-pont-94340" target="_blank" rel="noopener" aria-label="Meyvin dans l’annuaire de l’Ordre des experts-comptables (nouvel onglet)"><span>Ordre des</span><span>experts-comptables</span></a></div>
-
-  </div>
-  <div class="wrap foot5__cols">
     <nav class="foot5__col" aria-label="Le cabinet"><strong>Le cabinet</strong><a href="les-associes.html">Les associés</a><a href="notre-approche.html">Notre approche</a></nav>
     <nav class="foot5__col" aria-label="Nos expertises"><strong>Nos expertises</strong><a href="expertises/comptabilite.html">Conformité &amp; comptabilité</a><a href="expertises/conseil-gestion.html">Pilotage &amp; reporting</a><a href="expertises/social-paie.html">Social &amp; RH</a><a href="expertises/creation-juridique.html">Juridique &amp; création</a><a href="conseil-dirigeant.html">Conseil au dirigeant</a><a href="facturation-electronique.html">Facturation électronique</a></nav>
     <nav class="foot5__col" aria-label="International"><strong>International</strong><a href="expert-comptable-international.html">Sociétés étrangères en France</a><a href="pole-franco-americain.html">Pôle franco-américain</a><a href="itin-numero-fiscal-americain.html">ITIN américain</a></nav>
