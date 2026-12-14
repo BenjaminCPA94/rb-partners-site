@@ -185,7 +185,7 @@ Description: Quatre étapes, un même cabinet : créer sa société, tenir ses c
 
 Le cabinet
 
-## Notre approche : de la création à l’implantation en France.
+## Notre approche : de la création à l’implantation en France
 De la création de la société à l’implantation en France, les mêmes associés coordonnent la comptabilité, la fiscalité, le pilotage et le juridique.
 
 ### Création et structuration de l’entreprise
@@ -223,7 +223,7 @@ Description: Four steps, one firm: set up your company, keep your books, steer w
 
 The firm
 
-## Our approach: from company creation to setting up in France.
+## Our approach: from company creation to setting up in France
 From company creation to setting up in France, the same partners coordinate accounting, tax, management reporting and legal work.
 
 ### Company creation and structuring
@@ -264,7 +264,7 @@ Description: Expert-comptable pour start-up à Paris : comptabilité, cash, burn
 Vous envisagez de recruter dans six mois ? Nous évaluons le coût du poste et son impact sur votre trésorerie avant que vous vous engagiez. Meyvin tient aussi la comptabilité, la paie et le reporting destiné à vos investisseurs et à vos banques.
 Start-up & scale-up
 
-### Une organisation adaptée aux entreprises en croissance
+### Trois priorités d’une start-up : cash, reporting, outils
 
 #### Pilotage du cash
 Suivi de trésorerie, prévisionnels et indicateurs pour anticiper les besoins de financement.
@@ -309,7 +309,7 @@ Une base comptable structurée pour éviter les reprises coûteuses à mesure qu
 Des outils et processus capables de suivre les recrutements, les volumes et les opérations de croissance.
 À découvrir aussi
 
-### Des expertises complémentaires pour votre start-up
+### Pour aller plus loin : pilotage, Pennylane et facturation électronique
 FAQ
 
 ### Bien choisir son expert-comptable
@@ -387,7 +387,7 @@ Un seul cabinet pour la comptabilité, la fiscalité, la paie et le juridique.
 Des outils adaptés pour la collecte, la facturation, la banque et le suivi des pièces.
 Expertises complémentaires
 
-### Un accompagnement complet pour votre PME
+### Autour de la comptabilité : fiscalité, paie et pilotage
 FAQ
 
 ### Bien choisir son expert-comptable
@@ -437,13 +437,13 @@ Ajouter du reporting, du suivi de trésorerie, de la paie ou du conseil sans mul
 Coordonner les obligations françaises avec les attentes d’une maison mère ou de partenaires étrangers.
 Nos missions
 
-### Un accompagnement comptable complet à Paris
+### Ce que nous faisons pour une entreprise à Paris
 Nous tenons la comptabilité, déclarons la TVA, préparons les comptes annuels et la liasse fiscale, et suivons chaque échéance avec vous.
 Selon vos besoins, nous complétons ce socle par la paie, le juridique annuel, les tableaux de bord, la trésorerie et le conseil au dirigeant.
 Notre organisation permet également d'accompagner les sociétés étrangères qui s'implantent en France ou les groupes français ayant des enjeux internationaux.
 Selon votre profil
 
-### Un accompagnement adapté à votre entreprise
+### Trois profils, trois priorités
 FAQ
 
 ### Bien choisir son expert-comptable
@@ -535,7 +535,7 @@ Comptabilité et déclarations conformes, avec un reporting présenté en anglai
 #### Un calendrier local clair
 TVA, impôt sur les sociétés, paie, déclarations sociales : les échéances sont communiquées à l’avance.
 
-#### Un rythme adapté au groupe
+#### Le rythme de votre groupe
 Clôtures, reporting mensuel ou trimestriel, réponses aux auditeurs du groupe.
 Comment nous travaillons
 
@@ -892,7 +892,7 @@ Description: Meyvin vous accompagne pour créer une entreprise en France : choix
 
 
 ## Création d’entreprise : structure juridique, comptabilité et fiscalité dès le départ
-Meyvin accompagne les entrepreneurs français et étrangers dans la création de leur société en France, du choix de la structure à la mise en place des outils et obligations courantes.
+Vous créez une société en France ? Nous comparons avec vous les structures possibles, puis nous mettons en place les outils et les obligations courantes. Entrepreneurs français et étrangers.
 Créer en France
 
 ### La bonne structure ne se choisit pas uniquement sur le coût de création
@@ -921,7 +921,7 @@ Notre accompagnement
 
 ### De l'idée à une société opérationnelle
 Nous échangeons d'abord sur votre activité, vos associés, votre financement, votre modèle économique et vos perspectives afin d'identifier la structure la plus cohérente.
-Nous vous accompagnons ensuite sur les formalités de création et l'organisation du démarrage : obligations fiscales, comptabilité, outils, facturation et, si nécessaire, premières embauches.
+Nous nous occupons ensuite des formalités de création et de l'organisation du démarrage : obligations fiscales, comptabilité, outils, facturation et, si nécessaire, premières embauches.
 Pour les entrepreneurs étrangers, nous intégrons également les questions d'implantation, de coordination avec la maison mère et de fonctionnement en français ou en anglais.
 Ce que vous obtenez
 
@@ -970,7 +970,6 @@ Description: Meyvin sécurise votre comptabilité, vos déclarations, vos clôtu
 
 ## Comptabilité et conformité en France : tenue, révision, TVA et clôture
 Nous prenons en charge la comptabilité française au quotidien, les déclarations et la clôture, tout en organisant des restitutions utiles au dirigeant ou à la maison mère.
-Un seul cabinet pour l’ensemble de vos sujets : comptabilité, fiscalité, social, juridique et conseil au dirigeant, coordonnés par les mêmes associés.
 
 ### Comptabilité courante et clôture
 Comptabilité, TVA, paie et déclarations, tenues au fil de l'eau sur des outils connectés. Vous n'attendez plus le bilan pour connaître vos chiffres.
@@ -996,14 +995,14 @@ Organisation des circuits de factures, Pennylane, collecte des pièces et valida
 Vos enjeux
 
 ### Vos interrogations courantes
-Nous commençons par comprendre votre activité, vos outils et vos échéances.
+Les questions qu’un dirigeant se pose sur ses comptes et ses échéances.
 Est-ce que mes comptes sont suffisamment à jour pour que je puisse décider ?
 Qui suit mes échéances de TVA, d’IS et mes autres obligations fiscales ?
 Comment changer de cabinet sans perdre l’historique ni les échéances en cours ?
 Comment produire un reporting français compatible avec les attentes de ma maison mère ?
 Pour qui
 
-### Un suivi adapté à votre organisation.
+### Le suivi change selon votre structure.
 Le même socle comptable, avec un fonctionnement différent selon votre structure et vos contraintes.
 
 #### PME établie
@@ -1050,7 +1049,7 @@ Nous réalisons les traitements comptables, rapprochements, contrôles et décla
 Nous préparons les comptes annuels ou situations intermédiaires, traitons les points de clôture et vous remettons les principaux livrables.
 France & international
 
-### Une expertise adaptée à votre contexte
+### Une entreprise française et la filiale d’un groupe n’ont pas les mêmes attentes
 
 #### Entreprise française
 Nous adaptons le rythme de production aux besoins du dirigeant : obligations françaises, suivi de trésorerie, situations intermédiaires et clôture annuelle.
@@ -1074,19 +1073,6 @@ Pouvez-vous établir des situations comptables en cours d’année ?
 Oui. Une situation peut être préparée mensuellement, trimestriellement ou à une date spécifique selon vos besoins. Elle comprend une revue des principaux comptes et les écritures nécessaires à la période. Le contenu et le niveau de détail sont définis selon l’usage attendu.
 Comment gérez-vous la facturation électronique ?
 Nous intégrons la réforme de la facturation électronique dans l’organisation du dossier. Nous examinons votre circuit de facturation, de réception et de validation des pièces afin de l’adapter aux nouvelles obligations. Lorsque Pennylane est utilisé, nous veillons à la cohérence entre ce circuit et le reste du processus comptable.
-À découvrir aussi
-
-### Voir aussi
-Des pages complémentaires pour comprendre rapidement l’accompagnement adapté à votre entreprise.
-
-#### Expert-comptable Pennylane
-Une organisation comptable digitale, lisible et collaborative.
-
-#### Expert-comptable pour PME
-Un accompagnement complet du quotidien aux décisions de gestion.
-
-#### Implantation en France
-Le point d’entrée local des sociétés et groupes étrangers.
 
 ### Pour aller plus loin
 - Fiscalité des entreprises : déclarations, TVA et impôt sur les sociétés
@@ -1104,7 +1090,6 @@ Description: Fiscalité des entreprises, TVA, impôt sur les sociétés, flux in
 
 ## Fiscalité des entreprises : déclarations, TVA, impôt sur les sociétés et calendrier fiscal
 Nous organisons la fiscalité courante de votre entreprise, anticipons les échéances et traitons les sujets liés aux flux internationaux lorsque votre activité dépasse le cadre français. Vous savez ce qui doit être déclaré, quand, sur quelle base et avec quels justificatifs.
-Un seul cabinet pour l’ensemble de vos sujets : comptabilité, fiscalité, social, juridique et conseil au dirigeant, coordonnés par les mêmes associés.
 Ce que nous faisons
 
 ### De la fiscalité courante aux sujets transfrontaliers.
@@ -1205,19 +1190,6 @@ Que se passe-t-il en cas de demande de l’administration fiscale ?
 Nous organisons les éléments disponibles, analysons la demande dans le cadre de notre mission et préparons avec vous les informations nécessaires. Les sujets contentieux ou nécessitant une expertise juridique spécifique peuvent être coordonnés avec un avocat fiscaliste.
 Pouvez-vous travailler avec notre équipe finance ou notre maison mère ?
 Oui. Nous pouvons organiser les échanges avec une direction financière française ou étrangère et adapter les restitutions au calendrier du groupe.
-À découvrir aussi
-
-### Voir aussi
-Des pages complémentaires pour comprendre rapidement l’accompagnement adapté à votre entreprise.
-
-#### Expert-comptable international
-Fiscalité française, flux transfrontaliers et coordination groupe.
-
-#### Expert-comptable pour PME
-Comptabilité, fiscalité, paie et pilotage au quotidien.
-
-#### Comptabilité & reporting
-Des données fiables pour préparer déclarations, clôture et reporting.
 
 ### Pour aller plus loin
 - Immatriculation à la TVA française pour une société étrangère
@@ -1236,7 +1208,6 @@ Description: Paie, déclarations sociales, embauches et administration RH : Meyv
 
 ## Paie et obligations sociales en France : bulletins, déclarations et suivi RH
 De la première embauche au départ d’un salarié, nous organisons la paie et l’administration sociale française : bulletins, DSN, contrats, affiliations, absences et événements. Votre équipe sait quoi transmettre, quand et à qui.
-Un seul cabinet pour l’ensemble de vos sujets : comptabilité, fiscalité, social, juridique et conseil au dirigeant, coordonnés par les mêmes associés.
 Ce que nous faisons
 
 ### Les opérations sociales, mois après mois.
@@ -1259,15 +1230,15 @@ Paie française d’équipes locales, employeurs étrangers sans établissement 
 Vos enjeux
 
 ### Vos interrogations courantes
-Nous commençons par comprendre votre activité, vos outils et vos échéances.
+Les questions à se poser avant de recruter ou de faire évoluer la paie.
 Je recrute mon premier salarié : par quoi dois-je commencer ?
 Comment être sûr que la convention collective et les paramétrages de paie sont corrects ?
 Qui gère les absences, entrées, sorties et documents obligatoires ?
 Nous sommes une société étrangère : comment embaucher et payer correctement en France ?
 Pour qui
 
-### Une organisation sociale adaptée à votre équipe.
-Le niveau d’accompagnement change selon vos effectifs, votre organisation interne et votre présence en France.
+### Le niveau de suivi dépend de votre équipe.
+Le niveau de suivi change selon vos effectifs, votre organisation interne et votre présence en France.
 
 #### Société qui recrute ses premiers salariés
 Nous mettons en place le dossier social, le calendrier de paie, les affiliations et le circuit des variables. Les premières embauches sont intégrées dans un processus clair.
@@ -1313,7 +1284,7 @@ Vous transmettez les variables selon le circuit convenu ; nous préparons les bu
 Embauches, absences, changements contractuels et départs sont intégrés au calendrier et traités avec les pièces nécessaires.
 France & international
 
-### Une expertise adaptée à votre contexte
+### Employeur en France ou groupe étranger : la paie ne s’organise pas pareil
 
 #### Employeur français
 Nous structurons la paie autour de votre convention collective, de vos variables et de vos process RH internes.
@@ -1337,19 +1308,6 @@ Comment déterminez-vous la convention collective applicable ?
 Nous examinons l’activité de l’entreprise, son organisation et les informations disponibles. Lorsque l’identification nécessite une analyse juridique particulière, nous recommandons une validation avec un conseil spécialisé. La convention retenue conditionne ensuite plusieurs paramètres de paie.
 Comment vous transmettons-nous les variables de paie ?
 Le circuit est défini lors de la mise en place du dossier. Les variables peuvent être centralisées dans l’outil collaboratif retenu ou selon un format convenu avec votre équipe. L’objectif est d’avoir une source identifiée et un calendrier stable.
-À découvrir aussi
-
-### Voir aussi
-Des pages complémentaires pour comprendre rapidement l’accompagnement adapté à votre entreprise.
-
-#### Expert-comptable pour PME
-Comptabilité, fiscalité, paie et pilotage au quotidien.
-
-#### Implantation en France
-Paie française et obligations sociales pour les groupes étrangers.
-
-#### Expert-comptable start-up
-Paie, recrutements et croissance des équipes.
 
 ### Pour aller plus loin
 - Simulateur : salaire brut et net
@@ -1370,7 +1328,6 @@ Description: Création de société, juridique annuel et structuration : Meyvin 
 
 ## Création de société et juridique annuel : de l’immatriculation aux formalités courantes
 Choix de la structure, statuts, immatriculation, juridique annuel et opérations courantes : nous coordonnons les étapes pour éviter que le dirigeant jongle entre formalités, fiscalité et comptabilité sans vision d’ensemble.
-Un seul cabinet pour l’ensemble de vos sujets : comptabilité, fiscalité, social, juridique et conseil au dirigeant, coordonnés par les mêmes associés.
 
 ### Création et structuration de l’entreprise
 Statut juridique, formalités, banque et outils : votre société est organisée avant même la première facture.
@@ -1396,14 +1353,14 @@ Coordination de la création d’une filiale, d’une succursale ou, selon le pr
 Vos enjeux
 
 ### Vos interrogations courantes
-Nous commençons par comprendre votre activité, vos outils et vos échéances.
+Les questions à régler avant de créer ou d’implanter une société.
 SAS, SARL, holding ou filiale : quelle structure correspond vraiment à mon projet ?
 Quelles formalités faut-il accomplir avant de pouvoir facturer et démarrer ?
 Que dois-je faire chaque année après l’approbation des comptes ?
 Je suis un groupe étranger : filiale, succursale ou autre présence en France ?
 Pour qui
 
-### Un accompagnement adapté au projet de société.
+### La démarche dépend du projet de société.
 La création d’une première société, une nouvelle filiale ou une implantation étrangère ne posent pas les mêmes questions.
 
 #### Créateur d’une première société
@@ -1448,7 +1405,7 @@ Nous préparons les documents relevant de notre mission et coordonnons le dépô
 Après l’immatriculation, nous organisons le démarrage comptable et fiscal et les premières échéances de la nouvelle structure.
 France & international
 
-### Une expertise adaptée à votre contexte
+### Créer en France, ou y faire entrer une société étrangère
 
 #### Projet français
 Nous accompagnons le créateur, la PME ou le groupe français dans la création, la holding et les opérations juridiques courantes.
@@ -1472,22 +1429,6 @@ Quels documents faut-il pour un associé ou dirigeant étranger ?
 Les pièces dépendent de la qualité de la personne, de son pays de résidence et de la structure créée. Nous établissons la liste documentaire adaptée au dossier et signalons les besoins éventuels de traduction, légalisation ou formalités complémentaires.
 Filiale ou succursale : pouvez-vous nous aider à choisir ?
 Oui, dans le cadre de notre mission et en coordination avec vos autres conseils lorsque nécessaire. Le choix dépend notamment du niveau d’autonomie recherché, de l’organisation du groupe et des conséquences comptables, fiscales et juridiques. Nous mettons ces éléments en regard avant le lancement des formalités.
-À découvrir aussi
-
-### Voir aussi
-Des pages complémentaires pour comprendre rapidement l’accompagnement adapté à votre entreprise.
-
-#### Créer une entreprise en France
-Structurer, immatriculer et démarrer dans de bonnes conditions.
-
-#### Expert-comptable start-up
-Structuration et accompagnement après la création.
-
-#### Implantation en France
-Filiale, succursale et organisation locale.
-
-#### Immatriculation TVA
-Immatriculation à la TVA française pour sociétés étrangères.
 
 ### Pour aller plus loin
 - Créer une entreprise en France : les 5 étapes clés
@@ -1505,7 +1446,6 @@ Description: Tableaux de bord, trésorerie, prévisionnels et reporting : Meyvin
 
 ## Pilotage et reporting : trésorerie, marges, budgets et scénarios
 Nous transformons la comptabilité en outils de décision : tableaux de bord, prévisionnel, trésorerie, analyse de rentabilité et reporting. Chaque tableau de bord est commenté avec vous : vous savez ce que les chiffres signifient et ce qu’ils changent pour la suite.
-Un seul cabinet pour l’ensemble de vos sujets : comptabilité, fiscalité, social, juridique et conseil au dirigeant, coordonnés par les mêmes associés.
 
 ### Pilotage et reporting
 Trésorerie, tableaux de bord et prévisionnels pour arbitrer une embauche, un investissement ou votre rémunération.
@@ -1531,7 +1471,7 @@ Formats demandés par la maison mère ou les investisseurs, calendrier groupe et
 Vos enjeux
 
 ### Vos interrogations courantes
-Nous commençons par comprendre votre activité, vos outils et vos échéances.
+Les questions de gestion auxquelles les chiffres doivent répondre.
 Puis-je recruter maintenant sans mettre ma trésorerie sous tension ?
 Pourquoi ma marge baisse alors que mon chiffre d’affaires progresse ?
 De combien de cash vais-je avoir besoin dans trois ou six mois ?
@@ -1585,7 +1525,7 @@ Les données sont actualisées selon le rythme convenu et rapprochées du budget
 Nous analysons avec vous les principaux écarts, leurs causes et les actions ou scénarios à examiner.
 France & international
 
-### Une expertise adaptée à votre contexte
+### Une PME pilote son cash ; une filiale suit les indicateurs de son groupe
 
 #### PME française
 Nous construisons un rythme de pilotage autour du cash, de la rentabilité, des recrutements et des décisions d’investissement.
@@ -1609,22 +1549,6 @@ Pouvez-vous préparer un prévisionnel pour une banque ?
 Oui, lorsque le besoin entre dans notre mission. Nous construisons les hypothèses à partir de votre activité, de vos comptes et du projet financé. Le document peut ensuite être utilisé comme support dans vos échanges avec l’établissement bancaire.
 Pouvez-vous travailler directement avec la direction financière du groupe ?
 Oui. Nous pouvons organiser les échanges avec la direction financière ou le contrôleur de gestion du groupe. Cela permet d’aligner les formats, les dates de remontée et les explications attendues sur les écarts.
-À découvrir aussi
-
-### Voir aussi
-Des pages complémentaires pour comprendre rapidement l’accompagnement adapté à votre entreprise.
-
-#### Expert-comptable start-up
-Cash, budget, reporting et accompagnement de la croissance.
-
-#### Expert-comptable pour PME
-Pilotage, trésorerie et organisation financière.
-
-#### Expert-comptable à Paris
-Un cabinet de proximité pour vos sujets comptables et financiers.
-
-#### DAF externalisé
-Une direction financière externalisée pour les PME et start-up en croissance.
 
 ### Vous souhaitez structurer votre pilotage ?
 Un premier échange permet d’identifier les décisions à éclairer, les données disponibles et le rythme de reporting adapté à votre organisation.
@@ -1638,7 +1562,6 @@ Description: Sociétés étrangères qui s'implantent en France : filiale ou suc
 
 ## Implantation en France : filiale, succursale ou bureau de liaison
 Meyvin accompagne les groupes et sociétés étrangères avant, pendant et après leur implantation en France. Nous coordonnons la structure, la comptabilité, la fiscalité, la paie, le reporting et les premiers flux pour que la maison mère dispose d’un interlocuteur français identifié.
-Un seul cabinet pour l’ensemble de vos sujets : comptabilité, fiscalité, social, juridique et conseil au dirigeant, coordonnés par les mêmes associés.
 
 ### Implantation en France
 Filiale, succursale ou bureau de liaison : nous coordonnons la création, la comptabilité locale et le reporting vers votre siège, en français ou en anglais.
@@ -1742,19 +1665,6 @@ Pouvez-vous gérer la comptabilité et la paie après l’implantation ?
 Oui, selon le périmètre convenu. L’intérêt est de coordonner les données comptables, fiscales et sociales au lieu de créer des circuits séparés.
 Pouvez-vous reprendre une filiale française déjà existante ?
 Oui. Nous pouvons reprendre les historiques, les accès et les échéances puis remettre en place l’organisation courante et le reporting avec vos équipes.
-À découvrir aussi
-
-### Voir aussi
-Des pages complémentaires pour comprendre rapidement l’accompagnement adapté à votre entreprise.
-
-#### Expert-comptable international
-L’accompagnement global des groupes étrangers en France.
-
-#### Créer une entreprise en France
-Structurer et immatriculer une société française.
-
-#### Social & RH
-Mettre en place la paie et les premiers processus sociaux en France.
 
 ### Pour aller plus loin
 - Immatriculation à la TVA française pour une société étrangère
@@ -1771,7 +1681,6 @@ Description: Meyvin accompagne les entreprises dans la préparation de la factur
 
 ## Facturation électronique : préparer la réforme et organiser vos flux de facturation
 La réforme ne se résume pas à choisir une plateforme. Nous cartographions vos ventes, achats, validations et données pour construire un circuit de réception, d’émission et d’e-reporting cohérent avec votre comptabilité et vos équipes.
-Un seul cabinet pour l’ensemble de vos sujets : comptabilité, fiscalité, social, juridique et conseil au dirigeant, coordonnés par les mêmes associés.
 Ce que nous faisons
 
 ### Mettre vos flux en ordre, pas seulement l’outil.
@@ -1794,7 +1703,7 @@ Définition des rôles, circuit de validation, accompagnement des utilisateurs e
 Vos enjeux
 
 ### Vos interrogations courantes
-Nous commençons par comprendre votre activité, vos outils et vos échéances.
+Les questions à régler pour préparer la réforme.
 Quelle plateforme agréée choisir avec mon organisation actuelle ?
 Mes fichiers clients et fournisseurs contiennent-ils les données nécessaires ?
 Qui doit valider quoi entre commerce, finance, direction et cabinet ?
@@ -1848,7 +1757,7 @@ Nous mettons à jour les référentiels, les mentions nécessaires, les accès e
 Nous contrôlons les premières émissions, réceptions et transmissions de données afin d’identifier les ajustements nécessaires.
 France & international
 
-### Une expertise adaptée à votre contexte
+### Une entreprise française et un groupe international ne partent pas du même point
 
 #### Entreprise française
 Nous adaptons le dispositif à vos outils, à votre facturation, à vos équipes et à votre calendrier d’émission.
@@ -1872,19 +1781,6 @@ Suis-je concerné si je ne vends qu’à des particuliers ?
 Les ventes B2C ne relèvent pas du même circuit de facturation électronique entre entreprises, mais elles sont concernées par le e-reporting lorsqu’elles entrent dans le champ de la réforme. Votre entreprise reste également concernée par la réception électronique de ses factures fournisseurs. Nous examinons vos flux pour déterminer les obligations applicables.
 Qu’est-ce qui change pour mes factures fournisseurs ?
 Depuis le 1er septembre 2026, les entreprises concernées doivent être en mesure de recevoir leurs factures électroniques via une plateforme agréée. Le circuit de réception, validation et intégration comptable doit donc être organisé autour de cette plateforme. Nous vérifions également qui valide les factures et comment les pièces rejoignent la comptabilité.
-À découvrir aussi
-
-### Voir aussi
-Des pages complémentaires pour comprendre rapidement l’accompagnement adapté à votre entreprise.
-
-#### Expert-comptable Pennylane
-Une organisation comptable digitale, lisible et collaborative.
-
-#### Expert-comptable pour PME
-Un suivi complet du quotidien aux décisions de gestion.
-
-#### Expert-comptable à Paris
-Un accompagnement comptable, fiscal, social et de pilotage pour entreprises à Paris.
 
 ### Vous souhaitez préparer la facturation électronique ?
 Un premier échange permet de cartographier vos ventes, achats, outils et circuits de validation afin d’identifier les adaptations prioritaires.
@@ -2352,7 +2248,6 @@ Description: Rémunération, dividendes, holding et trésorerie : Meyvin accompa
 
 ## Conseil au dirigeant : rémunération, dividendes, holding et trésorerie
 Rémunération, dividendes, holding, cession, transmission ou fiscalité personnelle : nous comparons les scénarios et leurs conséquences pour l’entreprise comme pour vous, puis coordonnons la mise en œuvre avec vos autres conseils.
-Un seul cabinet pour l’ensemble de vos sujets : comptabilité, fiscalité, social, juridique et conseil au dirigeant, coordonnés par les mêmes associés.
 Ce que nous faisons
 
 ### Des arbitrages concrets, mis en chiffres.
@@ -2375,7 +2270,7 @@ Lecture coordonnée des sujets d’IR, d’IFI et des conséquences fiscales li�
 Vos enjeux
 
 ### Vos interrogations courantes
-Nous commençons par comprendre votre activité, vos outils et vos échéances.
+Les décisions de dirigeant que nous chiffrons avec vous.
 Salaire ou dividendes : quel arbitrage est cohérent avec ma situation ?
 Est-ce le bon moment pour créer une holding ?
 Que change une cession ou une transmission sur ma fiscalité et ma trésorerie ?
@@ -2429,7 +2324,7 @@ Nous mettons plusieurs options côte à côte et chiffrons leurs principales con
 Lorsque la décision implique des actes ou expertises spécifiques, nous travaillons avec votre avocat, notaire ou conseiller patrimonial.
 France & international
 
-### Une expertise adaptée à votre contexte
+### Un dirigeant installé en France et un dirigeant international n’ont pas les mêmes sujets
 
 #### Dirigeant en France
 Nous relions rémunération, dividendes, holding et projets personnels aux capacités réelles de l’entreprise.
@@ -2453,22 +2348,6 @@ Pouvez-vous m’accompagner avant la vente de mon entreprise ?
 Oui. Nous pouvons préparer des scénarios sur la structure de détention, les flux envisagés et les conséquences comptables et fiscales à examiner. Les actes de cession, la documentation juridique et les sujets patrimoniaux spécialisés sont coordonnés avec les conseils compétents.
 Accompagnez-vous les dirigeants non-résidents ou impatriés ?
 Oui, pour les conséquences françaises qui entrent dans notre champ d’intervention. La situation doit être analysée en tenant compte de la résidence fiscale, de la rémunération, de la société française et des éventuelles conventions internationales. Nous coordonnons les sujets hors de France avec les conseils concernés.
-À découvrir aussi
-
-### Voir aussi
-Des pages complémentaires pour comprendre rapidement l’accompagnement adapté à votre entreprise.
-
-#### Expert-comptable à Paris
-Un accompagnement comptable, fiscal, social et de pilotage pour entreprises à Paris.
-
-#### Expert-comptable pour PME
-Un suivi complet du quotidien aux décisions de gestion.
-
-#### Expert-comptable pour start-up
-Cash, reporting, structuration, paie et accompagnement de la croissance.
-
-#### DAF externalisé
-Reporting, trésorerie et prévisionnels pour piloter l'entreprise sans recruter un DAF à temps plein.
 
 ### Pour aller plus loin
 - Fiscalité des entreprises : déclarations, TVA et impôt sur les sociétés
@@ -2535,7 +2414,7 @@ One firm for accounting, tax, payroll and legal work.
 Tools suited to document collection, invoicing, banking and follow-up.
 Related expertise
 
-### Complete support for your SME
+### Around the accounting: tax, payroll and management
 FAQ
 
 ### Questions before choosing your accountant.
@@ -2547,18 +2426,6 @@ Can payroll be handled alongside accounting?
 Yes, where included in scope, so payroll and accounting data can be coordinated.
 Can you support a group with several entities?
 Yes. We can organise monitoring by entity and a consolidated management view depending on the structure.
-
-### See also
-Useful entry points to understand how Meyvin can support your company in France.
-
-#### Accountant in Paris
-Accounting, tax, payroll and management support for businesses operating in Paris.
-
-#### Pennylane accounting firm
-A digital and collaborative accounting workflow.
-
-#### Accountant for start-ups
-Cash, reporting, structuring, payroll and growth support.
 
 ### Go further
 - Outsourced CFO: part-time financial leadership
@@ -2580,7 +2447,7 @@ Description: Meyvin supports startups in Paris with accounting, reporting, cash 
 Planning to hire in six months? We assess the cost of the role and its impact on your cash position before you commit. Meyvin also handles your accounting, payroll and the reporting your investors and banks expect.
 Startups & scale-ups
 
-### An organisation suited to growing companies
+### A start-up’s three priorities: cash, reporting and tools
 
 #### Cash visibility
 Cash monitoring, forecasts and indicators to anticipate funding needs.
@@ -2621,7 +2488,7 @@ Structured accounting that avoids expensive clean-up as the company grows.
 Tools and processes that can follow hiring, transaction volumes and growth operations.
 Related services
 
-### Complementary expertise for your startup
+### Going further: management, Pennylane and e-invoicing
 FAQ
 
 ### Questions before choosing your accountant.
@@ -2633,19 +2500,6 @@ Do you work with Pennylane?
 Yes. Pennylane can be integrated into the accounting workflow and approval process.
 Can you monitor cash and runway?
 Yes, where included in the agreed scope, with a level of detail adapted to management needs.
-Related expertise
-
-### See also
-Useful entry points to understand how Meyvin can support your company in France.
-
-#### Pennylane accounting firm
-A digital and collaborative accounting workflow.
-
-#### Accountant in Paris
-Accounting, tax, payroll and management support for businesses operating in Paris.
-
-#### Create a company in France
-Structure, register and launch your French business.
 
 ### Go further
 - Outsourced CFO: part-time financial leadership
@@ -2685,13 +2539,13 @@ Add reporting, cash monitoring, payroll or advisory without multiplying provider
 Connect French compliance with head-office or foreign stakeholder expectations.
 Our services
 
-### Complete accounting support in Paris
+### What we do for a business in Paris
 We keep the books, file VAT returns, prepare the annual accounts and the tax return package, and follow every deadline with you.
 Depending on your needs, we add payroll, annual legal work, dashboards, cash monitoring and management support.
 We also support foreign companies establishing operations in France and French groups with international issues.
 By company profile
 
-### Support tailored to your business
+### Three profiles, three sets of priorities
 FAQ
 
 ### Questions before choosing your accountant.
@@ -2709,19 +2563,6 @@ Can you handle accounting, payroll and legal work?
 Yes, depending on the agreed scope, especially where those topics need to be coordinated.
 Can you work in English?
 Yes. Communication and selected reporting can be organised in French or English.
-Related expertise
-
-### See also
-Useful entry points to understand how Meyvin can support your company in France.
-
-#### Accountant for start-ups
-Cash, reporting, structuring, payroll and growth support.
-
-#### Accountant for SMEs
-End-to-end support from recurring compliance to management decisions.
-
-#### Setting up in France
-A local point of contact for foreign companies and international groups.
 
 ### Go further
 - French business tax: filings, VAT and corporate tax
@@ -2800,19 +2641,6 @@ Does Pennylane replace the accountant?
 No. It helps automate and organise flows; review, filings, closing and advisory remain professional work.
 Can you explain the workflow to our team?
 Yes. We define roles and explain the selected upload, approval and follow-up process.
-Related expertise
-
-### See also
-Useful entry points to understand how Meyvin can support your company in France.
-
-#### Accountant for SMEs
-End-to-end support from recurring compliance to management decisions.
-
-#### Accountant for start-ups
-Cash, reporting, structuring, payroll and growth support.
-
-#### Accountant in Paris
-Accounting, tax, payroll and management support for businesses operating in Paris.
 
 ### Would you like to discuss your Pennylane set-up?
 We can review your current organisation, identify pain points and propose a simpler way of working with your team.
@@ -2826,7 +2654,6 @@ Description: Compensation, dividends, holding structures, sale, succession and p
 
 ## Owner-manager advisory: pay, dividends, holding company and cash
 Compensation, dividends, holding structures, sale, succession or personal tax: we compare scenarios and their consequences for both the business and you, then coordinate implementation with your other advisers.
-One firm for all of it: accounting, tax, payroll, legal and owner-manager advice, coordinated by the same partners.
 What we do
 
 ### Concrete trade-offs, quantified.
@@ -2849,7 +2676,7 @@ Coordinated review of French personal tax and wealth-tax matters, including non-
 Your challenges
 
 ### Common questions
-We start by understanding your business, your tools and your deadlines.
+The owner-manager decisions we work through in numbers with you.
 Salary or dividends, which mix makes sense in my situation?
 Is this the right time to create a holding company?
 How would a sale or succession affect tax and cash?
@@ -2869,7 +2696,7 @@ We work on the accounting and tax scenarios relevant to the decision and coordin
 We review the French consequences of the situation in connection with the company and compensation. Specific cross-border matters are coordinated with advisers in the relevant jurisdictions.
 In practice
 
-### What our support includes
+### What the engagement covers
 
 #### Owner / company diagnostic
 A coordinated view of your personal situation, the company and available cash.
@@ -2903,7 +2730,7 @@ We place several options side by side and quantify their main consequences for b
 Where the decision requires specific legal acts or specialist advice, we work with your lawyer, notary or wealth adviser.
 France & international
 
-### Support adapted to your context
+### An owner-manager based in France and an international one face different issues
 
 #### France-based owner-manager
 We connect compensation, dividends, holding structures and personal projects with the real capacity of the business.
@@ -2927,22 +2754,6 @@ Can you support me before selling my business?
 Yes. We can prepare scenarios around ownership structure, expected flows and the accounting and tax consequences to review. Sale documentation, legal work and specialist wealth matters are coordinated with the relevant advisers.
 Do you support non-resident or inbound owner-managers?
 Yes, for French matters within our scope. The position needs to be reviewed in light of tax residence, compensation, the French company and any applicable international treaties. Matters outside France are coordinated with the relevant advisers.
-Related expertise
-
-### See also
-Useful entry points to understand how Meyvin can support your company in France.
-
-#### Accountant in Paris
-Accounting, tax, payroll and management support for businesses operating in Paris.
-
-#### Accountant for SMEs
-End-to-end support from recurring compliance to management decisions.
-
-#### Accountant for start-ups
-Cash, reporting, structuring, payroll and growth support.
-
-#### Outsourced CFO
-Reporting, cash forecasting and fundraising preparation without a full-time finance director.
 
 ### Go further
 - French business tax: filings, VAT and corporate tax
@@ -2961,7 +2772,7 @@ Description: Meyvin supports founders setting up a company in France with legal 
 
 
 ## Company formation in France: legal structure, accounting and tax from day one
-Meyvin supports French and international founders setting up a company in France, from choosing the legal structure to implementing tools and recurring compliance.
+Are you starting a company in France? We compare the possible structures with you, then set up the tools and recurring obligations. French and international founders.
 Starting in France
 
 ### The right structure is about more than incorporation cost
@@ -3021,19 +2832,6 @@ When should I appoint an accountant?
 Ideally before launch so the structure, tools, VAT, invoicing and first deadlines can be anticipated.
 Do you support foreign founders?
 Yes. We can coordinate the creation and ongoing accounting, tax and payroll operation of the French entity.
-Related expertise
-
-### See also
-Useful entry points to understand how Meyvin can support your company in France.
-
-#### Setting up in France
-A local point of contact for foreign companies and international groups.
-
-#### Accountant in Paris
-Accounting, tax, payroll and management support for businesses operating in Paris.
-
-#### Accountant for start-ups
-Cash, reporting, structuring, payroll and growth support.
 
 ### Go further
 - Starting a business in France: the 5 key steps
@@ -3052,7 +2850,6 @@ Description: Mandatory receipt since September 2026, issuance phased by company 
 
 ## E-invoicing in France: prepare for the reform and organise your invoice flows
 The reform is not simply about choosing a platform. We map sales, purchases, approvals and data to build receipt, issuance and e-reporting workflows that fit your accounting setup and teams.
-One firm for all of it: accounting, tax, payroll, legal and owner-manager advice, coordinated by the same partners.
 What we do
 
 ### Organise the flows, not just the software.
@@ -3075,7 +2872,7 @@ Definition of roles, approval workflow, user support and review of the first inv
 Your challenges
 
 ### Common questions
-We start by understanding your business, your tools and your deadlines.
+The questions to settle to prepare for the reform.
 Which accredited platform fits our current setup?
 Do our customer and supplier records contain the required data?
 Who should approve what between sales, finance, management and the accounting firm?
@@ -3095,7 +2892,7 @@ The platform may be in place while approvals, documents and responsibilities rem
 We map flows by entity, including international and B2C transactions, then define responsibilities between local teams, headquarters and tools.
 In practice
 
-### What our support includes
+### What the engagement covers
 
 #### Flow mapping
 B2B, B2C, international, sales, purchases and internal responsibilities.
@@ -3129,7 +2926,7 @@ We update master data, required invoice information, access rights and processin
 We check the first issuance, receipt and data-transmission cycles to identify necessary adjustments.
 France & international
 
-### Support adapted to your context
+### A French business and an international group start from different places
 
 #### French business
 We adapt the setup to your tools, invoicing process, teams and issuance timetable.
@@ -3153,19 +2950,6 @@ Are we affected if we only sell to consumers?
 B2C sales do not follow the same B2B e-invoicing flow, but they can fall within e-reporting. Your business is also affected by the requirement to receive electronic supplier invoices. We review the flows to determine which obligations apply.
 What changes for supplier invoices?
 Since 1 September 2026, affected businesses must be able to receive electronic invoices through an accredited platform. Receipt, approval and accounting integration therefore need to be organised around that platform. We also review who approves invoices and how supporting documents reach accounting.
-Related expertise
-
-### See also
-Useful entry points to understand how Meyvin can support your company in France.
-
-#### Pennylane accounting firm
-A digital and collaborative accounting workflow.
-
-#### Accountant for SMEs
-End-to-end support from recurring compliance to management decisions.
-
-#### Accountant in Paris
-Accounting, tax, payroll and management support for businesses operating in Paris.
 
 ### Would you like to prepare for e-invoicing?
 A first conversation maps your sales, purchases, tools and approval workflows to identify the priority changes.
@@ -3179,7 +2963,6 @@ Description: Bookkeeping, VAT, French tax filings, year-end accounts, tax return
 
 ## French accounting and compliance: bookkeeping, review, VAT and year-end
 We handle day-to-day French accounting, tax filings and year-end work while organising reporting that is useful to management or headquarters. You get fewer reminders to chase and financial information you can rely on.
-One firm for all of it: accounting, tax, payroll, legal and owner-manager advice, coordinated by the same partners.
 
 ### Day-to-day accounting and year-end
 Bookkeeping, VAT, payroll and filings, kept current on connected tools. No more waiting for year-end to know your numbers.
@@ -3205,14 +2988,14 @@ Invoice workflows, Pennylane, document collection and approval processes organis
 Your challenges
 
 ### Common questions
-We start by understanding your business, your tools and your deadlines.
+The questions a business owner asks about the accounts and the deadlines.
 Are our accounts up to date enough to support decisions?
 Who is monitoring VAT, corporate tax and recurring French filing deadlines?
 How can we change accounting firm without losing history or upcoming deadlines?
 How do we produce French accounts and reporting that fit head-office requirements?
 Who we support
 
-### A setup adapted to your organisation.
+### The set-up depends on your structure.
 The same accounting fundamentals, with a different operating model depending on your structure and constraints.
 
 #### Established SME
@@ -3225,7 +3008,7 @@ We connect French statutory requirements with FR/EN reporting, intercompany acco
 We take over historical data, identify open items and reset tools, responsibilities and deadlines when you change firm or when the accounting organisation has not kept pace with growth.
 In practice
 
-### What our support includes
+### What the engagement covers
 
 #### Accounting & tax calendar
 A clear calendar of recurring work, filings and closing deadlines.
@@ -3259,7 +3042,7 @@ We complete accounting processing, reconciliations, reviews and French tax filin
 We prepare annual accounts or interim statements, address closing items and deliver the agreed accounting and reporting outputs.
 France & international
 
-### Support adapted to your context
+### A French company and a group subsidiary expect different things
 
 #### French business
 We adapt the production rhythm to management needs: French compliance, cash visibility, interim accounts and annual closing.
@@ -3283,19 +3066,6 @@ Can you prepare interim accounts during the year?
 Yes. Interim accounts can be prepared monthly, quarterly or at a specific date depending on your needs. They include a review of the main accounts and the entries required for the period. The level of detail is defined according to how the information will be used.
 How do you handle French e-invoicing?
 We integrate the e-invoicing reform into the accounting setup. We review your current invoice issuing, receipt and approval workflows and adapt them to the new requirements. When Pennylane is used, we make sure the invoice workflow remains consistent with the rest of the accounting process.
-Related expertise
-
-### See also
-Useful entry points to understand how Meyvin can support your company in France.
-
-#### Pennylane accounting firm
-A digital and collaborative accounting workflow.
-
-#### Accountant for SMEs
-End-to-end support from recurring compliance to management decisions.
-
-#### Setting up in France
-A local point of contact for foreign companies and international groups.
 
 ### Go further
 - French business tax: filings, VAT and corporate tax
@@ -3313,7 +3083,6 @@ Description: Dashboards, KPIs, budgets, forecasts, cash management and FR/EN gro
 
 ## Management reporting: cash, margins, budgets and scenarios
 We turn accounting data into decision-making tools: dashboards, forecasts, cash monitoring, profitability analysis and reporting. You do not just receive numbers, you understand what they mean and what they change next.
-One firm for all of it: accounting, tax, payroll, legal and owner-manager advice, coordinated by the same partners.
 
 ### Management and reporting
 Cash, dashboards and forecasts to weigh a hire, an investment or your own pay.
@@ -3339,7 +3108,7 @@ Formats required by the parent company or investors, group calendar and variance
 Your challenges
 
 ### Common questions
-We start by understanding your business, your tools and your deadlines.
+The management questions the numbers should answer.
 Can we hire now without putting cash under pressure?
 Why is margin falling while revenue is growing?
 How much cash will we need in three or six months?
@@ -3359,7 +3128,7 @@ We work from the group format, closing calendar and indicators. Reporting and va
 Hiring, investment or bank financing: we build the relevant assumptions and measure their impact on profit, working capital and cash.
 In practice
 
-### What our support includes
+### What the engagement covers
 
 #### Management dashboard
 The KPIs that actually matter to your business, compared with budget or prior periods.
@@ -3393,7 +3162,7 @@ Data is updated at the agreed rhythm and compared with budget, forecast or the p
 We analyse the main variances, their drivers and the actions or scenarios to consider.
 France & international
 
-### Support adapted to your context
+### An SME manages its cash; a subsidiary reports on its group’s KPIs
 
 #### French SME
 We build a management rhythm around cash, profitability, hiring and investment decisions.
@@ -3417,22 +3186,6 @@ Can you prepare a forecast for a bank?
 Yes, where this falls within our engagement. We build assumptions from your activity, accounts and financing project. The resulting document can support discussions with the bank.
 Can you work directly with the group finance team?
 Yes. We can coordinate with the group finance team or controller. This helps align formats, reporting dates and the explanations expected for variances.
-Related expertise
-
-### See also
-Useful entry points to understand how Meyvin can support your company in France.
-
-#### Accountant for start-ups
-Cash, reporting, structuring, payroll and growth support.
-
-#### Accountant for SMEs
-End-to-end support from recurring compliance to management decisions.
-
-#### Accountant in Paris
-Accounting, tax, payroll and management support for businesses operating in Paris.
-
-#### Outsourced CFO
-On-demand financial leadership for growth-stage companies and subsidiaries.
 
 ### Would you like to structure your management reporting?
 A first conversation identifies the decisions to support, the data available and the reporting rhythm suited to your organisation.
@@ -3446,7 +3199,6 @@ Description: French SAS, SASU, SARL and EURL formation, articles, registration, 
 
 ## Company formation and annual legal work: from incorporation to ongoing formalities
 Entity choice, articles, incorporation, annual corporate work and recurring changes: we coordinate the steps so management does not have to juggle legal formalities, tax and accounting without a single view.
-One firm for all of it: accounting, tax, payroll, legal and owner-manager advice, coordinated by the same partners.
 
 ### Company creation and structuring
 Legal form, formalities, bank and tools: your company is organised before the first invoice goes out.
@@ -3472,14 +3224,14 @@ Coordination of a French subsidiary, branch or, depending on the project, repres
 Your challenges
 
 ### Common questions
-We start by understanding your business, your tools and your deadlines.
+The questions to settle before setting up a company.
 SAS, SARL, holding company or subsidiary, which structure actually fits the project?
 Which formalities must be completed before we can invoice and operate?
 What corporate work is required each year after the accounts are approved?
 We are a foreign group, should we use a subsidiary, branch or another French presence?
 Who we support
 
-### Support adapted to the company project.
+### The approach depends on the company project.
 A first company, a new subsidiary and a foreign group entering France raise different questions.
 
 #### First-time founder
@@ -3492,7 +3244,7 @@ We coordinate formation with the existing group structure. Compensation and pers
 We help structure the selected French vehicle and gather the required documentation in coordination with headquarters. Complex operations are handled with the group’s lawyers where needed.
 In practice
 
-### What our support includes
+### What the engagement covers
 
 #### Initial structure
 A clear view of the main entity, tax and organisational options.
@@ -3524,7 +3276,7 @@ We prepare documents within our scope and coordinate filing through the French o
 After registration, we organise the accounting and tax start-up and the first recurring deadlines.
 France & international
 
-### Support adapted to your context
+### Starting a company in France, or bringing a foreign company in
 
 #### French project
 We support founders, SMEs and French groups with incorporation, holdings and recurring corporate changes.
@@ -3548,22 +3300,6 @@ What documents are required for a foreign shareholder or director?
 Requirements depend on the person’s status, country of residence and the entity being created. We prepare a file-specific document list and flag any translation, legalisation or additional formalities that may be required.
 Can you help us choose between a subsidiary and a branch?
 Yes, within our scope and in coordination with your other advisers where needed. The choice depends on the desired autonomy, group organisation and accounting, tax and legal consequences. We review these factors before formalities begin.
-Related expertise
-
-### See also
-Useful entry points to understand how Meyvin can support your company in France.
-
-#### Create a company in France
-Structure, register and launch your French business.
-
-#### Accountant for start-ups
-Cash, reporting, structuring, payroll and growth support.
-
-#### Setting up in France
-A local point of contact for foreign companies and international groups.
-
-#### VAT registration
-French VAT registration, returns and fiscal representation for foreign companies.
 
 ### Go further
 - Starting a business in France: the 5 key steps
@@ -3581,7 +3317,6 @@ Description: French corporate tax, VAT, recurring filings, cross-border flows, t
 
 ## French business tax: filings, VAT, corporate tax and tax calendar
 We organise your recurring French tax obligations, anticipate deadlines and address cross-border matters when your business extends beyond France. The objective is simple: know what must be filed, when, on which basis and with which supporting information.
-One firm for all of it: accounting, tax, payroll, legal and owner-manager advice, coordinated by the same partners.
 What we do
 
 ### From recurring French tax to cross-border matters.
@@ -3624,7 +3359,7 @@ We connect French tax obligations with group calendars and the intercompany flow
 We review key flows and coordinate French matters with advisers in other jurisdictions where the file requires it.
 In practice
 
-### What our support includes
+### What the engagement covers
 
 #### Tax calendar
 A clear view of the filings, instalments, balances and closing dates within your scope.
@@ -3698,9 +3433,8 @@ URL: https://benjamincpa94.github.io/rb-partners-site/expertises/payroll-hr-fran
 Description: French payroll, DSN, hiring, leavers and social administration for SMEs, French subsidiaries and foreign companies employing in France.
 
 
-## French payroll & HR: secure every employee, every month.
+## French payroll & HR: secure every employee, every month
 From the first hire to an employee’s departure, we organise French payroll and HR administration: payslips, DSN, contracts, registrations, absences and employee events. Your team knows what to send, when and to whom.
-One firm for all of it: accounting, tax, payroll, legal and owner-manager advice, coordinated by the same partners.
 What we do
 
 ### French payroll operations, month after month.
@@ -3723,15 +3457,15 @@ French payroll for local teams, foreign employers without a French establishment
 Your challenges
 
 ### Common questions
-We start by understanding your business, your tools and your deadlines.
+The questions to ask before hiring or changing payroll.
 We are hiring our first employee in France, where do we start?
 How do we make sure the collective bargaining agreement and payroll setup are correct?
 Who handles absences, hires, departures and mandatory documents?
 We are a foreign company, how do we employ and pay people correctly in France?
 Who we support
 
-### A payroll setup adapted to your team.
-The level of support changes with headcount, internal organisation and your presence in France.
+### The level of follow-up depends on your team.
+The level of follow-up changes with headcount, internal organisation and your presence in France.
 
 #### Company hiring its first employees
 We set up the payroll file, calendar, enrolments and variable-payroll workflow. The first hires are integrated into a clear process.
@@ -3743,7 +3477,7 @@ We structure variable collection, absences and employee events so they are not h
 We set up French payroll and social obligations with communication available in English. Complex international mobility matters are coordinated with specialist advisers where needed.
 In practice
 
-### What our support includes
+### What the engagement covers
 
 #### Payroll calendar
 Clear dates for variable collection, payroll production, checks and payslip delivery.
@@ -3777,7 +3511,7 @@ You send variables through the agreed workflow; we prepare payslips, checks and 
 Hiring, absences, contractual changes and departures are integrated into the calendar with the required documents.
 France & international
 
-### Support adapted to your context
+### French employer or foreign group: payroll is organised differently
 
 #### French employer
 We structure payroll around your collective agreement, variables and internal HR processes.
@@ -3801,19 +3535,6 @@ How do you determine the applicable collective agreement?
 We review the company’s activity, organisation and available information. Where identification requires specific legal analysis, we recommend validation with specialist counsel. The selected agreement then affects several payroll settings.
 How do we send payroll variables?
 The workflow is defined when the payroll file is set up. Variables can be centralised in the chosen collaborative tool or through a format agreed with your team. The objective is to maintain one identified source and a stable calendar.
-Related expertise
-
-### See also
-Useful entry points to understand how Meyvin can support your company in France.
-
-#### Accountant for SMEs
-End-to-end support from recurring compliance to management decisions.
-
-#### Setting up in France
-A local point of contact for foreign companies and international groups.
-
-#### Accountant for start-ups
-Cash, reporting, structuring, payroll and growth support.
 
 ### Go further
 - Calculator: gross to net salary
@@ -4222,19 +3943,6 @@ What is the difference between e-invoicing and e-reporting?
 E-invoicing covers invoices exchanged between VAT-registered businesses established in France. E-reporting means sending the tax authority the data on transactions outside that circuit, such as sales to consumers or to customers established abroad.
 Where should a business start?
 With a map of its invoice flows: sales, purchases and the tools in use. Then comes the choice of an approved platform compatible with the accounting system, and the adjustment of approval workflows.
-Related expertise
-
-### See also
-Useful entry points to understand how Meyvin can support your company in France.
-
-#### Pennylane accounting firm
-A digital and collaborative accounting workflow.
-
-#### Accountant for SMEs
-End-to-end support from recurring compliance to management decisions.
-
-#### Accountant in Paris
-Accounting, tax, payroll and management support for businesses operating in Paris.
 
 ### A question about e-invoicing?
 We'll help you understand your timeline and prepare your business.
@@ -4589,18 +4297,6 @@ Pouvez-vous intervenir en amont d'une levée de fonds ou d'une cession ?
 Oui. Nous préparons les éléments financiers attendus (reporting, prévisionnels, data room) en coordination avec vos avocats et éventuels conseils en fusions-acquisitions.
 Travaillez-vous avec des groupes ayant plusieurs filiales, y compris à l'étranger ?
 Oui. Nous coordonnons le reporting consolidé et la communication financière entre les filiales françaises et la maison mère ou les équipes internationales.
-
-### Voir aussi
-Des points d'entrée utiles pour comprendre comment Meyvin peut accompagner votre pilotage financier.
-
-#### Expert-comptable start-up
-Cash, reporting et croissance après le lancement.
-
-#### Pilotage & reporting
-Le suivi de gestion au quotidien.
-
-#### International
-Reporting groupe et filiales étrangères en France.
 - Expert-comptable à Paris
 
 ### Vous souhaitez discuter d’un DAF externalisé ?
@@ -4674,19 +4370,6 @@ Can you support us ahead of a fundraising round or a sale?
 Yes. We prepare the expected financial information (reporting, forecasts, data room) alongside your lawyers and any M&A advisers.
 Do you work with groups that have several affiliates, including abroad?
 Yes. We coordinate consolidated reporting and financial communication between French subsidiaries and headquarters or international teams.
-Related expertise
-
-### See also
-Useful entry points to understand how Meyvin can support your financial steering.
-
-#### Startup accountant
-Cash, reporting and growth support after launch.
-
-#### Management & reporting
-Day-to-day management support.
-
-#### International
-Group reporting for foreign subsidiaries in France.
 
 ### Go further
 - Chartered accountant in Paris
@@ -4701,8 +4384,8 @@ URL: https://benjamincpa94.github.io/rb-partners-site/immatriculation-tva-france
 Description: Meyvin accompagne les sociétés étrangères pour l'immatriculation à la TVA en France, les déclarations périodiques et la représentation fiscale.
 
 
-## Immatriculation à la TVA française pour votre société étrangère.
-Meyvin accompagne les sociétés étrangères qui doivent s'immatriculer à la TVA en France : analyse de l'obligation, démarches auprès de l'administration, déclarations périodiques et représentation fiscale si nécessaire.
+## Immatriculation à la TVA française pour votre société étrangère
+Votre société étrangère doit-elle s'immatriculer à la TVA en France ? Nous analysons l'obligation, effectuons les démarches auprès de l'administration, déposons les déclarations périodiques et traitons la représentation fiscale si elle est nécessaire.
 Les dimensions clés
 
 ### Les trois points à cadrer au départ
@@ -4763,18 +4446,6 @@ Le représentant fiscal est une personne ou entité qui répond des obligations 
 Pouvez-vous gérer nos déclarations de TVA dans la durée, pas seulement l'immatriculation ?
 Oui. Nous assurons l'immatriculation puis le suivi déclaratif régulier, en coordination avec votre comptabilité ou votre siège à l'étranger.
 
-### Voir aussi
-Des points d'entrée utiles pour comprendre comment Meyvin peut accompagner votre société étrangère en France.
-
-#### International
-Le point d'entrée pour les sociétés étrangères en France.
-
-#### Juridique & création
-Statuts, formalités et structuration de groupe.
-
-#### Créer une entreprise en France
-Pour les projets de création d'une structure française complète.
-
 ### Vous souhaitez discuter de votre immatriculation à la TVA ?
 Décrivez-nous votre activité en France : nous analysons votre obligation et nous occupons des démarches.
 
@@ -4785,8 +4456,8 @@ URL: https://benjamincpa94.github.io/rb-partners-site/vat-registration-france.ht
 Description: Meyvin helps foreign companies register for VAT in France, handle periodic VAT returns and arrange fiscal representation where required.
 
 
-## French VAT registration for foreign companies selling into or operating in France.
-Meyvin helps foreign companies determine whether they need to register for VAT in France, handles the registration with French tax authorities, and manages ongoing VAT returns and fiscal representation where required.
+## French VAT registration for foreign companies selling into or operating in France
+Does your foreign company need to register for VAT in France? We check the obligation, handle the registration with the French tax authorities, file the periodic returns and deal with fiscal representation where it is required.
 Key dimensions
 
 ### The three points to settle first
@@ -4846,19 +4517,6 @@ What is a fiscal representative, and when is one required?
 A fiscal representative is a person or entity that answers for a foreign company's French VAT obligations. It is required in certain cases depending on the company's home country, notably outside the European Union.
 Can you handle our VAT returns on an ongoing basis, not just the registration?
 Yes. We handle the registration and then the ongoing returns, coordinated with your accounting team or headquarters abroad.
-Related expertise
-
-### See also
-Useful entry points to understand how Meyvin can support your foreign company in France.
-
-#### International
-The local entry point for foreign companies in France.
-
-#### Legal & company formation
-Articles, formalities and group structuring.
-
-#### Set up a company in France
-For projects that need a full French entity, not just VAT registration.
 
 ### Would you like to discuss your VAT registration?
 Tell us about your activity in France — we will assess the obligation and handle the registration.
@@ -4870,7 +4528,7 @@ URL: https://benjamincpa94.github.io/rb-partners-site/changer-expert-comptable.h
 Description: Changer d'expert-comptable sans perdre l'historique ni les échéances : lettre de mission, préavis, reprise du dossier et transfert des outils.
 
 
-## Changer d'expert-comptable, sans rupture dans vos comptes.
+## Changer d'expert-comptable, sans rupture dans vos comptes
 Vous pouvez changer de cabinet dans les conditions prévues par votre lettre de mission. Meyvin organise la reprise : échanges avec votre ancien cabinet, récupération de l'historique comptable et continuité des déclarations.
 Avant de changer
 
@@ -4934,19 +4592,6 @@ Dois-je prévenir moi-même mon expert-comptable actuel ?
 La résiliation de la lettre de mission vous revient : elle se fait dans la forme prévue au contrat, généralement par écrit. De notre côté, nous informons votre précédent cabinet de notre intervention avant de commencer la mission.
 Vais-je devoir changer de logiciel ?
 Pas nécessairement. Nous travaillons notamment avec Pennylane pour la comptabilité et Silae pour la paie, et nous partons de vos outils existants : l'objectif est de simplifier vos flux, pas d'ajouter une migration inutile.
-Pour aller plus loin
-
-### Comparer avant de décider
-Trois pages pour vérifier que le cabinet correspond à votre situation.
-
-#### Tarifs d'un expert-comptable
-Ce qui détermine les honoraires, et comment lire un devis.
-
-#### Expert-comptable à Paris
-Un cabinet parisien pour indépendants, entreprises et groupes internationaux.
-
-#### Expert-comptable PME
-Comptabilité, paie et pilotage pour les entreprises établies.
 
 ### Vous souhaitez changer d’expert-comptable ?
 Envoyez-nous votre lettre de mission actuelle ou décrivez votre situation : nous vous indiquons le calendrier possible et la marche à suivre.
@@ -5022,19 +4667,6 @@ Can the whole process be handled in English?
 Yes. Calls, emails and status reviews can be in English, and we deal with the previous firm and the French authorities in French on your behalf.
 Will we have to change software?
 Not necessarily. We work notably with Pennylane for accounting and Silae for payroll, and we start from your existing tools: the aim is simpler flows, not an unnecessary migration.
-Related
-
-### Compare before you decide
-Three pages to help you assess the fit.
-
-#### Accountant fees in France
-What drives the cost, and how to read a quote.
-
-#### Accountant for foreign companies
-Accounting, tax, payroll and group reporting for French subsidiaries.
-
-#### Accountant in Paris
-A Paris firm for French businesses and international groups.
 
 ### Would you like to switch accountant?
 Send us your current engagement letter or describe your situation: we will tell you the possible timeline and the steps to follow.
@@ -5088,7 +4720,7 @@ Pas de centre d'appel ni de conseiller différent à chaque demande : un associ�
 #### Des comptes à jour
 Votre situation est lisible en cours d'année, pas seulement à la clôture.
 
-#### Un périmètre complet
+#### Un seul cabinet pour tout
 Comptabilité, fiscalité, paie et juridique annuel sont coordonnés par le même cabinet.
 
 #### Un fonctionnement bilingue
@@ -5109,19 +4741,6 @@ Quelle différence avec une plateforme comptable 100 % en ligne ?
 Le niveau d'accompagnement. Les outils sont comparables ; ce qui change, c'est d'avoir un associé identifié qui connaît votre dossier, anticipe les échéances et répond aux questions qui sortent du cadre.
 Combien coûte un expert-comptable en ligne ?
 Les honoraires dépendent du volume de pièces, du nombre de salariés et des missions confiées. Ils sont fixés à l'avance dans une lettre de mission, après un premier échange.
-Pour aller plus loin
-
-### Avant de choisir votre cabinet
-Trois pages utiles pour comparer.
-
-#### Tarifs d'un expert-comptable
-Ce qui détermine les honoraires, et comment lire un devis.
-
-#### Changer d'expert-comptable
-Les étapes d'une reprise de dossier sans rupture.
-
-#### Expert-comptable start-up
-Cash, reporting et accompagnement de la croissance.
 
 ### Vous souhaitez discuter de votre projet ?
 Un premier échange en visio suffit pour comprendre votre activité et vous proposer un périmètre clair.
@@ -5196,19 +4815,6 @@ Which tools do you use?
 Mainly Pennylane for accounting, invoicing and cash monitoring, and Silae for payroll. If you already use other tools, we first look at how to keep them.
 How much does an online accountant cost in France?
 Fees depend on transaction volume, headcount and the scope entrusted to the firm. They are agreed in advance in an engagement letter after a first conversation.
-Related
-
-### Before you choose a firm
-Three useful pages to compare.
-
-#### Accountant fees in France
-What drives the cost, and how to read a quote.
-
-#### Switching accountants
-The steps of a handover without a gap.
-
-#### Startup accountant
-Cash, reporting and growth support.
 
 ### Would you like to discuss your project?
 A first video call is enough to understand your activity and propose a clear scope.
@@ -5283,19 +4889,6 @@ Les honoraires d'expert-comptable sont-ils déductibles ?
 Pour une entreprise, les honoraires comptables constituent en principe une charge déductible du résultat. Leur traitement dépend toutefois de votre régime fiscal : nous vous le confirmons sur votre situation.
 Comment obtenir un devis Meyvin ?
 Prenez rendez-vous avec un associé ou écrivez-nous en décrivant votre activité : forme juridique, nombre de salariés, volume approximatif de factures. Vous recevez ensuite une proposition écrite.
-Pour aller plus loin
-
-### Avant de comparer des devis
-Trois pages pour cadrer votre besoin.
-
-#### Changer d'expert-comptable
-Les étapes d'une reprise de dossier sans rupture.
-
-#### Expert-comptable en ligne
-Un cabinet digital, avec de vrais associés.
-
-#### Créer une entreprise en France
-Structure, formalités et organisation de démarrage.
 
 ### Vous souhaitez obtenir un devis ?
 Décrivez-nous votre activité : forme juridique, salariés, volume de factures. Vous recevez une proposition écrite, sans engagement.
@@ -5370,19 +4963,6 @@ Are accounting fees a deductible expense?
 For a company, accounting fees are in principle a deductible expense. The exact treatment depends on your tax position, which we confirm for your case.
 How do we get a quote from Meyvin?
 Book a call with a partner or write to us describing the French entity: legal form, headcount, approximate invoice volume and any group reporting needs. You then receive a written proposal.
-Related
-
-### Before you compare quotes
-Three pages to frame what you need.
-
-#### Switching accountants
-The steps of a handover without a gap.
-
-#### Online accountant in France
-A digital firm, run by two named partners.
-
-#### Set up a company in France
-Structure, formalities and launch organisation.
 
 ### Would you like a quote?
 Tell us about the entity: legal form, employees, invoice volume. You receive a written proposal, with no obligation.
@@ -5394,7 +4974,7 @@ URL: https://benjamincpa94.github.io/rb-partners-site/pole-franco-americain.html
 Description: IRPP américain, société aux États-Unis, ITIN : notre partenaire CPA s’occupe des États-Unis, Meyvin de la France. Une seule équipe à appeler.
 
 
-## Vos obligations en France et aux États-Unis, suivies ensemble.
+## Vos obligations en France et aux États-Unis, suivies ensemble
 Vous êtes une société ou un particulier américain installé en France, ou un entrepreneur qui a des obligations aux États-Unis ? Meyvin s’occupe de la France. Notre partenaire, expert-comptable français titulaire du diplôme américain de CPA, s’occupe des États-Unis. Nous coordonnons les deux, pour que vous n’ayez qu’une seule équipe à appeler.
 À qui nous nous adressons
 
@@ -5470,7 +5050,7 @@ Oui, avec notre partenaire : choix de la structure, création, tenue de la compt
 Qu’est-ce que l’ITIN et en ai-je besoin ?
 L’ITIN est un numéro d’identification fiscale américain à neuf chiffres, délivré par l’IRS aux personnes qui doivent en avoir un pour leurs obligations fiscales fédérales mais ne peuvent pas obtenir de numéro de Sécurité sociale. Nous vous aidons à vérifier si vous en avez besoin : voir notre page dédiée à l’ITIN.
 Pouvez-vous accompagner une société ou un particulier américain qui s’implante en France ?
-Oui. Nous accompagnons la création de la société et son organisation en France : comptabilité, fiscalité et paie françaises. Les échanges se font en français ou en anglais.
+Oui. Nous nous occupons de la création de la société et de son organisation en France : comptabilité, fiscalité et paie françaises. Les échanges se font en français ou en anglais.
 Quelle structure choisir pour s’implanter en France ?
 Cela dépend de votre projet : une filiale est une société française distincte, une succursale n’est pas une personne morale distincte, et un bureau de liaison reste limité à des activités préparatoires. Nous vous aidons à cadrer le bon choix avec vos conseils juridiques.
 Meyvin est-il un cabinet américain ?
@@ -5488,10 +5068,10 @@ Un premier échange pour comprendre votre situation, des deux côtés de l’Atl
 
 ## US–France desk: France and US obligations — Meyvin
 URL: https://benjamincpa94.github.io/rb-partners-site/us-france-desk.html
-Description: End-to-end US–France support: US individual tax, US company set-up and compliance, ITIN with our CPA partner, and your French company with Meyvin.
+Description: US individual tax, a US company, an ITIN: our CPA partner handles the United States and Meyvin handles France. One team to call.
 
 
-## End-to-end US–France support.
+## Your obligations in France and the United States, handled together
 Are you an American company or individual living in France, or an entrepreneur with obligations in the United States? Meyvin looks after France. Our partner, a French chartered accountant who also holds the US CPA qualification, looks after the United States. We coordinate the two, so that you only have one team to call.
 Who we work with
 
@@ -5565,7 +5145,7 @@ Yes, with our partner: choice of structure, creation, bookkeeping, then the annu
 What is an ITIN and do I need one?
 An ITIN is a nine-digit US taxpayer identification number issued by the IRS to people who need one for their federal tax obligations but cannot obtain a Social Security number. We help you check whether you need one: see our dedicated ITIN page.
 Can you support an American company or individual setting up in France?
-Yes. We help create the company and organise it in France: French accounting, tax and payroll. Discussions can be held in French or in English.
+Yes. We handle the creation of the company and its organisation in France: French accounting, tax and payroll. Discussions can be held in French or in English.
 Which structure should we choose to set up in France?
 It depends on your project: a subsidiary is a separate French company, a branch is not a separate legal entity, and a liaison office remains limited to preparatory activities. We help you frame the right choice with your legal advisers.
 Is Meyvin an American firm?
@@ -5586,8 +5166,8 @@ URL: https://benjamincpa94.github.io/rb-partners-site/itin-numero-fiscal-america
 Description: ITIN : à quoi sert ce numéro fiscal américain, qui doit le demander et comment l’obtenir (formulaire W-7). Accompagnement avec Meyvin et notre partenaire CPA.
 
 
-## ITIN : votre numéro d’identification fiscale américain.
-L’ITIN (Individual Taxpayer Identification Number) permet aux personnes qui ne peuvent pas obtenir de numéro de Sécurité sociale américain de remplir leurs obligations fiscales aux États-Unis. Nous vous accompagnons de la demande à la déclaration, avec notre partenaire CPA.
+## ITIN : votre numéro d’identification fiscale américain
+L’ITIN (Individual Taxpayer Identification Number) permet aux personnes qui ne peuvent pas obtenir de numéro de Sécurité sociale américain de remplir leurs obligations fiscales aux États-Unis. Avec notre partenaire CPA, nous suivons la démarche de la demande jusqu’à la déclaration.
 Comprendre l’ITIN
 
 ### Qu’est-ce que l’ITIN ?
@@ -5659,8 +5239,8 @@ URL: https://benjamincpa94.github.io/rb-partners-site/itin-us-taxpayer-number.ht
 Description: ITIN explained: what the US taxpayer number is for, who must apply and how to obtain it (Form W-7). Support from Meyvin and our CPA partner.
 
 
-## ITIN: your US individual taxpayer identification number.
-The ITIN (Individual Taxpayer Identification Number) lets people who cannot obtain a US Social Security number meet their tax obligations in the United States. We support you from the application to the tax return, with our CPA partner.
+## ITIN: your US individual taxpayer identification number
+The ITIN (Individual Taxpayer Identification Number) lets people who cannot obtain a US Social Security number meet their tax obligations in the United States. With our CPA partner, we follow the process from the application to the tax return.
 Understanding the ITIN
 
 ### What is an ITIN?
