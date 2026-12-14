@@ -46,7 +46,6 @@ const RB_TRANSLATIONS = {
     'error404.contact': 'Nous contacter',
 
     'hero.eyebrow': 'Expertise comptable, sociale & fiscale',
-    'hero.title': "Votre partenaire de confiance,<br>de la création à l'international.",
     'hero.lead': "Meyvin accompagne les entrepreneurs français dans chaque étape de leur développement, et guide les sociétés étrangères qui souhaitent s'implanter et réussir en France.",
     'hero.cta_primary': 'Échanger avec un associé',
     'hero.cta_secondary': 'Découvrir nos expertises',
@@ -547,7 +546,6 @@ const RB_TRANSLATIONS = {
     'error404.contact': 'Contact us',
 
     'hero.eyebrow': 'Accounting, HR & Tax Expertise',
-    'hero.title': 'Your trusted partner,<br>from launch to international growth.',
     'hero.lead': "Meyvin supports French entrepreneurs at every stage of their growth, and guides foreign companies looking to establish and thrive in France.",
     'hero.cta_primary': 'Talk to a partner',
     'hero.cta_secondary': 'Discover our expertise',

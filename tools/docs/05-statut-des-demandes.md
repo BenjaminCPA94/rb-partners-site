@@ -1,4 +1,4 @@
-# Statut des demandes du brief — mis à jour le 13/12/2026 (après les consignes « va au bout »)
+# Statut des demandes du brief — mis à jour le 14/12/2026 (titre de l'accueil et réécriture ciblée)
 
 **Les deux documents annoncés (Audit-Meyvin.pdf et Suivi-Meyvin.xlsx) ne sont pas arrivés dans cette session.** Je n'ai donc pas pu les lire. Le statut ci-dessous suit les demandes écrites dans votre message. Renvoyez-moi les deux fichiers en pièce jointe et je ferai le rapprochement recommandation par recommandation.
 
@@ -17,7 +17,7 @@ Légende : **Réalisée** · **Partielle** · **À valider** (votre décision) �
 ## Accueil, associés, design
 | Demande | Statut |
 |---|---|
-| Titre, texte et boutons du hero | **Réalisée** (FR et EN). Vidéo de Paris conservée, à votre demande. |
+| Titre, texte et boutons du hero | **Réalisée** (FR et EN). Titre voulu par les associés : « MEYVIN, votre partenaire à chaque étape de votre développement » (EN : « MEYVIN, your partner at every stage of your growth »), avec le surtitre « Cabinet d'expertise comptable · Paris » ; la balise `title` garde les mots-clés. Vidéo de Paris conservée. |
 | Section besoins (liste de situations) | **Réalisée**, avec l'entrée « Changer d'expert-comptable ». |
 | Section associés sur l'accueil | **Réalisée** (portraits couleur, noms, spécialités). |
 | Section expertises « plus éditoriale » | **Conservée en vignettes photo**, comme vous l'avez demandé. Votre précision « liste sans gris » n'est pas claire : aucune liste n'a été substituée. |
@@ -32,7 +32,7 @@ Légende : **Réalisée** · **Partielle** · **À valider** (votre décision) �
 ## Rédaction et SEO
 | Demande | Statut |
 |---|---|
-| Réécriture des 86 pages et 2 pages de réservation | **Non faite** dans sa totalité. Faits : accueil, associés, page Paris, page de reprise de dossier, chapôs de 3 pages stratégiques (Pennylane, start-up, international) en FR et EN. Le reste est à traiter page par page. |
+| Réécriture des 86 pages et 2 pages de réservation | **Partielle (ciblée)** : relue page par page ; les corps de texte étaient déjà concrets, la réécriture a porté sur ce qui était générique. Faits le 14/12 : 47 titres et chapôs de section réécrits (FR et EN) sur les 6 pages d'expertise, le conseil au dirigeant, la facturation électronique et 6 pages de service ; ponctuation des 10 H1 harmonisée ; 9 chapôs « Meyvin accompagne… » reformulés ; blocs « Voir aussi » en cartes numérotées et bandeau « Un seul cabinet pour l'ensemble de vos sujets » (identiques sur 31 pages) supprimés, leurs liens repris dans « Pour aller plus loin ». Reste à relire : les 22 simulateurs, les 12 articles et les pages juridiques. **Non faite** dans sa totalité. Faits : accueil, associés, page Paris, page de reprise de dossier, chapôs de 3 pages stratégiques (Pennylane, start-up, international) en FR et EN. Le reste est à traiter page par page. |
 | Pages stratégiques approfondies (Pennylane, start-up, DAF, tarifs, international) | **Partielle** : chapôs seulement. Contenus de fond (exemples de livrables, répartition des tâches, limites de l'outil) à écrire avec vos validations. |
 | Tarifs : exemples chiffrés | **Bloquée** : aucun prix ne peut être écrit sans vous. |
 | Anglais idiomatique sur tout le site | **Partielle** : accueil EN (« How can we help your business in France? », « remains your main point of contact », « Plan cash flow and report to investors »), formules « follows your file » remplacées sur 11 pages ; le reste est à relire page par page. |
