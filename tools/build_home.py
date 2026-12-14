@@ -66,7 +66,7 @@ TXT = {
  'Nos domaines d’expertise': 'Our areas of expertise',
  '03 / International': '03 / International', 'Implanter et gérer votre société en France': 'Set up and run your company in France',
  'Société étrangère : implantation et suivi en France': 'Foreign company: set-up and follow-up in France',
- 'Obligations en France et aux États-Unis': 'Obligations in France and the United States',
+ 'Accompagnement à 360° : société et impôt personnel, en France et aux États-Unis': '360° support: your company and your personal tax, in France and the United States',
  'Vous ouvrez une filiale, une succursale ou un bureau de liaison en France ? Nous vous aidons à choisir la structure, puis nous tenons sa comptabilité, sa fiscalité et sa paie. Vos comptes sont présentés à votre maison mère, en français ou en anglais.':
    'Are you opening a subsidiary, a branch or a liaison office in France? We help you choose the structure, then keep its accounting, tax and payroll. Your accounts are presented to your head office, in French or in English.',
  'Vous êtes une société ou un particulier américain, avec des obligations en France et aux États-Unis ? Meyvin s’occupe de la France. Notre partenaire, expert-comptable français titulaire du diplôme américain de CPA, s’occupe de l’impôt américain, de la société américaine et de l’ITIN.':
