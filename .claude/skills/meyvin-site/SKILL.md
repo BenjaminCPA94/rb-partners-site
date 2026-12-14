@@ -19,6 +19,7 @@ Témoignages, avis, clients, chiffres commerciaux, tarifs et honoraires, diplôm
 - Éviter le mot « client » pour décrire la relation avec le cabinet (préférer « dirigeants », « entreprises », « vous »).
 - À ne pas écrire : accompagnement sur mesure, partenaire de confiance, partenaire de votre réussite, approche personnalisée, au cœur de vos enjeux, solutions innovantes, expertise reconnue, bien plus qu'un expert-comptable, à chaque étape de votre croissance, libérez votre potentiel, concentrez-vous sur l'essentiel, naviguer dans la complexité, solutions adaptées à vos besoins, « que vous soyez d'ici ou d'ailleurs », « pôle franco-franco ».
 - Exception voulue par les associés : l'entrée « Accompagnement 360° de vos obligations entre la France et les États-Unis » de la liste « Quel est votre projet ? » sur l'accueil.
+- Exception voulue par les associés : le titre de l'accueil « MEYVIN, votre partenaire à chaque étape de votre développement » (EN : « MEYVIN, your partner at every stage of your growth »). Le `<title>` et le surtitre gardent « cabinet d'expertise comptable à Paris » pour le référencement. Ne pas reprendre ces formules ailleurs.
 - Typographie française : espace insécable avant `? : ; !` et dans les nombres ; guillemets « » ; apostrophe typographique. Lancer `python3 tools/frtypo.py` après toute génération.
 - Anglais : idiomatique, pas de calque. « Remains your main point of contact », pas « follows your file ».
 

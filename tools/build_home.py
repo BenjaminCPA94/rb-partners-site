@@ -34,7 +34,7 @@ SRC = {'fr': git_show('index.html'), 'en': git_show('french-accountant-paris.htm
 TXT = {
  'Aller au contenu': 'Skip to content', 'Accueil': 'Home',
  # --- accueil (textes v4)
- 'Votre cabinet d’expertise comptable': 'Your accounting firm', 'à Paris': 'in Paris',
+ 'Cabinet d’expertise comptable · Paris': 'Accounting firm · Paris', 'MEYVIN, votre partenaire': 'MEYVIN, your partner', 'à chaque étape': 'at every stage', 'de votre développement': 'of your growth',
  'Chez Meyvin, l’associé que vous rencontrez suit ensuite votre dossier. Vous pouvez l’appeler pour préparer une embauche, faire le point sur votre trésorerie ou présenter les comptes de votre filiale à votre siège.':
    'At Meyvin, the partner you meet stays your contact afterwards. Call them to prepare a hire, review your cash position, or present your subsidiary’s accounts to your head office.',
  'Premier échange de 30 minutes en visioconférence, sans engagement.': 'A first 30-minute video call, with no obligation.',

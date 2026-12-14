@@ -26,7 +26,8 @@
     <div class="wrap">
       <div class="hero__grid">
         <div>
-          <h1>Votre cabinet d’expertise comptable <u>à Paris</u></h1>
+          <p class="eyebrow">Cabinet d’expertise comptable · Paris</p>
+          <h1>MEYVIN, votre partenaire <u>à chaque étape</u> de votre développement</h1>
           <p class="hero__lead">Chez Meyvin, l’associé que vous rencontrez suit ensuite votre dossier. Vous pouvez l’appeler pour préparer une embauche, faire le point sur votre trésorerie ou présenter les comptes de votre filiale à votre siège.</p>
           <div class="hero__actions">
             <a class="btn btn--soft" href="rendez-vous.html" data-booking="general">Prendre rendez-vous <i>↗</i></a>
