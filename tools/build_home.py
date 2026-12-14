@@ -65,7 +65,7 @@ TXT = {
    'Rachel Illouz supports foreign companies setting up in France. Benjamin Haziza advises the entrepreneurs and business owners who grow their business there.',
  'Nos domaines d’expertise': 'Our areas of expertise',
  '03 / International': '03 / International', 'Implanter et gérer votre société en France': 'Set up and run your company in France',
- 'Nous vous accompagnons dans l’implantation et le suivi en France, avec votre société mère à l’étranger': 'We support your set-up and ongoing operations in France, in step with your parent company abroad',
+ 'Société étrangère : notre accompagnement de votre implantation et du suivi de vos opérations en France': 'Foreign company: our support for your set-up and the ongoing management of your operations in France',
  'Accompagnement 360° : notre expertise franco-américaine au service de vos projets': '360° support: our US–France expertise for your projects',
  'Vous êtes une entreprise étrangère souhaitant développer votre activité en France, créer une filiale, ouvrir une succursale ou établir un bureau de liaison ?':
    'Are you a foreign company looking to grow your business in France, set up a subsidiary, open a branch or establish a liaison office?',
