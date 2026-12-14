@@ -1077,6 +1077,9 @@ Nous intégrons la réforme de la facturation électronique dans l’organisatio
 ### Pour aller plus loin
 - Fiscalité des entreprises : déclarations, TVA et impôt sur les sociétés
 - Expert-comptable à Paris
+- Expert-comptable Pennylane
+- Expert-comptable pour PME
+- Implantation en France
 
 ### Vous souhaitez faire le point sur votre comptabilité ?
 Un premier échange de 30 minutes permet de comprendre votre organisation actuelle, vos outils, vos échéances fiscales et, le cas échéant, les attentes de votre maison mère.
@@ -1195,6 +1198,9 @@ Oui. Nous pouvons organiser les échanges avec une direction financière frança
 - Immatriculation à la TVA française pour une société étrangère
 - Simulateur : impôt sur les sociétés
 - Simulateur : dividendes, PFU ou barème progressif
+- Expert-comptable international
+- Expert-comptable pour PME
+- Comptabilité & reporting
 
 ### Vous souhaitez faire le point sur votre fiscalité ?
 Un premier échange permet d’identifier vos principales obligations, vos échéances, les flux à surveiller et les éventuels sujets ouverts avant de définir le bon périmètre d’accompagnement.
@@ -1315,6 +1321,7 @@ Le circuit est défini lors de la mise en place du dossier. Les variables peuven
 - Simulateur : activité partielle
 - Simulateur : jours de RTT
 - Simulateur : indemnités kilométriques
+- Expert-comptable pour PME
 
 ### Vous souhaitez organiser votre paie ?
 Un premier échange permet de passer en revue vos effectifs, votre convention collective, votre organisation actuelle et les événements que vous devez gérer.
@@ -1433,6 +1440,10 @@ Oui, dans le cadre de notre mission et en coordination avec vos autres conseils 
 ### Pour aller plus loin
 - Créer une entreprise en France : les 5 étapes clés
 - Simulateur : quel statut juridique choisir ?
+- Créer une entreprise en France
+- Expert-comptable start-up
+- Implantation en France
+- Immatriculation TVA
 
 ### Vous souhaitez discuter de la création de votre société ?
 Un premier échange permet de comprendre l’activité, les associés, l’organisation du groupe et les formalités à prévoir avant de lancer la création.
@@ -1549,6 +1560,12 @@ Pouvez-vous préparer un prévisionnel pour une banque ?
 Oui, lorsque le besoin entre dans notre mission. Nous construisons les hypothèses à partir de votre activité, de vos comptes et du projet financé. Le document peut ensuite être utilisé comme support dans vos échanges avec l’établissement bancaire.
 Pouvez-vous travailler directement avec la direction financière du groupe ?
 Oui. Nous pouvons organiser les échanges avec la direction financière ou le contrôleur de gestion du groupe. Cela permet d’aligner les formats, les dates de remontée et les explications attendues sur les écarts.
+
+### Pour aller plus loin
+- Expert-comptable start-up
+- Expert-comptable pour PME
+- Expert-comptable à Paris
+- DAF externalisé
 
 ### Vous souhaitez structurer votre pilotage ?
 Un premier échange permet d’identifier les décisions à éclairer, les données disponibles et le rythme de reporting adapté à votre organisation.
@@ -1668,6 +1685,9 @@ Oui. Nous pouvons reprendre les historiques, les accès et les échéances puis 
 
 ### Pour aller plus loin
 - Immatriculation à la TVA française pour une société étrangère
+- Expert-comptable international
+- Créer une entreprise en France
+- Social & RH
 
 ### Vous souhaitez discuter de votre implantation en France ?
 Présentez-nous votre activité, votre structure actuelle, votre calendrier et les attentes du siège. Nous identifions les étapes à organiser pour rendre l’entité française réellement opérationnelle.
@@ -1781,6 +1801,11 @@ Suis-je concerné si je ne vends qu’à des particuliers ?
 Les ventes B2C ne relèvent pas du même circuit de facturation électronique entre entreprises, mais elles sont concernées par le e-reporting lorsqu’elles entrent dans le champ de la réforme. Votre entreprise reste également concernée par la réception électronique de ses factures fournisseurs. Nous examinons vos flux pour déterminer les obligations applicables.
 Qu’est-ce qui change pour mes factures fournisseurs ?
 Depuis le 1er septembre 2026, les entreprises concernées doivent être en mesure de recevoir leurs factures électroniques via une plateforme agréée. Le circuit de réception, validation et intégration comptable doit donc être organisé autour de cette plateforme. Nous vérifions également qui valide les factures et comment les pièces rejoignent la comptabilité.
+
+### Pour aller plus loin
+- Expert-comptable Pennylane
+- Expert-comptable pour PME
+- Expert-comptable à Paris
 
 ### Vous souhaitez préparer la facturation électronique ?
 Un premier échange permet de cartographier vos ventes, achats, outils et circuits de validation afin d’identifier les adaptations prioritaires.
@@ -2354,6 +2379,8 @@ Oui, pour les conséquences françaises qui entrent dans notre champ d’interve
 - Simulateur : rémunération du dirigeant
 - Simulateur : dividendes, PFU ou barème progressif
 - Simulateur : cotisations sociales des travailleurs non salariés
+- Expert-comptable à Paris
+- Expert-comptable pour PME
 
 ### Vous souhaitez discuter d’une décision de dirigeant ?
 Un premier échange permet de poser la question, d’identifier les données nécessaires et de déterminer les scénarios à comparer avec vos autres conseils.
@@ -2432,6 +2459,8 @@ Yes. We can organise monitoring by entity and a consolidated management view dep
 - Pennylane accountant: connected bookkeeping
 - Chartered accountant in Paris
 - Calculator: cost of an employee
+- Accountant in Paris
+- Pennylane accounting firm
 
 ### Would you like to discuss your SME?
 Tell us about your business, your tools and your current firm. We will propose a clear handover with a timeline.
@@ -2507,6 +2536,7 @@ Yes, where included in the agreed scope, with a level of detail adapted to manag
 - Pennylane accountant: connected bookkeeping
 - Chartered accountant in Paris
 - Calculator: owner-manager’s pay
+- Pennylane accounting firm
 
 ### Would you like to discuss your start-up?
 Tell us about your business, your stage of growth and your next deadlines (fundraising, hiring, year-end). We will propose support tailored to your needs.
@@ -2569,6 +2599,8 @@ Yes. Communication and selected reporting can be organised in French or English.
 - Accountant fees in France: what determines the price
 - Switching accountant in France without a gap in your accounts
 - Setting up in France: subsidiary, branch or liaison office
+- Accountant for start-ups
+- Accountant for SMEs
 
 ### Would you like to discuss your project in Paris?
 Tell us about your business. A partner replies to you directly with a clear proposal.
@@ -2641,6 +2673,11 @@ Does Pennylane replace the accountant?
 No. It helps automate and organise flows; review, filings, closing and advisory remain professional work.
 Can you explain the workflow to our team?
 Yes. We define roles and explain the selected upload, approval and follow-up process.
+
+### Go further
+- Accountant for SMEs
+- Accountant for start-ups
+- Accountant in Paris
 
 ### Would you like to discuss your Pennylane set-up?
 We can review your current organisation, identify pain points and propose a simpler way of working with your team.
@@ -2760,6 +2797,8 @@ Yes, for French matters within our scope. The position needs to be reviewed in l
 - Calculator: owner-manager’s pay
 - Calculator: dividends, flat tax or progressive scale
 - Calculator: self-employed social contributions
+- Accountant in Paris
+- Accountant for SMEs
 
 ### Would you like to discuss an owner-manager decision?
 A first conversation frames the question, identifies the information required and determines which scenarios should be compared with your other advisers.
@@ -2837,6 +2876,9 @@ Yes. We can coordinate the creation and ongoing accounting, tax and payroll oper
 - Starting a business in France: the 5 key steps
 - Calculator: which legal structure to choose?
 - Calculator: self-employed social contributions
+- Setting up in France
+- Accountant in Paris
+- Accountant for start-ups
 
 ### Would you like to discuss your set-up in France?
 Tell us about your activity and situation. We help structure the key decisions before formal incorporation starts.
@@ -2950,6 +2992,11 @@ Are we affected if we only sell to consumers?
 B2C sales do not follow the same B2B e-invoicing flow, but they can fall within e-reporting. Your business is also affected by the requirement to receive electronic supplier invoices. We review the flows to determine which obligations apply.
 What changes for supplier invoices?
 Since 1 September 2026, affected businesses must be able to receive electronic invoices through an accredited platform. Receipt, approval and accounting integration therefore need to be organised around that platform. We also review who approves invoices and how supporting documents reach accounting.
+
+### Go further
+- Pennylane accounting firm
+- Accountant for SMEs
+- Accountant in Paris
 
 ### Would you like to prepare for e-invoicing?
 A first conversation maps your sales, purchases, tools and approval workflows to identify the priority changes.
@@ -3070,6 +3117,9 @@ We integrate the e-invoicing reform into the accounting setup. We review your cu
 ### Go further
 - French business tax: filings, VAT and corporate tax
 - Chartered accountant in Paris
+- Pennylane accounting firm
+- Accountant for SMEs
+- Setting up in France
 
 ### Would you like to review your accounting set-up?
 A first 30-minute conversation helps us understand your current setup, tools, French tax deadlines and, where relevant, the reporting requirements of your parent company.
@@ -3186,6 +3236,12 @@ Can you prepare a forecast for a bank?
 Yes, where this falls within our engagement. We build assumptions from your activity, accounts and financing project. The resulting document can support discussions with the bank.
 Can you work directly with the group finance team?
 Yes. We can coordinate with the group finance team or controller. This helps align formats, reporting dates and the explanations expected for variances.
+
+### Go further
+- Accountant for start-ups
+- Accountant for SMEs
+- Accountant in Paris
+- Outsourced CFO
 
 ### Would you like to structure your management reporting?
 A first conversation identifies the decisions to support, the data available and the reporting rhythm suited to your organisation.
@@ -3304,6 +3360,10 @@ Yes, within our scope and in coordination with your other advisers where needed.
 ### Go further
 - Starting a business in France: the 5 key steps
 - Calculator: which legal structure to choose?
+- Create a company in France
+- Accountant for start-ups
+- Setting up in France
+- VAT registration
 
 ### Would you like to discuss your company formation?
 A first conversation reviews the activity, shareholders, group structure and formalities to address before incorporation begins.
@@ -3542,6 +3602,7 @@ The workflow is defined when the payroll file is set up. Variables can be centra
 - Calculator: short-time working
 - Calculator: RTT days off
 - Calculator: mileage allowance
+- Accountant for SMEs
 
 ### Would you like to organise your payroll?
 A first conversation reviews your headcount, collective agreement, current organisation and the employee events you need to manage.
@@ -3944,6 +4005,11 @@ E-invoicing covers invoices exchanged between VAT-registered businesses establis
 Where should a business start?
 With a map of its invoice flows: sales, purchases and the tools in use. Then comes the choice of an approved platform compatible with the accounting system, and the adjustment of approval workflows.
 
+### Go further
+- Pennylane accounting firm
+- Accountant for SMEs
+- Accountant in Paris
+
 ### A question about e-invoicing?
 We'll help you understand your timeline and prepare your business.
 
@@ -4298,6 +4364,9 @@ Oui. Nous préparons les éléments financiers attendus (reporting, prévisionne
 Travaillez-vous avec des groupes ayant plusieurs filiales, y compris à l'étranger ?
 Oui. Nous coordonnons le reporting consolidé et la communication financière entre les filiales françaises et la maison mère ou les équipes internationales.
 - Expert-comptable à Paris
+- Expert-comptable start-up
+- Pilotage & reporting
+- International
 
 ### Vous souhaitez discuter d’un DAF externalisé ?
 Parlons de votre activité, de votre organisation actuelle et du niveau de pilotage dont vous avez besoin.
@@ -4373,6 +4442,9 @@ Yes. We coordinate consolidated reporting and financial communication between Fr
 
 ### Go further
 - Chartered accountant in Paris
+- Startup accountant
+- Management & reporting
+- International
 
 ### Would you like to discuss an outsourced CFO?
 Tell us about your business, your current setup and the level of financial steering you need.
@@ -4445,6 +4517,9 @@ Qu'est-ce qu'un représentant fiscal et quand est-il obligatoire ?
 Le représentant fiscal est une personne ou entité qui répond des obligations de TVA en France pour une société étrangère. Il est obligatoire dans certains cas selon le pays d'origine de la société, hors Union européenne notamment.
 Pouvez-vous gérer nos déclarations de TVA dans la durée, pas seulement l'immatriculation ?
 Oui. Nous assurons l'immatriculation puis le suivi déclaratif régulier, en coordination avec votre comptabilité ou votre siège à l'étranger.
+- International
+- Juridique & création
+- Créer une entreprise en France
 
 ### Vous souhaitez discuter de votre immatriculation à la TVA ?
 Décrivez-nous votre activité en France : nous analysons votre obligation et nous occupons des démarches.
@@ -4517,6 +4592,11 @@ What is a fiscal representative, and when is one required?
 A fiscal representative is a person or entity that answers for a foreign company's French VAT obligations. It is required in certain cases depending on the company's home country, notably outside the European Union.
 Can you handle our VAT returns on an ongoing basis, not just the registration?
 Yes. We handle the registration and then the ongoing returns, coordinated with your accounting team or headquarters abroad.
+
+### Go further
+- International
+- Legal & company formation
+- Set up a company in France
 
 ### Would you like to discuss your VAT registration?
 Tell us about your activity in France — we will assess the obligation and handle the registration.
@@ -4593,6 +4673,11 @@ La résiliation de la lettre de mission vous revient : elle se fait dans la form
 Vais-je devoir changer de logiciel ?
 Pas nécessairement. Nous travaillons notamment avec Pennylane pour la comptabilité et Silae pour la paie, et nous partons de vos outils existants : l'objectif est de simplifier vos flux, pas d'ajouter une migration inutile.
 
+### Pour aller plus loin
+- Tarifs d'un expert-comptable
+- Expert-comptable à Paris
+- Expert-comptable PME
+
 ### Vous souhaitez changer d’expert-comptable ?
 Envoyez-nous votre lettre de mission actuelle ou décrivez votre situation : nous vous indiquons le calendrier possible et la marche à suivre.
 
@@ -4668,6 +4753,11 @@ Yes. Calls, emails and status reviews can be in English, and we deal with the pr
 Will we have to change software?
 Not necessarily. We work notably with Pennylane for accounting and Silae for payroll, and we start from your existing tools: the aim is simpler flows, not an unnecessary migration.
 
+### Go further
+- Accountant fees in France
+- Accountant for foreign companies
+- Accountant in Paris
+
 ### Would you like to switch accountant?
 Send us your current engagement letter or describe your situation: we will tell you the possible timeline and the steps to follow.
 
@@ -4742,6 +4832,11 @@ Le niveau d'accompagnement. Les outils sont comparables ; ce qui change, c'est d
 Combien coûte un expert-comptable en ligne ?
 Les honoraires dépendent du volume de pièces, du nombre de salariés et des missions confiées. Ils sont fixés à l'avance dans une lettre de mission, après un premier échange.
 
+### Pour aller plus loin
+- Tarifs d'un expert-comptable
+- Changer d'expert-comptable
+- Expert-comptable start-up
+
 ### Vous souhaitez discuter de votre projet ?
 Un premier échange en visio suffit pour comprendre votre activité et vous proposer un périmètre clair.
 
@@ -4815,6 +4910,9 @@ Which tools do you use?
 Mainly Pennylane for accounting, invoicing and cash monitoring, and Silae for payroll. If you already use other tools, we first look at how to keep them.
 How much does an online accountant cost in France?
 Fees depend on transaction volume, headcount and the scope entrusted to the firm. They are agreed in advance in an engagement letter after a first conversation.
+- Accountant fees in France
+- Switching accountants
+- Startup accountant
 
 ### Would you like to discuss your project?
 A first video call is enough to understand your activity and propose a clear scope.
@@ -4890,6 +4988,11 @@ Pour une entreprise, les honoraires comptables constituent en principe une charg
 Comment obtenir un devis Meyvin ?
 Prenez rendez-vous avec un associé ou écrivez-nous en décrivant votre activité : forme juridique, nombre de salariés, volume approximatif de factures. Vous recevez ensuite une proposition écrite.
 
+### Pour aller plus loin
+- Changer d'expert-comptable
+- Expert-comptable en ligne
+- Créer une entreprise en France
+
 ### Vous souhaitez obtenir un devis ?
 Décrivez-nous votre activité : forme juridique, salariés, volume de factures. Vous recevez une proposition écrite, sans engagement.
 
@@ -4963,6 +5066,11 @@ Are accounting fees a deductible expense?
 For a company, accounting fees are in principle a deductible expense. The exact treatment depends on your tax position, which we confirm for your case.
 How do we get a quote from Meyvin?
 Book a call with a partner or write to us describing the French entity: legal form, headcount, approximate invoice volume and any group reporting needs. You then receive a written proposal.
+
+### Go further
+- Switching accountants
+- Online accountant in France
+- Set up a company in France
 
 ### Would you like a quote?
 Tell us about the entity: legal form, employees, invoice volume. You receive a written proposal, with no obligation.
