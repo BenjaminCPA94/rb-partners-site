@@ -685,4 +685,4 @@ html body :is(nav, .post-toc, .da-rail, .see-also, .breadcrumb, .da-crumb, .simu
 html body :is(nav, .post-toc, .da-rail, .see-also, .breadcrumb, .da-crumb, .simulator-result__label, .rdv-card__pole) * { text-align: left !important; }
 
 /* Pas de césure sur les noms propres, la signature, les adresses et les étiquettes. */
-html body :is(.article-banner__meta, .foot5__addr, .foot5__contact, .rdv-card__pole, .eyebrow, address, .link, .btn, .button) { hyphens: manual; -webkit-hyphens: manual; }
+html body :is(.article-banner__meta, .foot5__addr, .foot5__contact, .rdv-card__pole, .eyebrow, address, .link, .btn, .button):not(#_) { hyphens: manual !important; -webkit-hyphens: manual !important; }

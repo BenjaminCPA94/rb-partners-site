@@ -369,3 +369,6 @@ h2 span { color: #7a8599; display: block; }
   .intl__card { display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 0; justify-items: start; align-content: start; }
   .intl__card .link { margin-top: 0; align-self: end; }
 }
+
+/* Pas de césure sur les adresses du pied de page. */
+.foot5__addr, .foot5__contact { hyphens: manual; -webkit-hyphens: manual; }
