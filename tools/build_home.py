@@ -66,12 +66,14 @@ TXT = {
  'Nos domaines d’expertise': 'Our areas of expertise',
  '03 / International': '03 / International', 'Implanter et gérer votre société en France': 'Set up and run your company in France',
  'Société étrangère : implantation et suivi en France': 'Foreign company: set-up and follow-up in France',
- 'Accompagnement à 360° : société et impôt personnel, en France et aux États-Unis': '360° support: your company and your personal tax, in France and the United States',
+ 'Accompagnement 360° : notre expertise franco-américaine au service de vos projets': '360° support: our US–France expertise for your projects',
  'Vous ouvrez une filiale, une succursale ou un bureau de liaison en France ? Nous vous aidons à choisir la structure, puis nous tenons sa comptabilité, sa fiscalité et sa paie. Vos comptes sont présentés à votre maison mère, en français ou en anglais.':
    'Are you opening a subsidiary, a branch or a liaison office in France? We help you choose the structure, then keep its accounting, tax and payroll. Your accounts are presented to your head office, in French or in English.',
- 'Vous êtes une société ou un particulier américain, avec des obligations en France et aux États-Unis ? Meyvin s’occupe de la France. Notre partenaire, expert-comptable français titulaire du diplôme américain de CPA, s’occupe de l’impôt américain, de la société américaine et de l’ITIN.':
-   'Are you an American company or individual, with obligations in France and in the United States? Meyvin takes care of France. Our partner, a French chartered accountant who also holds the US CPA qualification, takes care of US tax, your US company and the ITIN.',
- 'Implanter votre société en France': 'Set up your company in France', 'Voir le pôle franco-américain': 'See the US–France desk',
+ 'Vous êtes une entreprise américaine souhaitant vous implanter en France ou un particulier américain résidant ou envisageant de vous installer en France ?':
+   'Are you an American company planning to set up in France, or an American individual living in France or planning to move there?',
+ 'Meyvin vous accompagne dans vos démarches comptables, fiscales et administratives. Avec notre partenaire français, Certified Public Accountant (CPA) aux États-Unis, nous vous proposons un accompagnement coordonné pour répondre à vos obligations des deux côtés de l’Atlantique.':
+   'Meyvin supports you with your accounting, tax and administrative procedures. With our French partner, a Certified Public Accountant (CPA) in the United States, we offer coordinated support so that you can meet your obligations on both sides of the Atlantic.',
+ 'Implanter votre société en France': 'Set up your company in France', 'Découvrir notre expertise franco-américaine': 'Discover our US–France expertise',
  'Prenez 30 minutes avec l’un des associés pour présenter votre activité, poser vos questions et préciser ce que vous souhaitez confier au cabinet.':
    'Take 30 minutes with one of the partners to present your business, ask your questions and set out what you would like to entrust to the firm.',
  'Rachel a développé son expertise au sein de cabinets internationaux, où elle a accompagné des entreprises européennes, américaines et asiatiques dans leur implantation et leur développement en France.': 'Rachel built her expertise within international accounting firms, supporting European, US and Asian companies with their establishment and development in France.',
