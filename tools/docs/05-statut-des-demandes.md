@@ -24,7 +24,7 @@ Légende : **Réalisée** · **Partielle** · **À valider** (votre décision) �
 | Section internationale, réassurance, contact | **Partielle** : en place, texte retravaillé auparavant ; pas de témoignage (aucun disponible). |
 | Page des associés premium | **Réalisée** (fiche par associé, rendez-vous nominatifs). |
 | Numérotations « 01, 02, 03 » en cartes | **Réalisée** sur 46 pages de service (numéros de cartes retirés). Restent les numéros des rubriques de page. |
-| Texte justifié | **Réalisée, sans exception** pour le texte et les titres (paragraphes, listes, titres, cartes, FAQ, pied de page). Restent alignés à gauche, car 2 ou 3 mots y seraient étirés : menus et navigation, sommaire d'article, rail latéral, rangées « Voir aussi », fil d'Ariane, étiquettes des simulateurs et de pôle. Environ 12 % des lignes justifiées ont des espaces plus larges que la normale, surtout des titres de deux mots sur deux lignes. |
+| Texte justifié | **Réalisée** selon votre consigne : tout le texte courant est justifié (paragraphes, listes, notes). Les titres, questions de FAQ et rangées de liens restent alignés à gauche. Réserve : sur mobile, les colonnes étroites peuvent montrer des espaces irréguliers entre les mots. |
 | Animations discrètes | **Partielle** : déjà réduites ; respect du mode « réduire les animations ». |
 | Skill de projet Meyvin | **Réalisée** : `.claude/skills/meyvin-site/SKILL.md` (règles de rédaction, design, code, SEO, publication). Le dossier est exclu du déploiement. |
 | Benchmark des sites concurrents | **Non faite** : je n'ai pas consulté les sites de ces cabinets dans cette session. |

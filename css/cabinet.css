@@ -149,7 +149,7 @@
    ===================================================================== */
 .as-intro { background: var(--cream); padding: 44px 0 52px; border-bottom: 1px solid var(--border); }
 .as-intro .breadcrumb { margin-bottom: 26px; }
-.as-intro h1 { max-width: 20ch; margin: 0; font-size: clamp(2.3rem, 4.4vw, 3.6rem); line-height: 1.05; letter-spacing: -.035em; text-wrap: wrap; }
+.as-intro h1 { max-width: 20ch; margin: 0; font-size: clamp(2.3rem, 4.4vw, 3.6rem); line-height: 1.05; letter-spacing: -.035em; text-wrap: balance; }
 .as-intro__lead { max-width: 62ch; margin: 22px 0 0; font-size: 1.1rem; line-height: 1.7; color: var(--gray-600); }
 
 .as-profile { padding: 64px 0; scroll-margin-top: 90px; }
@@ -208,7 +208,7 @@
 .as-role { margin: 8px 0 22px; }
 .as-for { max-width: 62ch; margin: 0 0 16px; font-size: 1.03rem; line-height: 1.6; color: var(--ink); }
 .as-for b { font-weight: 500; }
-.as-bio p, .as-for { text-align: justify; hyphens: auto; -webkit-hyphens: auto; text-wrap: wrap; }
+.as-bio p, .as-for { text-align: justify; hyphens: auto; -webkit-hyphens: auto; text-wrap: pretty; }
 .as-bio p.as-note { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--border); font-size: .93rem; line-height: 1.6; }
 .as-more { padding: 36px 0 52px; border-top: 1px solid var(--border); }
 .as-more ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 48px; margin: 0; padding: 0; list-style: none; }

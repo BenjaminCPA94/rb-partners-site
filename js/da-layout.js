@@ -131,6 +131,21 @@
   const runPhotos = () => { photos(); setTimeout(photos, 1200); };
   if (document.readyState === 'complete') setTimeout(runPhotos, 300); else window.addEventListener('load', () => setTimeout(runPhotos, 300));
 
+  /* justified body copy on every inner page (long paragraphs and list items only; hero leads, labels, buttons and tools stay left-aligned) */
+  const justify = () => {
+    const skip = 'header, footer, nav, form, .btn, .rdv-alt, .rdv-note, .eyebrow, .cab-person__pole, .cab-person__role, .cab-scope, .as-role, .as-more, .as-actions, .as-contact__list, .da-assure, .cab-tags, .cab-facts, .cab-actions, .breadcrumb, .article-banner__meta, .da-rail, button, summary, figcaption';
+    main.querySelectorAll('p, li, dd, .simulator-disclaimer, .simulator-form__hint, .article-body__note').forEach((el) => {
+      if ((el.closest(skip) && !(el.matches('[class*="lead"]') && !el.closest('header, footer, nav, form, .btn, .da-assure'))) || el.closest('.cab-person__promise') || el.classList.contains('cab-person__promise') || el.querySelector('p, li, ul, ol')) return;
+      const r = el.getBoundingClientRect();
+      const cs = getComputedStyle(el);
+      const lh = parseFloat(cs.lineHeight) || parseFloat(cs.fontSize) * 1.4;
+      if ((el.textContent || '').trim().length < 40 || r.width < 200 || r.height < lh * 1.7) return;
+      el.classList.add('is-justify');
+    });
+  };
+  const runJustify = () => { justify(); setTimeout(justify, 1200); let t; window.addEventListener('resize', () => { clearTimeout(t); t = setTimeout(justify, 250); }); };
+  if (document.readyState === 'complete') setTimeout(runJustify, 400); else window.addEventListener('load', () => setTimeout(runJustify, 400));
+
   const start = () => { if (!build()) { const t = setInterval(() => { if (build()) clearInterval(t); }, 350); } };
   if (document.readyState === 'complete') setTimeout(start, 250); else window.addEventListener('load', () => setTimeout(start, 250));
 })();

@@ -21,8 +21,8 @@
 .trust-strip p,
 .rb-review-card p,
 .rb-booking-modal p {
-  text-align: justify !important;
-  text-justify: inter-word !important;
+  text-align: left !important;
+  text-justify: auto !important;
 }
 
 /* Keep the four differentiator numbers consistent with their gold labels. */
@@ -204,7 +204,7 @@ body:not(.mission-page) #contact {
   background: #fff;
   color: var(--navy-950);
   font: inherit;
-  text-align: justify;
+  text-align: left;
   cursor: pointer;
 }
 .rb-booking-person.is-selected { border-color: var(--gold-500); box-shadow: inset 0 0 0 1px var(--gold-500); }
@@ -296,7 +296,7 @@ body.rb-modal-open { overflow: hidden; }
   .v5-modern-intro > p,
   .partner-contact__head > p,
   #v2-faq .faq-item p,
-  #contact .split__text > p { text-align: justify; }
+  #contact .split__text > p { text-align: left; }
   .rb-booking-persons { grid-template-columns: 1fr; }
   .rb-booking-side { padding: 20px; }
   .rb-calendar__grid { gap: 3px; }
