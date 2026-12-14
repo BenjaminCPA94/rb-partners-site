@@ -50,3 +50,9 @@ Témoignages, avis, clients, chiffres commerciaux, tarifs et honoraires, diplôm
 
 ## Publication
 Travailler sur une branche. **La mise en ligne est décidée par les associés.** Après fusion dans `main`, le déploiement GitHub Pages peut demander un déclenchement manuel (`workflow_dispatch` de `deploy-pages.yml`). Aucun outil de mesure d'audience ni de suivi ne s'installe sans validation (consentement, choix de l'outil).
+
+## Accueil : structure des expertises (décembre 2026)
+- Les deux sections s'appellent « Nos expertises françaises » (7 vignettes, dont « Impôt sur le revenu (IRPP) » en pleine largeur) et « Nos expertises internationales » (deux cartes : société étrangère, pôle franco-américain). La liste « Quel est votre projet ? » n'existe plus.
+- Toute nouvelle page d'expertise doit être ajoutée aux menus, aux pieds de page (89 pages statiques + `js/site-upgrade.js` + `tools/da/home.body.tpl`), au sitemap (`tools/build_sitemap.py`), à `llms.txt` et aux tables de photos (`tools/add_photos.py`, `js/da-layout.js`).
+- Sur les pages anglaises, tous les liens du menu, du pied de page et du corps doivent pointer vers la page jumelle anglaise (jamais vers la page française). Contrôle : aucun lien EN→FR dont la page française a une jumelle EN.
+- Le bloc `.seo-crosslinks` est masqué par la feuille de style : ne pas y mettre de contenu à lire (utiliser « Pour aller plus loin »).

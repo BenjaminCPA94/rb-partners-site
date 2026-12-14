@@ -94,7 +94,7 @@
     'conseil-gestion': 'dashboard', 'management-reporting-france': 'dashboard',
     'social-paie': 'meeting', 'payroll-hr-france': 'meeting',
     'creation-juridique': 'signing', 'company-formation-legal-france': 'signing', 'creation-entreprise-france': 'signing', 'company-formation-france': 'signing',
-    'fiscalite': 'documents', 'french-tax-advisory': 'documents', 'immatriculation-tva-france': 'documents', 'vat-registration-france': 'documents',
+    'fiscalite': 'documents', 'french-tax-advisory': 'documents', 'impot-sur-le-revenu': 'documents', 'personal-income-tax-france': 'documents', 'immatriculation-tva-france': 'documents', 'vat-registration-france': 'documents',
     'implantation-france': 'handshake', 'french-accountant-france': 'handshake', 'changer-expert-comptable': 'handshake', 'switch-accountant-france': 'handshake',
     'expert-comptable-international': 'towers', 'international-accountant-france': 'towers',
     'pole-franco-americain': 'eiffel', 'us-france-desk': 'eiffel',

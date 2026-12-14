@@ -111,7 +111,7 @@
   function contextPartner() {
     const path = location.pathname;
     if (/(pole-franco-americain|us-france-desk|itin-|expert-comptable-international|international-accountant-france|implantation-france|french-accountant-france|immatriculation-tva|vat-registration)/.test(path)) return 'rachel';
-    if (getLang() === 'fr' && /(creation-entreprise|expert-comptable-startup|expert-comptable-pme|expert-comptable-paris|expert-comptable-pennylane|expert-comptable-en-ligne|daf-externalise|conseil-dirigeant|facturation-electronique|changer-expert|tarif-expert|expertises\/(comptabilite|conseil-gestion|creation-juridique|fiscalite|social-paie))/.test(path)) return 'benjamin';
+    if (getLang() === 'fr' && /(creation-entreprise|expert-comptable-startup|expert-comptable-pme|expert-comptable-paris|expert-comptable-pennylane|expert-comptable-en-ligne|daf-externalise|conseil-dirigeant|impot-sur-le-revenu|facturation-electronique|changer-expert|tarif-expert|expertises\/(comptabilite|conseil-gestion|creation-juridique|fiscalite|social-paie))/.test(path)) return 'benjamin';
     return '';
   }
 
