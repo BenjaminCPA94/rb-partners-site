@@ -49,19 +49,6 @@
     </div>
   </section>
 
-  <section class="sec profiles" id="profils">
-    <div class="wrap">
-      <div class="sec__head"><div><h2>Quel est votre projet ?</h2></div></div>
-      <ul class="prof">
-        <li><a href="creation-entreprise-france.html"><span class="prof__t">Créer mon entreprise</span><span class="prof__d">Choix de la structure, formalités, comptabilité et fiscalité dès le départ.</span><i aria-hidden="true">→</i></a></li>
-        <li><a href="expert-comptable-pme.html"><span class="prof__t">Confier la comptabilité de ma PME</span><span class="prof__d">Comptabilité, TVA, impôt sur les sociétés, paie et trésorerie, avec un point régulier sur vos chiffres.</span><i aria-hidden="true">→</i></a></li>
-        <li><a href="expert-comptable-startup.html"><span class="prof__t">Structurer et suivre ma start‑up ou ma société en croissance</span><span class="prof__d">Structure, comptabilité, paie, trésorerie et reporting pour vos investisseurs et vos banques.</span><i aria-hidden="true">→</i></a></li>
-        <li><a href="changer-expert-comptable.html"><span class="prof__t">Changer d’expert-comptable</span><span class="prof__d">Lettre de mission, préavis, échanges avec votre ancien cabinet : nous organisons la reprise de votre dossier sans trou dans vos déclarations.</span><i aria-hidden="true">→</i></a></li>
-        <li><a href="expert-comptable-international.html"><span class="prof__t">Implanter ma société en France</span><span class="prof__d">Filiale, succursale ou bureau de liaison : comptabilité, fiscalité, paie et comptes présentés à votre maison mère.</span><i aria-hidden="true">→</i></a></li>
-        <li><a href="pole-franco-americain.html"><span class="prof__t">Accompagnement 360° de vos obligations entre la France et les États-Unis</span><span class="prof__d">La France avec Meyvin, les États-Unis avec notre partenaire titulaire du diplôme américain de CPA.</span><i aria-hidden="true">→</i></a></li>
-      </ul>
-    </div>
-  </section>
 
   <section class="sec cabinet" id="cabinet">
     <div class="wrap cabinet__grid">
@@ -92,6 +79,7 @@
         <a class="tile" href="conseil-dirigeant.html"><span class="tile__ph"><img src="assets/photos/handshake-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><h3>Conseil au dirigeant</h3><p>Rémunération du dirigeant, dividendes, holding : des décisions chiffrées avant d’être prises.</p><em>Découvrir <i aria-hidden="true">→</i></em></span></a>
         <a class="tile" href="facturation-electronique.html"><span class="tile__ph"><img src="assets/photos/laptop-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><h3>Facturation électronique</h3><p>Choix de la plateforme, paramétrage et organisation de vos flux de facturation pour la réforme.</p><em>Découvrir <i aria-hidden="true">→</i></em></span></a>
       </div>
+      <p class="xp__switch"><span>Vous changez d’expert-comptable ?</span> <a class="link" href="changer-expert-comptable.html">Voir comment se passe la reprise de votre dossier <i>↗</i></a></p>
     </div>
   </section>
 

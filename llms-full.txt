@@ -15,14 +15,6 @@ Premier échange de 30 minutes en visioconférence, sans engagement.
 - 02 Un accompagnement FR / EN
 - 03 Des outils connectés
 - 04 Pilotage et conseil
-
-### Quel est votre projet ?
-- Créer mon entreprise Choix de la structure, formalités, comptabilité et fiscalité dès le départ. →
-- Confier la comptabilité de ma PME Comptabilité, TVA, impôt sur les sociétés, paie et trésorerie, avec un point régulier sur vos chiffres. →
-- Structurer et suivre ma start‑up ou ma société en croissance Structure, comptabilité, paie, trésorerie et reporting pour vos investisseurs et vos banques. →
-- Changer d’expert-comptable Lettre de mission, préavis, échanges avec votre ancien cabinet : nous organisons la reprise de votre dossier sans trou dans vos déclarations. →
-- Implanter ma société en France Filiale, succursale ou bureau de liaison : comptabilité, fiscalité, paie et comptes présentés à votre maison mère. →
-- Accompagnement 360° de vos obligations entre la France et les États-Unis La France avec Meyvin, les États-Unis avec notre partenaire titulaire du diplôme américain de CPA. →
 Le cabinet
 
 ### Deux associés qui connaissent votre dossier
@@ -47,6 +39,7 @@ Rémunération du dirigeant, dividendes, holding : des décisions chiffrées ava
 
 #### Facturation électronique
 Choix de la plateforme, paramétrage et organisation de vos flux de facturation pour la réforme.
+Vous changez d’expert-comptable ? Voir comment se passe la reprise de votre dossier ↗
 
 ### Implanter et gérer votre société en France
 
@@ -77,14 +70,6 @@ A first 30-minute video call, with no obligation.
 - 02 French / English support
 - 03 Connected tools
 - 04 Management and advisory
-
-### How can we help your business in France?
-- Start my business Choice of structure, formalities, accounting and tax from day one. →
-- Outsource my SME’s accounting Accounting, VAT, corporate income tax, payroll and cash, with a regular review of your figures. →
-- Plan cash flow and report to investors Structure, accounting, payroll, cash and reporting for your investors and banks. →
-- Switching accountants Engagement letter, notice period, exchanges with your previous firm: we organise the handover of your file so no filing is missed. →
-- Set up my company in France Subsidiary, branch or liaison office: accounting, tax, payroll and accounts presented to your parent company. →
-- 360° support for your obligations between France and the United States France with Meyvin, the United States with our partner who holds the US CPA qualification. →
 The firm
 
 ### Two partners who know your business
@@ -109,6 +94,7 @@ Owner-manager pay, dividends, holding company: decisions worked out in numbers b
 
 #### E-invoicing
 Choosing the platform, setting it up and organising your invoice flows for the reform.
+Switching accountants? See how we take over your file ↗
 
 ### Set up and run your company in France
 
@@ -2541,6 +2527,7 @@ Yes, where included in the agreed scope, with a level of detail adapted to manag
 - Chartered accountant in Paris
 - Calculator: owner-manager’s pay
 - Pennylane accounting firm
+- Accountant for SMEs
 
 ### Would you like to discuss your start-up?
 Tell us about your business, your stage of growth and your next deadlines (fundraising, hiring, year-end). We will propose support tailored to your needs.
@@ -4449,6 +4436,7 @@ Yes. We coordinate consolidated reporting and financial communication between Fr
 - Startup accountant
 - Management & reporting
 - International
+- Accountant for SMEs
 
 ### Would you like to discuss an outsourced CFO?
 Tell us about your business, your current setup and the level of financial steering you need.
@@ -4917,6 +4905,7 @@ Fees depend on transaction volume, headcount and the scope entrusted to the firm
 - Accountant fees in France
 - Switching accountants
 - Startup accountant
+- Accountant for SMEs
 
 ### Would you like to discuss your project?
 A first video call is enough to understand your activity and propose a clear scope.

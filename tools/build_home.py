@@ -44,6 +44,7 @@ TXT = {
  'Vous représentez une société étrangère qui s’implante en France ?': 'Do you represent a foreign company setting up in France?',
  'vous accompagne, en français ou en anglais.': 'supports you, in French or English.',
  'Rencontrer les associés': 'Meet the partners',
+ 'Vous changez d’expert-comptable ?': 'Switching accountants?', 'Voir comment se passe la reprise de votre dossier': 'See how we take over your file',
  'Quel est votre projet ?': 'How can we help your business in France?',
  'Créer mon entreprise': 'Start my business', 'Confier la comptabilité de ma PME': 'Outsource my SME’s accounting', 'Structurer et suivre ma start-up': 'Structure and monitor my start-up',
  'Changer d’expert-comptable': 'Switch accountants', 'Lettre de mission, préavis, échanges avec votre ancien cabinet : nous organisons la reprise de votre dossier sans trou dans vos déclarations.': 'Engagement letter, notice period, exchanges with your previous firm: we organise the handover of your file so no filing is missed.',

@@ -301,7 +301,7 @@ h2 span { color: #7a8599; display: block; }
 .cabinet__side .person { border-top: 0; }
 .cabinet__side .person__name { margin-top: 0; }
 
-.hero__lead, .prof__d, .tile__body p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; text-wrap: pretty; }
+.hero__lead, .tile__body p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; text-wrap: pretty; }
 
 .lang a { display: inline-block; padding: 10px 8px; margin: -10px -8px; }
 .foot5__contact > a, .foot5__legal a { padding-block: 10px; }
@@ -327,16 +327,6 @@ h2 span { color: #7a8599; display: block; }
 @media (max-width: 620px) { .tiles { grid-template-columns: 1fr; gap: 20px; } }
 
 /* profile list */
-.prof { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
-.prof li { border-bottom: 1px solid var(--line); }
-.prof a { display: grid; grid-template-columns: 56px minmax(0, 1.1fr) minmax(0, 1.2fr) 40px; align-items: center; gap: 24px; padding: 28px 0; color: var(--ink); transition: background .25s ease, padding .25s ease; }
-.prof a:hover { background: var(--wash); padding-left: 16px; padding-right: 16px; }
-.prof__n { font-size: .78rem; letter-spacing: .12em; color: var(--accent); font-weight: 500; }
-.prof__t { font-size: clamp(1.35rem, 2.3vw, 2rem); letter-spacing: -.025em; line-height: 1.15; }
-.prof__d { color: var(--muted); font-size: .97rem; line-height: 1.55; }
-.prof i { justify-self: end; display: grid; place-items: center; width: 38px; height: 38px; border: 1px solid var(--line); border-radius: 50%; font-style: normal; transition: background .25s ease, color .25s ease, border-color .25s ease, transform .25s ease; }
-.prof a:hover i { background: var(--accent); border-color: var(--accent); color: #fff; transform: translate(2px, -2px); }
-@media (max-width: 760px) { .prof a { grid-template-columns: 36px minmax(0, 1fr) 34px; gap: 6px 14px; padding: 22px 0; } .prof__d { grid-column: 2; grid-row: 2; } .prof i { grid-column: 3; grid-row: 1 / span 2; width: 34px; height: 34px; } }
 
 /* cibles tactiles : 44 px minimum sur téléphone */
 @media (max-width: 760px) {
@@ -352,17 +342,6 @@ h2 span { color: #7a8599; display: block; }
 
 /* ====== accueil v2 : listes sobres (projets, expertises, international) ====== */
 /* quel est votre projet : liste sans numéros ni pastilles */
-.prof a { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) 28px; gap: 8px 40px; padding: 26px 0; }
-.prof__t { font-size: clamp(1.2rem, 1.9vw, 1.6rem); text-wrap: balance; transition: color .2s ease; }
-.prof i { justify-self: end; width: auto; height: auto; border: 0; border-radius: 0; background: none; font-size: 1.25rem; color: var(--accent); }
-.prof a:hover { background: none; padding: 26px 0; }
-.prof a:hover .prof__t { color: var(--accent); }
-.prof a:hover i { background: none; border: 0; color: var(--accent); transform: translateX(4px); }
-@media (max-width: 760px) {
-  .prof a, .prof a:hover { grid-template-columns: minmax(0, 1fr) 24px; gap: 4px 14px; padding: 20px 0; }
-  .prof__d { grid-column: 1; grid-row: 2; }
-  .prof i { grid-column: 2; grid-row: 1 / span 2; width: auto; height: auto; }
-}
 
 /* nos domaines d'expertise : vignettes photo, sans numéros */
 .tiles { gap: 32px; }
@@ -386,3 +365,7 @@ h2 span { color: #7a8599; display: block; }
   .intl__card { display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 0; justify-items: start; align-content: start; }
   .intl__card .link { margin-top: 0; align-self: end; }
 }
+
+/* Ligne « changer d'expert-comptable » sous les tuiles d'expertise. */
+.xp__switch { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin: 36px 0 0; color: var(--muted); font-size: .97rem; }
+.xp__switch .link { color: var(--accent); }

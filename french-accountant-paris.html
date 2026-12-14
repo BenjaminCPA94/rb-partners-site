@@ -330,7 +330,7 @@ h2 span { color: #7a8599; display: block; }
 .cabinet__side .person { border-top: 0; }
 .cabinet__side .person__name { margin-top: 0; }
 
-.hero__lead, .prof__d, .tile__body p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; text-wrap: pretty; }
+.hero__lead, .tile__body p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; text-wrap: pretty; }
 
 .lang a { display: inline-block; padding: 10px 8px; margin: -10px -8px; }
 .foot5__contact > a, .foot5__legal a { padding-block: 10px; }
@@ -356,16 +356,6 @@ h2 span { color: #7a8599; display: block; }
 @media (max-width: 620px) { .tiles { grid-template-columns: 1fr; gap: 20px; } }
 
 /* profile list */
-.prof { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
-.prof li { border-bottom: 1px solid var(--line); }
-.prof a { display: grid; grid-template-columns: 56px minmax(0, 1.1fr) minmax(0, 1.2fr) 40px; align-items: center; gap: 24px; padding: 28px 0; color: var(--ink); transition: background .25s ease, padding .25s ease; }
-.prof a:hover { background: var(--wash); padding-left: 16px; padding-right: 16px; }
-.prof__n { font-size: .78rem; letter-spacing: .12em; color: var(--accent); font-weight: 500; }
-.prof__t { font-size: clamp(1.35rem, 2.3vw, 2rem); letter-spacing: -.025em; line-height: 1.15; }
-.prof__d { color: var(--muted); font-size: .97rem; line-height: 1.55; }
-.prof i { justify-self: end; display: grid; place-items: center; width: 38px; height: 38px; border: 1px solid var(--line); border-radius: 50%; font-style: normal; transition: background .25s ease, color .25s ease, border-color .25s ease, transform .25s ease; }
-.prof a:hover i { background: var(--accent); border-color: var(--accent); color: #fff; transform: translate(2px, -2px); }
-@media (max-width: 760px) { .prof a { grid-template-columns: 36px minmax(0, 1fr) 34px; gap: 6px 14px; padding: 22px 0; } .prof__d { grid-column: 2; grid-row: 2; } .prof i { grid-column: 3; grid-row: 1 / span 2; width: 34px; height: 34px; } }
 
 /* cibles tactiles : 44 px minimum sur téléphone */
 @media (max-width: 760px) {
@@ -381,17 +371,6 @@ h2 span { color: #7a8599; display: block; }
 
 /* ====== accueil v2 : listes sobres (projets, expertises, international) ====== */
 /* quel est votre projet : liste sans numéros ni pastilles */
-.prof a { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) 28px; gap: 8px 40px; padding: 26px 0; }
-.prof__t { font-size: clamp(1.2rem, 1.9vw, 1.6rem); text-wrap: balance; transition: color .2s ease; }
-.prof i { justify-self: end; width: auto; height: auto; border: 0; border-radius: 0; background: none; font-size: 1.25rem; color: var(--accent); }
-.prof a:hover { background: none; padding: 26px 0; }
-.prof a:hover .prof__t { color: var(--accent); }
-.prof a:hover i { background: none; border: 0; color: var(--accent); transform: translateX(4px); }
-@media (max-width: 760px) {
-  .prof a, .prof a:hover { grid-template-columns: minmax(0, 1fr) 24px; gap: 4px 14px; padding: 20px 0; }
-  .prof__d { grid-column: 1; grid-row: 2; }
-  .prof i { grid-column: 2; grid-row: 1 / span 2; width: auto; height: auto; }
-}
 
 /* nos domaines d'expertise : vignettes photo, sans numéros */
 .tiles { gap: 32px; }
@@ -415,6 +394,10 @@ h2 span { color: #7a8599; display: block; }
   .intl__card { display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 0; justify-items: start; align-content: start; }
   .intl__card .link { margin-top: 0; align-self: end; }
 }
+
+/* Ligne « changer d'expert-comptable » sous les tuiles d'expertise. */
+.xp__switch { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin: 36px 0 0; color: var(--muted); font-size: .97rem; }
+.xp__switch .link { color: var(--accent); }
 </style>
 <script type="application/ld+json" id="rb-schema-main">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://benjamincpa94.github.io/rb-partners-site/french-accountant-paris.html#webpage", "url": "https://benjamincpa94.github.io/rb-partners-site/french-accountant-paris.html", "name": "English-speaking accountant in Paris — Meyvin", "description": "Accounting firm in Paris run by two partners, both chartered accountants. Business owners in France and foreign companies, in English or French.", "inLanguage": "en", "isPartOf": {"@id": "https://benjamincpa94.github.io/rb-partners-site/#website"}, "about": {"@id": "https://benjamincpa94.github.io/rb-partners-site/#organization"}}</script>
 <script type="application/ld+json" id="rb-schema-entity">{"@context":"https://schema.org","@graph":[{"@type":"AccountingService","address":{"@type":"PostalAddress","streetAddress":"2 quai Pierre Brossolette","postalCode":"94340","addressLocality":"Joinville-le-Pont","addressCountry":"FR"},"@id":"https://benjamincpa94.github.io/rb-partners-site/#organization","name":"Meyvin","url":"https://benjamincpa94.github.io/rb-partners-site/","logo":{"@type":"ImageObject","url":"https://benjamincpa94.github.io/rb-partners-site/assets/logo-meyvin-512.png","width":512,"height":512},"image":"https://benjamincpa94.github.io/rb-partners-site/assets/og-meyvin.jpg","email":"contact@meyvin-experts.com","areaServed":{"@type":"Country","name":"France"},"memberOf":{"@type":"Organization","name":"Ordre des experts-comptables","url":"https://www.experts-comptables.fr/"},"availableLanguage":["French","English"],"description":"Meyvin is a Paris-based chartered accounting firm (expert-comptable) supporting French self-employed professionals, business owners and companies, and foreign companies setting up or operating a subsidiary, branch or liaison office in France.","founder":[{"@id":"https://benjamincpa94.github.io/rb-partners-site/#rachel-illouz"},{"@id":"https://benjamincpa94.github.io/rb-partners-site/#benjamin-haziza"}],"employee":[{"@id":"https://benjamincpa94.github.io/rb-partners-site/#rachel-illouz"},{"@id":"https://benjamincpa94.github.io/rb-partners-site/#benjamin-haziza"}],"location":{"@type":"Place","name":"Meyvin Paris","address":{"@type":"PostalAddress","streetAddress":"3 rue Jules Lefebvre","postalCode":"75009","addressLocality":"Paris","addressCountry":"FR"}}},{"@type":"Person","@id":"https://benjamincpa94.github.io/rb-partners-site/#rachel-illouz","name":"Rachel Illouz","jobTitle":"Associée / Partner","worksFor":{"@id":"https://benjamincpa94.github.io/rb-partners-site/#organization"},"telephone":"+33624126769","knowsAbout":["International accounting","France market entry for foreign companies","French GAAP","Cross-border group reporting"],"knowsLanguage":["French","English"],"sameAs":["https://www.linkedin.com/in/rachel-illouz-42932b14a/"]},{"@type":"Person","@id":"https://benjamincpa94.github.io/rb-partners-site/#benjamin-haziza","name":"Benjamin Haziza","jobTitle":"Associé, expert-comptable / Partner, chartered accountant","worksFor":{"@id":"https://benjamincpa94.github.io/rb-partners-site/#organization"},"telephone":"+33761534670","alumniOf":{"@type":"Organization","name":"Ernst & Young (EY)"},"knowsAbout":["Start-up accounting","Entrepreneur and independent-professional advisory","French corporate tax","Corporate structuring"],"knowsLanguage":["French","English"],"sameAs":["https://www.linkedin.com/in/benjamin-haziza-924981185/"]},{"@type":"WebSite","@id":"https://benjamincpa94.github.io/rb-partners-site/#website","name":"Meyvin","url":"https://benjamincpa94.github.io/rb-partners-site/","publisher":{"@id":"https://benjamincpa94.github.io/rb-partners-site/#organization"},"inLanguage":["fr","en"]}]}</script>
@@ -471,19 +454,6 @@ h2 span { color: #7a8599; display: block; }
     </div>
   </section>
 
-  <section class="sec profiles" id="profils">
-    <div class="wrap">
-      <div class="sec__head"><div><h2>How can we help your business in France?</h2></div></div>
-      <ul class="prof">
-        <li><a href="company-formation-france.html"><span class="prof__t">Start my business</span><span class="prof__d">Choice of structure, formalities, accounting and tax from day one.</span><i aria-hidden="true">→</i></a></li>
-        <li><a href="accountant-for-smes-france.html"><span class="prof__t">Outsource my SME’s accounting</span><span class="prof__d">Accounting, VAT, corporate income tax, payroll and cash, with a regular review of your figures.</span><i aria-hidden="true">→</i></a></li>
-        <li><a href="startup-accountant-france.html"><span class="prof__t">Plan cash flow and report to investors</span><span class="prof__d">Structure, accounting, payroll, cash and reporting for your investors and banks.</span><i aria-hidden="true">→</i></a></li>
-        <li><a href="switch-accountant-france.html"><span class="prof__t">Switching accountants</span><span class="prof__d">Engagement letter, notice period, exchanges with your previous firm: we organise the handover of your file so no filing is missed.</span><i aria-hidden="true">→</i></a></li>
-        <li><a href="international-accountant-france.html"><span class="prof__t">Set up my company in France</span><span class="prof__d">Subsidiary, branch or liaison office: accounting, tax, payroll and accounts presented to your parent company.</span><i aria-hidden="true">→</i></a></li>
-        <li><a href="us-france-desk.html"><span class="prof__t">360° support for your obligations between France and the United States</span><span class="prof__d">France with Meyvin, the United States with our partner who holds the US CPA qualification.</span><i aria-hidden="true">→</i></a></li>
-      </ul>
-    </div>
-  </section>
 
   <section class="sec cabinet" id="cabinet">
     <div class="wrap cabinet__grid">
@@ -514,6 +484,7 @@ h2 span { color: #7a8599; display: block; }
         <a class="tile" href="owner-manager-advisory-france.html"><span class="tile__ph"><img src="assets/photos/handshake-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><h3>Owner-manager advisory</h3><p>Owner-manager pay, dividends, holding company: decisions worked out in numbers before they are made.</p><em>Discover <i aria-hidden="true">→</i></em></span></a>
         <a class="tile" href="e-invoicing-france.html"><span class="tile__ph"><img src="assets/photos/laptop-tile.jpg" width="640" height="420" alt="" loading="lazy" decoding="async"></span><span class="tile__body"><h3>E-invoicing</h3><p>Choosing the platform, setting it up and organising your invoice flows for the reform.</p><em>Discover <i aria-hidden="true">→</i></em></span></a>
       </div>
+      <p class="xp__switch"><span>Switching accountants?</span> <a class="link" href="switch-accountant-france.html">See how we take over your file <i>↗</i></a></p>
     </div>
   </section>
 
