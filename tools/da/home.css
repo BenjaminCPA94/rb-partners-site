@@ -369,11 +369,3 @@ h2 span { color: #7a8599; display: block; }
 /* Ligne « changer d'expert-comptable » sous les tuiles d'expertise. */
 .xp__switch { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin: 36px 0 0; color: var(--muted); font-size: .97rem; }
 .xp__switch .link { color: var(--accent); }
-
-/* Septième vignette (IRPP) : pleine largeur, photo à gauche, pour éviter une vignette orpheline */
-.tile--wide { grid-column: 1 / -1; flex-direction: row; }
-.tile--wide .tile__ph { flex: 0 0 36%; aspect-ratio: auto; min-height: 220px; }
-.tile--wide .tile__body { justify-content: center; padding: 28px 36px; }
-.tile--wide .tile__body p { max-width: 56ch; }
-.tile--wide .tile__body em { margin-top: 0; }
-@media (max-width: 620px) { .tile--wide { flex-direction: column; } .tile--wide .tile__ph { flex: none; aspect-ratio: 3 / 2; min-height: 0; } .tile--wide .tile__body { padding: 22px 26px 26px; } }

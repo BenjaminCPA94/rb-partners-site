@@ -55,14 +55,13 @@ Légende : **Réalisée** · **Partielle** · **À valider** (votre décision) �
 1. ~~Adresse du cabinet~~ **Fait** : siège 2 quai Pierre Brossolette, 94340 Joinville-le-Pont (annuaire de l'Ordre) ; présence à Paris, 3 rue Jules Lefebvre, 75009. Point d'attention : la fiche locale Google doit porter la même adresse.
 2. Domaine de production et date de bascule — **vous le faites** ; rien n'est modifié côté site, la préparation est dans le plan 90 jours.
 3. ~~Texte justifié~~ **Fait** selon votre consigne.
-4. ~~Expertises~~ **Fait** : « Nos expertises françaises » (avec la vignette « Impôt sur le revenu (IRPP) ») et « Nos expertises internationales » ; la liste « Quel est votre projet ? » est supprimée.
+4. ~~Expertises~~ **Fait** : « Nos expertises françaises » et « Nos expertises internationales » ; la liste « Quel est votre projet ? » est supprimée.
 5. Mesure d'audience : outil et consentement — **non traité** (vous n'avez pas compris la question ; rien n'est installé tant que vous ne l'avez pas décidé).
 6. Tarifs : quels exemples souhaitez-vous afficher.
 7. Blog : confirmer ou modifier les dates et les auteurs attribués.
 8. Parcours détaillés des associés, SIREN.
 9. Photos en couleur de la photo commune des associés (fichiers du photographe).
 
-## Décembre 2026 : page « Impôt sur le revenu (IRPP) »
-- Nouvelle page FR `impot-sur-le-revenu.html` et jumelle EN `personal-income-tax-france.html` (menus, pieds de page, sitemap, llms, vignette d'accueil).
-- **À valider par les associés :** le périmètre réel de la mission. Le texte dit que Meyvin compare les scénarios de rémunération, prépare les éléments de l'entreprise qui alimentent la déclaration de revenus, et précise au premier échange ce qui est pris en charge ; il ne promet pas de remplir la déclaration. Aucun chiffre, taux ni seuil n'y figure.
-- Correction connexe : sur les pages anglaises, le menu, le pied de page et 42 liens du corps pointaient vers les pages françaises ; ils pointent désormais vers les pages anglaises jumelles.
+## Décembre 2026 : brique « Impôt sur le revenu (IRPP) » retirée
+- Une vignette et une page FR/EN avaient été publiées (commit `40474fc`), puis retirées à la demande des associés. Le texte reste dans l'historique du dépôt.
+- Correction conservée : sur les pages anglaises, le menu, le pied de page et 42 liens du corps pointaient vers les pages françaises ; ils pointent désormais vers les pages anglaises jumelles.

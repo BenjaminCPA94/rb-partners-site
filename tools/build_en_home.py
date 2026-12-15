@@ -110,7 +110,7 @@ LINKS = {
  "expertises/social-paie.html":"expertises/payroll-hr-france.html", "expertises/conseil-gestion.html":"expertises/management-reporting-france.html",
  "expertises/creation-juridique.html":"expertises/company-formation-legal-france.html", "expert-comptable-international.html":"international-accountant-france.html",
  "creation-entreprise-france.html":"company-formation-france.html", "conseil-dirigeant.html":"owner-manager-advisory-france.html",
- "facturation-electronique.html":"e-invoicing-france.html", "impot-sur-le-revenu.html":"personal-income-tax-france.html", "expert-comptable-pme.html":"accountant-for-smes-france.html",
+ "facturation-electronique.html":"e-invoicing-france.html", "expert-comptable-pme.html":"accountant-for-smes-france.html",
  "tarif-expert-comptable.html":"accountant-fees-france.html", "changer-expert-comptable.html":"switch-accountant-france.html",
  "expert-comptable-en-ligne.html":"online-accountant-france.html", "simulateurs/index.html":"simulateurs/index-en.html", "blog/index.html":"blog/index-en.html",
  "immatriculation-tva-france.html":"vat-registration-france.html", "daf-externalise.html":"outsourced-cfo-france.html",

@@ -39,9 +39,6 @@ Rémunération du dirigeant, dividendes, holding : des décisions chiffrées ava
 
 #### Facturation électronique
 Choix de la plateforme, paramétrage et organisation de vos flux de facturation pour la réforme.
-
-#### Impôt sur le revenu (IRPP)
-Rémunération, dividendes, régime fiscal de la société : votre impôt personnel relié à la situation de l’entreprise.
 Vous changez d’expert-comptable ? Voir comment se passe la reprise de votre dossier ↗
 
 ### Nos expertises internationales
@@ -97,9 +94,6 @@ Owner-manager pay, dividends, holding company: decisions worked out in numbers b
 
 #### E-invoicing
 Choosing the platform, setting it up and organising your invoice flows for the reform.
-
-#### Personal income tax (IRPP)
-Pay, dividends, the company’s tax regime: your personal tax linked to the situation of the business.
 Switching accountants? See how we take over your file ↗
 
 ### Our international expertise
@@ -5410,145 +5404,5 @@ Yes. We communicate in French or in English and coordinate the process with our 
 
 ### Would you like to obtain an ITIN?
 A first conversation to check whether you need an ITIN and to prepare the process.
-
----
-
-## Impôt sur le revenu (IRPP) du dirigeant — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/impot-sur-le-revenu.html
-Description: Rémunération, dividendes, régime fiscal de la société : Meyvin relie l'impôt sur le revenu (IRPP) du dirigeant à la situation de son entreprise.
-
-
-## Impôt sur le revenu (IRPP) : votre situation personnelle et celle de votre entreprise, ensemble
-Salaire, dividendes, bénéfices d'une entreprise individuelle ou d'une société soumise à l'impôt sur le revenu : une partie de ce que votre entreprise gagne se retrouve dans votre déclaration personnelle. Meyvin met ces deux niveaux en regard avant que vous décidiez.
-Pourquoi s'y intéresser
-
-### Trois cas où l'impôt sur le revenu rejoint votre entreprise
-
-#### Votre rémunération
-Un salaire et un dividende ne sont pas imposés de la même façon, et ils n'ont pas le même coût pour l'entreprise. Nous comparons les scénarios avec vous avant de fixer le niveau et la forme de votre rémunération.
-
-#### Le régime fiscal de votre structure
-Selon sa forme juridique et les options exercées, le résultat de l'entreprise est imposé à l'impôt sur les sociétés ou directement à l'impôt sur le revenu de ses associés. Ce choix se prépare à la création, ou lors d'un changement de statut.
-
-#### Vos revenus en dehors de l'entreprise
-Revenus fonciers, placements, revenus perçus à l'étranger : ils entrent aussi dans votre déclaration et comptent quand on mesure l'effet d'une décision prise dans l'entreprise.
-Notre intervention
-
-### Partir de l'ensemble, puis chiffrer les options
-Nous commençons par votre situation d'ensemble : l'entreprise, votre foyer et vos projets, qu'il s'agisse d'une rémunération, d'une distribution, d'une cession ou d'un changement de statut.
-Nous chiffrons ensuite les scénarios côte à côte : ce que chaque option coûte à l'entreprise, ce qu'elle vous laisse après cotisations et impôt sur le revenu, et ce qu'elle change pour votre trésorerie.
-Votre déclaration de revenus reste un acte personnel. Nous préparons avec vous les éléments qui viennent de l'entreprise (rémunération, dividendes, résultat imposable) et nous vous indiquons à quelle date ils sont disponibles.
-Pour les sujets qui sortent de notre périmètre, comme le patrimoine ou la transmission, nous coordonnons avec vos autres conseils.
-Ce que vous obtenez
-
-### Une décision éclairée, avant de signer
-
-#### Des scénarios chiffrés
-Vous comparez plusieurs options de rémunération ou de distribution, avec leurs effets sur l'entreprise et sur votre revenu.
-
-#### Une vision d'ensemble
-L'entreprise et votre situation personnelle sont regardées ensemble, et non dans deux dossiers séparés.
-
-#### Des échéances anticipées
-Vous savez quand les éléments de l'entreprise doivent être prêts pour votre déclaration.
-
-#### Un associé joignable
-Rachel Illouz ou Benjamin Haziza suit votre dossier et reste votre interlocuteur direct.
-Situation internationale
-
-### Si vous avez aussi des obligations à l'étranger
-Pour un dirigeant ou un particulier qui a aussi des obligations aux États-Unis, la déclaration américaine (formulaire 1040, ou 1040-NR pour les non-résidents) est prise en charge par notre partenaire titulaire du diplôme américain de CPA. Meyvin s'occupe de la partie française et coordonne les échanges.
-FAQ
-
-### Impôt sur le revenu : vos questions
-Qu'est-ce que l'IRPP ?
-L'IRPP est l'impôt sur le revenu des personnes physiques : il s'applique aux revenus d'un foyer fiscal (salaires, revenus de capitaux, revenus fonciers, bénéfices de certaines entreprises). Il se distingue de l'impôt sur les sociétés, qui s'applique au résultat d'une société.
-Ma rémunération de dirigeant est-elle soumise à l'impôt sur le revenu ?
-En règle générale, oui : la rémunération d'un dirigeant est imposée à l'impôt sur le revenu, selon les règles propres à son statut. Les dividendes suivent un régime distinct. Nous comparons les scénarios avec vous plutôt que d'appliquer une règle unique.
-Une société peut-elle être imposée à l'impôt sur le revenu ?
-Oui, selon sa forme juridique et les options exercées : le résultat est alors imposé entre les mains des associés, au lieu de l'être au niveau de la société. Ce choix a des conséquences pour la société comme pour votre imposition personnelle : il se prépare avant la création ou le changement.
-Remplissez-vous ma déclaration de revenus ?
-Votre déclaration de revenus engage votre foyer fiscal. Nous préparons avec vous les éléments qui viennent de l'entreprise. Pour une situation particulière (revenus étrangers, cession, patrimoine), nous précisons lors du premier échange ce que nous prenons en charge et ce qui relève d'un autre conseil.
-Et si j'ai aussi des obligations aux États-Unis ?
-L'impôt américain (formulaire 1040, ou 1040-NR pour les non-résidents) est géré par notre partenaire titulaire du diplôme américain de CPA. Meyvin traite la partie française et coordonne les échanges.
-
-### Pour aller plus loin
-- Conseil au dirigeant
-- Fiscalité des entreprises
-- Pôle franco-américain
-- Simulateurs
-
-### Vous voulez faire le point sur votre impôt sur le revenu ?
-Décrivez-nous votre situation : nous vous indiquons ce que nous pouvons regarder avec vous et comment nous procéderions.
-
----
-
-## Personal Income Tax (IRPP) for Business Owners — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/personal-income-tax-france.html
-Description: Pay, dividends, the tax regime of the company: Meyvin links a business owner's personal income tax (IRPP) in France to the situation of the business.
-
-
-## Personal income tax (IRPP): your own situation and your company's, together
-Salary, dividends, profits of a sole proprietorship or of a company taxed at the owners' level: part of what your business earns ends up in your personal tax return. Meyvin looks at both levels together before you decide.
-Why it matters
-
-### Three cases where personal income tax meets your business
-
-#### Your pay
-A salary and a dividend are not taxed the same way, and they do not cost the company the same. We compare the scenarios with you before you set the level and the form of your pay.
-
-#### The tax regime of your company
-Depending on its legal form and the options chosen, the company's profit is taxed at corporate tax level or directly in the owners' personal income tax. The choice is prepared at incorporation, or when the status changes.
-
-#### Your income outside the company
-Rental income, investments, income received abroad: they also go into your return and count when you measure the effect of a decision taken in the company.
-How we work
-
-### Start from the whole picture, then put numbers on the options
-We start with your overall situation: the company, your household and your plans, whether it is a pay change, a distribution, a sale or a change of status.
-We then model the scenarios side by side: what each option costs the company, what it leaves you after contributions and income tax, and what it does to your cash position.
-Your tax return remains a personal filing. We prepare with you the figures that come from the company (pay, dividends, taxable profit) and tell you when they will be available.
-For topics beyond our scope, such as wealth planning or succession, we coordinate with your other advisers.
-What you get
-
-### A decision you can stand behind, before you sign
-
-#### Scenarios with numbers
-You compare several pay or distribution options, with their effect on the company and on your income.
-
-#### The whole picture
-The company and your personal situation are looked at together, not in two separate files.
-
-#### Dates planned ahead
-You know when the company's figures need to be ready for your return.
-
-#### A partner you can reach
-Rachel Illouz or Benjamin Haziza follows your file and remains your direct contact.
-International situations
-
-### If you also have obligations abroad
-For a business owner or an individual who also has obligations in the United States, the US return (Form 1040, or 1040-NR for non-residents) is handled by our partner who holds the US CPA diploma. Meyvin takes care of the French side and coordinates the exchanges.
-FAQ
-
-### Personal income tax: your questions
-What is IRPP?
-IRPP (impôt sur le revenu des personnes physiques) is the French personal income tax: it applies to the income of a tax household (salaries, investment income, rental income, profits of certain businesses). It is separate from corporate tax, which applies to a company's profit.
-Is my pay as a company officer subject to personal income tax?
-As a general rule, yes: an officer's pay is taxed as personal income, under the rules that go with the officer's status. Dividends follow a separate regime. We compare the scenarios with you rather than applying a single rule.
-Can a company be taxed at the owners' level?
-Yes, depending on its legal form and the options chosen: the profit is then taxed in the hands of the owners, rather than at company level. The choice has consequences for the company and for your personal tax, so it is prepared before incorporation or before the change.
-Do you complete my tax return?
-Your tax return commits your own tax household. We prepare with you the figures that come from the company. For a particular situation (foreign income, a sale, wealth planning), we set out in the first call what we take on and what belongs to another adviser.
-What if I also have obligations in the United States?
-US tax (Form 1040, or 1040-NR for non-residents) is handled by our partner who holds the US CPA diploma. Meyvin deals with the French side and coordinates the exchanges.
-
-### Go further
-- Owner-manager advisory
-- French tax advisory
-- US–France desk
-- Calculators
-
-### Would you like to review your personal income tax?
-Describe your situation: we will tell you what we can look at with you and how we would go about it.
 
 ---

@@ -5,7 +5,7 @@ import re, glob, os
 
 CABINET = {'les-associes.html': ('Le cabinet', 'Les associés'), 'notre-approche.html': ('Le cabinet', 'Notre approche'),
            'the-partners.html': ('The firm', 'The partners'), 'our-approach.html': ('The firm', 'Our approach')}
-EXPERTISE_ROOT = {'conseil-dirigeant.html', 'facturation-electronique.html', 'owner-manager-advisory-france.html', 'e-invoicing-france.html', 'impot-sur-le-revenu.html', 'personal-income-tax-france.html'}
+EXPERTISE_ROOT = {'conseil-dirigeant.html', 'facturation-electronique.html', 'owner-manager-advisory-france.html', 'e-invoicing-france.html'}
 RESOURCE = {'tarif-expert-comptable.html', 'accountant-fees-france.html', 'changer-expert-comptable.html', 'switch-accountant-france.html',
             'expert-comptable-en-ligne.html', 'online-accountant-france.html'}
 SKIP = {'index.html', 'french-accountant-paris.html', '404.html', 'logos.html', 'proposition-interactive.html'}
