@@ -83,7 +83,7 @@ TXT = {
  'Benjamin a débuté sa carrière chez Ernst & Young (EY) en audit auprès de grands comptes, avant de s’orienter vers l’expertise comptable et l’accompagnement entrepreneurial.': 'Benjamin began his career at Ernst & Young (EY), auditing large corporate accounts, before moving into public accounting and entrepreneurial advisory.',
 
  'Cabinet d’expertise comptable à Paris. Deux associés, un interlocuteur dédié, en français comme en anglais.': 'Accounting firm in Paris. Two partners, one dedicated contact, in French and in English.',
- 'Meyvin · Experts-comptables inscrits au tableau de l’': 'Meyvin · Chartered accountants registered with the ', 'Associée · Experte-comptable': 'Partner · Chartered accountant', 'Associé · Expert-comptable': 'Partner · Chartered accountant',
+ 'Meyvin · R.C.S. Créteil 134&nbsp;110&nbsp;683 · Experts-comptables inscrits au tableau de l’': 'Meyvin · Créteil Trade Register 134\u00a0110\u00a0683 · Chartered accountants registered with the ', 'Associée · Experte-comptable': 'Partner · Chartered accountant', 'Associé · Expert-comptable': 'Partner · Chartered accountant',
  'Expertises': 'Expertise', 'Implantation en France': 'Setting up in France', 'Réserver un échange →': 'Book a call →', 'Pages utiles': 'Useful pages',
  'Expert-comptable Paris': 'Accountant in Paris', 'Expert-comptable PME': 'Accountant for SMEs', 'Expert-comptable start-up': 'Start-up accountant', 'Expert-comptable Pennylane': 'Pennylane accountant',
  'Expert-comptable en ligne': 'Online accountant', 'DAF externalisé': 'Outsourced CFO', 'Immatriculation TVA': 'VAT registration', 'Guide de l’implantation': 'Market-entry guide', 'Retour en haut ↑': 'Back to top ↑',

@@ -59,7 +59,7 @@ Légende : **Réalisée** · **Partielle** · **À valider** (votre décision) �
 5. Mesure d'audience : outil et consentement — **non traité** (vous n'avez pas compris la question ; rien n'est installé tant que vous ne l'avez pas décidé).
 6. Tarifs : quels exemples souhaitez-vous afficher.
 7. Blog : confirmer ou modifier les dates et les auteurs attribués.
-8. Parcours détaillés des associés, SIREN.
+8. Parcours détaillés des associés. (SIREN, R.C.S. et EUID : publiés le 15/12/2026 d'après le Kbis ; restent à fournir : SIRET/NIC, numéro de TVA intracommunautaire, assurance de responsabilité civile professionnelle.)
 9. Photos en couleur de la photo commune des associés (fichiers du photographe).
 
 ## Décembre 2026 : brique « Impôt sur le revenu (IRPP) » retirée
