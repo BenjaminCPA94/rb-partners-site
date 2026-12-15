@@ -17,7 +17,7 @@ Légende : **Réalisée** · **Partielle** · **À valider** (votre décision) �
 ## Accueil, associés, design
 | Demande | Statut |
 |---|---|
-| Titre, texte et boutons du hero | **Réalisée** (FR et EN). Titre voulu par les associés : « MEYVIN, votre partenaire à chaque étape de votre développement » (EN : « MEYVIN, your partner at every stage of your growth »), avec le surtitre « Cabinet d'expertise comptable · Paris » ; la balise `title` garde les mots-clés. Vidéo de Paris conservée. |
+| Titre, texte et boutons du hero | **Réalisée** (FR et EN). Titre voulu par les associés, en deux niveaux : « MEYVIN » puis « Votre partenaire comptable à chaque étape de votre développement » (EN : « Your accounting partner at every stage of your growth »), avec le surtitre « Cabinet d'expertise comptable · Paris » ; la balise `title` garde les mots-clés. Vidéo de Paris conservée. |
 | Section besoins (liste de situations) | **Réalisée**, avec l'entrée « Changer d'expert-comptable ». |
 | Section associés sur l'accueil | **Réalisée** (portraits couleur, noms, spécialités). |
 | Section expertises « plus éditoriale » | **Conservée en vignettes photo**, comme vous l'avez demandé. Votre précision « liste sans gris » n'est pas claire : aucune liste n'a été substituée. |

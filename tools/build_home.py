@@ -34,9 +34,8 @@ SRC = {'fr': git_show('index.html'), 'en': git_show('french-accountant-paris.htm
 TXT = {
  'Aller au contenu': 'Skip to content', 'Accueil': 'Home',
  # --- accueil (textes v4)
- 'Cabinet d’expertise comptable · Paris': 'Accounting firm · Paris', 'MEYVIN,': 'MEYVIN,', 'votre partenaire à chaque étape de votre développement': 'your partner at every stage of your growth',
- 'Chez Meyvin, l’associé que vous rencontrez suit ensuite votre dossier. Vous pouvez l’appeler pour préparer une embauche, faire le point sur votre trésorerie ou présenter les comptes de votre filiale à votre siège.':
-   'At Meyvin, the partner you meet stays your contact afterwards. Call them to prepare a hire, review your cash position, or present your subsidiary’s accounts to your head office.',
+ 'Cabinet d’expertise comptable · Paris': 'Accounting firm · Paris', 'MEYVIN': 'MEYVIN', 'Votre partenaire comptable à chaque étape de votre développement': 'Your accounting partner at every stage of your growth',
+ 'Cabinet indépendant à Paris 9e, siège social à Joinville-le-Pont. Vous dirigez une entreprise en France ? Benjamin Haziza suit votre dossier. Vous représentez une société étrangère qui s’y implante ? Rachel Illouz vous accompagne, en français ou en anglais.': 'An independent firm in the 9th arrondissement of Paris, registered office in Joinville-le-Pont. If you run a business in France, you work with Benjamin Haziza. If you represent a foreign company setting up here, you work with Rachel Illouz, in English or French.',
  'Premier échange de 30 minutes en visioconférence, sans engagement.': 'A first 30-minute video call, with no obligation.',
  # --- accueil v2 : texte du hero
  'Vous créez ou dirigez une entreprise en France ?': 'Do you start or run a business in France?',
