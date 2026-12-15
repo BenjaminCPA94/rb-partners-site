@@ -25,10 +25,10 @@
     <div class="hero__veil" aria-hidden="true"></div>
     <div class="wrap">
       <div class="hero__grid">
-        <div>
+        <div class="hero__text">
           <p class="eyebrow">Cabinet d’expertise comptable · Paris</p>
-          <h1><span class="hero__brand">MEYVIN</span> <span class="hero__tag">Votre partenaire comptable à chaque étape de votre développement</span></h1>
-          <p class="hero__lead">Cabinet indépendant à Paris 9e, siège social à Joinville-le-Pont. Vous dirigez une entreprise en France ? Benjamin Haziza suit votre dossier. Vous représentez une société étrangère qui s’y implante ? Rachel Illouz vous accompagne, en français ou en anglais.</p>
+          <h1><span class="hero__brand">MEYVIN</span> <span class="hero__tag">Votre partenaire comptable à chaque étape <br class="hero__br">de votre développement</span></h1>
+          <p class="hero__lead">Installé à Paris 9e, avec son siège à Joinville-le-Pont, Meyvin accompagne les dirigeants, indépendants, PME et start-up : comptabilité, fiscalité, paie et conseil. L’accompagnement international couvre aussi les sociétés étrangères qui s’implantent en France. Vous échangez en français ou en anglais.</p>
           <div class="hero__actions">
             <a class="btn btn--soft" href="rendez-vous.html" data-booking="general">Prendre rendez-vous <i>↗</i></a>
             <a class="hero__more" href="les-associes.html">Rencontrer les associés <i aria-hidden="true">→</i></a>

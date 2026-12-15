@@ -367,3 +367,9 @@ h2 span { color: #7a8599; display: block; }
 /* Ligne « changer d'expert-comptable » sous les tuiles d'expertise. */
 .xp__switch { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin: 36px 0 0; color: var(--muted); font-size: .97rem; }
 .xp__switch .link { color: var(--accent); }
+/* hero : le titre sur deux lignes et l'accroche ont la même largeur (bord droit aligné) */
+@media (min-width: 641px) {
+  .hero__text { width: fit-content; max-width: 100%; }
+  .hero__text .hero__lead { width: 0; min-width: 100%; max-width: none; }
+}
+@media (max-width: 640px) { .hero__br { display: none; } }
