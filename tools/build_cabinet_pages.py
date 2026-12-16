@@ -10,7 +10,7 @@ Run from the repository root:  python3 tools/build_cabinet_pages.py
 """
 import os, re, subprocess, html
 
-BASE = 'https://benjamincpa94.github.io/rb-partners-site/'
+BASE = 'https://www.meyvin-experts.com/'
 BOOK = 'https://bookings.cloud.microsoft/book/MEYVIN1@meyvin-experts.com/?ismsaljsauthenabled'
 OLD_HOME = '13d24e4'  # last commit whose home page still carried the pinned four-step story
 

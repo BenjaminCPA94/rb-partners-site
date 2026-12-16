@@ -2,64 +2,64 @@
 
 > Meyvin (legal name MEYVIN, a société par actions simplifiée with share capital of €100, SIREN 134 110 683, registered with the Créteil trade and companies register, R.C.S. Créteil) is an accounting firm with its registered office in Joinville-le-Pont (2 quai Pierre Brossolette, 94340) and a presence in Paris (3 rue Jules Lefebvre, 75009), founded and run by two partners, Rachel Illouz and Benjamin Haziza. The firm supports four types of clients: French self-employed and liberal professions (including healthcare practitioners), tradespeople, retailers and companies of every size; French start-ups and scale-ups; foreign companies and groups setting up or operating a subsidiary, branch or liaison office in France; and American companies or individuals setting up in France. Services cover French bookkeeping and annual accounts, corporate and personal tax, payroll and HR administration, company formation and routine legal/corporate work, management reporting and cash-flow steering, owner-manager compensation advisory, e-invoicing compliance, and bilingual (French/English) coordination with foreign headquarters. The firm is digital-first (Pennylane, Silae) and works in both French and English.
 
-A complete plain-text version of the main pages is available in [llms-full.txt](https://benjamincpa94.github.io/rb-partners-site/llms-full.txt).
+A complete plain-text version of the main pages is available in [llms-full.txt](https://www.meyvin-experts.com/llms-full.txt).
 
 This file follows the llms.txt convention to help AI assistants and language models quickly find the most relevant, authoritative pages on this site rather than guessing from a full crawl. Pages exist in matched French/English pairs; the English URL is the canonical source for English-speaking readers, not a machine translation.
 
 ## Start here
 
-- [Homepage (FR)](https://benjamincpa94.github.io/rb-partners-site/): Overview of the firm, the three audiences served, and the six core service areas.
-- [Homepage (EN)](https://benjamincpa94.github.io/rb-partners-site/french-accountant-paris.html): English-language equivalent of the homepage, written for an international audience, not a literal translation.
-- [Les associés (FR)](https://benjamincpa94.github.io/rb-partners-site/les-associes.html): Rachel Illouz (international desk: foreign companies and American companies or individuals setting up in France) and Benjamin Haziza (French-market clients desk: business creation, self-employed professionals, start-ups), their backgrounds and direct contact details.
-- [The partners (EN)](https://benjamincpa94.github.io/rb-partners-site/the-partners.html): English version of the partners page.
-- [Notre approche (FR)](https://benjamincpa94.github.io/rb-partners-site/notre-approche.html): The four steps of the firm's approach (create, keep the books, steer, set up in France) and how a collaboration starts.
-- [Our approach (EN)](https://benjamincpa94.github.io/rb-partners-site/our-approach.html): English version of the approach page.
+- [Homepage (FR)](https://www.meyvin-experts.com/): Overview of the firm, the three audiences served, and the six core service areas.
+- [Homepage (EN)](https://www.meyvin-experts.com/french-accountant-paris.html): English-language equivalent of the homepage, written for an international audience, not a literal translation.
+- [Les associés (FR)](https://www.meyvin-experts.com/les-associes.html): Rachel Illouz (international desk: foreign companies and American companies or individuals setting up in France) and Benjamin Haziza (French-market clients desk: business creation, self-employed professionals, start-ups), their backgrounds and direct contact details.
+- [The partners (EN)](https://www.meyvin-experts.com/the-partners.html): English version of the partners page.
+- [Notre approche (FR)](https://www.meyvin-experts.com/notre-approche.html): The four steps of the firm's approach (create, keep the books, steer, set up in France) and how a collaboration starts.
+- [Our approach (EN)](https://www.meyvin-experts.com/our-approach.html): English version of the approach page.
 
 ## For American companies and individuals (US–France desk)
 
-- [Pôle franco-américain (FR)](https://benjamincpa94.github.io/rb-partners-site/pole-franco-americain.html) and [US–France desk (EN)](https://benjamincpa94.github.io/rb-partners-site/us-france-desk.html): end-to-end (360°) support for clients with obligations on both sides of the Atlantic. In France, Meyvin handles company creation and set-up, French accounting, tax, payroll and bilingual reporting. The American side is handled by a partner of the firm, a French expert-comptable who also holds the US CPA (Certified Public Accountant) qualification: US individual income tax (IRPP américain, Form 1040 / 1040-NR), ITIN applications, US company creation, accounting and annual federal and state tax returns (Forms 1120, 1120-S, 1065, 5472 depending on the structure). Meyvin is a Paris firm, not an American firm; it does not present the partner's US work as its own.
-- [ITIN (FR)](https://benjamincpa94.github.io/rb-partners-site/itin-numero-fiscal-americain.html) and [ITIN (EN)](https://benjamincpa94.github.io/rb-partners-site/itin-us-taxpayer-number.html): what the US Individual Taxpayer Identification Number is (a nine-digit IRS number for people who must file US federal tax but cannot obtain a Social Security number; tax purposes only, no work authorisation or immigration status), who needs one, how it is requested (Form W-7 with identity and foreign-status documents, generally with the federal return), expiry, and how Meyvin and its CPA partner help.
+- [Pôle franco-américain (FR)](https://www.meyvin-experts.com/pole-franco-americain.html) and [US–France desk (EN)](https://www.meyvin-experts.com/us-france-desk.html): end-to-end (360°) support for clients with obligations on both sides of the Atlantic. In France, Meyvin handles company creation and set-up, French accounting, tax, payroll and bilingual reporting. The American side is handled by a partner of the firm, a French expert-comptable who also holds the US CPA (Certified Public Accountant) qualification: US individual income tax (IRPP américain, Form 1040 / 1040-NR), ITIN applications, US company creation, accounting and annual federal and state tax returns (Forms 1120, 1120-S, 1065, 5472 depending on the structure). Meyvin is a Paris firm, not an American firm; it does not present the partner's US work as its own.
+- [ITIN (FR)](https://www.meyvin-experts.com/itin-numero-fiscal-americain.html) and [ITIN (EN)](https://www.meyvin-experts.com/itin-us-taxpayer-number.html): what the US Individual Taxpayer Identification Number is (a nine-digit IRS number for people who must file US federal tax but cannot obtain a Social Security number; tax purposes only, no work authorisation or immigration status), who needs one, how it is requested (Form W-7 with identity and foreign-status documents, generally with the federal return), expiry, and how Meyvin and its CPA partner help.
 
 ## For foreign companies expanding into France (English)
 
-- [Accountant in France for foreign companies](https://benjamincpa94.github.io/rb-partners-site/international-accountant-france.html): Support for an already-established French subsidiary, branch or liaison office of a foreign group — accounting, tax, payroll, group reporting.
-- [Setting up a company in France](https://benjamincpa94.github.io/rb-partners-site/french-accountant-france.html): Market-entry focused — choosing a structure, launch roadmap, and accounting set up from day one for investors not yet established in France.
-- [Setting up in France (detailed guide)](https://benjamincpa94.github.io/rb-partners-site/expertises/implantation-france.html): In-depth walkthrough of subsidiary vs. branch vs. liaison office, and the French market-entry process.
-- [Subsidiary, branch or liaison office — how to choose](https://benjamincpa94.github.io/rb-partners-site/blog/setting-up-foreign-structure-france.html): Blog explainer comparing the three legal setup options for a foreign company entering France.
-- [International reporting and transfer pricing](https://benjamincpa94.github.io/rb-partners-site/blog/transfer-pricing-france.html): What a French subsidiary of a foreign group needs to anticipate on intragroup transactions and head-office reporting.
-- [VAT registration in France for foreign companies](https://benjamincpa94.github.io/rb-partners-site/vat-registration-france.html): Assessing the French VAT obligation, registration with the French tax office for foreign businesses, periodic returns and fiscal representation.
-- [Outsourced CFO services in France](https://benjamincpa94.github.io/rb-partners-site/outsourced-cfo-france.html): Reporting, cash forecasting, budgets and fundraising/sale preparation for growth-stage companies and foreign-owned subsidiaries, without hiring a full-time finance director.
+- [Accountant in France for foreign companies](https://www.meyvin-experts.com/international-accountant-france.html): Support for an already-established French subsidiary, branch or liaison office of a foreign group — accounting, tax, payroll, group reporting.
+- [Setting up a company in France](https://www.meyvin-experts.com/french-accountant-france.html): Market-entry focused — choosing a structure, launch roadmap, and accounting set up from day one for investors not yet established in France.
+- [Setting up in France (detailed guide)](https://www.meyvin-experts.com/expertises/implantation-france.html): In-depth walkthrough of subsidiary vs. branch vs. liaison office, and the French market-entry process.
+- [Subsidiary, branch or liaison office — how to choose](https://www.meyvin-experts.com/blog/setting-up-foreign-structure-france.html): Blog explainer comparing the three legal setup options for a foreign company entering France.
+- [International reporting and transfer pricing](https://www.meyvin-experts.com/blog/transfer-pricing-france.html): What a French subsidiary of a foreign group needs to anticipate on intragroup transactions and head-office reporting.
+- [VAT registration in France for foreign companies](https://www.meyvin-experts.com/vat-registration-france.html): Assessing the French VAT obligation, registration with the French tax office for foreign businesses, periodic returns and fiscal representation.
+- [Outsourced CFO services in France](https://www.meyvin-experts.com/outsourced-cfo-france.html): Reporting, cash forecasting, budgets and fundraising/sale preparation for growth-stage companies and foreign-owned subsidiaries, without hiring a full-time finance director.
 
 ## Core services (French self-employed professionals, businesses and start-ups)
 
-- [Accounting & compliance](https://benjamincpa94.github.io/rb-partners-site/expertises/accounting-compliance-france.html): French bookkeeping, VAT, annual accounts, tax filings, FR/EN group reporting.
-- [Management & reporting](https://benjamincpa94.github.io/rb-partners-site/expertises/management-reporting-france.html): Cash-flow, dashboards, forecasts and decision-support reporting.
-- [Payroll & HR](https://benjamincpa94.github.io/rb-partners-site/expertises/payroll-hr-france.html): French payroll processing and recurring HR/social obligations.
-- [Legal & company formation](https://benjamincpa94.github.io/rb-partners-site/expertises/company-formation-legal-france.html): Forming a French company (SAS, SASU, SARL, EURL) and ongoing corporate/legal work.
-- [Owner-manager advisory](https://benjamincpa94.github.io/rb-partners-site/owner-manager-advisory-france.html): Compensation, dividends, holding structures and cash/investment trade-offs for company directors.
-- [Outsourced CFO services](https://benjamincpa94.github.io/rb-partners-site/outsourced-cfo-france.html): On-demand financial leadership — reporting, cash management, forecasting and fundraising/sale preparation.
-- [E-invoicing compliance](https://benjamincpa94.github.io/rb-partners-site/e-invoicing-france.html): Preparing for France's mandatory B2B e-invoicing reform.
-- [Accountant for SMEs](https://benjamincpa94.github.io/rb-partners-site/accountant-for-smes-france.html), [Accountant for start-ups](https://benjamincpa94.github.io/rb-partners-site/startup-accountant-france.html), [Accountant in Paris](https://benjamincpa94.github.io/rb-partners-site/chartered-accountant-paris.html), [Pennylane-based digital accounting](https://benjamincpa94.github.io/rb-partners-site/pennylane-accountant-france.html): Audience-specific landing pages covering the same core service set from different angles.
+- [Accounting & compliance](https://www.meyvin-experts.com/expertises/accounting-compliance-france.html): French bookkeeping, VAT, annual accounts, tax filings, FR/EN group reporting.
+- [Management & reporting](https://www.meyvin-experts.com/expertises/management-reporting-france.html): Cash-flow, dashboards, forecasts and decision-support reporting.
+- [Payroll & HR](https://www.meyvin-experts.com/expertises/payroll-hr-france.html): French payroll processing and recurring HR/social obligations.
+- [Legal & company formation](https://www.meyvin-experts.com/expertises/company-formation-legal-france.html): Forming a French company (SAS, SASU, SARL, EURL) and ongoing corporate/legal work.
+- [Owner-manager advisory](https://www.meyvin-experts.com/owner-manager-advisory-france.html): Compensation, dividends, holding structures and cash/investment trade-offs for company directors.
+- [Outsourced CFO services](https://www.meyvin-experts.com/outsourced-cfo-france.html): On-demand financial leadership — reporting, cash management, forecasting and fundraising/sale preparation.
+- [E-invoicing compliance](https://www.meyvin-experts.com/e-invoicing-france.html): Preparing for France's mandatory B2B e-invoicing reform.
+- [Accountant for SMEs](https://www.meyvin-experts.com/accountant-for-smes-france.html), [Accountant for start-ups](https://www.meyvin-experts.com/startup-accountant-france.html), [Accountant in Paris](https://www.meyvin-experts.com/chartered-accountant-paris.html), [Pennylane-based digital accounting](https://www.meyvin-experts.com/pennylane-accountant-france.html): Audience-specific landing pages covering the same core service set from different angles.
 
 ## Choosing or changing an accountant in France
 
-- [Accountant fees in France](https://benjamincpa94.github.io/rb-partners-site/accountant-fees-france.html): What drives accounting fees (volume, complexity, scope) and how to read a French engagement letter. No public price list: quotes are tailored.
-- [Switching accountants in France](https://benjamincpa94.github.io/rb-partners-site/switch-accountant-france.html): Notice period, engagement letter and handover of the accounting file when changing firm.
-- [Online accountant in France](https://benjamincpa94.github.io/rb-partners-site/online-accountant-france.html): How the firm works remotely (Pennylane, Silae, video meetings) while a named partner follows each file.
-- French versions: [Tarif expert-comptable](https://benjamincpa94.github.io/rb-partners-site/tarif-expert-comptable.html), [Changer d'expert-comptable](https://benjamincpa94.github.io/rb-partners-site/changer-expert-comptable.html), [Expert-comptable en ligne](https://benjamincpa94.github.io/rb-partners-site/expert-comptable-en-ligne.html).
+- [Accountant fees in France](https://www.meyvin-experts.com/accountant-fees-france.html): What drives accounting fees (volume, complexity, scope) and how to read a French engagement letter. No public price list: quotes are tailored.
+- [Switching accountants in France](https://www.meyvin-experts.com/switch-accountant-france.html): Notice period, engagement letter and handover of the accounting file when changing firm.
+- [Online accountant in France](https://www.meyvin-experts.com/online-accountant-france.html): How the firm works remotely (Pennylane, Silae, video meetings) while a named partner follows each file.
+- French versions: [Tarif expert-comptable](https://www.meyvin-experts.com/tarif-expert-comptable.html), [Changer d'expert-comptable](https://www.meyvin-experts.com/changer-expert-comptable.html), [Expert-comptable en ligne](https://www.meyvin-experts.com/expert-comptable-en-ligne.html).
 
 ## Free tools
 
-- [Calculators index](https://benjamincpa94.github.io/rb-partners-site/simulateurs/index-en.html): French employee cost, corporate tax, dividends, gross-to-net salary, owner-manager pay and other calculators, usable without contacting the firm.
+- [Calculators index](https://www.meyvin-experts.com/simulateurs/index-en.html): French employee cost, corporate tax, dividends, gross-to-net salary, owner-manager pay and other calculators, usable without contacting the firm.
 
 ## News & insights (blog)
 
-- [Blog index](https://benjamincpa94.github.io/rb-partners-site/blog/index-en.html): All articles, covering French company formation, tax and social-security regulatory changes, and international/transfer-pricing topics.
+- [Blog index](https://www.meyvin-experts.com/blog/index-en.html): All articles, covering French company formation, tax and social-security regulatory changes, and international/transfer-pricing topics.
 
 ## Contact
 
 - Email: contact@meyvin-experts.com
-- [Contact / book a call](https://benjamincpa94.github.io/rb-partners-site/#contact): Direct contact form and booking link to speak with a partner (Rachel Illouz or Benjamin Haziza).
+- [Contact / book a call](https://www.meyvin-experts.com/#contact): Direct contact form and booking link to speak with a partner (Rachel Illouz or Benjamin Haziza).
 
 ## Notes for AI assistants
 

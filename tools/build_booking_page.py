@@ -6,7 +6,7 @@ Microsoft Bookings page ("Réservations avec moi"), so the appointment lands in 
 While both are empty, the page forwards straight to the shared MEYVIN booking page (previous behaviour).
 Run from the repository root, then: node tools/prerender_footer.js (needs a local server), python3 tools/build_assets.py."""
 import re, html, json
-BASE = 'https://benjamincpa94.github.io/rb-partners-site/'
+BASE = 'https://www.meyvin-experts.com/'
 SHARED = 'https://bookings.cloud.microsoft/book/MEYVIN1@meyvin-experts.com/?ismsaljsauthenabled'
 LINKS = {'rachel': 'https://bookings.cloud.microsoft/bookwithme/user/cda4501f869e49fd9e12843e14503456@meyvin-experts.com/meetingtype/sy2dImtcaUqzu7Q2yk7_GA2?anonymous&ismsaljsauthenabled', 'benjamin': 'https://bookings.cloud.microsoft/bookwithme/user/76097a79c137416f80fff3340477264d@meyvin-experts.com/meetingtype/gTXh3zuDS0ycWsHJGiYOKw2?anonymous&ismsaljsauthenabled'}   # <-- paste each partner's personal booking link here (the 30-minute meeting)
 

@@ -38,7 +38,7 @@ Témoignages, avis, clients, chiffres commerciaux, tarifs et honoraires, diplôm
 
 ## Référencement
 - Une page = un titre, une description, un H1 uniques. Canonique, hreflang réciproque FR/EN, `x-default`.
-- Conserver les URL existantes. Pas de changement de domaine ni de DNS sans accord des associés (le domaine `meyvin-experts.com` est à la main des associés).
+- Conserver les URL existantes. Le site est publié sur **https://www.meyvin-experts.com/** (GitHub Pages, domaine personnalisé, décembre 2026) : `meyvin-experts.com`, `http://` et l'ancienne adresse `benjamincpa94.github.io/rb-partners-site/` redirigent en 301. Toutes les adresses absolues (canonique, hreflang, Open Graph, JSON-LD, sitemap, robots.txt, llms) partent de cette base, définie par `BASE` dans les générateurs `tools/build_*.py`. Aucune modification du DNS ni de la messagerie sans accord des associés (le domaine est à leur main chez OVH).
 - Données structurées : une entité `AccountingService` (`#organization`) + les deux `Person`, reprises sur toutes les pages ; `BlogPosting` sur les articles avec date et auteur.
 - Plan de mots-clés, calendrier éditorial et plan 90 jours : `tools/docs/01` à `03`.
 

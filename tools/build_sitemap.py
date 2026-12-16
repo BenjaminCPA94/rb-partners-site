@@ -2,7 +2,7 @@
 """Rebuilds sitemap.xml: same URL set as the current file, plus <lastmod> (date of the last commit touching the page)
 and the hreflang alternates (xhtml:link) read from each page. Run from the repository root."""
 import re, subprocess, html
-BASE = 'https://benjamincpa94.github.io/rb-partners-site/'
+BASE = 'https://www.meyvin-experts.com/'
 cur = open('sitemap.xml', encoding='utf-8').read()
 urls = re.findall(r'<loc>([^<]+)</loc>', cur)
 EXTRA = ['pole-franco-americain.html', 'us-france-desk.html', 'itin-numero-fiscal-americain.html', 'itin-us-taxpayer-number.html']

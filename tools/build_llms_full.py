@@ -2,7 +2,7 @@
 """Builds llms-full.txt: the text of every indexable page (title, URL, description, headings, paragraphs, list items,
 FAQ answers) in one markdown file, for language models that read a single document. Run from the repository root."""
 import re, html
-BASE = 'https://benjamincpa94.github.io/rb-partners-site/'
+BASE = 'https://www.meyvin-experts.com/'
 cur = open('sitemap.xml', encoding='utf-8').read()
 urls = re.findall(r'<loc>([^<]+)</loc>', cur)
 SKIP = ('mentions-legales', 'politique-confidentialite')

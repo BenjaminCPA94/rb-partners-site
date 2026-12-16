@@ -39,7 +39,7 @@ Légende : **Réalisée** · **Partielle** · **À valider** (votre décision) �
 | Titres, descriptions, H1 | **Partielle** : aucun doublon ; 2 conflits de cannibalisation corrigés ; 7 pages à compléter. |
 | Maillage interne | **Réalisée** (voir E). |
 | Données structurées, hreflang, canonicals, sitemap | **Réalisée** (contrôles des 91 pages). |
-| Migration de domaine | **À valider** : préparation seulement (voir plan 90 jours). |
+| Migration de domaine | **Fait (décembre 2026)** : site sur https://www.meyvin-experts.com/ ; canoniques, hreflang, sitemap, robots.txt, JSON-LD et llms basculés. Reste côté associés : Search Console, fiche Google, profils (voir plan 90 jours). |
 | Cartographie des mots-clés | **Réalisée** (document 01). |
 | Calendrier éditorial 12 mois, 35 sujets | **Réalisée** (document 02). |
 | Plan SEO 90 jours | **Réalisée** (document 03). |

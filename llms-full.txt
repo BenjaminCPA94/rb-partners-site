@@ -3,7 +3,7 @@
 > Plain-text version of the pages listed in llms.txt, for language models. Each section starts with the page URL. French pages are in French, English pages in English.
 
 ## Meyvin, cabinet d’expertise comptable à Paris
-URL: https://benjamincpa94.github.io/rb-partners-site/
+URL: https://www.meyvin-experts.com/
 Description: Cabinet d’expertise comptable à Paris 9e, en français et en anglais. Deux associés suivent votre dossier : dirigeants en France et sociétés étrangères.
 
 Cabinet d’expertise comptable · Paris
@@ -58,7 +58,7 @@ Ou écrivez à contact@meyvin-experts.com . Rachel : 06 24 12 67 69 · Benjamin 
 ---
 
 ## English-speaking accountant in Paris — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/french-accountant-paris.html
+URL: https://www.meyvin-experts.com/french-accountant-paris.html
 Description: Accounting firm in Paris 9th, run by two partners, both chartered accountants. Business owners in France and foreign companies, in English or French.
 
 Accounting firm · Paris
@@ -113,7 +113,7 @@ Or write to contact@meyvin-experts.com . Rachel: 06 24 12 67 69 · Benjamin: 07 
 ---
 
 ## Les associés : Rachel Illouz et Benjamin Haziza — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/les-associes.html
+URL: https://www.meyvin-experts.com/les-associes.html
 Description: Rachel Illouz (implantation en France, groupes internationaux) et Benjamin Haziza (entrepreneurs et dirigeants en France) : les associés de Meyvin, à Paris.
 
 
@@ -142,7 +142,7 @@ Un premier échange de 30 minutes, sans engagement, avec l’un des deux associ�
 ---
 
 ## The partners: Rachel Illouz and Benjamin Haziza — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/the-partners.html
+URL: https://www.meyvin-experts.com/the-partners.html
 Description: Rachel Illouz (setting up in France, international groups) and Benjamin Haziza (entrepreneurs and business owners in France): the partners of Meyvin, in Paris.
 
 
@@ -170,7 +170,7 @@ A first 30-minute conversation, free of obligation, with one of the two partners
 ---
 
 ## Notre approche : de la création à l’implantation — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/notre-approche.html
+URL: https://www.meyvin-experts.com/notre-approche.html
 Description: Quatre étapes, un même cabinet : créer sa société, tenir ses comptes, piloter avec des chiffres fiables et s’implanter en France. Notre façon de travailler.
 
 Le cabinet
@@ -208,7 +208,7 @@ Un premier échange de 30 minutes, sans engagement, avec l’un des deux associ�
 ---
 
 ## Our approach: from creation to setting up in France — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/our-approach.html
+URL: https://www.meyvin-experts.com/our-approach.html
 Description: Four steps, one firm: set up your company, keep your books, steer with reliable numbers and land in France. How we work.
 
 The firm
@@ -246,7 +246,7 @@ A first 30-minute conversation, free of obligation, with one of the two partners
 ---
 
 ## Expert-comptable start-up Paris | Cash & reporting — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/expert-comptable-startup.html
+URL: https://www.meyvin-experts.com/expert-comptable-startup.html
 Description: Expert-comptable pour start-up à Paris : comptabilité, cash, burn rate, reporting investisseurs, paie, fiscalité et accompagnement de la croissance.
 
 
@@ -324,7 +324,7 @@ Parlez-nous de votre activité, de votre stade de développement et de vos proch
 ---
 
 ## Expert-comptable PME Paris : compta, paie, pilotage — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/expert-comptable-pme.html
+URL: https://www.meyvin-experts.com/expert-comptable-pme.html
 Description: Expert-comptable pour PME à Paris : comptabilité, fiscalité, paie, juridique, tableaux de bord, trésorerie et conseil au dirigeant avec Meyvin.
 
 
@@ -402,7 +402,7 @@ Parlez-nous de votre activité, de vos outils et de votre cabinet actuel. Nous v
 ---
 
 ## Expert-comptable à Paris : start-up, international — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/expert-comptable-paris.html
+URL: https://www.meyvin-experts.com/expert-comptable-paris.html
 Description: Expert-comptable à Paris pour indépendants, entreprises, start-up et sociétés internationales : comptabilité, fiscalité, paie, reporting et conseil.
 
 
@@ -464,7 +464,7 @@ Parlez-nous de votre activité. Un associé vous répond directement avec une pr
 ---
 
 ## Expert-comptable pour sociétés étrangères en France | Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/expert-comptable-international.html
+URL: https://www.meyvin-experts.com/expert-comptable-international.html
 Description: Cabinet d’expertise comptable à Paris pour sociétés étrangères : implantation, comptabilité, fiscalité, paie et reporting au siège, en français ou en anglais.
 
 
@@ -508,7 +508,7 @@ Un premier échange de 30 minutes en visio, en français ou en anglais, sans eng
 ---
 
 ## Accountant in France for Foreign Companies | Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/international-accountant-france.html
+URL: https://www.meyvin-experts.com/international-accountant-france.html
 Description: Paris accounting firm for foreign companies: set-up in France, accounting, tax, payroll and reporting to head office, in English or French.
 
 
@@ -552,7 +552,7 @@ A first 30-minute video call, in English or French, with no commitment.
 ---
 
 ## Market entry in France: subsidiary or branch — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/french-accountant-france.html
+URL: https://www.meyvin-experts.com/french-accountant-france.html
 Description: Setting up in France: choose the right structure, launch the French entity and put accounting, tax and payroll in place from day one.
 
 
@@ -675,7 +675,7 @@ Tell us about your project, timeline and the structure you are considering. Rach
 ---
 
 ## Expert-comptable Pennylane | Cabinet digital — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/expert-comptable-pennylane.html
+URL: https://www.meyvin-experts.com/expert-comptable-pennylane.html
 Description: Cabinet expert-comptable utilisant Pennylane : paramétrage, flux comptables, banque, reporting, facturation électronique et accompagnement digital.
 
 
@@ -747,7 +747,7 @@ Nous reprenons votre organisation actuelle, repérons ce qui vous fait perdre du
 ---
 
 ## Créer une entreprise en France | Expert-comptable — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/creation-entreprise-france.html
+URL: https://www.meyvin-experts.com/creation-entreprise-france.html
 Description: Meyvin vous accompagne pour créer une entreprise en France : choix de structure, formalités, fiscalité, comptabilité, paie et organisation de démarrage.
 
 
@@ -824,7 +824,7 @@ Présentez-nous votre activité et votre situation. Nous vous aidons à structur
 ---
 
 ## Conformité & comptabilité — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/expertises/comptabilite.html
+URL: https://www.meyvin-experts.com/expertises/comptabilite.html
 Description: Meyvin sécurise votre comptabilité, vos déclarations, vos clôtures et votre reporting en France.
 
 
@@ -947,7 +947,7 @@ Un premier échange de 30 minutes permet de comprendre votre organisation actuel
 ---
 
 ## Fiscalité française & internationale — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/expertises/fiscalite.html
+URL: https://www.meyvin-experts.com/expertises/fiscalite.html
 Description: Fiscalité des entreprises, TVA, impôt sur les sociétés, flux internationaux et calendrier fiscal : Meyvin sécurise vos obligations fiscales en France.
 
 
@@ -1068,7 +1068,7 @@ Un premier échange permet d’identifier vos principales obligations, vos éch�
 ---
 
 ## Paie et obligations sociales en France — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/expertises/social-paie.html
+URL: https://www.meyvin-experts.com/expertises/social-paie.html
 Description: Paie, déclarations sociales, embauches et administration RH : Meyvin sécurise la gestion sociale de votre entreprise.
 
 
@@ -1189,7 +1189,7 @@ Un premier échange permet de passer en revue vos effectifs, votre convention co
 ---
 
 ## Juridique & création — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/expertises/creation-juridique.html
+URL: https://www.meyvin-experts.com/expertises/creation-juridique.html
 Description: Création de société, juridique annuel et structuration : Meyvin accompagne la vie juridique courante de votre entreprise.
 
 
@@ -1311,7 +1311,7 @@ Un premier échange permet de comprendre l’activité, les associés, l’organ
 ---
 
 ## Pilotage & reporting — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/expertises/conseil-gestion.html
+URL: https://www.meyvin-experts.com/expertises/conseil-gestion.html
 Description: Tableaux de bord, trésorerie, prévisionnels et reporting : Meyvin transforme vos chiffres en outils de décision.
 
 
@@ -1433,7 +1433,7 @@ Un premier échange permet d’identifier les décisions à éclairer, les donn�
 ---
 
 ## Implantation en France : filiale, succursale — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/expertises/implantation-france.html
+URL: https://www.meyvin-experts.com/expertises/implantation-france.html
 Description: Sociétés étrangères qui s'implantent en France : filiale ou succursale, création, comptabilité, fiscalité, paie, reporting et coordination locale.
 
 
@@ -1555,7 +1555,7 @@ Présentez-nous votre activité, votre structure actuelle, votre calendrier et l
 ---
 
 ## Facturation électronique — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/facturation-electronique.html
+URL: https://www.meyvin-experts.com/facturation-electronique.html
 Description: Meyvin accompagne les entreprises dans la préparation de la facturation électronique : diagnostic des flux, outils, process et organisation.
 
 
@@ -1673,7 +1673,7 @@ Un premier échange permet de cartographier vos ventes, achats, outils et circui
 ---
 
 ## Actualités & conseils — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/blog/index.html
+URL: https://www.meyvin-experts.com/blog/index.html
 Description: Réglementation, création d'entreprise, international : les actualités et conseils du cabinet Meyvin.
 
 Actualités
@@ -1704,7 +1704,7 @@ Trois options, trois régimes très différents. Un panorama pour les sociétés
 ---
 
 ## Créer son entreprise en France : les 5 étapes clés — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/blog/creer-entreprise-france.html
+URL: https://www.meyvin-experts.com/blog/creer-entreprise-france.html
 Description: De l'idée à l'immatriculation, les 5 étapes clés pour lancer votre entreprise en France, par Meyvin.
 
 
@@ -1750,7 +1750,7 @@ Parlons-en avant que vous ne posiez la première pierre administrative.
 ---
 
 ## Facturation électronique obligatoire — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/blog/facturation-electronique.html
+URL: https://www.meyvin-experts.com/blog/facturation-electronique.html
 Description: Réforme de la facturation électronique en B2B : calendrier, obligations et comment préparer votre entreprise, par Meyvin.
 
 
@@ -1798,7 +1798,7 @@ Nous vous aidons à comprendre votre calendrier et à préparer votre entreprise
 ---
 
 ## Filiale, succursale ou bureau de liaison — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/blog/implantation-structure-etrangere.html
+URL: https://www.meyvin-experts.com/blog/implantation-structure-etrangere.html
 Description: Filiale, succursale ou bureau de liaison : comment choisir sa structure d'implantation en France, par Meyvin.
 
 
@@ -1844,7 +1844,7 @@ Parlons de votre structure d'origine et de vos objectifs avant de vous engager.
 ---
 
 ## Simulateurs de paie, dividendes et impôt — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/simulateurs/index.html
+URL: https://www.meyvin-experts.com/simulateurs/index.html
 Description: Simulateurs d'impôt sur les sociétés, de coût salarié et de rémunération du dirigeant, par Meyvin.
 
 Simulateurs
@@ -1887,7 +1887,7 @@ Répondez à quelques questions pour obtenir une première orientation sur le st
 ---
 
 ## Activité partielle (chômage partiel) — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/simulateurs/activite-partielle.html
+URL: https://www.meyvin-experts.com/simulateurs/activite-partielle.html
 Description: Simulateur d'indemnité d'activité partielle (chômage partiel), par Meyvin.
 
 
@@ -1910,7 +1910,7 @@ Nos associés affinent ces estimations en fonction de votre cas réel.
 ---
 
 ## Quel statut juridique choisir ? — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/simulateurs/choix-statut-juridique.html
+URL: https://www.meyvin-experts.com/simulateurs/choix-statut-juridique.html
 Description: Simulateur d'aide au choix du statut juridique (micro-entreprise, EURL, SASU, SARL, SAS), par Meyvin.
 
 
@@ -1933,7 +1933,7 @@ Nos associés affinent ces estimations en fonction de votre cas réel.
 ---
 
 ## Cotisations sociales TNS — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/simulateurs/cotisations-tns.html
+URL: https://www.meyvin-experts.com/simulateurs/cotisations-tns.html
 Description: Simulateur de cotisations sociales TNS (gérant majoritaire, entreprise individuelle), par Meyvin.
 
 
@@ -1956,7 +1956,7 @@ Nos associés affinent ces estimations en fonction de votre cas réel.
 ---
 
 ## Simulateur coût d'un salarié — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/simulateurs/cout-salarie.html
+URL: https://www.meyvin-experts.com/simulateurs/cout-salarie.html
 Description: Calculez le coût total employeur d'une embauche à partir du salaire brut envisagé, par Meyvin.
 
 
@@ -1979,7 +1979,7 @@ Nos associés affinent ces estimations en fonction de votre cas réel.
 ---
 
 ## Dividendes : PFU ou barème progressif ? — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/simulateurs/dividendes.html
+URL: https://www.meyvin-experts.com/simulateurs/dividendes.html
 Description: Simulateur de fiscalité des dividendes : PFU (flat tax) ou barème progressif de l'impôt sur le revenu, par Meyvin.
 
 
@@ -2006,7 +2006,7 @@ Nos associés affinent ces estimations en fonction de votre cas réel.
 ---
 
 ## Indemnités kilométriques — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/simulateurs/frais-kilometriques.html
+URL: https://www.meyvin-experts.com/simulateurs/frais-kilometriques.html
 Description: Simulateur d'indemnités kilométriques selon la puissance fiscale du véhicule, par Meyvin.
 
 
@@ -2029,7 +2029,7 @@ Nos associés affinent ces estimations en fonction de votre cas réel.
 ---
 
 ## Simulateur impôt sur les sociétés — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/simulateurs/impot-societes.html
+URL: https://www.meyvin-experts.com/simulateurs/impot-societes.html
 Description: Estimez le montant de votre impôt sur les sociétés (IS) en fonction de votre résultat imposable, par Meyvin.
 
 
@@ -2053,7 +2053,7 @@ Nos associés affinent ces estimations en fonction de votre cas réel.
 ---
 
 ## Simulateur de jours de RTT — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/simulateurs/jours-rtt.html
+URL: https://www.meyvin-experts.com/simulateurs/jours-rtt.html
 Description: Simulateur de jours de RTT selon la durée hebdomadaire de travail, par Meyvin.
 
 
@@ -2076,7 +2076,7 @@ Nos associés affinent ces estimations en fonction de votre cas réel.
 ---
 
 ## Simulateur rémunération du dirigeant — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/simulateurs/remuneration-dirigeant.html
+URL: https://www.meyvin-experts.com/simulateurs/remuneration-dirigeant.html
 Description: Comparez la rémunération nette du dirigeant en SASU et en SARL, par Meyvin.
 
 
@@ -2104,7 +2104,7 @@ Nos associés affinent ces estimations en fonction de votre cas réel.
 ---
 
 ## Salaire brut / net — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/simulateurs/salaire-brut-net.html
+URL: https://www.meyvin-experts.com/simulateurs/salaire-brut-net.html
 Description: Simulateur de conversion salaire brut en net, avec coût employeur estimé, par Meyvin.
 
 
@@ -2127,7 +2127,7 @@ Nos associés affinent ces estimations en fonction de votre cas réel.
 ---
 
 ## Conseil au dirigeant — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/conseil-dirigeant.html
+URL: https://www.meyvin-experts.com/conseil-dirigeant.html
 Description: Rémunération, dividendes, holding et trésorerie : Meyvin accompagne les arbitrages du dirigeant avec une vision globale.
 
 
@@ -2248,7 +2248,7 @@ Un premier échange permet de poser la question, d’identifier les données né
 ---
 
 ## SME Accountant in Paris — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/accountant-for-smes-france.html
+URL: https://www.meyvin-experts.com/accountant-for-smes-france.html
 Description: Meyvin supports SMEs in Paris with accounting, tax, payroll, legal compliance, dashboards and cash-flow management.
 
 
@@ -2328,7 +2328,7 @@ Tell us about your business, your tools and your current firm. We will propose a
 ---
 
 ## Startup Accountant in Paris — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/startup-accountant-france.html
+URL: https://www.meyvin-experts.com/startup-accountant-france.html
 Description: Meyvin supports startups in Paris with accounting, reporting, cash management, tax, payroll, fundraising support and digital tools.
 
 
@@ -2405,7 +2405,7 @@ Tell us about your business, your stage of growth and your next deadlines (fundr
 ---
 
 ## Accountant in Paris: SMEs, start-ups, international — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/chartered-accountant-paris.html
+URL: https://www.meyvin-experts.com/chartered-accountant-paris.html
 Description: Accounting firm in Paris, 9th district: accounting, tax, payroll and advisory for entrepreneurs, SMEs, start-ups and foreign companies. French or English.
 
 
@@ -2469,7 +2469,7 @@ Tell us about your business. A partner replies to you directly with a clear prop
 ---
 
 ## Pennylane Accountant — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/pennylane-accountant-france.html
+URL: https://www.meyvin-experts.com/pennylane-accountant-france.html
 Description: Meyvin supports businesses using Pennylane with setup, accounting workflows, reporting, e-invoicing and finance automation.
 
 
@@ -2546,7 +2546,7 @@ We can review your current organisation, identify pain points and propose a simp
 ---
 
 ## Owner-manager advisory — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/owner-manager-advisory-france.html
+URL: https://www.meyvin-experts.com/owner-manager-advisory-france.html
 Description: Compensation, dividends, holding structures, sale, succession and personal tax: quantified scenarios coordinated with your other advisers.
 
 
@@ -2667,7 +2667,7 @@ A first conversation frames the question, identifies the information required an
 ---
 
 ## Set Up a Company in France — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/company-formation-france.html
+URL: https://www.meyvin-experts.com/company-formation-france.html
 Description: Meyvin supports founders setting up a company in France with legal structure, tax, accounting, payroll and launch organisation.
 
 
@@ -2747,7 +2747,7 @@ Tell us about your activity and situation. We help structure the key decisions b
 ---
 
 ## E-invoicing in France: prepare for the reform — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/e-invoicing-france.html
+URL: https://www.meyvin-experts.com/e-invoicing-france.html
 Description: Mandatory receipt since September 2026, issuance phased by company size: flow diagnostic, accredited platform, e-reporting and Pennylane organisation.
 
 
@@ -2865,7 +2865,7 @@ A first conversation maps your sales, purchases, tools and approval workflows to
 ---
 
 ## Compliance & accounting — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/expertises/accounting-compliance-france.html
+URL: https://www.meyvin-experts.com/expertises/accounting-compliance-france.html
 Description: Bookkeeping, VAT, French tax filings, year-end accounts, tax returns and FR/EN group reporting for SMEs and French subsidiaries of international groups.
 
 
@@ -2988,7 +2988,7 @@ A first 30-minute conversation helps us understand your current setup, tools, Fr
 ---
 
 ## Management & reporting — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/expertises/management-reporting-france.html
+URL: https://www.meyvin-experts.com/expertises/management-reporting-france.html
 Description: Dashboards, KPIs, budgets, forecasts, cash management and FR/EN group reporting for SMEs and French subsidiaries of international groups.
 
 
@@ -3110,7 +3110,7 @@ A first conversation identifies the decisions to support, the data available and
 ---
 
 ## Legal & company formation — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/expertises/company-formation-legal-france.html
+URL: https://www.meyvin-experts.com/expertises/company-formation-legal-france.html
 Description: French SAS, SASU, SARL and EURL formation, articles, registration, annual corporate work and routine changes for SMEs and international groups.
 
 
@@ -3232,7 +3232,7 @@ A first conversation reviews the activity, shareholders, group structure and for
 ---
 
 ## French tax compliance and international tax — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/expertises/french-tax-advisory.html
+URL: https://www.meyvin-experts.com/expertises/french-tax-advisory.html
 Description: French corporate tax, VAT, recurring filings, cross-border flows, tax audits and compliance calendars for SMEs and international groups operating in France.
 
 
@@ -3350,7 +3350,7 @@ A first conversation helps identify your recurring obligations, deadlines, key f
 ---
 
 ## Payroll and HR in France — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/expertises/payroll-hr-france.html
+URL: https://www.meyvin-experts.com/expertises/payroll-hr-france.html
 Description: French payroll, DSN, hiring, leavers and social administration for SMEs, French subsidiaries and foreign companies employing in France.
 
 
@@ -3471,7 +3471,7 @@ A first conversation reviews your headcount, collective agreement, current organ
 ---
 
 ## Estimate your costs and taxes — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/simulateurs/index-en.html
+URL: https://www.meyvin-experts.com/simulateurs/index-en.html
 Description: Free calculators for corporate tax, employee cost, owner-manager pay and other French business figures, by Meyvin.
 
 Calculators
@@ -3514,7 +3514,7 @@ Answer a few questions to get a first steer on the structure suited to your proj
 ---
 
 ## Short-time working (partial activity) — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/simulateurs/short-time-work-france.html
+URL: https://www.meyvin-experts.com/simulateurs/short-time-work-france.html
 Description: Estimate short-time work (partial activity) compensation in France, by Meyvin.
 
 
@@ -3538,7 +3538,7 @@ Our partners can refine these estimates based on your actual case.
 ---
 
 ## Which legal structure to choose? — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/simulateurs/company-structure-choice-france.html
+URL: https://www.meyvin-experts.com/simulateurs/company-structure-choice-france.html
 Description: Compare French legal structures (micro-entreprise, EURL, SASU, SAS, SARL) to find the right fit, by Meyvin.
 
 
@@ -3562,7 +3562,7 @@ Our partners can refine these estimates based on your actual case.
 ---
 
 ## Self-employed social contributions — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/simulateurs/self-employed-contributions-france.html
+URL: https://www.meyvin-experts.com/simulateurs/self-employed-contributions-france.html
 Description: Estimate French self-employed (TNS) social contributions for a majority manager or sole trader, by Meyvin.
 
 
@@ -3586,7 +3586,7 @@ Our partners can refine these estimates based on your actual case.
 ---
 
 ## Cost of an employee — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/simulateurs/employee-cost-france.html
+URL: https://www.meyvin-experts.com/simulateurs/employee-cost-france.html
 Description: Calculate the total employer cost of hiring in France from a given gross salary, by Meyvin.
 
 
@@ -3610,7 +3610,7 @@ Our partners can refine these estimates based on your actual case.
 ---
 
 ## Dividends: flat tax or progressive scale? — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/simulateurs/dividends-simulator-france.html
+URL: https://www.meyvin-experts.com/simulateurs/dividends-simulator-france.html
 Description: Compare flat tax (PFU) and the progressive income tax scale on French dividends, by Meyvin.
 
 
@@ -3638,7 +3638,7 @@ Our partners can refine these estimates based on your actual case.
 ---
 
 ## Mileage allowance — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/simulateurs/mileage-allowance-france.html
+URL: https://www.meyvin-experts.com/simulateurs/mileage-allowance-france.html
 Description: Estimate French mileage allowance based on your vehicle's tax horsepower, by Meyvin.
 
 
@@ -3662,7 +3662,7 @@ Our partners can refine these estimates based on your actual case.
 ---
 
 ## Corporate tax (IS) — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/simulateurs/corporate-tax-france.html
+URL: https://www.meyvin-experts.com/simulateurs/corporate-tax-france.html
 Description: Estimate French corporate income tax (IS) based on your taxable result, by Meyvin.
 
 
@@ -3686,7 +3686,7 @@ Our partners can refine these estimates based on your actual case.
 ---
 
 ## RTT days off calculator — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/simulateurs/rtt-days-france.html
+URL: https://www.meyvin-experts.com/simulateurs/rtt-days-france.html
 Description: Estimate RTT days off based on your weekly working hours in France, by Meyvin.
 
 
@@ -3710,7 +3710,7 @@ Our partners can refine these estimates based on your actual case.
 ---
 
 ## Owner-manager's pay — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/simulateurs/owner-manager-pay-france.html
+URL: https://www.meyvin-experts.com/simulateurs/owner-manager-pay-france.html
 Description: Compare owner-manager net take-home pay between SASU and SARL structures, by Meyvin.
 
 
@@ -3739,7 +3739,7 @@ Our partners can refine these estimates based on your actual case.
 ---
 
 ## Gross to net salary — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/simulateurs/gross-to-net-salary-france.html
+URL: https://www.meyvin-experts.com/simulateurs/gross-to-net-salary-france.html
 Description: Convert a French gross salary to net pay, with estimated employer cost, by Meyvin.
 
 
@@ -3763,7 +3763,7 @@ Our partners can refine these estimates based on your actual case.
 ---
 
 ## Accounting, tax and payroll insights — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/blog/index-en.html
+URL: https://www.meyvin-experts.com/blog/index-en.html
 Description: Regulation, company formation, international expansion: insights and guidance from the Meyvin team.
 
 News
@@ -3794,7 +3794,7 @@ Three options, three very different regimes. An overview for foreign companies p
 ---
 
 ## Starting a business in France : the 5 key steps — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/blog/starting-a-company-in-france.html
+URL: https://www.meyvin-experts.com/blog/starting-a-company-in-france.html
 Description: From idea to registration: the five key steps to launch your business in France, explained by Meyvin.
 
 
@@ -3832,7 +3832,7 @@ Let's talk before you take the first administrative step.
 ---
 
 ## E-invoicing reform in France: what changes for you — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/blog/e-invoicing-reform-france.html
+URL: https://www.meyvin-experts.com/blog/e-invoicing-reform-france.html
 Description: France's mandatory B2B e-invoicing reform: timeline, obligations and how to prepare your business, by Meyvin.
 
 
@@ -3877,7 +3877,7 @@ We'll help you understand your timeline and prepare your business.
 ---
 
 ## Subsidiary, branch or liaison office in France — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/blog/setting-up-foreign-structure-france.html
+URL: https://www.meyvin-experts.com/blog/setting-up-foreign-structure-france.html
 Description: Subsidiary, branch or liaison office: three options, three different regimes, for foreign companies entering France.
 
 
@@ -3915,7 +3915,7 @@ Let's talk about your parent company and your goals before you commit.
 ---
 
 ## Loi de finances : anticiper les changements fiscaux — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/blog/loi-de-finances-entreprises.html
+URL: https://www.meyvin-experts.com/blog/loi-de-finances-entreprises.html
 Description: Comment structurer une veille fiscale utile et anticiper l'impact de la loi de finances sur votre entreprise, par Meyvin.
 
 
@@ -3958,7 +3958,7 @@ Parlons de votre situation et de ce qui s'applique réellement à votre entrepri
 ---
 
 ## Cotisations sociales et paie : organiser sa veille — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/blog/cotisations-sociales-paie.html
+URL: https://www.meyvin-experts.com/blog/cotisations-sociales-paie.html
 Description: Taux, plafonds, exonérations, obligations déclaratives : comment suivre les évolutions sociales, par Meyvin.
 
 
@@ -4006,7 +4006,7 @@ Faisons un point sur votre organisation sociale actuelle et les points de vigila
 ---
 
 ## Prix de transfert et reporting international — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/blog/prix-transfert-reporting.html
+URL: https://www.meyvin-experts.com/blog/prix-transfert-reporting.html
 Description: Flux intragroupe, documentation, reporting au siège : ce qu'une filiale française doit anticiper, par Meyvin.
 
 
@@ -4049,7 +4049,7 @@ First, the items that justify the pricing policy applied: intragroup agreements,
 ---
 
 ## Finance Law: anticipate yearly tax changes — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/blog/finance-law-changes-france.html
+URL: https://www.meyvin-experts.com/blog/finance-law-changes-france.html
 Description: How to build a useful tax watch and anticipate the impact of France's annual finance law, by Meyvin.
 
 
@@ -4084,7 +4084,7 @@ Let's talk about your situation and what actually applies to your business.
 ---
 
 ## Payroll and social contributions: regulatory watch — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/blog/payroll-social-contributions-watch.html
+URL: https://www.meyvin-experts.com/blog/payroll-social-contributions-watch.html
 Description: Contribution rates, caps, exemptions, reporting duties: how to track French social security changes without losing the thread, by Meyvin.
 
 
@@ -4124,7 +4124,7 @@ Let's review your current social setup and the points to anticipate.
 ---
 
 ## Transfer pricing and international reporting — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/blog/transfer-pricing-france.html
+URL: https://www.meyvin-experts.com/blog/transfer-pricing-france.html
 Description: Intragroup flows, documentation, reporting to headquarters: what a French subsidiary should anticipate from day one.
 
 
@@ -4159,7 +4159,7 @@ Let's talk about your intragroup organisation and your reporting obligations.
 ---
 
 ## DAF externalisé en France | Direction financière — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/daf-externalise.html
+URL: https://www.meyvin-experts.com/daf-externalise.html
 Description: Meyvin propose un DAF externalisé pour les PME et start-up : reporting, trésorerie, prévisionnels, préparation aux levées de fonds et cessions.
 
 
@@ -4235,7 +4235,7 @@ Parlons de votre activité, de votre organisation actuelle et du niveau de pilot
 ---
 
 ## Outsourced CFO Services in France — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/outsourced-cfo-france.html
+URL: https://www.meyvin-experts.com/outsourced-cfo-france.html
 Description: Meyvin offers outsourced CFO services in France: reporting, cash forecasting, budgets and fundraising preparation for growth companies and subsidiaries.
 
 
@@ -4314,7 +4314,7 @@ Tell us about your business, your current setup and the level of financial steer
 ---
 
 ## Immatriculation TVA en France, société étrangère — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/immatriculation-tva-france.html
+URL: https://www.meyvin-experts.com/immatriculation-tva-france.html
 Description: Meyvin accompagne les sociétés étrangères pour l'immatriculation à la TVA en France, les déclarations périodiques et la représentation fiscale.
 
 
@@ -4389,7 +4389,7 @@ Décrivez-nous votre activité en France : nous analysons votre obligation et no
 ---
 
 ## VAT Registration in France for Foreign Companies — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/vat-registration-france.html
+URL: https://www.meyvin-experts.com/vat-registration-france.html
 Description: Meyvin helps foreign companies register for VAT in France, handle periodic VAT returns and arrange fiscal representation where required.
 
 
@@ -4466,7 +4466,7 @@ Tell us about your activity in France — we will assess the obligation and hand
 ---
 
 ## Changer d'expert-comptable : étapes et reprise — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/changer-expert-comptable.html
+URL: https://www.meyvin-experts.com/changer-expert-comptable.html
 Description: Changer d'expert-comptable sans perdre l'historique ni les échéances : lettre de mission, préavis, reprise du dossier et transfert des outils.
 
 
@@ -4546,7 +4546,7 @@ Envoyez-nous votre lettre de mission actuelle ou décrivez votre situation : nou
 ---
 
 ## Switching Accountants in France: Handover Guide — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/switch-accountant-france.html
+URL: https://www.meyvin-experts.com/switch-accountant-france.html
 Description: How to change your accountant in France: engagement letter, notice period, handover of accounting records and payroll, with English-speaking partners.
 
 
@@ -4626,7 +4626,7 @@ Send us your current engagement letter or describe your situation: we will tell 
 ---
 
 ## Expert-comptable en ligne, avec de vrais associés — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/expert-comptable-en-ligne.html
+URL: https://www.meyvin-experts.com/expert-comptable-en-ligne.html
 Description: Expert-comptable en ligne avec deux associés joignables : comptabilité sur Pennylane, paie sur Silae, rendez-vous en visio partout en France.
 
 
@@ -4705,7 +4705,7 @@ Un premier échange en visio suffit pour comprendre votre activité et vous prop
 ---
 
 ## Online Accountant in France for Remote Founders — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/online-accountant-france.html
+URL: https://www.meyvin-experts.com/online-accountant-france.html
 Description: An online French accounting firm with two named partners: Pennylane bookkeeping, Silae payroll, video meetings in English.
 
 
@@ -4783,7 +4783,7 @@ A first video call is enough to understand your activity and propose a clear sco
 ---
 
 ## Tarif expert-comptable : ce qui fixe le prix — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/tarif-expert-comptable.html
+URL: https://www.meyvin-experts.com/tarif-expert-comptable.html
 Description: Combien coûte un expert-comptable ? Volume de pièces, salariés, missions confiées : ce qui fait varier les honoraires et comment lire une lettre de mission.
 
 
@@ -4862,7 +4862,7 @@ Décrivez-nous votre activité : forme juridique, salariés, volume de factures.
 ---
 
 ## Accountant Fees in France: What Drives the Cost — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/accountant-fees-france.html
+URL: https://www.meyvin-experts.com/accountant-fees-france.html
 Description: How much does an accountant cost in France? Transaction volume, payroll, group reporting: what drives fees and how to read a French engagement letter.
 
 
@@ -4941,7 +4941,7 @@ Tell us about the entity: legal form, employees, invoice volume. You receive a w
 ---
 
 ## Pôle franco-américain : France et États-Unis — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/pole-franco-americain.html
+URL: https://www.meyvin-experts.com/pole-franco-americain.html
 Description: IRPP américain, société aux États-Unis, ITIN : notre partenaire CPA s’occupe des États-Unis, Meyvin de la France. Une seule équipe à appeler.
 
 
@@ -5038,7 +5038,7 @@ Un premier échange pour comprendre votre situation, des deux côtés de l’Atl
 ---
 
 ## US–France desk: France and US obligations — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/us-france-desk.html
+URL: https://www.meyvin-experts.com/us-france-desk.html
 Description: US individual tax, a US company, an ITIN: our CPA partner handles the United States and Meyvin handles France. One team to call.
 
 
@@ -5133,7 +5133,7 @@ A first conversation to understand your situation on both sides of the Atlantic.
 ---
 
 ## ITIN : numéro d’identification fiscale américain — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/itin-numero-fiscal-americain.html
+URL: https://www.meyvin-experts.com/itin-numero-fiscal-americain.html
 Description: ITIN : à quoi sert ce numéro fiscal américain, qui doit le demander et comment l’obtenir (formulaire W-7). Accompagnement avec Meyvin et notre partenaire CPA.
 
 
@@ -5206,7 +5206,7 @@ Un premier échange pour vérifier si vous avez besoin d’un ITIN et préparer 
 ---
 
 ## ITIN: your US taxpayer identification number — Meyvin
-URL: https://benjamincpa94.github.io/rb-partners-site/itin-us-taxpayer-number.html
+URL: https://www.meyvin-experts.com/itin-us-taxpayer-number.html
 Description: ITIN explained: what the US taxpayer number is for, who must apply and how to obtain it (Form W-7). Support from Meyvin and our CPA partner.
 
 

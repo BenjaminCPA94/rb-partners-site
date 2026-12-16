@@ -3,7 +3,7 @@
 Aucun objectif chiffré de trafic ou de position n'est fixé ici : il faut d'abord mesurer l'état de départ avec Google Search Console. Les indicateurs sont listés, les cibles se fixent à J+30.
 
 ## Avant de commencer (décisions qui vous reviennent)
-1. **Domaine de production.** Le site est aujourd'hui sur github.io. Un domaine de marque (par exemple meyvin-experts.com, déjà utilisé pour la messagerie) est l'action la plus structurante. Je ne touche ni au DNS, ni au domaine, ni à la messagerie sans votre accord. Une branche de préparation existe (`test/domaine-meyvin-experts`) et n'est pas fusionnée.
+1. **Domaine de production.** *(Fait en décembre 2026 : le site est sur https://www.meyvin-experts.com/ ; texte d'origine conservé ci-dessous.)* Le site était sur github.io. Un domaine de marque (par exemple meyvin-experts.com, déjà utilisé pour la messagerie) est l'action la plus structurante. Je ne touche ni au DNS, ni au domaine, ni à la messagerie sans votre accord. Une branche de préparation existe (`test/domaine-meyvin-experts`) et n'est pas fusionnée.
 2. **Adresse du cabinet.** L'annuaire de l'Ordre indique Joinville-le-Pont (94) ; le site indique le 9e arrondissement de Paris. Il faut une seule adresse partout (site, annuaire de l'Ordre, fiche Google, annuaires).
 3. **Propriété des comptes** : Google Search Console, Bing Webmaster Tools, Google Business Profile.
 

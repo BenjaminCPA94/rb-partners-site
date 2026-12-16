@@ -6,7 +6,7 @@ Shell (header, footer, entity JSON-LD) is taken from an existing page of the sam
 Run from the repository root, then: node tools/prerender_footer.js (header + footer snapshot, needs a local server),
 python3 tools/build_assets.py, python3 tools/build_sitemap.py, python3 tools/build_llms_full.py."""
 import re, json, html
-BASE = 'https://benjamincpa94.github.io/rb-partners-site/'
+BASE = 'https://www.meyvin-experts.com/'
 BOOK = 'https://bookings.cloud.microsoft/book/MEYVIN1@meyvin-experts.com/?ismsaljsauthenabled'
 
 PAGES = {
