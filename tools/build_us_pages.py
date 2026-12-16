@@ -177,45 +177,16 @@ PAGES = {
   ctaH="Would you like to obtain an ITIN?", ctaP="A first conversation to check whether you need an ITIN and to prepare the process."),
  # ------------------------------------------------------------------ Foreign companies in France (FR) — replaces the former page of the same URL
  'intl_fr': dict(file='expert-comptable-international.html', other='international-accountant-france.html', shell='expert-comptable-pme.html', lang='fr', locale='fr_FR',
-  title='Expert-comptable international France | Implantation — Meyvin',
-  desc="Sociétés étrangères, sociétés et particuliers américains qui s’implantent en France : création de société, comptabilité, fiscalité, paie, reporting FR/EN.",
+  title='Expert-comptable pour sociétés étrangères en France | Meyvin',
+  desc="Cabinet d’expertise comptable à Paris pour sociétés étrangères : implantation, comptabilité, fiscalité, paie et reporting au siège, en français ou en anglais.",
   home='index.html', intl='expert-comptable-international.html', crumb=('Accueil', 'Sociétés étrangères en France'),
   eyebrow='International · Sociétés étrangères',
-  h1="Expert-comptable international : comptabilité, fiscalité et paie des sociétés étrangères en France",
+  h1="Votre expert-comptable en France",
   lead="Vous ouvrez une filiale, une succursale ou un bureau de liaison en France, ou vous pilotez déjà une entité française pour un groupe étranger ? Meyvin tient sa comptabilité, sa fiscalité et sa paie, et présente ses comptes à votre maison mère, en français comme en anglais.",
   cta='Parler à Rachel', cta_href='rendez-vous.html?with=rachel', mail='Écrire à Meyvin',
   svc="Expert-comptable pour sociétés étrangères en France : implantation, comptabilité, fiscalité, paie et reporting",
-  blocks=[
-   ('paths', 'Quel est votre projet ?', "Choisissez la situation qui ressemble à la vôtre.",
-     [("Je prépare mon implantation", "Vous hésitez encore sur la structure ou le calendrier : nous comparons les options avant que vous ne vous engagiez.", ["Bureau de liaison, succursale ou filiale : laquelle choisir", "Calendrier des formalités et premiers interlocuteurs", "Obligations comptables, fiscales et sociales à prévoir"], "Parler à Rachel", "rendez-vous.html?with=rachel"),
-      ("Je crée mon entité en France", "La décision est prise : nous coordonnons les étapes jusqu’à une entité opérationnelle.", ["Création de la filiale ou immatriculation de la succursale", "Numéro SIREN et immatriculation à la TVA", "Mise en place de la comptabilité et de la paie"], "Parler à Rachel", "rendez-vous.html?with=rachel"),
-      ("J’ai déjà une entité en France", "Vous reprenez ou fiabilisez le suivi d’une filiale ou d’une succursale existante.", ["Comptabilité tenue au quotidien, TVA, impôt sur les sociétés", "Paie et déclarations sociales", "Reporting vers le siège, en français et en anglais"], "Parler à Rachel", "rendez-vous.html?with=rachel"),
-      ("Je suis une société ou un particulier américain", "Vous avez des obligations des deux côtés de l’Atlantique : nous coordonnons la France et les États-Unis.", ["Société en France avec Meyvin", "Impôt américain, société aux États-Unis et ITIN avec notre partenaire CPA", "Une seule équipe pour les deux pays"], "Voir le pôle franco-américain", "pole-franco-americain.html")]),
-   ('cards', 'Les structures possibles', "Bureau de liaison, succursale ou filiale",
-     [("Bureau de liaison", "Une présence limitée, en principe, à des activités préparatoires ou de représentation : prospection, veille, relais auprès des équipes locales. Il ne réalise pas d’opérations commerciales.", "Structure légère", None, None),
-      ("Succursale", "Un établissement de la société étrangère en France, sans personnalité juridique distincte. La société étrangère reste directement engagée, et les obligations françaises s’appliquent à l’établissement.", "Sans société distincte", None, None),
-      ("Filiale", "Une société française distincte, détenue par la société étrangère, avec ses propres comptes, son dirigeant et ses obligations. C’est le choix le plus courant pour une activité durable.", "Société française", None, None)]),
-   ('whys', 'Ce que reçoit votre maison mère', "Un interlocuteur en France, des comptes lisibles au siège.",
-     [("Un interlocuteur identifié", "Un associé suit votre dossier dans la durée : vous savez qui appeler."),
-      ("Des comptes aux normes françaises", "Comptabilité et déclarations conformes, avec un reporting présenté en anglais."),
-      ("Un calendrier local clair", "TVA, impôt sur les sociétés, paie, déclarations sociales : les échéances sont communiquées à l’avance."),
-      ("Un rythme adapté au groupe", "Clôtures, reporting mensuel ou trimestriel, réponses aux auditeurs du groupe.")]),
-   ('steps', 'Comment nous travaillons', "De la première visio à la comptabilité courante",
-     [('01', "Un premier échange", "Trente minutes en visio, en français ou en anglais, pour comprendre votre projet, votre groupe et votre calendrier. Sans engagement."),
-      ('02', "Une proposition écrite", "Vous recevez les travaux inclus, leur fréquence et les honoraires correspondants."),
-      ('03', "Mise en place et suivi", "Nous organisons les formalités puis la comptabilité, la fiscalité et la paie, avec un reporting adapté au siège.")]),
-   ('cards', 'Pour aller plus loin', "Pages utiles pour votre implantation",
-     [("Immatriculation à la TVA", "Quand et comment une société étrangère doit s’immatriculer à la TVA en France.", "Fiscalité", 'immatriculation-tva-france.html', "Lire la page"),
-      ("Implantation en France", "Le détail de notre mission avant, pendant et après la création de l’entité française.", "Mission", 'expertises/implantation-france.html', "Lire la page"),
-      ("Pôle franco-américain", "Pour les sociétés et particuliers américains : France, États-Unis et ITIN.", "États-Unis", 'pole-franco-americain.html', "Lire la page")]),
-   ('faq', 'Questions fréquentes', "Questions fréquentes sur l’implantation en France"),
-  ],
-  faq=[("Bureau de liaison, succursale ou filiale : que choisir ?", "Cela dépend de votre activité et de votre projet. Un bureau de liaison reste limité à des activités préparatoires, une succursale n’est pas une personne morale distincte, une filiale est une société française à part entière. Nous vous aidons à cadrer le bon choix avec vos conseils juridiques."),
-       ("Quelle comptabilité faut-il tenir en France ?", "Une société établie en France tient sa comptabilité selon les règles françaises et dépose ses déclarations fiscales et sociales. Nous pouvons présenter les comptes et le reporting en anglais pour votre maison mère."),
-       ("Quand faut-il s’immatriculer à la TVA en France ?", "Cela dépend de la nature de votre activité et de vos opérations en France. Nous analysons votre situation avant toute démarche ; voir aussi notre page sur l’immatriculation à la TVA."),
-       ("Qui s’occupe de la paie des salariés en France ?", "Nous établissons les bulletins de paie et les déclarations sociales, et nous organisons le circuit des informations avec votre équipe locale ou votre siège."),
-       ("Pouvez-vous accompagner une société ou un particulier américain ?", "Oui. Meyvin s’occupe de la France ; notre partenaire, expert-comptable français titulaire du diplôme américain de CPA, s’occupe des États-Unis. Voir notre page franco-américaine et notre page ITIN."),
-       ("Peut-on échanger en anglais ?", "Oui. Les échanges, les comptes présentés au siège et le reporting peuvent se faire en français ou en anglais.")],
+  blocks=[],  # le contenu est dans le fichier source ci-dessous
+  main_file='tools/da/intl_fr_main.html', extra_css='css/meyvin-france.css',  # V3 : le <main> vient d'un fichier source ; la FAQ et son JSON-LD en sont lus
   ctaH="Vous souhaitez discuter de votre implantation en France ?", ctaP="Un premier échange de 30 minutes, sans engagement, avec Rachel Illouz."),
 
  # ------------------------------------------------------------------ Foreign companies in France (EN)
@@ -272,12 +243,24 @@ def build(key):
     b = shell[shell.index('<body'):]
     header = re.search(r'<header.*?</header>', b, re.S).group(0)
     footer = re.search(r'<footer class="footer".*?</footer>', b, re.S).group(0)
+    footer = re.sub(r'(<a class="foot5__btn" href="[^"]*\?with=)benjamin', r'\1rachel', footer)  # ces pages sont celles de Rachel (comme js/final-polish.js à l'exécution)
     if k == 'fr':
         header = re.sub(r'<input type="checkbox" id="lang-switch"[^>]*>', '<input type="checkbox" aria-label="Switch to English" onchange="window.location.href=&quot;%s&quot;">' % c['other'], header)
     else:
         header = re.sub(r'onchange="window\.location\.href=&quot;[^&]*&quot;"', 'onchange="window.location.href=&quot;%s&quot;"' % c['other'], header)
     url = BASE + c['file']
-    faq_items = c['faq']
+    main_src = open(c['main_file'], encoding='utf-8').read().strip() if c.get('main_file') else None
+    if main_src:
+        # la FAQ du JSON-LD est lue dans le HTML visible : les deux ne peuvent pas diverger
+        plain = lambda t: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', t))).strip()
+        faq_items = [(plain(q), plain(a)) for q, a in re.findall(r'<details[^>]*><summary>(.*?)</summary><p>(.*?)</p></details>', main_src, re.S)]
+        assert faq_items, 'aucune question trouvée dans ' + c['main_file']
+    else:
+        faq_items = c['faq']
+    extra_css = ''
+    if c.get('extra_css'):
+        import hashlib
+        extra_css = '\n<link rel="stylesheet" href="%s?v=%s">' % (c['extra_css'], hashlib.md5(open(c['extra_css'], 'rb').read()).hexdigest()[:8])
     faq = [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq_items]
     svc = {"@context": "https://schema.org", "@type": "Service", "name": c['svc'], "url": url, "inLanguage": c['lang'],
            "provider": {"@id": BASE + "#organization"}, "areaServed": [{"@type": "Country", "name": "France"}, {"@type": "Country", "name": "United States"}],
@@ -314,8 +297,9 @@ def build(key):
 <meta name="twitter:image" content="{BASE}assets/og-meyvin.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/fonts.css">
-<link rel="stylesheet" href="css/site.css?v=0">
+<link rel="stylesheet" href="css/site.css?v=0">{extra_css}
 <script type="application/ld+json" id="rb-schema-main">{json.dumps(svc, ensure_ascii=False, separators=(',', ':'))}</script>
 <script type="application/ld+json" id="rb-schema-faq">{json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": c['lang'], "mainEntity": faq}, ensure_ascii=False, separators=(',', ':'))}</script>
 {ent}
@@ -368,10 +352,13 @@ def build(key):
     body = '\n'.join(sections)
     hero = f'<section class="seo-hero"><div class="container seo-hero__inner">{crumb}<p class="eyebrow">{esc(c["eyebrow"])}</p><h1>{esc(c["h1"])}</h1><p class="seo-hero__lead">{esc(c["lead"])}</p><div class="seo-hero__actions"><a class="btn btn--primary" href="{c.get("cta_href", BOOK)}" data-booking="{"rachel" if c.get("cta_href") else "general"}">{esc(c["cta"])}</a></div></div></section>'
     cta = f'<section class="expertise-cta"><div class="container"><h2>{esc(c["ctaH"])}</h2><p>{esc(c["ctaP"])}</p><a href="{BOOK}" target="_blank" rel="noopener" class="btn btn--primary" data-booking="general">{esc(c["cta"])}</a><a href="mailto:contact@meyvin-experts.com" class="btn btn--ghost">{esc(c["mail"])}</a></div></section>'
-    main = f'<main id="contenu">\n{hero}\n{body}\n{cta}\n</main>\n'
+    main = (main_src + '\n') if main_src else f'<main id="contenu">\n{hero}\n{body}\n{cta}\n</main>\n'
     skip = '<a class="skip" href="#contenu">' + ('Skip to content' if k == 'en' else 'Aller au contenu') + '</a>'
     page = head + '<body>' + skip + '\n' + header + '\n' + main + footer + '\n<script src="js/main.js"></script>\n</body>\n</html>\n'
     open(c['file'], 'w', encoding='utf-8').write(page)
     print('written', c['file'], len(page))
 
-for key in PAGES: build(key)
+import sys
+# python3 tools/build_us_pages.py            -> toutes les pages du fichier
+# python3 tools/build_us_pages.py intl_fr   -> seulement la page indiquée (les autres pages ont reçu des retouches après génération)
+for key in (sys.argv[1:] or PAGES): build(key)

@@ -65,3 +65,7 @@ Légende : **Réalisée** · **Partielle** · **À valider** (votre décision) �
 ## Décembre 2026 : brique « Impôt sur le revenu (IRPP) » retirée
 - Une vignette et une page FR/EN avaient été publiées (commit `40474fc`), puis retirées à la demande des associés. Le texte reste dans l'historique du dépôt.
 - Correction conservée : sur les pages anglaises, le menu, le pied de page et 42 liens du corps pointaient vers les pages françaises ; ils pointent désormais vers les pages anglaises jumelles.
+
+## Page « Sociétés étrangères en France » (maquette V3, décembre 2026)
+- **Réalisé en local, en attente d'accord pour publication** : nouveau `<main>` (`tools/da/intl_fr_main.html`), feuille `css/meyvin-france.css`, title « Expert-comptable pour sociétés étrangères en France | Meyvin », description et FAQPage resynchronisés avec les 5 questions visibles. Générateur : `tools/build_us_pages.py intl_fr`.
+- **Reste** : version anglaise (`international-accountant-france.html`) à aligner si les associés le souhaitent.

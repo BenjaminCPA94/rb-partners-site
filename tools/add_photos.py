@@ -39,7 +39,7 @@ for f in subprocess.check_output(['git', 'ls-files', '*.html']).decode().split()
     s = open(f, encoding='utf-8').read(); o = s
     pre = '../' if f.startswith(('expertises/', 'blog/', 'simulateurs/')) else ''
     base = pre + 'assets/photos/'
-    if key in PH and 'class="page-photo"' not in s and '<main' in s:
+    if key in PH and not re.search(r'class="(?:[^"]*\s)?page-photo(?:\s[^"]*)?"', s) and '<main' in s:
         m = re.search(r'<main[^>]*>\s*(<section\b.*?</section>)', s, re.S)
         if m:
             band = f'\n<section class="page-photo"><div class="container"><figure><img src="{base}{PH[key]}-band.jpg" width="1400" height="490" alt="" decoding="async"></figure></div></section>'

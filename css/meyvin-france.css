@@ -1,0 +1,100 @@
+/* Page « Sociétés étrangères en France » (maquette V3). Chargée après css/site.css, uniquement sur expert-comptable-international.html.
+   Source du HTML : tools/da/intl_fr_main.html (assemblé par tools/build_us_pages.py). */
+#contenu.mv-fr {
+  --night: #102b57; --ice: #c5dcff; --ink: #202733; --link: #214abd;
+  --line: #c2d3ea; --gutter: max(6.5vw, (100vw - 1224px) / 2);
+  margin: 0; padding: 0; color: var(--ink); background: white;
+  font: 400 18px/1.5 "DM Sans", sans-serif;
+}
+#contenu.mv-fr :is(h1,h2,p,dl,dt,dd,details,summary) {
+  font: inherit; letter-spacing: normal; color: inherit; max-width: none; margin: 0;
+  padding: 0; text-align: left !important; text-transform: none;
+}
+#contenu.mv-fr [id] { scroll-margin-top: 114px }
+#contenu.mv-fr a { text-decoration: none }
+#contenu.mv-fr :is(a,summary):focus-visible { outline: 3px solid currentColor; outline-offset: 4px }
+#contenu.mv-fr .mv-wrap { width: calc(100% - 2 * var(--gutter)); max-width: 1224px; margin-inline: auto }
+#contenu.mv-fr .mv-hero { display: grid; grid-template-columns: 55% 45% }
+#contenu.mv-fr .mv-intro { padding: clamp(42px,4.1vw,76px) 3vw clamp(42px,4.1vw,76px) var(--gutter); background: var(--night); color: white }
+#contenu.mv-fr .mv-eye { color: var(--link); display:flex; gap: 10px; align-items:center; font-size: 13px; font-weight: 650; text-transform: uppercase; letter-spacing: .15em }
+#contenu.mv-fr .mv-eye::before { content:""; background: currentColor; width: 7px; height: 7px; border-radius: 50% }
+#contenu.mv-fr .mv-intro .mv-eye { color: var(--ice) }
+#contenu.mv-fr h1 { font-size: clamp(38px,4.15vw,62px); font-weight: 500; line-height: 1.07; letter-spacing: -.05em; margin: 20px 0; max-width: 11em; text-wrap: balance }
+#contenu.mv-fr h1 span { white-space: nowrap }
+#contenu.mv-fr p, #contenu.mv-fr dd { color: #475973 }
+#contenu.mv-fr .mv-intro p { font-size: clamp(17px,1.35vw,20px); max-width: 565px; margin-bottom: 26px; color: #eff5ff }
+#contenu.mv-fr .mv-button { display: inline-flex; gap: 26px; align-items: center; padding: 17px 22px; background: var(--ice); color: var(--night); font-size: 17px; font-weight: 600; line-height: 1.35 }
+#contenu.mv-fr .mv-button:hover { background: white }
+#contenu.mv-fr .mv-button:focus-visible { outline-color: white }
+#contenu.mv-fr .mv-button span { font-size: 1.35em; line-height: 1 }
+#contenu.mv-fr .mv-note { margin-top: 13px; font-size: 15px; color: #d3e2f9 }
+#contenu.mv-fr .mv-paris { width: 100%; height: 100%; min-height: 0; object-fit: cover; object-position: 74% center; align-self: stretch }
+#contenu.mv-fr .mv-paths { grid-column: 1/-1; display: grid; grid-template-columns: 1fr 1fr; gap: 5vw; padding-block: clamp(38px,3.8vw,60px) }
+#contenu.mv-fr .mv-paths a { display: block; border-top: 1px solid #9bb7df; padding-top: 23px; color: var(--ink) }
+#contenu.mv-fr .mv-paths strong { display: flex; justify-content: space-between; align-items: center; gap: 15px; font-size: clamp(23px,2.1vw,31px); font-weight: 500; line-height: 1.18; letter-spacing: -.04em }
+#contenu.mv-fr .mv-paths strong span, #contenu.mv-fr .mv-paths a:hover { color: var(--link) }
+#contenu.mv-fr .mv-paths a > span { display:block; margin-top: 12px; color:#475973; max-width: 49ch }
+#contenu.mv-fr .mv-pale, #contenu.mv-fr .mv-us { background: #f2f6fc }
+#contenu.mv-fr .mv-grid { display:grid; grid-template-columns: 40% 1fr; gap:4%; padding-block: clamp(46px,4.45vw,74px) }
+#contenu.mv-fr h2 { font-size: clamp(34px,3.25vw,48px); line-height: 1.09; letter-spacing: -.05em; font-weight: 500; margin: 16px 0 24px; text-wrap: balance }
+#contenu.mv-fr .mv-link { font-size: 17px; color: var(--link); font-weight: 600 }
+#contenu.mv-fr .mv-link span { padding-left: 6px }
+#contenu.mv-fr .mv-link:hover { text-decoration: underline; text-underline-offset: 4px }
+#contenu.mv-fr dl > div { display:grid; grid-template-columns: 32% 1fr; gap: 2%; padding: 17px 0; border-top: 1px solid var(--line); line-height: 1.42 }
+#contenu.mv-fr dl > div:last-child { padding-bottom: 0 }
+#contenu.mv-fr dt { font-weight: 600; letter-spacing: -.025em }
+#contenu.mv-fr dd { font-size: 17.5px }
+#contenu.mv-fr .mv-us { padding-block: 36px }
+#contenu.mv-fr .mv-line { display: flex; align-items:center; justify-content: space-between; gap: 5% }
+#contenu.mv-fr .mv-us h2 { font-size: 29px; letter-spacing: -.035em; margin: 0 0 10px; text-wrap: wrap }
+#contenu.mv-fr .mv-us p { max-width: 700px; font-size: 17px }
+#contenu.mv-fr .mv-us .mv-link { flex: 0 0 auto }
+#contenu.mv-fr details { border-top: 1px solid var(--line) }
+#contenu.mv-fr details:last-child { border-bottom: 1px solid var(--line) }
+#contenu.mv-fr summary { cursor: pointer; display:flex; justify-content: space-between; gap: 16px; align-items: center; list-style: none; padding: 19px 0; font-size: 20px; letter-spacing: -.02em }
+#contenu.mv-fr summary::-webkit-details-marker { display:none }
+#contenu.mv-fr summary::after { content: "+"; color:var(--link); font-size:26px; line-height:1 }
+#contenu.mv-fr details[open] summary::after { content:"−" }
+#contenu.mv-fr details p { padding: 0 26px 21px 0 }
+#contenu.mv-fr .mv-end { background: var(--night); color:white; padding: 62px 0 }
+#contenu.mv-fr .mv-end h2 { font-size: clamp(40px,3.75vw,55px); max-width: 11em; margin:0 }
+#contenu.mv-fr .mv-end .mv-line > div { width: 42% }
+#contenu.mv-fr .mv-end p { color: #e8f1ff; margin: 0 0 23px; max-width: 47ch }
+@media (max-width: 1000px) {
+  #contenu.mv-fr { --gutter: 5vw; font-size:17px }
+  #contenu.mv-fr .mv-grid { grid-template-columns: 35% 1fr }
+  #contenu.mv-fr dl > div { display: block }
+  #contenu.mv-fr dd { margin-top: 6px }
+  #contenu.mv-fr .mv-button { font-size: 16px; padding: 16px; gap: 14px }
+  #contenu.mv-fr .mv-end .mv-line > div { width: 50%; flex-shrink: 0 }
+}
+@media (max-width: 800px) {
+  #contenu.mv-fr { --gutter: clamp(18px,5.6vw,32px); font-size: 16px }
+  #contenu.mv-fr .mv-hero { display:flex; flex-direction:column }
+  #contenu.mv-fr .mv-intro { padding: 34px var(--gutter) }
+  #contenu.mv-fr .mv-eye { font-size: 11px }
+  #contenu.mv-fr h1 { font-size: clamp(30px,8.15vw,46px); margin-block: 16px }
+  #contenu.mv-fr .mv-intro p { font-size: 16px; margin-bottom: 22px }
+  #contenu.mv-fr .mv-note { font-size: 13px }
+  #contenu.mv-fr .mv-paris { order: 3; height: clamp(158px,45vw,265px); object-position: 68% 32% }
+  #contenu.mv-fr .mv-paths { display:block; padding-block: 5px 9px }
+  #contenu.mv-fr .mv-paths a { padding-block: 18px }
+  #contenu.mv-fr .mv-paths a:first-child { border:0 }
+  #contenu.mv-fr .mv-paths strong { font-size: 22px }
+  #contenu.mv-fr .mv-paths a > span { margin-top: 8px; max-width: none }
+  #contenu.mv-fr .mv-grid, #contenu.mv-fr .mv-line { display: block }
+  #contenu.mv-fr .mv-grid, #contenu.mv-fr .mv-end { padding-block: 40px }
+  #contenu.mv-fr h2, #contenu.mv-fr .mv-end h2 { margin: 13px 0 18px; font-size: 34px; text-wrap: pretty }
+  #contenu.mv-fr .mv-end h2 { margin-top: 0 }
+  #contenu.mv-fr .mv-link, #contenu.mv-fr dd, #contenu.mv-fr .mv-us p { font-size: 16px }
+  #contenu.mv-fr .mv-grid > :first-child { margin-bottom:24px }
+  #contenu.mv-fr dt { font-size: 18px }
+  #contenu.mv-fr .mv-us p { margin-bottom: 16px }
+  #contenu.mv-fr summary { font-size: 17px; padding-block: 16px }
+  #contenu.mv-fr .mv-end .mv-line > div { width:100% }
+  #contenu.mv-fr .mv-button { font-size: 15px; gap: 12px; max-width:100% }
+}
+
+/* Ajout propre au site : le script commun (js/da-layout.js) pose .is-justify sur les paragraphes longs, ce qui active
+   la justification et la césure automatique. Sur cette page le texte reste aligné à gauche, sans coupure de mots. */
+#contenu.mv-fr .is-justify { text-align: left !important; text-justify: auto; hyphens: manual !important; -webkit-hyphens: manual !important }
