@@ -40,6 +40,7 @@ Légende : **Réalisée** · **Partielle** · **À valider** (votre décision) �
 | Maillage interne | **Réalisée** (voir E). |
 | Données structurées, hreflang, canonicals, sitemap | **Réalisée** (contrôles des 91 pages). |
 | Migration de domaine | **Fait (décembre 2026)** : site sur https://www.meyvin-experts.com/ ; canoniques, hreflang, sitemap, robots.txt, JSON-LD et llms basculés. Reste côté associés : Search Console, fiche Google, profils (voir plan 90 jours). |
+| Téléphone du cabinet (données structurées) | **Fait** : `telephone` +33 7 61 53 46 70 (numéro de Benjamin, choisi comme numéro principal de la fiche Google) sur l'entité du cabinet de chaque page. **Reste** : horaires d'ouverture (`openingHoursSpecification`) à ajouter quand les associés les fournissent ; ils doivent être identiques à ceux de la fiche Google. |
 | Cartographie des mots-clés | **Réalisée** (document 01). |
 | Calendrier éditorial 12 mois, 35 sujets | **Réalisée** (document 02). |
 | Plan SEO 90 jours | **Réalisée** (document 03). |
