@@ -149,8 +149,8 @@ HREF = [  # French page -> its English counterpart
  ('blog/index.html', 'blog/index-en.html'), ('simulateurs/index.html', 'simulateurs/index-en.html'),
 ]
 
-FR_ADDR = '<span class="foot5__addr">Siège&nbsp;: 2 quai Pierre Brossolette<br>94340 Joinville-le-Pont<br>Paris&nbsp;: 3 rue Jules Lefebvre, 75009</span>'
-EN_ADDR = '<span class="foot5__addr">Registered office: 2 quai Pierre Brossolette<br>94340 Joinville-le-Pont<br>Paris: 3 rue Jules Lefebvre, 75009</span>'
+FR_ADDR = '<span class="foot5__addr">Siège&nbsp;: 2 quai Pierre Brossolette<br>94340 Joinville-le-Pont<br>Paris&nbsp;: 3 rue Jules Lefebvre, 75009<br>Du lundi au vendredi, de&nbsp;9&nbsp;h&nbsp;à&nbsp;18&nbsp;h</span>'
+EN_ADDR = '<span class="foot5__addr">Registered office: 2 quai Pierre Brossolette<br>94340 Joinville-le-Pont<br>Paris: 3 rue Jules Lefebvre, 75009<br>Monday to Friday, 9&nbsp;am to 6&nbsp;pm</span>'
 
 def to_english(b):
     b = b.replace(FR_ADDR, '<!--ADDR-->')
