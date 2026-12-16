@@ -192,44 +192,15 @@ PAGES = {
  # ------------------------------------------------------------------ Foreign companies in France (EN)
  'intl_en': dict(file='international-accountant-france.html', other='expert-comptable-international.html', shell='accountant-for-smes-france.html', lang='en', locale='en_US',
   title='Accountant in France for Foreign Companies | Meyvin',
-  desc="Accounting firm for foreign companies and American companies or individuals setting up in France: company creation, accounting, tax, payroll and FR/EN reporting.",
+  desc="Paris accounting firm for foreign companies: set-up in France, accounting, tax, payroll and reporting to head office, in English or French.",
   home='french-accountant-paris.html', intl='international-accountant-france.html', crumb=('Home', 'Foreign companies in France'),
   eyebrow='International · Foreign companies',
-  h1="International accountant in France: accounting, tax and payroll for foreign companies",
+  h1="Your chartered accountant in France",
   lead="Are you opening a subsidiary, a branch or a liaison office in France, or already running a French entity for a foreign group? Meyvin keeps its accounting, tax and payroll and presents its accounts to your head office, in French and in English.",
   cta='Talk to Rachel', cta_href='book-a-meeting.html?with=rachel', mail='Write to Meyvin',
   svc="Accountant for foreign companies in France: set-up, accounting, tax, payroll and reporting",
-  blocks=[
-   ('paths', 'What is your project?', "Pick the situation that looks like yours.",
-     [("I am preparing my set-up", "You are still deciding on the structure or the timing: we compare the options before you commit.", ["Liaison office, branch or subsidiary: which one", "Timeline of the formalities and first contacts", "Accounting, tax and social obligations to plan for"], "Talk to Rachel", "book-a-meeting.html?with=rachel"),
-      ("I am creating my entity in France", "The decision is made: we coordinate the steps until the entity is operational.", ["Creation of the subsidiary or registration of the branch", "SIREN number and VAT registration", "Setting up accounting and payroll"], "Talk to Rachel", "book-a-meeting.html?with=rachel"),
-      ("I already have an entity in France", "You are taking over or tightening the follow-up of an existing subsidiary or branch.", ["Day-to-day accounting, VAT, corporate income tax", "Payroll and social security filings", "Reporting to head office, in French and in English"], "Talk to Rachel", "book-a-meeting.html?with=rachel"),
-      ("I am an American company or individual", "You have obligations on both sides of the Atlantic: we coordinate France and the United States.", ["Your company in France with Meyvin", "US tax, US company and ITIN with our CPA partner", "One team for both countries"], "See the US–France desk", "us-france-desk.html")]),
-   ('cards', 'Possible structures', "Liaison office, branch or subsidiary",
-     [("Liaison office", "A presence limited, in principle, to preparatory or representative activities: prospecting, market watch, relay to local teams. It does not carry out commercial transactions.", "Light structure", None, None),
-      ("Branch", "An establishment of the foreign company in France, without a separate legal personality. The foreign company remains directly liable, and French obligations apply to the establishment.", "No separate company", None, None),
-      ("Subsidiary", "A separate French company, owned by the foreign company, with its own accounts, its own manager and its own obligations. It is the most common choice for a lasting activity.", "French company", None, None)]),
-   ('whys', 'What your head office receives', "A contact in France, accounts that make sense at head office.",
-     [("An identified contact", "The same partner stays on your business over time: you know who to call."),
-      ("Accounts under French rules", "Compliant bookkeeping and filings, with reporting presented in English."),
-      ("A clear local calendar", "VAT, corporate income tax, payroll, social filings: deadlines are communicated in advance."),
-      ("A pace that fits the group", "Closings, monthly or quarterly reporting, answers to the group’s auditors.")]),
-   ('steps', 'How we work', "From the first video call to day-to-day accounting",
-     [('01', "A first conversation", "Thirty minutes by video, in French or in English, to understand your project, your group and your timeline. No commitment."),
-      ('02', "A written proposal", "You receive the work included, its frequency and the corresponding fees."),
-      ('03', "Set-up and follow-up", "We organise the formalities, then accounting, tax and payroll, with reporting suited to head office.")]),
-   ('cards', 'Going further', "Useful pages for your set-up in France",
-     [("VAT registration", "When and how a foreign company must register for VAT in France.", "Tax", 'vat-registration-france.html', "Read the page"),
-      ("Setting up in France", "The detail of our work before, during and after the creation of the French entity.", "Service", 'french-accountant-france.html', "Read the page"),
-      ("US–France desk", "For American companies and individuals: France, the United States and the ITIN.", "United States", 'us-france-desk.html', "Read the page")]),
-   ('faq', 'Frequently asked questions', "Frequently asked questions about setting up in France"),
-  ],
-  faq=[("Liaison office, branch or subsidiary: which one?", "It depends on your activity and your project. A liaison office remains limited to preparatory activities, a branch is not a separate legal entity, a subsidiary is a French company in its own right. We help you frame the right choice with your legal advisers."),
-       ("Which accounting must be kept in France?", "A company established in France keeps its books under French rules and files its tax and social returns. We can present the accounts and reporting in English for your head office."),
-       ("When must we register for VAT in France?", "It depends on the nature of your activity and your operations in France. We analyse your situation before any step; see also our page on VAT registration."),
-       ("Who handles payroll for employees in France?", "We prepare the payslips and social filings, and organise the flow of information with your local team or your head office."),
-       ("Can you support an American company or individual?", "Yes. Meyvin handles France; our partner, a French chartered accountant who also holds the US CPA qualification, handles the United States. See our US–France desk and ITIN pages."),
-       ("Can we talk in English?", "Yes. Discussions, the accounts presented to head office and reporting can be in French or in English.")],
+  blocks=[],  # le contenu est dans le fichier source ci-dessous
+  main_file='tools/da/intl_en_main.html', extra_css='css/meyvin-france.css',  # V3 (même mise en page que la page française)
   ctaH="Would you like to discuss your set-up in France?", ctaP="A first 30-minute conversation, free of obligation, with Rachel Illouz."),
 
 }
@@ -243,7 +214,7 @@ def build(key):
     b = shell[shell.index('<body'):]
     header = re.search(r'<header.*?</header>', b, re.S).group(0)
     footer = re.search(r'<footer class="footer".*?</footer>', b, re.S).group(0)
-    footer = re.sub(r'(<a class="foot5__btn" href="[^"]*\?with=)benjamin', r'\1rachel', footer)  # ces pages sont celles de Rachel (comme js/final-polish.js à l'exécution)
+    footer = re.sub(r'(<a class="foot5__btn" href="[^"?]*)(?:\?with=(?:benjamin|rachel))?"', r'\1?with=rachel"', footer, count=1)  # ces pages sont celles de Rachel (comme js/final-polish.js à l'exécution)
     if k == 'fr':
         header = re.sub(r'<input type="checkbox" id="lang-switch"[^>]*>', '<input type="checkbox" aria-label="Switch to English" onchange="window.location.href=&quot;%s&quot;">' % c['other'], header)
     else:
