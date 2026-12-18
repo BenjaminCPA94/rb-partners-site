@@ -203,6 +203,124 @@ PAGES = {
   main_file='tools/da/intl_en_main.html', extra_css='css/meyvin-france.css',  # V3 (même mise en page que la page française)
   ctaH="Would you like to discuss your set-up in France?", ctaP="A first 30-minute conversation, free of obligation, with Rachel Illouz."),
 
+
+ # ------------------------------------------------------------------ Pages locales (référencement local) : Paris 9e (FR + EN) et Joinville-le-Pont (FR)
+ 'paris9_fr': dict(file='expert-comptable-paris-9e.html', other='accountant-paris-9th-arrondissement.html', shell='expert-comptable-pme.html', lang='fr', locale='fr_FR',
+  title='Expert-comptable Paris 9e | Meyvin, rue Jules Lefebvre',
+  desc="Meyvin, cabinet d’expertise comptable au 3 rue Jules Lefebvre, Paris 9e. Comptabilité, fiscalité, paie et conseil, en français ou en anglais. Rendez-vous.",
+  home='index.html', intl='expert-comptable-paris.html', crumb=('Accueil', 'Expert-comptable à Paris', 'Paris 9e'),
+  eyebrow='Paris 9e arrondissement',
+  h1="Expert-comptable dans le 9e arrondissement de Paris",
+  lead="Meyvin est présent au 3 rue Jules Lefebvre, 75009 Paris, du lundi au vendredi, de 9 h à 18 h. Rachel Illouz et Benjamin Haziza, experts-comptables inscrits au tableau de l’Ordre, suivent leurs dossiers en français ou en anglais.",
+  cta='Prendre rendez-vous', mail='Écrire à Meyvin', booking='general', footer_with='',
+  svc="Expert-comptable à Paris 9e : comptabilité, fiscalité, paie et conseil au dirigeant",
+  area=[{"@type": "AdministrativeArea", "name": "Paris 9e arrondissement"}, {"@type": "City", "name": "Paris"}],
+  audience="Chefs d’entreprise, professions libérales, PME et start-up à Paris",
+  blocks=[
+   ('intro', 'Le cabinet dans le 9e', "Un cabinet d’expertise comptable à Paris 9e",
+     ["Meyvin est présent au 3 rue Jules Lefebvre, 75009 Paris. Le siège social du cabinet est à Joinville-le-Pont, où il est inscrit à l’Ordre des experts-comptables.",
+      "Les deux associés, Rachel Illouz et Benjamin Haziza, sont experts-comptables inscrits au tableau de l’Ordre. Dès le premier rendez-vous, vous échangez avec l’associé qui suivra votre dossier."],
+     ["Entrepreneurs, professions libérales et PME", "Start-up en création ou en croissance", "Sociétés étrangères qui s’implantent en France", "Entreprises qui changent d’expert-comptable"]),
+   ('cards', 'Nos missions', "Ce que nous faisons pour une entreprise du 9e",
+     [("Comptabilité et comptes annuels", "Tenue de la comptabilité, déclarations de TVA, comptes annuels et liasse fiscale, avec un suivi des échéances.", "Meyvin", 'expertises/comptabilite.html', 'Comptabilité et conformité'),
+      ("Fiscalité et déclarations", "Déclarations fiscales de l’entreprise et suivi du calendrier, pour ne manquer aucune échéance.", "Meyvin", 'expertises/fiscalite.html', 'Fiscalité des entreprises'),
+      ("Paie et obligations sociales", "Bulletins de paie, déclarations sociales et suivi RH, de la première embauche aux équipes plus larges.", "Meyvin", 'expertises/social-paie.html', 'Paie et RH'),
+      ("Pilotage et conseil au dirigeant", "Tableaux de bord, suivi de trésorerie, et chiffrage des options avant une décision.", "Meyvin", 'expertises/conseil-gestion.html', 'Pilotage et reporting')]),
+   ('whys', 'Pourquoi Meyvin', "Ce que vous trouvez chez Meyvin",
+     [("Deux associés experts-comptables", "Rachel Illouz et Benjamin Haziza sont experts-comptables inscrits au tableau de l’Ordre."),
+      ("Un associé qui suit votre dossier", "Dès le premier rendez-vous, vous échangez avec l’associé qui vous accompagnera."),
+      ("Français et anglais", "Les échanges se font en français ou en anglais."),
+      ("Paris 9e et Joinville-le-Pont", "Le cabinet est présent rue Jules Lefebvre, à Paris. Son siège social est à Joinville-le-Pont.")]),
+   ('cards', 'Selon votre situation', "Quelle est votre situation ?",
+     [("Vous créez votre entreprise", "Forme de société, formalités de création, puis comptabilité dès le premier exercice.", "Création", 'creation-entreprise-france.html', 'Créer son entreprise en France'),
+      ("Vous changez d’expert-comptable", "Reprise du dossier sans perdre l’historique, les échéances ni les accès aux outils.", "Changement de cabinet", 'changer-expert-comptable.html', 'Changer d’expert-comptable'),
+      ("Vous représentez une société étrangère", "Implantation en France, suivi des opérations et reporting en français ou en anglais pour votre maison mère.", "International", 'expert-comptable-international.html', 'Sociétés étrangères en France')]),
+   ('faq', 'Questions fréquentes', "Questions fréquentes"),
+  ],
+  faq=[("Où se trouve le cabinet à Paris ?", "Au 3 rue Jules Lefebvre, 75009 Paris. Le cabinet est présent du lundi au vendredi, de 9 h à 18 h. Son siège social est au 2 quai Pierre Brossolette, 94340 Joinville-le-Pont."),
+       ("Comment se passe le premier rendez-vous ?", "Le premier échange dure 30 minutes avec l’un des associés. Vous présentez votre activité, vous posez vos questions et vous précisez ce que vous souhaitez confier au cabinet. Vous pouvez le réserver en ligne."),
+       ("Faut-il être dans le 9e pour faire appel à Meyvin ?", "Non. Vous pouvez demander un rendez-vous quelle que soit l’adresse de votre entreprise. Le cabinet intervient à Paris, à Levallois-Perret, à Joinville-le-Pont et à Saint-Maur-des-Fossés."),
+       ("Quels services proposez-vous ?", "La comptabilité, la fiscalité, la paie, la création d’entreprise et le conseil au dirigeant. Pour les sociétés étrangères, le cabinet assure l’implantation en France et le reporting à la maison mère."),
+       ("Quels sont vos honoraires ?", "Ils dépendent du périmètre de la mission. Vous recevez une proposition écrite qui décrit les travaux, leur fréquence et les honoraires correspondants."),
+       ("Peut-on échanger en anglais ?", "Oui. Les échanges se font en français ou en anglais.")],
+  ctaH="Vous cherchez un expert-comptable à Paris 9e ?", ctaP="Un premier échange de 30 minutes avec l’un des associés, sans engagement."),
+
+ 'paris9_en': dict(file='accountant-paris-9th-arrondissement.html', other='expert-comptable-paris-9e.html', shell='accountant-for-smes-france.html', lang='en', locale='en_GB',
+  title='Chartered accountant Paris 9th | Meyvin, rue Jules Lefebvre',
+  desc="Meyvin, accounting firm at 3 rue Jules Lefebvre, Paris 9th. Accounting, tax, payroll and advisory, in French or English. Book a first conversation.",
+  home='french-accountant-paris.html', intl='chartered-accountant-paris.html', crumb=('Home', 'Chartered accountant in Paris', 'Paris 9th arrondissement'),
+  eyebrow='Paris 9th arrondissement',
+  h1="Chartered accountant in the 9th arrondissement of Paris",
+  lead="Meyvin is based at 3 rue Jules Lefebvre, 75009 Paris, Monday to Friday, 9 am to 6 pm. Rachel Illouz and Benjamin Haziza, chartered accountants registered with the French Order, follow their files in French or English.",
+  cta='Book a meeting', mail='Write to Meyvin', booking='general', footer_with='',
+  svc="Chartered accountant in Paris 9th: accounting, tax, payroll and advisory for business owners",
+  area=[{"@type": "AdministrativeArea", "name": "Paris 9th arrondissement"}, {"@type": "City", "name": "Paris"}],
+  audience="Business owners, professionals, SMEs and start-ups in Paris",
+  blocks=[
+   ('intro', 'The firm in the 9th', "An accounting firm in the 9th arrondissement of Paris",
+     ["Meyvin is based at 3 rue Jules Lefebvre, 75009 Paris. The firm’s registered office is in Joinville-le-Pont, where it is registered with the Order of chartered accountants.",
+      "The two partners, Rachel Illouz and Benjamin Haziza, are chartered accountants registered with the Order. From the first meeting, you speak with the partner who will follow your file."],
+     ["Business owners, professionals and SMEs", "Start-ups being created or growing", "Foreign companies setting up in France", "Companies changing accountant"]),
+   ('cards', 'What we do', "What we do for a business in the 9th",
+     [("Accounting and annual accounts", "Bookkeeping, VAT returns, annual accounts and tax return pack, with every deadline followed.", "Meyvin", 'expertises/accounting-compliance-france.html', 'Accounting and compliance'),
+      ("Tax and filings", "The company’s tax filings and the tax calendar, so that no deadline is missed.", "Meyvin", 'expertises/french-tax-advisory.html', 'French business tax'),
+      ("Payroll and social obligations", "Payslips, social filings and HR follow-up, from a first hire to larger teams.", "Meyvin", 'expertises/payroll-hr-france.html', 'Payroll and HR'),
+      ("Management and owner advice", "Dashboards, cash-flow follow-up, and the numbers behind each option before you decide.", "Meyvin", 'expertises/management-reporting-france.html', 'Management reporting')]),
+   ('whys', 'Why Meyvin', "What you get with Meyvin",
+     [("Two chartered-accountant partners", "Rachel Illouz and Benjamin Haziza are chartered accountants registered with the Order."),
+      ("A partner who follows your file", "From the first meeting, you speak with the partner who will work with you."),
+      ("French and English", "Conversations take place in French or in English."),
+      ("Paris 9th and Joinville-le-Pont", "The firm is based on rue Jules Lefebvre in Paris. Its registered office is in Joinville-le-Pont.")]),
+   ('cards', 'Your situation', "What is your situation?",
+     [("You are starting a business", "Choice of company form, formalities, then bookkeeping from the first financial year.", "Start-up", 'company-formation-france.html', 'Starting a business in France'),
+      ("You are changing accountant", "Your file is taken over without losing history, deadlines or access to your tools.", "Switching firms", 'switch-accountant-france.html', 'Switching accountant'),
+      ("You represent a foreign company", "Set-up in France, follow-up of operations and reporting in French or English for your parent company.", "International", 'international-accountant-france.html', 'Foreign companies in France')]),
+   ('faq', 'Frequently asked questions', "Frequently asked questions"),
+  ],
+  faq=[("Where is the firm in Paris?", "At 3 rue Jules Lefebvre, 75009 Paris. The firm is there Monday to Friday, 9 am to 6 pm. Its registered office is at 2 quai Pierre Brossolette, 94340 Joinville-le-Pont."),
+       ("What happens at the first meeting?", "The first conversation lasts 30 minutes with one of the partners. You present your business, ask your questions and say what you would like the firm to handle. You can book it online."),
+       ("Do I need to be in the 9th to work with Meyvin?", "No. You can request a meeting whatever your company’s address. The firm works with businesses in Paris, Levallois-Perret, Joinville-le-Pont and Saint-Maur-des-Fossés."),
+       ("Which services do you offer?", "Accounting, tax, payroll, company formation and advice to business owners. For foreign companies, the firm handles the set-up in France and the reporting to the parent company."),
+       ("What are your fees?", "They depend on the scope of the engagement. You receive a written proposal describing the work, its frequency and the corresponding fees."),
+       ("Can we speak in English?", "Yes. Conversations take place in French or in English.")],
+  ctaH="Looking for an accountant in Paris 9th?", ctaP="A first 30-minute conversation with one of the partners, free of obligation."),
+
+ 'joinville_fr': dict(file='expert-comptable-joinville-le-pont.html', other='french-accountant-paris.html', shell='expert-comptable-pme.html', lang='fr', locale='fr_FR',
+  title='Expert-comptable Joinville-le-Pont | Meyvin, Paris 9e',
+  desc="Cabinet d’expertise comptable dont le siège est à Joinville-le-Pont, avec un bureau à Paris 9e. Comptabilité, fiscalité, paie, conseil. Rendez-vous.",
+  home='index.html', intl='expert-comptable-paris.html', crumb=('Accueil', 'Expert-comptable à Paris', 'Joinville-le-Pont'),
+  eyebrow='Joinville-le-Pont et Val-de-Marne',
+  h1="Expert-comptable à Joinville-le-Pont",
+  lead="Le siège de Meyvin est à Joinville-le-Pont, dans le Val-de-Marne. Rachel Illouz et Benjamin Haziza, experts-comptables inscrits au tableau de l’Ordre, accompagnent les entrepreneurs de Joinville-le-Pont, de Saint-Maur-des-Fossés et de Paris.",
+  cta='Prendre rendez-vous', mail='Écrire à Meyvin', booking='general', footer_with='', no_alt=True,
+  svc="Expert-comptable à Joinville-le-Pont : comptabilité, fiscalité, paie et conseil",
+  area=[{"@type": "City", "name": "Joinville-le-Pont"}, {"@type": "City", "name": "Saint-Maur-des-Fossés"}, {"@type": "AdministrativeArea", "name": "Val-de-Marne"}, {"@type": "City", "name": "Paris"}],
+  audience="Chefs d’entreprise, indépendants, professions libérales et PME du Val-de-Marne et de Paris",
+  blocks=[
+   ('intro', 'Le cabinet à Joinville-le-Pont', "Un cabinet d’expertise comptable installé à Joinville-le-Pont",
+     ["Le siège social de Meyvin est au 2 quai Pierre Brossolette, 94340 Joinville-le-Pont. C’est là que le cabinet est immatriculé et inscrit à l’Ordre des experts-comptables.",
+      "Le cabinet est aussi présent à Paris 9e, au 3 rue Jules Lefebvre, du lundi au vendredi, de 9 h à 18 h. Vous choisissez un premier échange avec l’un des deux associés."],
+     ["Indépendants et professions libérales", "TPE et PME", "Entrepreneurs qui créent leur société", "Entreprises qui changent d’expert-comptable"]),
+   ('cards', 'Ce que nous faisons', "Comptabilité, fiscalité, paie et conseil",
+     [("TPE et PME", "Comptabilité, TVA, comptes annuels, paie et suivi des échéances, avec un associé qui connaît votre dossier.", "Meyvin", 'expert-comptable-pme.html', 'Expert-comptable pour PME'),
+      ("Création d’entreprise", "Choix de la forme de société, formalités, puis comptabilité dès le premier exercice.", "Meyvin", 'creation-entreprise-france.html', 'Créer son entreprise en France'),
+      ("Conseil au dirigeant", "Rémunération, trésorerie, embauche : nous chiffrons les options avant que vous vous engagiez.", "Meyvin", 'conseil-dirigeant.html', 'Conseil au dirigeant'),
+      ("Changement de cabinet", "Reprise du dossier sans perdre l’historique, les échéances ni les accès aux outils.", "Meyvin", 'changer-expert-comptable.html', 'Changer d’expert-comptable')]),
+   ('whys', 'Pourquoi Meyvin', "Ce que vous trouvez chez Meyvin",
+     [("Un siège dans le Val-de-Marne", "Le siège social de Meyvin est à Joinville-le-Pont, au 2 quai Pierre Brossolette."),
+      ("Un bureau à Paris 9e", "Le cabinet est présent au 3 rue Jules Lefebvre, du lundi au vendredi, de 9 h à 18 h."),
+      ("Deux associés experts-comptables", "Rachel Illouz et Benjamin Haziza sont experts-comptables inscrits au tableau de l’Ordre."),
+      ("Français et anglais", "Les échanges se font en français ou en anglais.")]),
+   ('faq', 'Questions fréquentes', "Questions fréquentes"),
+  ],
+  faq=[("Où est situé le cabinet ?", "Le siège social est au 2 quai Pierre Brossolette, 94340 Joinville-le-Pont. Le cabinet est aussi présent au 3 rue Jules Lefebvre, 75009 Paris, du lundi au vendredi, de 9 h à 18 h."),
+       ("Meyvin accompagne-t-il les entreprises de Saint-Maur-des-Fossés et des communes voisines ?", "Le cabinet intervient à Joinville-le-Pont, à Saint-Maur-des-Fossés, à Paris et à Levallois-Perret. Pour une autre commune, vous pouvez demander un rendez-vous."),
+       ("Comment se passe le premier rendez-vous ?", "Le premier échange dure 30 minutes avec l’un des associés. Vous présentez votre activité, vous posez vos questions et vous précisez ce que vous souhaitez confier au cabinet. Vous pouvez le réserver en ligne."),
+       ("Quels services proposez-vous ?", "La comptabilité, la fiscalité, la paie, la création d’entreprise et le conseil au dirigeant."),
+       ("Quels sont vos honoraires ?", "Ils dépendent du périmètre de la mission. Vous recevez une proposition écrite qui décrit les travaux, leur fréquence et les honoraires correspondants."),
+       ("Peut-on échanger en anglais ?", "Oui. Les échanges se font en français ou en anglais.")],
+  ctaH="Vous cherchez un expert-comptable à Joinville-le-Pont ?", ctaP="Un premier échange de 30 minutes avec l’un des associés, sans engagement."),
+
 }
 
 def esc(t): return html.escape(t, quote=False)
@@ -214,7 +332,8 @@ def build(key):
     b = shell[shell.index('<body'):]
     header = re.search(r'<header.*?</header>', b, re.S).group(0)
     footer = re.search(r'<footer class="footer".*?</footer>', b, re.S).group(0)
-    footer = re.sub(r'(<a class="foot5__btn" href="[^"?]*)(?:\?with=(?:benjamin|rachel))?"', r'\1?with=rachel"', footer, count=1)  # ces pages sont celles de Rachel (comme js/final-polish.js à l'exécution)
+    fw = c.get('footer_with', 'rachel')  # '' = page de rendez-vous générique (pages locales, non rattachées à un associé)
+    footer = re.sub(r'(<a class="foot5__btn" href="[^"?]*)(?:\?with=(?:benjamin|rachel))?"', (r'\1?with=%s"' % fw) if fw else r'\1"', footer, count=1)  # ces pages sont celles de Rachel (comme js/final-polish.js à l'exécution)
     if k == 'fr':
         header = re.sub(r'<input type="checkbox" id="lang-switch"[^>]*>', '<input type="checkbox" aria-label="Switch to English" onchange="window.location.href=&quot;%s&quot;">' % c['other'], header)
     else:
@@ -234,14 +353,14 @@ def build(key):
         extra_css = '\n<link rel="stylesheet" href="%s?v=%s">' % (c['extra_css'], hashlib.md5(open(c['extra_css'], 'rb').read()).hexdigest()[:8])
     faq = [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq_items]
     svc = {"@context": "https://schema.org", "@type": "Service", "name": c['svc'], "url": url, "inLanguage": c['lang'],
-           "provider": {"@id": BASE + "#organization"}, "areaServed": [{"@type": "Country", "name": "France"}, {"@type": "Country", "name": "United States"}],
-           "audience": {"@type": "Audience", "audienceType": "American companies and individuals subject to US tax"}, "description": c['desc']}
+           "provider": {"@id": BASE + "#organization"}, "areaServed": c.get('area', [{"@type": "Country", "name": "France"}, {"@type": "Country", "name": "United States"}]),
+           "audience": {"@type": "Audience", "audienceType": c.get('audience', "American companies and individuals subject to US tax")}, "description": c['desc']}
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": c['crumb'][0], "item": BASE + c['home']}] + (
         [{"@type": "ListItem", "position": 2, "name": c['crumb'][1], "item": BASE + c['intl']}, {"@type": "ListItem", "position": 3, "name": c['crumb'][2], "item": url}] if len(c['crumb']) == 3
         else [{"@type": "ListItem", "position": 2, "name": c['crumb'][1], "item": url}])}
     fr_file = c['file'] if k == 'fr' else c['other']; en_file = c['file'] if k == 'en' else c['other']
-    alt = f'''<link rel="alternate" hreflang="fr" href="{BASE + fr_file}">
+    alt = '' if c.get('no_alt') else f'''<link rel="alternate" hreflang="fr" href="{BASE + fr_file}">
 <link rel="alternate" hreflang="en" href="{BASE + en_file}">
 <link rel="alternate" hreflang="x-default" href="{BASE + fr_file}">'''
     alttxt = 'Meyvin — expertise comptable, Paris & international' if k == 'fr' else 'Meyvin — French accounting firm, Paris & international'
@@ -253,8 +372,7 @@ def build(key):
 <title>{esc(c['title'])}</title>
 <meta name="description" content="{html.escape(c['desc'])}">
 <link rel="canonical" href="{url}">
-{alt}
-<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+{alt + chr(10) if alt else ''}<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="{c['locale']}">
 <meta property="og:site_name" content="Meyvin">
@@ -321,7 +439,7 @@ def build(key):
             fh = ''.join(f'<details class="faq-item"><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in faq_items)
             sections.append(wrap(f'<div class="faq-wrap"><div class="section__head"><p class="eyebrow">{esc(e)}</p><h2>{esc(h)}</h2></div><div class="faq-list">{fh}</div></div>', ' intl-faq'))
     body = '\n'.join(sections)
-    hero = f'<section class="seo-hero"><div class="container seo-hero__inner">{crumb}<p class="eyebrow">{esc(c["eyebrow"])}</p><h1>{esc(c["h1"])}</h1><p class="seo-hero__lead">{esc(c["lead"])}</p><div class="seo-hero__actions"><a class="btn btn--primary" href="{c.get("cta_href", BOOK)}" data-booking="{"rachel" if c.get("cta_href") else "general"}">{esc(c["cta"])}</a></div></div></section>'
+    hero = f'<section class="seo-hero"><div class="container seo-hero__inner">{crumb}<p class="eyebrow">{esc(c["eyebrow"])}</p><h1>{esc(c["h1"])}</h1><p class="seo-hero__lead">{esc(c["lead"])}</p><div class="seo-hero__actions"><a class="btn btn--primary" href="{c.get("cta_href", BOOK)}" data-booking="{c.get("booking", "rachel" if c.get("cta_href") else "general")}">{esc(c["cta"])}</a></div></div></section>'
     cta = f'<section class="expertise-cta"><div class="container"><h2>{esc(c["ctaH"])}</h2><p>{esc(c["ctaP"])}</p><a href="{BOOK}" target="_blank" rel="noopener" class="btn btn--primary" data-booking="general">{esc(c["cta"])}</a><a href="mailto:contact@meyvin-experts.com" class="btn btn--ghost">{esc(c["mail"])}</a></div></section>'
     main = (main_src + '\n') if main_src else f'<main id="contenu">\n{hero}\n{body}\n{cta}\n</main>\n'
     skip = '<a class="skip" href="#contenu">' + ('Skip to content' if k == 'en' else 'Aller au contenu') + '</a>'
