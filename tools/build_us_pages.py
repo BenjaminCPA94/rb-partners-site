@@ -243,6 +243,7 @@ PAGES = {
        ("Quels services proposez-vous ?", "La comptabilité, la fiscalité, la paie, la création d’entreprise et le conseil au dirigeant. Pour les sociétés étrangères, le cabinet assure l’implantation en France et le reporting à la maison mère."),
        ("Quels sont vos honoraires ?", "Ils dépendent du périmètre de la mission. Vous recevez une proposition écrite qui décrit les travaux, leur fréquence et les honoraires correspondants."),
        ("Peut-on échanger en anglais ?", "Oui. Les échanges se font en français ou en anglais.")],
+  see=[('expert-comptable-paris.html', 'Expert-comptable à Paris : le cabinet et ses missions'), ('expert-comptable-joinville-le-pont.html', 'Expert-comptable à Joinville-le-Pont'), ('tarif-expert-comptable.html', 'Tarifs d’un expert-comptable : ce qui détermine les honoraires'), ('les-associes.html', 'Les associés de Meyvin')],
   ctaH="Vous cherchez un expert-comptable à Paris 9e ?", ctaP="Un premier échange de 30 minutes avec l’un des associés, sans engagement."),
 
  'paris9_en': dict(file='accountant-paris-9th-arrondissement.html', other='expert-comptable-paris-9e.html', shell='accountant-for-smes-france.html', lang='en', locale='en_GB',
@@ -283,6 +284,7 @@ PAGES = {
        ("Which services do you offer?", "Accounting, tax, payroll, company formation and advice to business owners. For foreign companies, the firm handles the set-up in France and the reporting to the parent company."),
        ("What are your fees?", "They depend on the scope of the engagement. You receive a written proposal describing the work, its frequency and the corresponding fees."),
        ("Can we speak in English?", "Yes. Conversations take place in French or in English.")],
+  see=[('chartered-accountant-paris.html', 'Chartered accountant in Paris: the firm and its services'), ('accountant-fees-france.html', 'Accountant fees in France: what determines the price'), ('the-partners.html', 'The partners of Meyvin')],
   ctaH="Looking for an accountant in Paris 9th?", ctaP="A first 30-minute conversation with one of the partners, free of obligation."),
 
  'joinville_fr': dict(file='expert-comptable-joinville-le-pont.html', other='french-accountant-paris.html', shell='expert-comptable-pme.html', lang='fr', locale='fr_FR',
@@ -319,6 +321,7 @@ PAGES = {
        ("Quels services proposez-vous ?", "La comptabilité, la fiscalité, la paie, la création d’entreprise et le conseil au dirigeant."),
        ("Quels sont vos honoraires ?", "Ils dépendent du périmètre de la mission. Vous recevez une proposition écrite qui décrit les travaux, leur fréquence et les honoraires correspondants."),
        ("Peut-on échanger en anglais ?", "Oui. Les échanges se font en français ou en anglais.")],
+  see=[('expert-comptable-paris.html', 'Expert-comptable à Paris : le cabinet et ses missions'), ('expert-comptable-paris-9e.html', 'Expert-comptable dans le 9e arrondissement de Paris'), ('tarif-expert-comptable.html', 'Tarifs d’un expert-comptable : ce qui détermine les honoraires'), ('les-associes.html', 'Les associés de Meyvin')],
   ctaH="Vous cherchez un expert-comptable à Joinville-le-Pont ?", ctaP="Un premier échange de 30 minutes avec l’un des associés, sans engagement."),
 
 }
@@ -441,7 +444,11 @@ def build(key):
     body = '\n'.join(sections)
     hero = f'<section class="seo-hero"><div class="container seo-hero__inner">{crumb}<p class="eyebrow">{esc(c["eyebrow"])}</p><h1>{esc(c["h1"])}</h1><p class="seo-hero__lead">{esc(c["lead"])}</p><div class="seo-hero__actions"><a class="btn btn--primary" href="{c.get("cta_href", BOOK)}" data-booking="{c.get("booking", "rachel" if c.get("cta_href") else "general")}">{esc(c["cta"])}</a></div></div></section>'
     cta = f'<section class="expertise-cta"><div class="container"><h2>{esc(c["ctaH"])}</h2><p>{esc(c["ctaP"])}</p><a href="{BOOK}" target="_blank" rel="noopener" class="btn btn--primary" data-booking="general">{esc(c["cta"])}</a><a href="mailto:contact@meyvin-experts.com" class="btn btn--ghost">{esc(c["mail"])}</a></div></section>'
-    main = (main_src + '\n') if main_src else f'<main id="contenu">\n{hero}\n{body}\n{cta}\n</main>\n'
+    see = ''
+    if c.get('see'):  # liens « pour aller plus loin » (maillage interne), même balisage que les pages éditoriales
+        see = ('<section class="see-also" aria-labelledby="see-also-title"><div class="container"><h2 id="see-also-title">%s</h2><ul>' % ('Go further' if k == 'en' else 'Pour aller plus loin')
+               + ''.join(f'<li><a href="{h}">{esc(t)}</a></li>' for h, t in c['see']) + '</ul></div></section>\n')
+    main = (main_src + '\n') if main_src else f'<main id="contenu">\n{hero}\n{body}\n{see}{cta}\n</main>\n'
     skip = '<a class="skip" href="#contenu">' + ('Skip to content' if k == 'en' else 'Aller au contenu') + '</a>'
     page = head + '<body>' + skip + '\n' + header + '\n' + main + footer + '\n<script src="js/main.js"></script>\n</body>\n</html>\n'
     open(c['file'], 'w', encoding='utf-8').write(page)
