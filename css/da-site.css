@@ -553,6 +553,8 @@ html body main .is-justify.is-justify.is-justify.is-justify { text-align: justif
 .rdv-card__pole { margin: 0 0 8px; font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-weight: 500; }
 .rdv-card h2 { margin: 0 0 6px; font-size: clamp(1.5rem, 2.4vw, 2rem); letter-spacing: -.03em; }
 .rdv-card__role { margin: 0; color: var(--gray-500); font-size: .9rem; }
+.rdv-card .rdv-pick { margin-top: 4px; }
+.rdv-card__head { margin-bottom: 22px; }
 .rdv-topics { display: grid; gap: 0; border-top: 1px solid var(--border); }
 .rdv-topic { position: relative; padding: 17px 44px 17px 0; border: 0; border-bottom: 1px solid var(--border); background: none; color: var(--ink); font: inherit; text-align: left; cursor: pointer; transition: color .2s ease, padding-left .2s ease; }
 .rdv-topic::after { content: "→"; position: absolute; right: 4px; top: 50%; transform: translateY(-50%); color: var(--accent); transition: transform .2s ease; }

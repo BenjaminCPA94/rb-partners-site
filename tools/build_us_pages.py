@@ -335,7 +335,7 @@ def build(key):
     b = shell[shell.index('<body'):]
     header = re.search(r'<header.*?</header>', b, re.S).group(0)
     footer = re.search(r'<footer class="footer".*?</footer>', b, re.S).group(0)
-    fw = c.get('footer_with', 'rachel')  # '' = page de rendez-vous générique (pages locales, non rattachées à un associé)
+    fw = c.get('footer_with', '')  # '' = page de rendez-vous générique (pages locales, non rattachées à un associé)
     footer = re.sub(r'(<a class="foot5__btn" href="[^"?]*)(?:\?with=(?:benjamin|rachel))?"', (r'\1?with=%s"' % fw) if fw else r'\1"', footer, count=1)  # ces pages sont celles de Rachel (comme js/final-polish.js à l'exécution)
     if k == 'fr':
         header = re.sub(r'<input type="checkbox" id="lang-switch"[^>]*>', '<input type="checkbox" aria-label="Switch to English" onchange="window.location.href=&quot;%s&quot;">' % c['other'], header)

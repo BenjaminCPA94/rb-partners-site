@@ -105,14 +105,10 @@
     document.getElementById('v4-reviews')?.remove();
   }
 
-  // Booking: every booking button goes to the booking page (rendez-vous.html / book-a-meeting.html), which asks the topic
-  // and opens the right partner's own calendar (links are set in that page). Buttons tied to a partner, or placed on a page
-  // whose topic is obvious, skip the question with ?with=rachel / ?with=benjamin.
+  // Booking: every booking button goes to the booking page (rendez-vous.html / book-a-meeting.html), where the visitor chooses Rachel or Benjamin. Only buttons explicitly tied to a partner (data-booking="rachel|benjamin")
+  // skip the choice with ?with=rachel / ?with=benjamin.
   function contextPartner() {
-    const path = location.pathname;
-    if (/(pole-franco-americain|us-france-desk|itin-|expert-comptable-international|international-accountant-france|implantation-france|french-accountant-france|immatriculation-tva|vat-registration)/.test(path)) return 'rachel';
-    if (getLang() === 'fr' && /(creation-entreprise|expert-comptable-startup|expert-comptable-pme|expert-comptable-paris(?!-9e)|expert-comptable-pennylane|expert-comptable-en-ligne|daf-externalise|conseil-dirigeant|facturation-electronique|changer-expert|tarif-expert|expertises\/(comptabilite|conseil-gestion|creation-juridique|fiscalite|social-paie))/.test(path)) return 'benjamin';
-    return '';
+    return '';  // le visiteur choisit lui-même l’associé sur la page de rendez-vous
   }
 
   function bindBooking() {

@@ -14,27 +14,21 @@ PAGES = {
  'fr': dict(file='rendez-vous.html', other='book-a-meeting.html', shell='expert-comptable-pme.html', lang='fr', locale='fr_FR', home='index.html',
   title='Prendre rendez-vous — Meyvin', desc='Réservez un premier échange de 30 minutes, sans engagement, avec Rachel Illouz ou Benjamin Haziza, associés experts-comptables de Meyvin.',
   crumb='Prendre rendez-vous', eyebrow='Premier échange', h1='Prendre rendez-vous',
-  lead='Un premier échange de 30 minutes, sans engagement, en visioconférence. Indiquez votre sujet : nous vous orientons vers l’associé le mieux placé pour vous répondre.',
-  h2='Quel est votre sujet ?',
-  topics=[('rachel', 'Société étrangère qui s’implante en France'), ('rachel', 'Filiale d’un groupe international'), ('rachel', 'Société ou particulier américain : impôt américain, ITIN, société aux États-Unis'), ('rachel', 'Je souhaite échanger en anglais'),
-          ('benjamin', 'Création d’entreprise'), ('benjamin', 'Indépendant ou profession libérale'), ('benjamin', 'Start-up'), ('benjamin', 'PME : comptabilité, fiscalité, paie'), ('benjamin', 'Autre question')],
+  lead='Un premier échange de 30 minutes, sans engagement, en visioconférence. Choisissez l’associé avec qui vous souhaitez échanger.',
+  h2='Avec quel associé souhaitez-vous échanger ?',
   ui=dict(with_='Rendez-vous avec', facts=['30 minutes', 'En visio (Teams)', 'Confirmation par e-mail'], go='Voir les créneaux disponibles', note='La page de réservation s’ouvre dans un nouvel onglet. Une fois le créneau choisi, vous recevez une confirmation par e-mail.',
-          noslot='Aucun créneau ne convient ?', see='Voir les disponibilités de', can_f='elle peut prendre ce premier échange.', can_m='il peut prendre ce premier échange.', or_='Ou contactez', direct='directement', call='téléphone', back='Changer de sujet', nojs='Accéder à la page de réservation'),
+          noslot='Aucun créneau ne convient ?', see='Voir les disponibilités de', can_f='elle peut prendre ce premier échange.', can_m='il peut prendre ce premier échange.', or_='Ou contactez', direct='directement', call='téléphone', back='Changer d’associé', pick='Échanger avec', nojs='Accéder à la page de réservation'),
   names=dict(rachel='Rachel Illouz', benjamin='Benjamin Haziza'),
-  pole=dict(rachel='Pôle international · Implantation en France', benjamin='Entrepreneurs et dirigeants en France'),
-  role=dict(rachel='Associée · Experte-comptable', benjamin='Associé · Expert-comptable'), h2_eyebrow='Étape 1'),
+  role=dict(rachel='Associée · Experte-comptable', benjamin='Associé · Expert-comptable'), h2_eyebrow=''),
  'en': dict(file='book-a-meeting.html', other='rendez-vous.html', shell='accountant-for-smes-france.html', lang='en', locale='en_US', home='french-accountant-paris.html',
   title='Book a meeting — Meyvin', desc='Book a free first 30-minute conversation with Rachel Illouz or Benjamin Haziza, the chartered-accountant partners of Meyvin.',
   crumb='Book a meeting', eyebrow='First conversation', h1='Book a meeting',
-  lead='A first 30-minute video conversation, free of obligation. Tell us your topic: we direct you to the partner best placed to answer.',
-  h2='What is your topic?',
-  topics=[('rachel', 'Foreign company setting up in France'), ('rachel', 'Subsidiary of an international group'), ('rachel', 'American company or individual: US tax, ITIN, US company'),
-          ('benjamin', 'Starting a company in France'), ('benjamin', 'Self-employed or liberal profession'), ('benjamin', 'Start-up'), ('benjamin', 'SME: accounting, tax, payroll'), ('rachel', 'Other question')],
+  lead='A first 30-minute video conversation, free of obligation. Choose the partner you would like to speak with.',
+  h2='Which partner would you like to speak with?',
   ui=dict(with_='Meeting with', facts=['30 minutes', 'By video call (Teams)', 'Confirmation by email'], go='See available times', note='The booking page opens in a new tab. Once you have chosen a time, you receive a confirmation by email.',
-          noslot='No time that suits you?', see='See the availability of', can_f='she can take this first conversation.', can_m='he can take this first conversation.', or_='Or contact', direct='directly', call='call', back='Change topic', nojs='Open the booking page'),
+          noslot='No time that suits you?', see='See the availability of', can_f='she can take this first conversation.', can_m='he can take this first conversation.', or_='Or contact', direct='directly', call='call', back='Choose another partner', pick='Speak with', nojs='Open the booking page'),
   names=dict(rachel='Rachel Illouz', benjamin='Benjamin Haziza'),
-  pole=dict(rachel='International desk · Setting up in France', benjamin='Entrepreneurs and business owners in France'),
-  role=dict(rachel='Partner · Chartered accountant', benjamin='Partner · Chartered accountant'), h2_eyebrow='Step 1'),
+  role=dict(rachel='Partner · Chartered accountant', benjamin='Partner · Chartered accountant'), h2_eyebrow=''),
 }
 TEL = {'rachel': '33624126769', 'benjamin': '33761534670'}
 def esc(t): return html.escape(t, quote=False)
@@ -80,12 +74,11 @@ def build(k):
     crumb = f'<nav class="breadcrumb da-crumb" aria-label="{"Fil d’Ariane" if k == "fr" else "Breadcrumb"}"><a href="{c["home"]}">{"Accueil" if k == "fr" else "Home"}</a> <span aria-hidden="true">/</span> <span aria-current="page">{esc(c["crumb"])}</span></nav>'
     hero = f'<section class="seo-hero"><div class="container seo-hero__inner">{crumb}<p class="eyebrow">{esc(c["eyebrow"])}</p><h1>{esc(c["h1"])}</h1><p class="seo-hero__lead">{esc(c["lead"])}</p></div></section>'
     def card(who):
-        tl = ''.join(f'<button type="button" class="rdv-topic" data-who="{w}">{esc(t)}</button>' for w, t in c['topics'] if w == who)
         return (f'<article class="rdv-card"><div class="rdv-card__head"><img src="assets/team/{who}-480.jpg" width="480" height="600" alt="" loading="lazy" decoding="async">'
-                f'<div><p class="rdv-card__pole">{esc(c["pole"][who])}</p><h2>{esc(c["names"][who])}</h2><p class="rdv-card__role">{esc(c["role"][who])}</p></div></div>'
-                f'<div class="rdv-topics">{tl}</div></article>')
+                f'<div><h2>{esc(c["names"][who])}</h2><p class="rdv-card__role">{esc(c["role"][who])}</p></div></div>'
+                f'<button type="button" class="btn btn--primary rdv-pick" data-who="{who}">{esc(ui["pick"])} {esc(c["names"][who].split()[0])}</button></article>')
     facts = ''.join(f'<li>{esc(x)}</li>' for x in c['ui']['facts'])
-    body = (f'<section class="section"><div class="container"><div class="rdv" id="rdv"><div class="rdv-choose"><div class="section__head"><p class="eyebrow">{esc(c["h2_eyebrow"])}</p><h2>{esc(c["h2"])}</h2></div>'
+    body = (f'<section class="section"><div class="container"><div class="rdv" id="rdv"><div class="rdv-choose"><div class="section__head"><h2>{esc(c["h2"])}</h2></div>'
             f'<div class="rdv-cards">{card("rachel")}{card("benjamin")}</div><ul class="rdv-facts">{facts}</ul></div>'
             f'<div class="rdv-panel" id="rdv-panel" hidden></div>'
             f'<noscript><p><a class="btn btn--primary" href="{SHARED}">{esc(ui["nojs"])}</a></p></noscript></div></div></section>')
