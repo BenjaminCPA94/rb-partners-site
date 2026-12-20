@@ -73,3 +73,5 @@ Légende : **Réalisée** · **Partielle** · **À valider** (votre décision) �
 - **Version anglaise (décembre 2026)** : même mise en page sur `international-accountant-france.html` (source `tools/da/intl_en_main.html`). Texte anglais rédigé sans maquette : à faire relire par les associés.
 
 - **Référencement local, suite (20/12/2026)** : page `expert-comptable-levallois-perret.html` (zone d’intervention, sans bureau à Levallois : le texte le dit), liens vers les trois pages locales depuis l’accueil (ligne sous « Parlons de votre projet »), fichier de clé IndexNow à la racine (`<clé>.txt`) pour prévenir Bing et les moteurs compatibles à chaque publication.
+
+- **Identité du cabinet (20/12/2026)** : `sameAs` ajouté à l’entité du cabinet sur toutes les pages, avec la fiche de l’annuaire de l’Ordre et la fiche Google. Aucun profil LinkedIn du cabinet n’existe : aucun n’est déclaré, et il ne faut pas en inventer.
