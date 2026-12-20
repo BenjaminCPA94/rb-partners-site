@@ -71,3 +71,5 @@ Légende : **Réalisée** · **Partielle** · **À valider** (votre décision) �
 ## Page « Sociétés étrangères en France » (maquette V3, décembre 2026)
 - **Réalisé et publié (décembre 2026)** : nouveau `<main>` (`tools/da/intl_fr_main.html`), feuille `css/meyvin-france.css`, title « Expert-comptable pour sociétés étrangères en France | Meyvin », description et FAQPage resynchronisés avec les 5 questions visibles. Générateur : `tools/build_us_pages.py intl_fr`.
 - **Version anglaise (décembre 2026)** : même mise en page sur `international-accountant-france.html` (source `tools/da/intl_en_main.html`). Texte anglais rédigé sans maquette : à faire relire par les associés.
+
+- **Référencement local, suite (20/12/2026)** : page `expert-comptable-levallois-perret.html` (zone d’intervention, sans bureau à Levallois : le texte le dit), liens vers les trois pages locales depuis l’accueil (ligne sous « Parlons de votre projet »), fichier de clé IndexNow à la racine (`<clé>.txt`) pour prévenir Bing et les moteurs compatibles à chaque publication.

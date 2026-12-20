@@ -100,6 +100,7 @@
         <p>Prenez 30 minutes avec l’un des associés pour présenter votre activité, poser vos questions et préciser ce que vous souhaitez confier au cabinet.</p>
         <a class="btn btn--navy" href="rendez-vous.html" data-booking="general">Réserver un premier échange <i>↗</i></a>
         <p class="contact__alt">Ou écrivez à <a href="mailto:contact@meyvin-experts.com">contact@meyvin-experts.com</a>.<br>Rachel : <a href="tel:+33624126769">06 24 12 67 69</a> · Benjamin : <a href="tel:+33761534670">07 61 53 46 70</a></p>
+        <p class="contact__alt contact__places">Bureau à Paris 9e, siège à Joinville-le-Pont<br><a href="expert-comptable-paris-9e.html">Paris 9e</a> · <a href="expert-comptable-joinville-le-pont.html">Joinville-le-Pont</a> · <a href="expert-comptable-levallois-perret.html">Levallois-Perret</a></p>
       </div>
     </div>
   </section>

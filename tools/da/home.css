@@ -373,3 +373,5 @@ h2 span { color: #7a8599; display: block; }
   .hero__text .hero__lead { width: 0; min-width: 100%; max-width: none; }
 }
 @media (max-width: 640px) { .hero__br { display: none; } }
+
+.contact .contact__places { margin-top: 12px; text-align: left; hyphens: none; -webkit-hyphens: none; }
