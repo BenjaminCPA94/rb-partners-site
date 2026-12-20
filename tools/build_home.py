@@ -132,6 +132,7 @@ SAME = {'Ordre des', 'experts-comptables', 'Benjamin Haziza', 'Rachel Illouz', '
 ATTR = {
  'Rachel Illouz et Benjamin Haziza, associés du cabinet Meyvin': 'Rachel Illouz and Benjamin Haziza, partners of Meyvin',
  'Portrait de Rachel Illouz': 'Portrait of Rachel Illouz', 'Portrait de Benjamin Haziza': 'Portrait of Benjamin Haziza',
+ 'La tour Eiffel et la Seine, à Paris': 'The Eiffel Tower and the Seine, in Paris', 'Les gratte-ciel de New York': 'The skyscrapers of New York',
  'Meyvin, accueil': 'Meyvin, home', 'Navigation principale': 'Main navigation', 'Ouvrir le menu': 'Open the menu', 'Pied de page': 'Footer',
  'Meyvin dans l’annuaire de l’Ordre des experts-comptables (nouvel onglet)': 'Meyvin in the Ordre des experts-comptables directory (opens in a new tab)', 'Rachel Illouz sur LinkedIn': 'Rachel Illouz on LinkedIn', 'Benjamin Haziza sur LinkedIn': 'Benjamin Haziza on LinkedIn', 'Meyvin, haut de page': 'Meyvin, top of page',
  'Façade et balcons d’un immeuble haussmannien à Paris, en noir et blanc': 'Facade and balconies of a Haussmann-style building in Paris, in black and white',
