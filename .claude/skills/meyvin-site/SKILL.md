@@ -47,7 +47,7 @@ Témoignages, avis, clients, chiffres commerciaux, tarifs et honoraires, diplôm
 2. Liens internes, ancres, réciprocité FR/EN.
 3. Données structurées valides.
 4. Liens de rendez-vous nominatifs de Rachel et de Benjamin ouverts sur le bon calendrier.
-5. Page de rendez-vous : le visiteur choisit lui-même Rachel ou Benjamin (deux cartes, un bouton chacune, aucune question sur le sujet). Les boutons génériques (`data-booking="general"`) mènent à cette page sans `?with=` ; `js/final-polish.js` n'oriente plus un bouton vers un associé selon la page. Seuls les boutons nominatifs (`data-booking="rachel"|"benjamin"`, page des associés, page des sociétés étrangères) gardent `?with=`. Page générée par `tools/build_booking_page.py`.
+5. Page de rendez-vous : un seul planning (page Microsoft Bookings du calendrier MEYVIN1, constante `SHARED` de `tools/build_booking_page.py`) affiché dans un iframe, sans choix d'associé ni question sur le sujet : Rachel ou Benjamin prend le rendez-vous selon le projet. Tous les boutons du site (`data-booking`) mènent à cette page, sans `?with=` ; `js/final-polish.js` ne préselectionne plus personne. Le planning ne s'affiche que depuis une page en HTTPS (`frame-ancestors https:` côté Microsoft) : tester avec un serveur HTTPS local, pas en `http://localhost`.
 5. Ne pas lancer de serveur local si le système le refuse : ouvrir les fichiers en `file://` avec Playwright.
 
 ## Publication

@@ -5,7 +5,7 @@ Run from the repository root: python3 tools/build_associes_main.py, then python3
 CSS is css/cabinet.css (re-stamp its ?v= hash in the pages that link it after any change)."""
 import re
 
-BOOK = {'fr': 'rendez-vous.html', 'en': 'book-a-meeting.html'}   # + ?with=rachel | ?with=benjamin : opens that partner's own booking page
+BOOK = {'fr': 'rendez-vous.html', 'en': 'book-a-meeting.html'}   # un seul planning pour les deux associés (pas de ?with=)
 
 C = {
 'fr': dict(
@@ -18,14 +18,14 @@ C = {
       for_label='Elle accompagne', for_text='les sociétés étrangères qui s’implantent en France, leurs filiales et les groupes internationaux.',
       bio=['Avant de cofonder Meyvin, Rachel a accompagné, au sein de cabinets internationaux, des sociétés européennes, américaines et asiatiques qui s’implantaient en France. Chez Meyvin, elle suit la comptabilité et la fiscalité de leur entité française et présente leurs comptes à la maison mère, en français ou en anglais.'],
       note='Pour les obligations aux États-Unis, Rachel travaille avec le partenaire du <a href="pole-franco-americain.html">pôle franco-américain</a>, titulaire du diplôme américain de CPA.',
-      book='Échanger avec Rachel', li_text='Profil LinkedIn de Rachel', li='https://www.linkedin.com/in/rachel-illouz-42932b14a/',
+      book='Prendre rendez-vous', li_text='Profil LinkedIn de Rachel', li='https://www.linkedin.com/in/rachel-illouz-42932b14a/',
       tel='33624126769', tel_disp='06 24 12 67 69', wa='Bonjour%20Rachel%2C%20je%20vous%20contacte%20depuis%20le%20site%20Meyvin.'),
     benjamin=dict(name='Benjamin Haziza', first='Benjamin', alt='Portrait de Benjamin Haziza, associé expert-comptable',
       role='Associé · Expert-comptable',
       for_label='Il accompagne', for_text='les entrepreneurs et dirigeants en France : indépendants, professions libérales, PME et start-up.',
       bio=['Benjamin a débuté sa carrière chez Ernst &amp; Young, en audit auprès de grands comptes, avant de se tourner vers l’expertise comptable pour travailler directement avec les entrepreneurs. Chez Meyvin, il suit leurs comptes et leur trésorerie, et chiffre avec eux les décisions : forme de société, rémunération, coût d’une première embauche.'],
       note='',
-      book='Échanger avec Benjamin', li_text='Profil LinkedIn de Benjamin', li='https://www.linkedin.com/in/benjamin-haziza-924981185/',
+      book='Prendre rendez-vous', li_text='Profil LinkedIn de Benjamin', li='https://www.linkedin.com/in/benjamin-haziza-924981185/',
       tel='33761534670', tel_disp='07 61 53 46 70', wa='Bonjour%20Benjamin%2C%20je%20vous%20contacte%20depuis%20le%20site%20Meyvin.')),
   r_eyebrow='Pour aller plus loin', r_h2='Voir aussi', r_p='Trois pages pour mieux connaître le cabinet.',
   related=[('notre-approche.html', 'Notre approche', 'Quatre étapes, un même cabinet : créer, tenir, piloter, s’implanter.'),
@@ -44,14 +44,14 @@ C = {
       for_label='She works with', for_text='foreign companies setting up in France, their subsidiaries and international groups.',
       bio=['Before co-founding Meyvin, Rachel worked in international firms, supporting European, American and Asian companies setting up in France. At Meyvin, she follows the accounting and tax of their French entity and presents its accounts to the parent company, in French or in English.'],
       note='For obligations in the United States, Rachel works with the partner of the <a href="us-france-desk.html">US–France desk</a>, who holds the US CPA qualification.',
-      book='Speak with Rachel', li_text='Rachel on LinkedIn', li='https://www.linkedin.com/in/rachel-illouz-42932b14a/',
+      book='Book a meeting', li_text='Rachel on LinkedIn', li='https://www.linkedin.com/in/rachel-illouz-42932b14a/',
       tel='33624126769', tel_disp='06 24 12 67 69', wa='Hello%20Rachel%2C%20I%20am%20contacting%20you%20from%20the%20Meyvin%20website.'),
     benjamin=dict(name='Benjamin Haziza', first='Benjamin', alt='Portrait of Benjamin Haziza, chartered accountant and partner',
       role='Partner · Chartered accountant',
       for_label='He works with', for_text='entrepreneurs and business owners in France: freelancers, liberal professionals, SMEs and start-ups.',
       bio=['Benjamin began his career at Ernst &amp; Young, auditing large corporate accounts, before moving into chartered accountancy to work directly with entrepreneurs. At Meyvin, he follows their accounts and cash flow, and works out the decisions with them in figures: legal form, pay, the cost of a first hire.'],
       note='',
-      book='Speak with Benjamin', li_text='Benjamin on LinkedIn', li='https://www.linkedin.com/in/benjamin-haziza-924981185/',
+      book='Book a meeting', li_text='Benjamin on LinkedIn', li='https://www.linkedin.com/in/benjamin-haziza-924981185/',
       tel='33761534670', tel_disp='07 61 53 46 70', wa='Hello%20Benjamin%2C%20I%20am%20contacting%20you%20from%20the%20Meyvin%20website.')),
   r_eyebrow='Going further', r_h2='See also', r_p='Three pages to get to know the firm.',
   related=[('our-approach.html', 'Our approach', 'Four steps, one firm: launch, run, steer, land in France.'),
@@ -69,7 +69,7 @@ def build(lang):
     c = C[lang]; P = c['persons']
     s = open(c['file'], encoding='utf-8').read()
     m0, m1 = s.index('<main'), s.index('</main>')
-    rdv = lambda k: f'{BOOK[lang]}?with={k}'
+    rdv = lambda k: BOOK[lang]
     wa = lambda k, cls='cab-wa': f'<a class="{cls}" href="https://wa.me/{P[k]["tel"]}?text={P[k]["wa"]}" target="_blank" rel="noopener" aria-label="WhatsApp {P[k]["first"]}">{SVG}WhatsApp</a>'
     img = lambda k: (f'<img class="as-profile__img" src="assets/team/{k}.jpg" srcset="assets/team/{k}-480.jpg 480w, assets/team/{k}.jpg 900w" '
                      f'sizes="(max-width:760px) 55vw, 320px" width="900" height="1125" alt="{P[k]["alt"]}" decoding="async">')
@@ -85,7 +85,7 @@ def build(lang):
                 f'<div class="as-profile__body"><h2>{d["name"]}</h2><p class="as-role">{d["role"]}</p>'
                 f'<p class="as-for"><b>{d["for_label"]}</b> {d["for_text"]}</p>'
                 f'<div class="as-bio">' + ''.join(f'<p>{x}</p>' for x in d['bio']) + note + '</div>'
-                f'<div class="as-actions"><a class="btn btn--primary" href="{rdv(k)}" data-booking="{k}">{d["book"]}</a>'
+                f'<div class="as-actions"><a class="btn btn--primary" href="{rdv(k)}" data-booking="general">{d["book"]}</a>'
                 f'<a class="as-link" href="{d["li"]}" target="_blank" rel="noopener">{d["li_text"]} ↗</a></div></div></div></section>')
     related = (f'<nav class="as-more" aria-label="{c["r_h2"]}"><div class="container"><ul>'
                + ''.join(f'<li><a href="{h}"><b>{t}</b><span>{p}</span></a></li>' for (h, t, p) in c['related']) + '</ul></div></nav>')

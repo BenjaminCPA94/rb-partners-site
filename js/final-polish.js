@@ -105,18 +105,13 @@
     document.getElementById('v4-reviews')?.remove();
   }
 
-  // Booking: every booking button goes to the booking page (rendez-vous.html / book-a-meeting.html), where the visitor chooses Rachel or Benjamin. Only buttons explicitly tied to a partner (data-booking="rachel|benjamin")
-  // skip the choice with ?with=rachel / ?with=benjamin.
-  function contextPartner() {
-    return '';  // le visiteur choisit lui-même l’associé sur la page de rendez-vous
-  }
-
+  // Booking: every booking button goes to the booking page (rendez-vous.html / book-a-meeting.html), which shows one shared
+  // planning; either partner takes the appointment. No partner is preselected from the page or from the button.
   function bindBooking() {
     const nested = /\/(expertises|simulateurs|blog)\//.test(location.pathname);
     const page = (nested ? '../' : '') + (getLang() === 'en' ? 'book-a-meeting.html' : 'rendez-vous.html');
     document.querySelectorAll('[data-booking]').forEach(link => {
-      const own = link.dataset.booking === 'rachel' || link.dataset.booking === 'benjamin' ? link.dataset.booking : contextPartner();
-      link.setAttribute('href', page + (own ? '?with=' + own : ''));
+      link.setAttribute('href', page);
       link.removeAttribute('target');
       link.removeAttribute('rel');
     });

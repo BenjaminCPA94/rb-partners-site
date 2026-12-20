@@ -546,34 +546,18 @@ html body main .is-justify.is-justify.is-justify.is-justify { text-align: justif
 @media (max-width: 960px) { .us-cards--4 { grid-template-columns: 1fr; } }
 
 /* booking page (rendez-vous.html / book-a-meeting.html) */
-.rdv-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; align-items: start; }
-.rdv-card { border-top: 1px solid var(--border); padding-top: 28px; }
-.rdv-card__head { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 24px; align-items: center; margin-bottom: 26px; }
-.rdv-card__head img { display: block; width: 112px; height: 140px; object-fit: cover; object-position: 50% 18%; background: #e9edf4; }
-.rdv-card__pole { margin: 0 0 8px; font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-weight: 500; }
-.rdv-card h2 { margin: 0 0 6px; font-size: clamp(1.5rem, 2.4vw, 2rem); letter-spacing: -.03em; }
-.rdv-card__role { margin: 0; color: var(--gray-500); font-size: .9rem; }
-.rdv-card .rdv-pick { margin-top: 4px; }
-.rdv-card__head { margin-bottom: 22px; }
-.rdv-topics { display: grid; gap: 0; border-top: 1px solid var(--border); }
-.rdv-topic { position: relative; padding: 17px 44px 17px 0; border: 0; border-bottom: 1px solid var(--border); background: none; color: var(--ink); font: inherit; text-align: left; cursor: pointer; transition: color .2s ease, padding-left .2s ease; }
-.rdv-topic::after { content: "→"; position: absolute; right: 4px; top: 50%; transform: translateY(-50%); color: var(--accent); transition: transform .2s ease; }
-.rdv-topic:hover, .rdv-topic:focus-visible { color: var(--accent); padding-left: 8px; outline: none; }
-.rdv-topic:hover::after, .rdv-topic:focus-visible::after { transform: translate(4px, -50%); }
-.rdv-facts { list-style: none; margin: 34px 0 0; padding: 22px 0 0; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; gap: 10px 36px; color: var(--gray-700); }
+.rdv-embed { display: grid; grid-template-columns: minmax(0, 560px) minmax(0, 1fr); gap: 64px; align-items: start; }
+.rdv-embed__frame { border: 1px solid var(--border); background: #fff; }
+.rdv-frame { display: block; width: 100%; height: 2300px; border: 0; background: #fff; }
+.rdv-aside { position: sticky; top: 112px; }
+.rdv-aside h2 { margin: 0 0 14px; font-size: clamp(1.5rem, 2.4vw, 2rem); letter-spacing: -.03em; }
+.rdv-aside > p { margin: 0 0 22px; max-width: 46ch; color: var(--gray-700); }
+.rdv-facts { list-style: none; margin: 0 0 26px; padding: 22px 0 0; border-top: 1px solid var(--border); display: grid; gap: 10px; color: var(--gray-700); }
 .rdv-facts li { position: relative; padding-left: 18px; }
 .rdv-facts li::before { content: ""; position: absolute; left: 0; top: .6em; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
-.rdv-panel { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 56px; align-items: start; }
-.rdv-panel__ph img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 18%; background: #e9edf4; }
-.rdv-panel__body h2 { margin: 0 0 16px; font-size: clamp(1.8rem, 3vw, 2.6rem); letter-spacing: -.035em; line-height: 1.08; }
-.rdv-panel__body ul { list-style: none; margin: 0 0 28px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 28px; color: var(--gray-700); }
-.rdv-panel__body li::before { content: "·"; margin-right: 8px; color: var(--accent); }
-.rdv-note { margin: 16px 0 0; max-width: 56ch; color: var(--gray-600); font-size: .92rem; }
-.rdv-alt { margin: 32px 0 0; padding: 22px 24px; background: var(--cream, #f4f7fc); color: var(--gray-700); line-height: 1.7; }
-.rdv-alt button, .rdv-back { padding: 0; border: 0; background: none; color: var(--accent); font: inherit; font-weight: 500; text-decoration: underline; cursor: pointer; }
-.rdv-back { margin-top: 22px; }
-@media (max-width: 900px) { .rdv-cards { grid-template-columns: 1fr; gap: 48px; } .rdv-panel { grid-template-columns: 1fr; gap: 28px; } .rdv-panel__ph { max-width: 280px; } }
-.rdv-panel[hidden], .rdv-choose[hidden] { display: none; }
+.rdv-help, .rdv-fallback, .rdv-host { margin: 0 0 12px; font-size: .92rem; color: var(--gray-600); }
+.rdv-help a, .rdv-fallback a { color: var(--accent); font-weight: 500; }
+@media (max-width: 960px) { .rdv-embed { grid-template-columns: minmax(0, 1fr); gap: 32px; } .rdv-aside { position: static; } .rdv-frame { height: 2400px; } }
 
 /* tighter vertical rhythm on every inner page */
 html main > section.section, html main section.section, html .section { padding-top: 52px !important; padding-bottom: 52px !important; }

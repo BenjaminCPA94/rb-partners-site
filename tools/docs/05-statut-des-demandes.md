@@ -23,7 +23,7 @@ Légende : **Réalisée** · **Partielle** · **À valider** (votre décision) �
 | Section expertises « plus éditoriale » | **Conservée en vignettes photo**, comme vous l'avez demandé. Votre précision « liste sans gris » n'est pas claire : aucune liste n'a été substituée. |
 | Section internationale, réassurance, contact | **Partielle** : en place, texte retravaillé auparavant ; pas de témoignage (aucun disponible). |
 | Page des associés premium | **Réalisée** (fiche par associé, rendez-vous nominatifs). |
-| Page « Prendre rendez-vous » : choix direct de l'associé | **Réalisée** : plus d'étape « sujet », deux cartes Rachel / Benjamin ; les boutons génériques ne présélectionnent plus un associé. |
+| Page « Prendre rendez-vous » : planning unique | **Réalisée** : le planning Microsoft Bookings du cabinet s'affiche directement (iframe), sans choix d'associé ; boutons nominatifs supprimés. À vérifier côté Microsoft : membres du personnel et notifications du calendrier MEYVIN1 (Rachel, Benjamin, contact@). |
 | Numérotations « 01, 02, 03 » en cartes | **Réalisée** sur 46 pages de service (numéros de cartes retirés). Restent les numéros des rubriques de page. |
 | Texte justifié | **Réalisée** selon votre consigne : tout le texte courant est justifié (paragraphes, listes, notes). Les titres, questions de FAQ et rangées de liens restent alignés à gauche. Réserve : sur mobile, les colonnes étroites peuvent montrer des espaces irréguliers entre les mots. |
 | Animations discrètes | **Partielle** : déjà réduites ; respect du mode « réduire les animations ». |

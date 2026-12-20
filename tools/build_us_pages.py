@@ -183,7 +183,7 @@ PAGES = {
   eyebrow='International · Sociétés étrangères',
   h1="Votre expert-comptable en France",
   lead="Vous ouvrez une filiale, une succursale ou un bureau de liaison en France, ou vous pilotez déjà une entité française pour un groupe étranger ? Meyvin tient sa comptabilité, sa fiscalité et sa paie, et présente ses comptes à votre maison mère, en français comme en anglais.",
-  cta='Parler à Rachel', cta_href='rendez-vous.html?with=rachel', mail='Écrire à Meyvin',
+  cta='Prendre rendez-vous', mail='Écrire à Meyvin',
   svc="Expert-comptable pour sociétés étrangères en France : implantation, comptabilité, fiscalité, paie et reporting",
   blocks=[],  # le contenu est dans le fichier source ci-dessous
   main_file='tools/da/intl_fr_main.html', extra_css='css/meyvin-france.css',  # V3 : le <main> vient d'un fichier source ; la FAQ et son JSON-LD en sont lus
@@ -197,11 +197,11 @@ PAGES = {
   eyebrow='International · Foreign companies',
   h1="Your chartered accountant in France",
   lead="Are you opening a subsidiary, a branch or a liaison office in France, or already running a French entity for a foreign group? Meyvin keeps its accounting, tax and payroll and presents its accounts to your head office, in French and in English.",
-  cta='Talk to Rachel', cta_href='book-a-meeting.html?with=rachel', mail='Write to Meyvin',
+  cta='Book a meeting', mail='Write to Meyvin',
   svc="Accountant for foreign companies in France: set-up, accounting, tax, payroll and reporting",
   blocks=[],  # le contenu est dans le fichier source ci-dessous
   main_file='tools/da/intl_en_main.html', extra_css='css/meyvin-france.css',  # V3 (même mise en page que la page française)
-  ctaH="Would you like to discuss your set-up in France?", ctaP="A first 30-minute conversation, free of obligation, with Rachel Illouz."),
+  ctaH="Would you like to discuss your set-up in France?", ctaP="A first 30-minute conversation, free of obligation, with one of the partners."),
 
 
  # ------------------------------------------------------------------ Pages locales (référencement local) : Paris 9e (FR + EN) et Joinville-le-Pont (FR)
